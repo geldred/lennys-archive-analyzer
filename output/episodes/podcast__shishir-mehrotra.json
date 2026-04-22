@@ -1,0 +1,178 @@
+{
+  "episode_title": "The rituals of great teams | Shishir Mehrotra of Coda, YouTube, Microsoft",
+  "episode_date": "2022-08-14",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Shishir Mehrotra",
+    "role": "Co-founder and CEO of Coda",
+    "expertise_areas": [
+      "product strategy",
+      "growth frameworks",
+      "organizational design",
+      "team rituals",
+      "talent evaluation"
+    ],
+    "background": "Co-founder/CEO of Coda, former VP of Product/Engineering at YouTube (Google) for 6+ years, 6 years at Microsoft, board member at Spotify. Known for deep first-principles thinking and frameworks like eigenquestions and Blue/Black Loops."
+  },
+  "core_topics": [
+    "Blue Loops and Black Loops growth framework",
+    "Team rituals and organizational culture",
+    "Eigenquestions decision-making methodology",
+    "PSHE talent evaluation framework",
+    "Reference checking and hiring practices",
+    "Platform vs direct product strategy",
+    "Company building patterns"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Blue Loops and Black Loops",
+      "description": "Two distinct growth mechanisms: Black Loop (direct sharing within teams - create, share, create cycle) vs Blue Loop (public publishing for broader discovery and virality)",
+      "application": "Structure product and team strategy around understanding which loop drives your growth, and optimize pricing/features accordingly",
+      "evidence": "The Black Loop is someone comes in, they make a doc, they share with a group of people, some subset of the people turn around and make another doc, and the process repeats itself over and over again. The blue loop is someone comes in, makes a doc, and instead of sharing it with a team or with the collaborators, they publish it to the world.",
+      "source_attribution": "Matt Hudson (Coda data/finance team member) created the diagram"
+    },
+    {
+      "name": "Eigenquestions",
+      "description": "The question that when answered also answers the most subsequent questions - finding the highest leverage decision point",
+      "application": "When facing complex decisions with many variables, identify the single question that eliminates the most other questions from your list",
+      "evidence": "The eigenquestion, the simplest definition of eigenquestion, it's the question that when answered also answers the most subsequent questions.",
+      "source_attribution": "Shishir Mehrotra, developed at YouTube"
+    },
+    {
+      "name": "PSHE Evaluation Framework",
+      "description": "Problem, Solution, How, Execution - framework for evaluating talent based on what level of work they own rather than just scope",
+      "application": "Evaluate employees on whether they identify problems, create solutions, determine implementation, or execute given plans",
+      "evidence": "If you're a junior product manager, what happens? You get handed a problem. You get handed a solution. You get handed the how... And all you have to do is execute... At some point you're senior enough that you tell us the problems",
+      "source_attribution": "Originated from mentor at Microsoft, refined at Google"
+    },
+    {
+      "name": "Bing's Golden Rituals Framework",
+      "description": "Great companies have golden rituals with three rules: they're named, every employee knows them by their first Friday, and they're templated",
+      "application": "Create and codify key organizational practices that embody culture and can scale across the company",
+      "evidence": "great companies has a very small list of golden rituals. And there are three rules of golden rituals. Number one, they're named. Number two, every employee knows them by their first Friday and, number three, they're templated.",
+      "source_attribution": "Bing Gordon (Electronic Arts founder)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Platform products require fundamentally different approaches than direct products because you don't control the user narrative",
+      "reasoning": "In platform businesses, your connection to users is mediated through creators/publishers who control the messaging and experience, unlike direct products where you own the entire user journey",
+      "context": "Comparing YouTube's platform approach vs Apple's direct product control philosophy",
+      "evidence": "platform thinkers, you sort of assume that my connection to my eventual user is through someone else. Like YouTube, regularly they come to work at YouTube and somebody would say, 'Well, here's what happened last night.'",
+      "applicability": "Companies building platforms, marketplaces, or products where users create content for other users"
+    },
+    {
+      "insight": "Consistency beats comprehensiveness in mature markets",
+      "reasoning": "Users prefer predictable, reliable experiences over having access to everything, especially as markets mature and users have established workflows",
+      "context": "YouTube's decision-making around content strategy and platform consistency",
+      "evidence": "I picked Amazon because I value consistency over comprehensiveness... I really value that I go to amazon.com and I understand how the reviews work and how the ratings work",
+      "applicability": "Mature product categories where users value reliability over feature breadth"
+    },
+    {
+      "insight": "Pricing models should align with your primary growth loop",
+      "reasoning": "If viral sharing is core to growth, introducing friction (payment) at the sharing moment kills the loop, so charge elsewhere in the funnel",
+      "context": "Coda's maker billing model that only charges document creators, not viewers or editors",
+      "evidence": "I wanted no friction on the share edge... the line I gave to the team is I want no dollar signs in the share dial going into that, every product has its moment of how he's for growth.",
+      "applicability": "Products with viral or sharing-based growth mechanics"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Blue Loop drives 33% of user acquisition",
+      "details": "Public document publishing creates discovery through niche communities, bringing users who start with specific problems rather than blank page intimidation",
+      "evidence": "almost a third of our users come through this loop. They're not actually exposed to Coda, they're exposed to a great idea for how to run an offsite or how to win ticket to ride",
+      "metrics_mentioned": [
+        "33% of users",
+        "millions of views in gallery"
+      ]
+    },
+    {
+      "topic": "Activation rates vary significantly by entry point",
+      "details": "Direct sharing (Black Loop) has highest activation, Blue Loop second best, top-of-funnel worst at 1-in-5 conversion",
+      "evidence": "If you look at activation, retention, so on, certainly the highest is the black share... Second best is through the blue loop and then the third, the worst, the hardest is activating through the very top",
+      "metrics_mentioned": [
+        "1 in 5 people make it to activation through top of funnel"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Reference checks are more valuable than interview performance",
+      "context": "Years of hiring experience across multiple companies",
+      "evidence": "I generally value the reference check over interview signals. If I had to stack rank in interviews, what is the best signal? The reference check is the top of the list.",
+      "level": "general"
+    },
+    {
+      "lesson": "Practice complex skills in low-stakes environments",
+      "context": "Learning to identify eigenquestions and other strategic thinking skills",
+      "evidence": "one of my observations by learning skills like these is, you want to learn them in non-pressure filled environment... we tend to only practice it in real world scenarios that are high stakes.",
+      "level": "general"
+    },
+    {
+      "lesson": "The trough of disillusion exists in career progression where scope stops being the primary measure",
+      "context": "Career development and performance evaluation",
+      "evidence": "Everything about leading up to this moment from high school and college has been about scope. And at this point you're all of a sudden told, 'We're not judging you on scope anymore. We're judging you on this PSHE thing'",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Ritualized decision-making processes",
+      "description": "Implement named, templated processes for recurring decisions that embody company culture and scale decision quality",
+      "evidence": "Dory/Pulse... Everybody writes down what they think and we hide everybody else's until you're done writing. So you force yourself to be eloquent about your opinion, on the record about it, and unbiased.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Open content creation drives platform growth",
+      "description": "Enable and incentivize internal team members to create public content using your own product to understand user experience and drive growth",
+      "evidence": "We did a similar thing at YouTube and YouTube creators... we made a good way to make sure we understood our tools and learned how it worked.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Diagrams crystallize complex business concepts",
+      "description": "Visual representations help teams understand and align on business mechanics more effectively than text alone",
+      "evidence": "I highly encourage drawing a diagram like this for your business... often a diagram that crystallizes something. The art of storytelling, diagramming, so on, I think is so critical for basically any part of life."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Most productivity tools charge at the wrong point in the user journey (sharing vs creating)",
+    "Kids are better at eigenquestions than adults because education removes this natural simplification ability",
+    "Scope is an input not an output when evaluating talent - what someone does with given scope matters more",
+    "Platform businesses should not try to control every aspect of user experience like direct product companies"
+  ],
+  "actionable_takeaways": [
+    "Draw your company's growth loops diagram to understand how your product actually spreads",
+    "Practice eigenquestions on low-stakes decisions to build the skill for high-stakes moments",
+    "Structure reference checks around PSHE framework with contrast questions rather than direct evaluation",
+    "Implement maker billing or similar models that remove friction from your primary growth action",
+    "Create named, templated rituals for your most important recurring decisions",
+    "Have candidates present at the start of interview loops to see their 'away court' performance",
+    "Use the teleportation device question to assess problem-solving and prioritization skills"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Switch: How to Change Things When Change is Hard by Chip and Dan Heath",
+      "context": "Shishir's top recommendation for understanding behavior change through directing the rider, motivating the elephant, and shaping the path"
+    },
+    {
+      "title": "Understanding Comics by Scott McCloud",
+      "context": "Recommended for learning about visual storytelling and the power of combining text and diagrams"
+    },
+    {
+      "title": "Rituals of Great Teams Brain Trust",
+      "context": "Shishir's open editing community for his upcoming book where people can contribute and learn about organizational rituals"
+    },
+    {
+      "title": "Coda Gallery (coda.com/gallery)",
+      "context": "Examples of Blue Loop in action - publicly published documents that serve as templates and inspiration"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__shishir-mehrotra",
+    "input_tokens": 27484,
+    "output_tokens": 2743,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

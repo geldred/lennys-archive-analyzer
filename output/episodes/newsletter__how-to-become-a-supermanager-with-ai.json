@@ -1,0 +1,155 @@
+{
+  "episode_title": "How to become a supermanager with AI",
+  "episode_date": "2024-11-19",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Hilary Gridley",
+    "role": "Director of Product Management at WHOOP",
+    "expertise_areas": [
+      "AI-augmented management",
+      "product management",
+      "team coaching",
+      "health tech"
+    ],
+    "background": "Director of product management at WHOOP overseeing core product team including AI, Health, and Coaching initiatives. Previously senior director of product at Big Health, product marketer at Dropbox, and designed youth advocacy campaigns with major brands."
+  },
+  "core_topics": [
+    "AI-augmented management",
+    "Scaling team coaching with custom GPTs",
+    "Communication and writing skills development",
+    "Team skill development through AI",
+    "Management effectiveness in the AI era"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "The Supermanager Framework",
+      "description": "A management approach that harnesses AI to amplify impact while fully embracing the human side of management, allowing managers to effectively oversee larger, flatter teams and extend coaching beyond direct reports",
+      "application": "Create custom GPTs that embody your expertise, use AI for skill development, and focus human time on high-impact coaching moments",
+      "evidence": "A supermanager harnesses AI to amplify their impact while fully embracing the human side of management. By scaling their efforts, supermanagers can effectively oversee larger, flatter teams and extend their coaching beyond just direct reports, fostering a culture of continuous learning throughout the organization.",
+      "source_attribution": "Hilary Gridley"
+    },
+    {
+      "name": "The 80/20 AI Feedback Model",
+      "description": "Use AI to get team members from 0 to 80% quality, then focus human manager time on getting them from 80 to 100%",
+      "application": "Create custom GPTs that provide first-round feedback, allowing managers to focus on high-leverage, nuanced coaching",
+      "evidence": "With my 'Executive Editor' GPT, for instance, my team now has access to feedback that is remarkably similar to what I'd give. They get real-time guidance on going from 0 to 80, which means I can focus my time on getting them from 80 to 100.",
+      "source_attribution": "Hilary Gridley"
+    },
+    {
+      "name": "Hilary Per Minute (HPM) Optimization",
+      "description": "A metric for measuring the efficiency and impact of a manager's time by ensuring interactions are high-leverage rather than routine",
+      "application": "Use AI to handle routine feedback and coaching, freeing up manager time for strategic guidance and complex problem-solving",
+      "evidence": "This allows me to dive straight into the specifics of the project, ensuring the team is getting maximum Hilary Per Minute (HPM).",
+      "source_attribution": "Hilary Gridley"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI-augmented teams can achieve 10x efficiency gains while maintaining quality",
+      "reasoning": "By using AI to handle routine coaching and feedback, teams can accelerate skill development and focus human time on high-impact activities, leading to measurable performance improvements",
+      "context": "Managing product teams where calendar constraints limit coaching opportunities",
+      "evidence": "One PM on the team, Alexa, says, 'The team has 10x'd in efficiency and skill. Now that I have experienced AI-augmented product management and leadership, I don't think I could work for a company where AI wasn't allowed.'",
+      "applicability": "Product teams at any stage looking to scale coaching and skill development"
+    },
+    {
+      "insight": "Product managers' synthesis skills are critical strategic capabilities, not administrative tasks",
+      "reasoning": "PMs attend unique meetings and their ability to synthesize insights prevents miscommunication, aligns teams, and ensures strategic decisions aren't reduced to executive mandates",
+      "context": "The common misconception that meeting notes and synthesis are just admin work",
+      "evidence": "For PMs, synthesizing meeting notes isn't 'just admin work.' It's a critical skill. PMs attend meetings that others don't—like customer calls, executive strategy reviews, and technical discussions. Their synthesis of these meetings allows them to update their own perspectives and share key insights with others, so that thoughtful decisions aren't reduced to 'We're doing this because the CEO says so.'",
+      "applicability": "Product managers at all levels who attend cross-functional meetings"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Team performance metrics improvement through AI augmentation",
+      "details": "Using AI tools for coaching and skill development led to all-time highs in team performance, productivity, and NPS",
+      "evidence": "This year, I fully embraced AI as a management tool, and the results have been transformative. Our team's performance, productivity, and NPS have all reached all-time highs.",
+      "metrics_mentioned": [
+        "team performance",
+        "productivity",
+        "NPS",
+        "10x efficiency improvement"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Great managers who can explain their feedback well are perfectly positioned to create effective AI coaching tools",
+      "context": "The realization that teaching skills to people translates directly to teaching AI systems",
+      "evidence": "The skills that make for great managers—providing clear, consistent feedback and articulating the difference between good and excellent—translate remarkably well to creating GPTs that can give your team nearly unlimited access to your insights.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Influence through logical reasoning is a learnable skill that can be practiced through AI simulation",
+      "context": "Helping product managers develop executive presence and persuasion skills",
+      "evidence": "The good news is that anyone can learn the logical reasoning skills needed to build a solid argument. I created a GPT specifically designed to help product managers strengthen these skills through scenario-based simulations that mirror real-world situations.",
+      "level": "IC"
+    },
+    {
+      "lesson": "AI collaboration skills are becoming essential for product managers",
+      "context": "The need to treat AI as a true thought partner rather than just a tool",
+      "evidence": "Strong instincts for collaborating with AI can help you solve problems faster, see around corners, and communicate more effectively. You won't get there by copy-pasting long, single-use prompts or using pre-built GPTs, as helpful as these can be.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI-Augmented Skill Development Programs",
+      "description": "Create structured learning programs using AI tools to systematically develop team capabilities through micro-assignments and daily practice",
+      "evidence": "To build these instincts, I created a 30-day 'Collaborate with AI' program: a hands-on, practical learning journey designed to teach effective AI co-intelligence in just a few minutes each day while making it a habit.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Custom GPT Knowledge Distribution",
+      "description": "Create custom GPTs that encode leadership expertise and make it available across the organization, scaling impact beyond direct reports",
+      "evidence": "The impact scales beyond my team; colleagues across the company have adopted The Executive Editor.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "AI tools should augment human judgment, not replace it",
+      "description": "Use AI to handle routine tasks while preserving human insight for strategic and nuanced decisions",
+      "evidence": "For recurring updates or straightforward topics, the AI can handle the note-taking. But for strategic insights and more nuanced conversations, PMs should spend more time editing. The AI handles the grunt work; PMs layer in the strategic depth."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI-generated meeting notes from transcripts often miss the mark and drift toward broad abstractions rather than providing clarity",
+    "If 2024 was the year of the super IC, 2025 will be the year of the supermanager",
+    "Teaching synthesis skills to AI requires treating it as a tool, not a crutch - teams should write their own takeaways first before consulting AI",
+    "The best way to create effective AI coaching tools is to reverse engineer your own feedback by analyzing before/after examples"
+  ],
+  "actionable_takeaways": [
+    "Create a custom GPT that embodies your most common feedback patterns - start by identifying what feedback you give most often",
+    "Implement the 'write three takeaways first' rule before using AI to summarize meetings",
+    "Build scenario-based learning into team meetings using AI-generated discussion questions",
+    "Create a 30-day AI collaboration program with daily micro-assignments for your team",
+    "Use the prompt 'Make this 100x more specific' to improve AI outputs",
+    "Reverse engineer your feedback style by having AI analyze your before/after edits",
+    "Start each AI interaction by asking what context would be most helpful"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Executive Editor GPT",
+      "context": "Custom GPT created by Hilary for improving team writing skills with letter grades and actionable recommendations"
+    },
+    {
+      "title": "Product Management Logic Coach GPT",
+      "context": "Custom GPT for strengthening logical reasoning skills through scenario-based simulations"
+    },
+    {
+      "title": "30-day 'Collaborate with AI' program spreadsheet",
+      "context": "Hands-on learning journey with micro-assignments to build AI collaboration instincts"
+    },
+    {
+      "title": "Custom GPT creation guide by Zapier",
+      "context": "Referenced for instructions on how to create custom GPTs"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-become-a-supermanager-with-ai",
+    "input_tokens": 6895,
+    "output_tokens": 2399,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

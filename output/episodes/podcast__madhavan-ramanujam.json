@@ -1,0 +1,230 @@
+{
+  "episode_title": "Pricing your AI product: Lessons from 400+ companies and 50 unicorns | Madhavan Ramanujam",
+  "episode_date": "2025-07-27",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Madhavan Ramanujam",
+    "role": "Senior Partner at Simon-Kucher & Partners, Author of Monetizing Innovation",
+    "expertise_areas": [
+      "pricing strategy",
+      "monetization",
+      "product market fit",
+      "behavioral pricing",
+      "segmentation",
+      "product strategy"
+    ],
+    "background": "15+ years at Simon-Kucher, world's largest pricing strategy consulting firm. Author of Monetizing Innovation, worked with 250+ companies including 20+ unicorns like Uber, Asana, DoorDash, LinkedIn. Recognized as top pricing expert globally."
+  },
+  "core_topics": [
+    "willingness to pay conversations",
+    "customer segmentation for pricing",
+    "pricing models and structures",
+    "features vs benefits messaging",
+    "behavioral pricing tactics",
+    "pricing strategy selection",
+    "product market pricing fit"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Willingness to Pay Conversations",
+      "description": "Testing customer willingness to pay before building the product by having sales/marketing conversations early and asking if they would pay for the proposed innovation",
+      "application": "Conduct these conversations during product discovery phase to validate product-market-pricing fit, not just product-market fit",
+      "evidence": "Price is a measure of value. Like liter is a measure of volume, price is a measure of value. And when you think of it this way, it really stands for, do people actually want your product and would they actually buy it?",
+      "source_attribution": "Madhavan Ramanujam"
+    },
+    {
+      "name": "Acceptable/Expensive/Prohibitively Expensive Pricing",
+      "description": "Ask customers three price points: acceptable (love product and price), expensive (neutral reaction), and prohibitively expensive (laugh you out of room)",
+      "application": "Use to identify psychological price thresholds and optimal price points by finding cliffs in demand curves",
+      "evidence": "Acceptable price is the price where people not only love the product, but they also love the price... The expensive price tends to be the price that is value priced... Prohibitively expensive tends to be the price that they'll laugh you out the room.",
+      "source_attribution": "Simon-Kucher methodology"
+    },
+    {
+      "name": "Leaders, Fillers, and Killers Framework",
+      "description": "Categorize product features: Leaders (must-have, 50%+ want), Fillers (nice-to-have bundling opportunities), Killers (features that hurt the bundle if included)",
+      "application": "Use for product packaging and bundling decisions. Leaders go in core product, fillers can be bundled, killers should be separate add-ons",
+      "evidence": "If 10 to 20% of your customers want something and they really want it badly, that's usually an add-on... And if more than 50% of people want something, that's a leader product.",
+      "source_attribution": "Madhavan Ramanujam"
+    },
+    {
+      "name": "You Can Act Differently Segmentation Test",
+      "description": "Valid segments must allow you to act differently - different products, marketing messages, sales strategies for each segment",
+      "application": "Test if your segmentation strategy is meaningful by asking: can we productize differently for each segment?",
+      "evidence": "You need to be able to act differently. So what that means is, if I know what you need, what you're willing to pay for and what you value, then my conversation with you will be different than someone else.",
+      "source_attribution": "Madhavan Ramanujam"
+    },
+    {
+      "name": "Most and Least Questions Method",
+      "description": "Instead of ranking 10 features 1-10, show subsets of 6 features and ask customers to identify most important (will pay) and least important (won't pay)",
+      "application": "Use to prioritize product roadmap based on willingness to pay when ranking exercises are too difficult",
+      "evidence": "There's a lot of psychological theory that people are very adept at identifying the extremes. When it gets in the between, that's when things become tougher.",
+      "source_attribution": "Simon-Kucher methodology"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "You cannot prioritize a product roadmap without having willingness to pay conversations",
+      "reasoning": "Most companies prioritize based on technical resources or internal opinion, but 20% of features drive 80% of willingness to pay. Without knowing which 20%, you might build the wrong things or give away your most valuable features in the entry-level product.",
+      "context": "Companies building products without understanding customer value perception",
+      "evidence": "You cannot prioritize a product roadmap without having a willingness to pay conversation... 20% of what you build drives 80% of the willingness to pay, is a classic burrito.",
+      "applicability": "All product teams, especially early-stage startups and feature prioritization decisions"
+    },
+    {
+      "insight": "72% of innovations fail from a monetization perspective because pricing was an afterthought",
+      "reasoning": "Companies invest years building products without validating willingness to pay, leading to spray-and-pray approach where they slap on prices hoping to monetize",
+      "context": "Product development where pricing strategy comes after product is built",
+      "evidence": "When we benchmarked 72% of innovations actually fail from a monetization or commercial perspective, simply because entrepreneurs or companies did not do the check earlier on.",
+      "applicability": "Startups and established companies launching new products"
+    },
+    {
+      "insight": "Segmentation must be based on customer needs and willingness to pay, not demographics or personas",
+      "reasoning": "Demographic segmentation fails because people with similar demographics can have vastly different needs and price sensitivity. True segmentation requires building different products for different needs.",
+      "context": "Companies trying to position one product to different customer segments",
+      "evidence": "If you think about a person who's 70 plus years old, lives in a castle, incredibly wealthy in the United Kingdom, you probably think about Charles, but that also fits Ozzy Osbourne.",
+      "applicability": "Any company with diverse customer base, especially B2B SaaS and consumer products"
+    },
+    {
+      "insight": "How you charge is more important than how much you charge",
+      "reasoning": "The pricing model (subscription vs usage vs hybrid) fundamentally changes customer adoption and value perception, often having more impact than the actual price point",
+      "context": "Companies focused only on price optimization without considering pricing model",
+      "evidence": "We usually say how you charge is way more important than how much you charge.",
+      "applicability": "SaaS companies, marketplaces, any business with pricing model flexibility"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "20/80 rule in feature value",
+      "details": "20% of product features typically drive 80% of customer willingness to pay",
+      "evidence": "20% of what you build drives 80% of the willingness to pay, is a classic burrito",
+      "metrics_mentioned": [
+        "20%",
+        "80%"
+      ]
+    },
+    {
+      "topic": "Purchase probability calibration",
+      "details": "Even when customers say they're certain to buy (rating 5/5), they're only 30-50% likely to actually purchase. Rating 4/5 drops to 10-20% likelihood.",
+      "evidence": "Even if people say, 'Five', they are probably only 30 to 50% sure about whether they would buy, so you can start, and if they say, 'Four', it's 10 to 20%.",
+      "metrics_mentioned": [
+        "30-50%",
+        "10-20%"
+      ]
+    },
+    {
+      "topic": "Behavioral pricing impact",
+      "details": "Company achieved 30%+ increase in MRR and ARPU by restructuring pricing plans with decoy effect and psychological thresholds, no product changes",
+      "evidence": "It was a 30+ percent increase in MRR and ARPU right after they actually did this change. No changes in products, no changes in features",
+      "metrics_mentioned": [
+        "30%+"
+      ]
+    },
+    {
+      "topic": "SmugMug pricing page redesign",
+      "details": "Changed from feature-focused to benefit-focused pricing communication resulted in double-digit revenue improvement",
+      "evidence": "Focusing on the benefits, they had a double digit improvement in revenue and no changes in products",
+      "metrics_mentioned": [
+        "double digit improvement"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Don't postpone difficult conversations - you'll have pricing conversations with customers eventually, the only choice is when",
+      "context": "Entrepreneurs avoiding willingness to pay validation until after product launch",
+      "evidence": "As an entrepreneur, a company, you actually don't have a choice whether you'll have a pricing conversation with your customer. The only thing in your control is when you will have it.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Educate yourself that pricing is a science, not just an art, to build confidence in systematic approaches",
+      "context": "First step for founders/PMs wanting to improve pricing strategy",
+      "evidence": "First of all, start educating yourself that there is a science on this topic. It's not just an art. Get confidence that people have done this before.",
+      "level": "general"
+    },
+    {
+      "lesson": "Build products around customer conversations and feedback, not internal assumptions",
+      "context": "Learning from Porsche's approach to developing the Cayenne SUV",
+      "evidence": "Every single feature that actually went into the car or the benefit that people had, was battle-tested with customers and no amount of convincing from product or engineering was enough.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Price Before Product Validation",
+      "description": "Test willingness to pay during product concept phase, not after building the product. Iterate based on customer feedback about value and pricing.",
+      "evidence": "Price before product, period... You can build the most awesome innovation... and then slap on a price... or have this conversation much earlier",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Cross-functional Pricing Ownership",
+      "description": "Pricing should sit in product organization and report to CPO/founder, not finance, because it requires designing products around customer willingness to pay",
+      "evidence": "If we truly believe that we need to build products that are simply products that customers need, they love, they value, they're willing to pay for, it is a product function",
+      "stage": "general"
+    },
+    {
+      "pattern": "Budget Commitment for Product Validation",
+      "description": "Companies like LinkedIn require teams to get budget commitment or credit card from customers for pilot POCs before proceeding with productization",
+      "evidence": "The team has to book in a credit card or lock in a budget from a customer for pilot POCs and everything else, and if they don't, they don't necessarily go down the route of productizing it",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Benefits over features in pricing communication",
+      "description": "Communicate what customers get (benefits) rather than what you built (features). Focus on value delivery rather than product capabilities.",
+      "evidence": "What you build as a product person is features. What people actually get out of it is the benefits... If you pitch features, you're not talking value."
+    },
+    {
+      "principle": "Behavioral design in pricing presentation",
+      "description": "Use psychological principles like compromise effect, decoy pricing, and framing to make pricing more attractive without changing underlying value",
+      "evidence": "If I put a $99 product that looks awesome next to a $299 product, it looks even more attractive... So it's just reframing the conversation."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Segmentation based on demographics/personas is mostly wrong - it should be based on needs and willingness to pay",
+    "Most companies claiming to have segmentation strategies (60%) don't actually have meaningful ones (only 10% do)",
+    "Good-better-best pricing often fails because companies give away too much in the entry-level product",
+    "Usage-based pricing isn't automatically better than subscription - it depends on specific business context",
+    "Never discount prices during downturns - instead offer de-featured alternatives or change contract terms",
+    "The 'indifferent' option in pricing choice tests never wins, despite economic theory suggesting it should"
+  ],
+  "actionable_takeaways": [
+    "Start having willingness to pay conversations immediately with at least one customer before building features",
+    "Ask customers three pricing questions: acceptable, expensive, and prohibitively expensive prices to find psychological thresholds",
+    "Use the Leaders/Fillers/Killers framework to design product packages and bundles",
+    "Test pricing models using break-even scenarios (e.g., $100 item at 3% fee vs $2 platform + 1.5% fee)",
+    "Review your website/marketing materials to ensure you're communicating benefits, not just features",
+    "Segment customers based on needs and willingness to pay, not demographics",
+    "Build a de-featured cheaper alternative to keep in your back pocket for economic downturns",
+    "Use 'Most and Least' questions instead of 1-10 ranking to prioritize features based on willingness to pay",
+    "Frame annual subscriptions as monthly prices to make them more attractive",
+    "Follow up 50% of pricing questions with 'why' to understand customer reasoning"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Monetizing Innovation by Madhavan Ramanujam",
+      "context": "The foundational book on pricing strategy mentioned throughout, especially Chapter 4 on willingness to pay conversations"
+    },
+    {
+      "title": "Confessions of the Pricing Man by Herman Simon",
+      "context": "Recommended by Madhavan as 'probably the better book, compared to Monetizing Innovation' written by Simon-Kucher's founder"
+    },
+    {
+      "title": "Unlocking Growth by Madhavan Ramanujam (upcoming)",
+      "context": "Upcoming book on acquisition, monetization, and retention strategies, available for pre-order on Amazon"
+    },
+    {
+      "title": "Kyle Poyar's SaaS pricing guides from OpenView",
+      "context": "Recommended resource for product-led growth pricing, written by Simon-Kucher alumni"
+    },
+    {
+      "title": "First Round content on pricing and product",
+      "context": "Mentioned as good resource for pricing and product strategy content"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__madhavan-ramanujam",
+    "input_tokens": 28104,
+    "output_tokens": 3658,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

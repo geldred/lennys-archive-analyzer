@@ -1,0 +1,170 @@
+{
+  "episode_title": "Why your AI product needs a different development lifecycle",
+  "episode_date": "2025-08-19",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Aishwarya Reganti and Kiriti Badam - AI implementation experts",
+    "expertise_areas": [
+      "AI product development",
+      "AI systems architecture",
+      "Product strategy",
+      "Machine learning deployment"
+    ],
+    "background": "Leading experts who have guided over 50 AI implementations at companies including OpenAI, Google, Amazon, Databricks, and Kumo. They developed the CC/CD framework for AI product development and teach courses on Maven."
+  },
+  "core_topics": [
+    "AI product development lifecycle",
+    "Continuous Calibration/Continuous Development (CC/CD) framework",
+    "Agency vs control tradeoffs in AI systems",
+    "Non-deterministic system behavior",
+    "AI evaluation methodology",
+    "Incremental AI capability building",
+    "AI system deployment strategy"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Continuous Calibration/Continuous Development (CC/CD)",
+      "description": "A framework for AI product development that accounts for non-determinism and agency-control tradeoffs through continuous loops of development (scoping, setup, evals) and calibration (evaluation, analysis, fixes)",
+      "application": "Used to build AI systems incrementally, starting with high-control/low-agency features and gradually increasing autonomy as the system proves reliable",
+      "evidence": "The CC/CD framework is designed to work around these two realities by: Reducing a system's non-determinism through design or by monitoring it closely; Ensuring that agency is earned over time, not granted all at once",
+      "source_attribution": "Aishwarya Reganti and Kiriti Badam"
+    },
+    {
+      "name": "Agency-Control Tradeoff",
+      "description": "The fundamental tension in AI systems where giving the AI more autonomy (agency) to act means giving up human control over outcomes",
+      "application": "Every AI product capability should be evaluated on this spectrum, starting with high control/low agency and gradually moving toward higher agency as trust is earned",
+      "evidence": "Every time you give an AI system more agency, you give up some control... If your system suggests a response, you can still override it. If it sends the response automatically, you'd better be sure it's right",
+      "source_attribution": "Aishwarya Reganti and Kiriti Badam"
+    },
+    {
+      "name": "Reference Dataset",
+      "description": "A curated dataset that serves as the foundation for evaluating AI system performance and defining expected behavior patterns",
+      "application": "Created during capability scoping to include user inputs, expected outputs, and decision metadata. Should contain 20-100 examples to start",
+      "evidence": "Data helps break the cold start and gives you something concrete to evaluate against. We call this the reference dataset",
+      "source_attribution": "Aishwarya Reganti and Kiriti Badam"
+    },
+    {
+      "name": "Control Handoffs",
+      "description": "Mechanisms built into AI systems that allow humans to seamlessly take back control when the AI system fails or needs correction",
+      "application": "Design these into every AI feature from the start to maintain user trust and provide learning signals for system improvement",
+      "evidence": "When setting up the application, make sure control can be handed back to humans seamlessly when needed... Since that correction is logged, it not only helps improve the system over time but also preserves the user experience",
+      "source_attribution": "Aishwarya Reganti and Kiriti Badam"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI products break the fundamental assumptions of traditional software development",
+      "reasoning": "Traditional software is deterministic with predictable inputs/outputs, but AI systems introduce non-determinism on both user input and system response sides, requiring entirely different development approaches",
+      "context": "Teams trying to build AI products using traditional software development practices",
+      "evidence": "AI systems fundamentally break the assumptions of traditional software products... They introduce non-determinism on both ends: in other words, there's unpredictability in how users engage and how the system responds",
+      "applicability": "All AI-powered products and features"
+    },
+    {
+      "insight": "Version AI products by agency level, not feature depth",
+      "reasoning": "Unlike traditional software where versions are defined by feature sets, AI products should be versioned by how much autonomy the system has, starting with low agency and building up as trust is earned",
+      "context": "Planning AI product roadmaps and release cycles",
+      "evidence": "Here, each version is defined by how much agency the system has and how much control you're willing to give up. So instead of thinking in terms of feature sets, you scope capabilities",
+      "applicability": "All AI products with autonomous capabilities"
+    },
+    {
+      "insight": "Most AI product failures stem from granting too much agency too quickly",
+      "reasoning": "Teams often jump to full automation before understanding how their system behaves, leading to cascading failures that are hard to debug and erode user trust",
+      "context": "AI product teams under pressure to ship impressive capabilities quickly",
+      "evidence": "The mistake most teams make is jumping to full agency before they've tested what happens when the system gets it wrong... you may lose visibility into the system, and the trust of your users",
+      "applicability": "AI products with autonomous decision-making capabilities"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI evaluation metrics (evals)",
+      "details": "Task-specific scoring mechanisms that measure AI system performance on non-deterministic outputs, unlike traditional binary pass/fail tests",
+      "evidence": "Evals are scoring mechanisms that help you assess whether your AI system is working, where it's falling short, and what needs improvement... But unlike typical unit or integration tests, where inputs and outputs are fixed and correctness is binary, AI evals deal with ambiguity",
+      "metrics_mentioned": [
+        "routing accuracy",
+        "retrieval quality"
+      ]
+    },
+    {
+      "topic": "Live interaction dataset analysis",
+      "details": "Using real user behavior logs to identify error patterns and system improvement opportunities through manual review of 20-50 examples per failure category",
+      "evidence": "A simple strategy is to begin where your eval metrics are weakest... Pull 20 to 50 low-accuracy tickets per department, Focus more on departments where scores are lagging",
+      "metrics_mentioned": [
+        "20-50 examples per error pattern",
+        "2,000-3,000 logs for full dataset evaluation"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Lead with the problem, not the technology when building AI systems",
+      "context": "Observing teams that focus too heavily on implementation and tools rather than solving actual user problems",
+      "evidence": "Too many people focus almost entirely on implementation, chasing the latest tools and frameworks, but end up making costly mistakes... Never lead with the tech. Let the problem, evals, and data guide what gets added next",
+      "level": "general"
+    },
+    {
+      "lesson": "Building AI systems requires the same judgment as onboarding a new teammate",
+      "context": "Comparing AI system development to human team management",
+      "evidence": "We often compare working with AI to onboarding a new teammate. The teammate might be brilliant, but they don't yet know how your team works. You don't hand them your highest-stakes projects on day one",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Incremental AI capability building",
+      "description": "Start AI products with simple, high-control features and gradually increase autonomy through proven performance cycles rather than launching with full capabilities",
+      "evidence": "Start with simple decisions that are easy to verify and easy for humans to override. Then, as you progress through the CC/CD loop, gradually layer in more autonomy with each version",
+      "stage": "general"
+    },
+    {
+      "pattern": "AI system instrumentation from day one",
+      "description": "Build logging, evaluation, and human override capabilities into AI systems from the initial version to enable continuous learning and improvement",
+      "evidence": "Make the system measurable and iterable by setting up logs to capture what the system sees from the user, what it returns, and how people interact with it",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design for non-deterministic user interactions",
+      "description": "Unlike traditional software with predictable button clicks and form submissions, AI systems must handle open-ended prompts and natural language inputs that vary widely",
+      "evidence": "Instead of structured triggers like button clicks, users interact through open-ended prompts, voice commands, or other natural inputs. These are harder to validate, easier to misinterpret, and vary widely in how users express intent"
+    },
+    {
+      "principle": "Avoid premature optimization in AI system architecture",
+      "description": "Build only what's needed for the current version rather than overengineering, then evolve architecture intentionally based on data from real usage",
+      "evidence": "Don't overengineer. Don't over-optimize. Not at this stage. Just don't. Build only what's needed for your current version... Evolve the architecture, but do it intentionally—backed by data, not guesswork"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Traditional CI/CD practices don't work for AI products due to non-determinism",
+    "AI product versioning should be based on agency levels rather than feature sets",
+    "Manual review of AI system outputs is underrated but necessary for improvement",
+    "Most AI product development focus should be on evaluation design, not implementation"
+  ],
+  "actionable_takeaways": [
+    "Map your AI product roadmap by agency levels: start with high-control/low-agency features and plan gradual increases",
+    "Create a reference dataset of 20-100 examples before building your AI system",
+    "Build control handoff mechanisms into every AI feature from day one",
+    "Design task-specific evaluation metrics before deployment",
+    "Manually review 20-50 examples of your worst-performing AI outputs to identify error patterns",
+    "Set up comprehensive logging to capture user inputs, system outputs, and interaction patterns",
+    "Run evaluation cycles on live user data, not just reference datasets",
+    "Document recurring error patterns in a simple table format to guide system improvements"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Aishwarya Reganti and Kiriti Badam's Maven course on AI product development",
+      "context": "Mentioned as a resource for deeper learning on the CC/CD framework and AI product development"
+    },
+    {
+      "title": "Aman's piece on evaluation design",
+      "context": "Referenced as a starting point for diving deeper into designing and refining AI evaluation metrics"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__why-your-ai-product-needs-a-different-devel_63167b10",
+    "input_tokens": 7510,
+    "output_tokens": 2661,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

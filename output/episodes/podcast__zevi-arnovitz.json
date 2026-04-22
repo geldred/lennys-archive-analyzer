@@ -1,0 +1,188 @@
+{
+  "episode_title": "The non-technical PM's guide to building with Cursor",
+  "episode_date": "2026-01-18",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Zevi Arnovitz",
+    "role": "Product Manager at Meta",
+    "expertise_areas": [
+      "AI-powered product development",
+      "Non-technical coding",
+      "Product management",
+      "Startup building"
+    ],
+    "background": "Non-technical PM at Meta, previously at Wix. Has zero technical background (did music in high school, non-tech military unit) but learned to build products using AI tools like Cursor and Claude. Built StudyMate, a profitable side business, using AI without writing code."
+  },
+  "core_topics": [
+    "AI-powered product development using Cursor and Claude",
+    "Non-technical PMs building products with code",
+    "Systematic workflow for AI-assisted development",
+    "Code review processes using multiple AI models",
+    "Career development and learning in the AI era"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "AI Development Workflow Framework",
+      "description": "A systematic 6-step process for non-technical PMs to build products: Create Issue → Explore → Plan → Execute → Review → Update Documentation",
+      "application": "Use /commands in Cursor to guide AI through structured development process, ensuring proper planning before execution",
+      "evidence": "So quickly to run through my full workflow... it starts with creating an issue... Then later on, when I want to pick this up, I have the exploration phase... After creating the plan, we have execute plan. After execution, we have review and then we have peer review",
+      "source_attribution": "Zevi Arnovitz"
+    },
+    {
+      "name": "Multi-Model Code Review System",
+      "description": "Using multiple AI models (Claude, GPT Codex, Gemini) to review each other's code, then having them 'fight it out' through peer review",
+      "application": "Have different models review the same code independently, then use peer review command to have the original model respond to critiques from other models",
+      "evidence": "I will usually do multiple reviews and I'll have Codex... as well as cursor open, and I will have each of them review the code... I have a /command called peer review... You're the dev lead on this project. Other team leads within the company have looked at your code and reviewed it",
+      "source_attribution": "Zevi Arnovitz"
+    },
+    {
+      "name": "AI Model Personality Framework",
+      "description": "Conceptualizing different AI models as distinct personality types to leverage their strengths: Claude as communicative CTO, GPT as brilliant but uncommunicative coder, Gemini as artsy designer",
+      "application": "Match tasks to model strengths - use Claude for planning and communication, GPT for complex debugging, Gemini for UI design",
+      "evidence": "Claude, she would be the perfect CTO... Codex... I always imagine it as like the best coder within the company who comes to the office with a hoodie and sandals... Gemini is like a crazy scientist who's super artsy, super talented at designing",
+      "source_attribution": "Zevi Arnovitz"
+    },
+    {
+      "name": "Exposure Therapy Learning Model",
+      "description": "Gradually increasing technical complexity exposure, starting from chat interfaces and moving to full development environments",
+      "application": "Start with GPT projects, move to Bolt/Lovable, then Cursor in light mode, finally full terminal/dark mode development",
+      "evidence": "if you're non-technical like me, code is terrifying... I look at it as kind of like exposure therapy... I would really recommend starting slow with a GPT project, beautiful UI, super simple, then maybe graduate to like a Bolt or a Lovable, and then go to Cursor in light mode",
+      "source_attribution": "Zevi Arnovitz"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Planning is critical when building with AI - eager coding agents create more problems than solutions for complex features",
+      "reasoning": "AI tools like Bolt/Lovable are designed to immediately start coding, but complex features (like payments or database changes) require upfront planning to avoid 'gnarly bugs'",
+      "context": "Building serious applications vs. simple prototypes",
+      "evidence": "these products were built in a way where they were super eager to write code... But later on when things got more complex, this created much more problems because planning is really important when you're implementing something technical",
+      "applicability": "Any complex feature development, especially involving databases, payments, or system integrations"
+    },
+    {
+      "insight": "AI enables non-technical people to operate at levels previously requiring years of experience",
+      "reasoning": "AI tools provide access to sophisticated technical capabilities and strategic thinking, allowing juniors to 'play at a higher level' and get more practice reps",
+      "context": "Junior PM career development and skill building",
+      "evidence": "especially for more junior PMs, it allows you to play at such a higher level than you would normally... on my side product, I can just do whatever decisions I want and think of the strategy and marketing and the messaging",
+      "applicability": "Junior PMs, career changers, anyone building side projects or startups"
+    },
+    {
+      "insight": "Documentation and tooling updates are the biggest productivity hacks when working with AI",
+      "reasoning": "When AI makes mistakes, asking it to reflect and updating documentation/prompts prevents future mistakes, creating a continuously improving system",
+      "context": "Long-term AI workflow optimization",
+      "evidence": "updating documentation and tooling is one of the biggest hacks for productivity... I'll ask it, 'What in your system prompt or tooling made you make this mistake?' And Claude will kind of like go introspective... then I'll say, 'Let's update your tooling and documentation so that this mistake never occurs again'",
+      "applicability": "Anyone building sustained AI-powered workflows or products"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI-powered feature development speed",
+      "details": "Complete features can be built in minutes that would take human developers days or weeks",
+      "evidence": "that was like, I don't know, a few minutes where if it was a human engineer, it'd be like days, maybe a week for work",
+      "metrics_mentioned": [
+        "minutes vs days/weeks for feature development"
+      ]
+    },
+    {
+      "topic": "Rapid prototyping and iteration",
+      "details": "Built StudyMate as weekend project, localized from Hebrew to English in 2 days, created personal website from zero to live in 1.5 hours",
+      "evidence": "I was fully localizing StudyMate from Hebrew to English, which I did in two days, which would probably take a dev team weeks. And I was building a personal site, which went from no domain, no nothing, to live on a domain within an hour and a half",
+      "metrics_mentioned": [
+        "2 days for localization",
+        "1.5 hours for website deployment"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Be a 10X learner, not a 10X performer as a junior",
+      "context": "Failing first product review at Wix by trying to impress rather than learn",
+      "evidence": "I understood in that moment that they had zero expectation of me being a 10X PM, but the expectation of me was being a 10X learner... be the best learner you can be at the beginning. No one expects you to know all the answers",
+      "level": "IC"
+    },
+    {
+      "lesson": "Use AI as a collaborative learning tool, not as a replacement for thinking",
+      "context": "Responding to criticism about 'outsourcing thinking' to AI",
+      "evidence": "I think for some reason, these people usually have a high correlation with the kind of person who doesn't like to show their presentation when it's only 10% done... It's basically harnessing anything that can get us as quick as possible to delivering the right solution to users",
+      "level": "general"
+    },
+    {
+      "lesson": "Leverage mentors strategically by identifying their specific strengths",
+      "context": "Learning from different PM team members at Wix",
+      "evidence": "I took each person on the PM team, there was four other PMs and I assessed what their strength is and used them as a mentor for that... Neri... has the best product sense... Oya is super, she's like a methodology expert... Yahra... can look at a product and then instantly understand the third and fourth order effects",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI-Native Codebase Architecture",
+      "description": "Structure codebases with extensive plain text documentation and markdown files that help AI agents navigate and understand the system",
+      "evidence": "making your code base AI native is a really important step... my codebase has a ton of just plain text in it. So it will have a bunch of markdown files that explain to agents how to work in certain areas of the code base",
+      "stage": "general"
+    },
+    {
+      "pattern": "Collaborative AI Integration in Engineering Teams",
+      "description": "PMs work with engineering teams to build contained features using AI, creating PRs for final review rather than shipping directly",
+      "evidence": "contained UI projects, especially if you just build it, create the PR and send it to a dev to do the final finishes. I think that's definitely something that's possible",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Model-specific task allocation based on strengths",
+      "description": "Use different AI models for their specific strengths - Gemini for UI design, Claude for architecture, GPT for complex debugging",
+      "evidence": "Gemini 3 that just came out is unbelievable at UI. So a lot of times, I'll split the plan into backend and front end, and then I'll have Gemini just read the plan and do the front end"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "It's the best time to be a junior PM, contrary to common belief about lack of junior roles",
+    "AI makes you better at your job if used correctly, doesn't lead to skill atrophy",
+    "Non-technical PMs can and should learn to ship code features",
+    "Titles and responsibilities will collapse as everyone becomes a builder",
+    "Code review by multiple AI models is more effective than human review for non-technical builders"
+  ],
+  "actionable_takeaways": [
+    "Download and use Zevi's /command prompts for Cursor to implement his full workflow",
+    "Start with ChatGPT projects before moving to Cursor for gradual code exposure",
+    "Create a dedicated Linear workspace for capturing development ideas quickly",
+    "Use the learning opportunity /command when encountering complex technical concepts",
+    "Implement multi-model code review using Claude, GPT, and other AI tools",
+    "Set up systematic documentation updates after each development cycle",
+    "Practice with AI interview coaching using Claude projects and mock interviews"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Linear (product management tool)",
+      "context": "Recommended for issue tracking and project management, available through product pass"
+    },
+    {
+      "title": "Tal Raviv's PM Copilot course",
+      "context": "Course on building a PM Copilot using ChatGPT projects, described as 'probably one of the best courses that you can take'"
+    },
+    {
+      "title": "Ben Erez's interview prep frameworks",
+      "context": "Used for Meta PM interview preparation, includes prompts for ChatGPT to help with mock interviews"
+    },
+    {
+      "title": "Cap (Loom alternative)",
+      "context": "Open source screen recording tool recommended as well-crafted alternative to Loom"
+    },
+    {
+      "title": "The Fountainhead by Ayn Rand",
+      "context": "Favorite fiction book recommendation"
+    },
+    {
+      "title": "Shoe Dog by Phil Knight",
+      "context": "Favorite business book about Nike's founding story"
+    },
+    {
+      "title": "Mindset by Carol Dweck",
+      "context": "Psychology book that 'completely changed my life' regarding growth vs fixed mindset"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__zevi-arnovitz",
+    "input_tokens": 22744,
+    "output_tokens": 3035,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

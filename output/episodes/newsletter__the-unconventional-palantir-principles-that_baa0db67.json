@@ -1,0 +1,173 @@
+{
+  "episode_title": "The unconventional Palantir principles that catalyzed a generation of startups",
+  "episode_date": "2023-06-13",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Adam Judelson",
+    "role": "Founder and CEO of First Principles (product agency), former Palantir product leader",
+    "expertise_areas": [
+      "product strategy",
+      "enterprise software",
+      "government technology",
+      "startup building",
+      "forward deployment"
+    ],
+    "background": "Spent 7 years at Palantir leading product for their flagship Gotham data platform. Post-Palantir, led product at Slingshot Aerospace, built a startup for Deloitte, served as president at mePrism growing their data privacy marketplace to 100M data points. Two-time founder and advisor to space, satellite, and defense companies."
+  },
+  "core_topics": [
+    "Forward-deployed engineering",
+    "Talent acquisition and hiring philosophy",
+    "Non-traditional sales approaches",
+    "Product development methodology",
+    "Product management organization structure",
+    "Mission-driven problem solving",
+    "Building compounding value features"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Forward Deployed Engineering",
+      "description": "A model where engineers are embedded directly in customer environments to build solutions while working alongside users in their actual workflows",
+      "application": "Engineers spend months embedded with customers, doing their actual job with the product, learning through direct experience rather than interviews or observations",
+      "evidence": "At Palantir, one of the largest teams was called Forward Deployed Engineering. This is the team I joined when I first got hired, and we were responsible for making our early product live up to the vision... In the early days at Palantir, this meant flying to war zones carrying a bunch of laptops to where U.S. forces actually engaged the enemy.",
+      "source_attribution": "Palantir Technologies"
+    },
+    {
+      "name": "Hire the Absolute Greatest",
+      "description": "A hiring philosophy focused on recruiting literally the #1 person in the world for each critical role, not just top 1% talent",
+      "application": "Identify and recruit the single best person on Planet Earth for each discipline critical to success, leveraging their expertise and network effects",
+      "evidence": "We aren't talking about 'the top 1%.' We are talking about the literal one best person for the job who exists on Planet Earth. I cannot stress this difference enough. FAANG companies are the backup plan for this cohort.",
+      "source_attribution": "Adam Judelson/Palantir"
+    },
+    {
+      "name": "Live Product Experimentation",
+      "description": "Using working products with real code as the iterative units of value rather than traditional lightweight experiments",
+      "application": "Build real features quickly, share with customers, iterate with working code in daily cycles rather than using designs or prototypes",
+      "evidence": "At Palantir, we often used working products as the iterative units of value. When we learned about new customer needs, we didn't spend a lot of time standing back and designing product experiments or running extensive discovery sprints. We designed and built instead.",
+      "source_attribution": "Adam Judelson/Palantir"
+    },
+    {
+      "name": "Compounding Value Features",
+      "description": "Building features that increase in value for each subsequent user based on previous users' contributions",
+      "application": "Design solutions where user actions create data assets or network effects that benefit future users, creating exponential rather than linear value growth",
+      "evidence": "We want to solve customer problems, but we also want to solve them in ways whereby the next user or customer is better off because of what the first user did. This can manifest as (1) a growing data asset... or (2) network effects from user and customer interactions with one another.",
+      "source_attribution": "Adam Judelson/Palantir"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Traditional user research methods are insufficient for complex enterprise problems",
+      "reasoning": "Interviews and observations provide surface-level insights. Deep customer embedding where you actually perform their work reveals the real problems and solutions that matter most.",
+      "context": "Enterprise and government software serving mission-critical use cases",
+      "evidence": "Product thought leaders tend to extol the value of talking to users, but most are barely scratching the surface... you don't worry about how to ask users the right questions or obsess over 'interviewing' them. Instead, you are literally there, in the shit with them, getting involved in what is happening.",
+      "applicability": "Complex B2B products, government/defense applications, mission-critical systems"
+    },
+    {
+      "insight": "Engineers can be more effective at sales than professional salespeople for complex technical products",
+      "reasoning": "Engineers can speak authentically about the product and mission from firsthand experience, creating trust and avoiding the overhead of translation between sales and engineering.",
+      "context": "Mission-critical or highly technical products where authenticity and deep product knowledge matter more than sales tactics",
+      "evidence": "Instead of forcing our government customers into opportunistic pitches from professional relationship brokers, we could put former operators and engineers in the room instead. As a result, we could speak intelligently about the mission and our product from firsthand experience.",
+      "applicability": "Technical B2B products, mission-driven organizations, early-stage companies"
+    },
+    {
+      "insight": "Adding product managers too early can slow down product development",
+      "reasoning": "Communication pathways between customers, PMs, engineers, and founders are lossy. Direct engineer-to-customer connections preserve fidelity of customer needs and engineering solutions.",
+      "context": "Early-stage startups, especially in emerging technology where technical complexity is high",
+      "evidence": "The more people in a company who are responsible for product, the more this information has to play telephone, going from the customer to the CPO to the product manager to the CEO and back. These communication and customer-sensing pathways are already lossy.",
+      "applicability": "Pre-PMF startups, technical products requiring deep domain expertise"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Network effects through data asset accumulation",
+      "details": "Features like 'tagging' at Palantir allowed users to contribute structured data that benefited all future users, creating exponential value growth",
+      "evidence": "Now imagine one organization with thousands of users each tagging and commenting thousands of times per year. As each user contributes more to the data asset and interacts within the network of each other's content, the entire product's value grows at a rate higher than the linear growth in users",
+      "metrics_mentioned": [
+        "thousands of users",
+        "thousands of tags per year",
+        "over $100 million deal"
+      ]
+    },
+    {
+      "topic": "Forward deployment leading to major contract wins",
+      "details": "Embedded customer work without initial product usage led to prototype development and executive briefings",
+      "evidence": "In the early days of one of our most successful engagements that led to an over $100 million deal, the customer had no users of our product for the first 6 to 12 months. We formed a small team that was given direct access, integrated their data into our existing product, built prototype solutions",
+      "metrics_mentioned": [
+        "over $100 million deal",
+        "6 to 12 months",
+        "zero initial users"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "The best talent has disproportionate access to knowledge and opportunities",
+      "context": "Understanding why hiring the absolute best (#1 in world) creates exponential advantages beyond just skill level",
+      "evidence": "The difference between the #1 and the #50 in the world in terms of skills is practically indistinguishable, but as a result of being #1, that individual likely has access to an order of magnitude more knowledge, opportunity, and talent.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Mission-first approach drives better business outcomes than sales-first",
+      "context": "Building products that solve real problems leads to easier sales and sustainable growth",
+      "evidence": "We learned early and often that the most important piece of customer engagement is first the impact it has and then the access it affords product to the real problems, which then drives more impact. Once access is established, the product can create value. Once value for the mission is proven, contracts are easy to close",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Delayed formalization of traditional roles",
+      "description": "Avoiding traditional organizational structures like dedicated sales teams and product managers until absolutely necessary, allowing direct connection between builders and customers",
+      "evidence": "Many Palantir product initiatives were run by people who would later become formal product leaders, founders, and CPOs in their next gig, but few were formally called that inside Palantir, at least not in the early days.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Alumni network value creation",
+      "description": "Building a company culture and approach that creates a generation of successful entrepreneurs who go on to build valuable companies",
+      "evidence": "Palantir is a public company whose alumni have gone on to build nine unicorns, from Anduril to Handshake to Amplitude, and over 100 additional venture-backed companies.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Daily iteration cycles with working products",
+      "description": "Using real code and working features as the medium for customer feedback and iteration rather than designs or prototypes",
+      "evidence": "To supercharge velocity, we sent our designers forward too, and generally worked in daily cycles... it takes the guesswork out of trying to understand if users will care. If they don't care, they won't use the product, and you'll know that immediately."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Don't hire salespeople - have engineers do sales instead",
+    "Use working products rather than lightweight experiments for iteration",
+    "Hire the literal #1 person in the world, not just top 1% talent",
+    "Don't build a PM organization too early - it can slow you down",
+    "Solve the hardest problems first, not low-hanging fruit",
+    "Embed engineers in customer environments for months, not brief visits"
+  ],
+  "actionable_takeaways": [
+    "Embed team members in customer environments for extended periods (weeks/months) to truly understand their work",
+    "Before hiring a salesperson, try having engineers or domain experts handle sales conversations",
+    "When hiring, ask others in the community if your candidate is truly the world's best at their discipline",
+    "Build features that create data assets or network effects that benefit future users",
+    "Focus on the hardest, most visible problems in your industry rather than easy wins",
+    "If product development is working organically, resist adding formal product roles too early",
+    "Consider building real working prototypes for customer feedback instead of just designs"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Quindar Space",
+      "context": "Example of a startup following Palantir principles, founded by domain experts who are the world's best at satellite software"
+    },
+    {
+      "title": "Peregrine",
+      "context": "Palantir alumni company demonstrating compounding value features through data sharing between public safety organizations"
+    },
+    {
+      "title": "Marty Cagan blog post on PMOs",
+      "context": "Referenced to explain why certain product roles can be unhelpful: https://www.svpg.com/revenge-of-the-pmo/"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__the-unconventional-palantir-principles-that_baa0db67",
+    "input_tokens": 7706,
+    "output_tokens": 2822,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

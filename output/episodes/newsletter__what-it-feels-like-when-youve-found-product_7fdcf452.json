@@ -1,0 +1,168 @@
+{
+  "episode_title": "What it feels like when you've found product-market fit",
+  "episode_date": "2020-09-29",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "25 founders from iconic companies",
+    "expertise_areas": [
+      "product-market fit",
+      "startup building",
+      "product strategy",
+      "growth"
+    ],
+    "background": "Founders from 25 iconic companies including Dropbox, Netflix, Uber, Tinder, Stripe, GitHub, and others sharing their PMF moments"
+  },
+  "core_topics": [
+    "Product-market fit definition and recognition",
+    "Market pull indicators",
+    "PMF timeline variations",
+    "Signs of successful product adoption",
+    "True product-market fit requirements",
+    "Market size impact on PMF intensity",
+    "Customer behavior changes indicating PMF"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three Types of PMF Pull",
+      "description": "Product-market fit manifests in three distinct patterns: sudden and significant pull, steady and compounding pull, or meaningful milestone achievements",
+      "application": "Use to identify which type of PMF signal your product is experiencing and set appropriate expectations",
+      "evidence": "Some of my biggest takeaways from these stories: Market 'pull' comes in many forms",
+      "source_attribution": "Lenny Rachitsky synthesis"
+    },
+    {
+      "name": "True Product-Market Fit Framework",
+      "description": "Three requirements for sustainable PMF: 1) Make a product that people want, 2) Make a profit delivering this product to people at scale, 3) Find and keep these people, sustainably",
+      "application": "Evaluate all three dimensions rather than just user demand to build a viable business",
+      "evidence": "There are three things you have to get right to find True Product-Market Fit",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "PMF Intensity Formula",
+      "description": "The intensity of market pull equals the fit (how good your product is at solving the user's problem) multiplied by initial market size (niche vs broad)",
+      "application": "Expect different PMF experiences based on product quality and addressable market size",
+      "evidence": "The intensity of the pull is a factor of the fit (how good your product is at solving the user's problem) AND initial market size (is it niche or broad)",
+      "source_attribution": "Lenny Rachitsky synthesis"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "PMF timing varies dramatically - half of companies find it immediately, half take months or years",
+      "reasoning": "Data from 25 companies shows PMF can happen at launch or after significant iteration periods ranging from 18 months to 4 years",
+      "context": "Common misconception that PMF always happens quickly after launch",
+      "evidence": "About half of these companies found PMF immediately after launch, but half spent months or years iterating to get there: Netflix: 18 months, Segment: 1.5 years, Airbnb: 2 years, PagerDuty: 2 years, Superhuman: 3 years, Amplitude: 4 years",
+      "applicability": "All startups seeking PMF, especially those worried about timeline"
+    },
+    {
+      "insight": "Push vs pull is the fundamental indicator of PMF",
+      "reasoning": "Before PMF, companies must push their ideas on people and nag them to use the product. After PMF, customers start pulling and requesting more features",
+      "context": "Distinguishing between forced adoption and organic demand",
+      "evidence": "The biggest difference between our ideas pre-PMF vs. when we found it was this feeling of pull. Before we had any sort of fit, it always felt like we had to push our ideas on other people. When we hit PMF, we started feeling 'pull' for the first time",
+      "applicability": "All product teams evaluating their current market position"
+    },
+    {
+      "insight": "Users flip from excited about what you have to mad about what you don't have",
+      "reasoning": "This behavioral change indicates deep dependency and value creation - users are now invested enough to demand improvements",
+      "context": "Tracking user sentiment evolution as PMF indicator",
+      "evidence": "Users flip from being excited about what you have to mad about what you don't have",
+      "applicability": "Products with engaged user communities"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Organic growth inflection as PMF signal",
+      "details": "Companies see sudden spikes in organic traffic, downloads, or signups without marketing spend",
+      "evidence": "zero marketing budget and we were growing like a weed. Word of mouth was uncontrollable",
+      "metrics_mentioned": [
+        "600 concurrent users",
+        "10,000 sign-ups first day",
+        "50,000 first week",
+        "1 million first year"
+      ]
+    },
+    {
+      "topic": "Customer willingness to pay before being asked",
+      "details": "Users proactively asking to pay for free products indicates strong value perception",
+      "evidence": "To our surprise, users started writing to us asking 'Can we pay for this??' They liked it so much they wanted to pay for it",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Consistent exponential month-over-month growth",
+      "details": "Sustained >10% month-over-month growth indicates strong PMF with retention",
+      "evidence": "Throughout 2010 and 2011, we saw exponential month over month growth... if I remember correctly >10% month over month growth in 2011",
+      "metrics_mentioned": [
+        ">10% month over month growth",
+        "$1m ARR by 2011"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus anxiety shifts from 'do we have PMF' to 'how do we keep up'",
+      "context": "Natural evolution of founder concerns as product gains traction",
+      "evidence": "gradually the how-do-we-keep-up anxiety got bigger and bigger until there wasn't time left in the day to worry about whether we had product-market fit",
+      "level": "founder"
+    },
+    {
+      "lesson": "PMF confidence grows over time rather than hitting suddenly",
+      "context": "Many founders expect a clear moment but experience gradual certainty",
+      "evidence": "it was more of a transition where our confidence that we had reached PMF grew over time",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Segment-specific PMF before broad market PMF",
+      "description": "Find strong fit with narrow customer segments first, then expand to broader market",
+      "evidence": "We found pockets of PMF with specific segments of founders, managers, executives and business development professionals. Once we recognized this, we were able to focus the entire company on serving that narrow segment better than anybody else",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Community-embedded launch advantage",
+      "description": "Being embedded in a specific community before launch provides critical early adopter base",
+      "evidence": "Our early users were individuals from the Ruby community. These people already demonstrated they were willing to operate on the cutting edge... It was critical that we were embedded in that community before then",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Pivot moment recognition",
+      "description": "Market shifts can create PMF opportunities for products that didn't initially have fit",
+      "evidence": "our fit happened because the market shifted: It turned out that there was a whole new generation of product/data people within companies who, once exposed to Looker, had the same revelations as our early engineering buyers",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Many successful companies took 2-4 years to find PMF, contradicting the expectation of quick wins",
+    "Tailoring products narrowly to smaller target markets doesn't necessarily limit growth potential",
+    "The original idea often doesn't work - Netflix's successful model came after 18 months of failed experiments"
+  ],
+  "actionable_takeaways": [
+    "Track the shift from push to pull - measure if you're nagging users or they're requesting features",
+    "Monitor customer complaints when your service goes down as an early PMF indicator",
+    "Watch for customers asking to pay before you ask them to pay",
+    "Look for users continuing to use your product even when it's broken",
+    "Focus on narrow segment PMF first before expanding to broader market",
+    "Be embedded in your target community before launch to maximize early adoption",
+    "Expect PMF timeline to potentially span years, not just months"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Inside the Tornado by Geoffrey Moore",
+      "context": "Referenced by Jeffrey Queisser to describe the feeling of PMF with nearly 100% inbound sales"
+    },
+    {
+      "title": "That Will Never Work by Marc Randolph",
+      "context": "Marc Randolph's book about Netflix founding and finding PMF after 18 months"
+    },
+    {
+      "title": "Previous post on quantitative PMF metrics",
+      "context": "Lenny's earlier coverage of retention and sales yield metrics for PMF validation"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__what-it-feels-like-when-youve-found-product_7fdcf452",
+    "input_tokens": 8295,
+    "output_tokens": 2322,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "episode_title": "Skills PMs need to build",
+  "episode_date": "2021-05-25",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "career development",
+      "organizational frameworks"
+    ],
+    "background": "Former Airbnb growth PM who analyzed 20+ PM career ladders from companies like Uber, Slack, Airbnb, Intercom, Amazon, and Asana to synthesize core PM competencies"
+  },
+  "core_topics": [
+    "Core PM skills and competencies",
+    "Career progression frameworks",
+    "Junior to senior PM advancement",
+    "Company career ladder analysis",
+    "PM role expectations across organizations"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "The 10 Core PM Jobs Framework",
+      "description": "A hierarchy of the most important PM competencies based on frequency of appearance across 20+ company career ladders: Leadership (85%), Execution (75%), Strategy (75%), Communication (60%), Deliver Impact (50%), Customer Insights & Data (50%), Planning & Goal Setting (50%), Collaboration (40%), Vision (40%), Ownership (25%)",
+      "application": "Use this hierarchy to prioritize skill development and understand what companies value most in PMs",
+      "evidence": "After spending countless hours reading through every career ladder I could get my hands on, I present the top ten most important jobs of a product manager",
+      "source_attribution": "Lenny Rachitsky's analysis of 20+ company career ladders"
+    },
+    {
+      "name": "Five-Dimensional PM Advancement Framework",
+      "description": "Five key areas that separate junior from senior PMs: 1) Increase scope (feature → product → product line), 2) Get more proactive (participate → seek problems → rally teams), 3) Deliver impact consistently, 4) Build trust for autonomy, 5) Mentor and lead others",
+      "application": "Focus development efforts on these five dimensions to advance from junior to senior PM levels",
+      "evidence": "In order to move up the ladder of seniority, I'd focus on the following five areas",
+      "source_attribution": "Lenny Rachitsky's synthesis of career ladder patterns"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Leadership is the most critical PM skill, even more than technical or domain expertise",
+      "reasoning": "85% of companies highlight leadership as a core PM competency, making it the single most cited skill across career ladders",
+      "context": "PMs are de facto leaders of their teams despite often lacking formal authority",
+      "evidence": "Surprisingly, though not so surprisingly (since PMs are generally de facto leaders of their team), leadership ended up being the single most cited PM skill, highlighted by 85% of the companies",
+      "applicability": "All PM levels and company types, but especially important as scope increases"
+    },
+    {
+      "insight": "Vision is less critical than execution and strategy for most PM roles",
+      "reasoning": "Only 40% of companies include vision as an essential PM skill, ranking it 9th out of 10 core competencies",
+      "context": "Despite the emphasis founders and investors place on vision, companies prioritize execution skills",
+      "evidence": "Surprisingly, considering how much value founders and investors put on vision, only 40% of these companies include vision as an essential skill of PMs",
+      "applicability": "Most individual contributor and manager-level PM roles; may be more important at senior leadership levels"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Impact measurement and delivery consistency",
+      "details": "Companies emphasize quantifiable impact through aggressive goal achievement and step-function business improvements, with consistent delivery being a key differentiator between junior and senior PMs",
+      "evidence": "Shows quantifiable impact by hitting aggressive goals that move metrics for a product area. Hits dramatically important, broad goals that signal realization of ambitious visions",
+      "metrics_mentioned": [
+        "quarterly project shipping",
+        "KPI impact",
+        "step function business improvement"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Scope expansion is the primary driver of PM career advancement",
+      "context": "Analysis of career progression patterns across multiple company frameworks",
+      "evidence": "Junior PMs focus on a feature, senior PMs focus on multiple products. 'Feature' —> 'Multiple Features' —> 'Product' —> 'Multiple Products' —> 'Product Line' —> 'Department' —> 'Industry'",
+      "level": "general"
+    },
+    {
+      "lesson": "Proactivity distinguishes senior PMs from junior ones",
+      "context": "Pattern observed across career ladders showing progression from reactive to proactive behaviors",
+      "evidence": "Junior PMs participate in a project given to them. Senior PMs seek out problems and rally people to solve them",
+      "level": "general"
+    },
+    {
+      "lesson": "Autonomy is earned through building trust via consistent execution",
+      "context": "Career ladder analysis showing progression from guided to autonomous work",
+      "evidence": "'Requires oversight from a PM II or Senior PM' —> 'Requires oversight from a Senior PM' —> 'Executes against single-team projects with a high level of complexity or ambiguity with minimal intervention'",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Career Ladder Framework Standardization",
+      "description": "Most companies use 5-9 core competencies to evaluate PMs, with median of 5 top-level attributes. Common naming includes PM Competencies, Leveling Framework, Career Tracks, Job Ladder, Career Map, Attributes, Role Guidelines, Pathway, or Titles and Role Expectations",
+      "evidence": "The median number of top-level PM attributes is 5, while the average is closer to 7. Slack and Instacart have 4 PM attributes they measure against, while Mixpanel has 9 and Uber has a whopping 19",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Vision is ranked only 9th out of 10 core PM skills, despite being highly valued by founders and investors",
+    "Leadership is more important than technical depth or domain expertise for PM success",
+    "Only 50% of companies explicitly highlight customer insights and data as core PM skills"
+  ],
+  "actionable_takeaways": [
+    "Audit your current role against the 10 core PM jobs framework to identify skill gaps",
+    "Focus development on the five advancement areas: scope, proactivity, consistent impact, autonomy, and mentorship",
+    "Request or help create a career ladder document at your company if one doesn't exist",
+    "Prioritize leadership and execution skills over vision and technical depth for career advancement",
+    "Use the provided templates to build your own career development framework",
+    "Study the public career ladder examples from companies like Intercom, Optimizely, and Wise"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Intercom's PM career ladder PDF",
+      "context": "Example of well-structured PM competency framework mentioned as a model"
+    },
+    {
+      "title": "Career ladder templates spreadsheet",
+      "context": "Provided by Lenny to help readers build their own frameworks"
+    },
+    {
+      "title": "8 public PM career ladder examples",
+      "context": "From companies like Intercom, Optimizely, Wise, OpenTable, XO Group, Oscar, Gusto, and GitLab for reference and inspiration"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__skills-pms-need-to-build",
+    "input_tokens": 8411,
+    "output_tokens": 1905,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "episode_title": "How to sell your ideas and rise within your company",
+  "episode_date": "2022-07-21",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Casey Winters",
+    "role": "Former CPO at Eventbrite, Growth advisor",
+    "expertise_areas": [
+      "product strategy",
+      "growth strategy",
+      "consumer products",
+      "scaling companies"
+    ],
+    "background": "Casey has worked with and advised more consumer companies on their product and growth strategy than anyone in the world, including Pinterest, Airbnb, Reddit, Canva, Hipcamp, Thumbtack, Fair, Tinder, and Eventbrite. Previously worked at Greylock Partners."
+  },
+  "core_topics": [
+    "product trade-offs and decision making",
+    "growth strategy and tactics",
+    "career advancement in product roles",
+    "justifying product investments",
+    "product leadership skills development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Kindle vs Fire Strategy Framework",
+      "description": "A framework distinguishing between non-scalable hacks (Kindle strategies) and scalable growth mechanisms (Fire strategies)",
+      "application": "Use non-scalable tactics only as stepping stones to unlock scalable growth mechanisms that can reach millions of users",
+      "evidence": "The goal of your Kindle strategies, these like non-scalable hacks, they only exist to unlock the fire strategies, to unlock the things that could take you to millions of users.",
+      "source_attribution": "Casey Winters"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Content loops can embed best practice sharing into core product functionality",
+      "reasoning": "By allowing users to create, share, and copy templates publicly, products can create viral growth while simultaneously distributing organizational knowledge and best practices",
+      "context": "Discussing Coda's growth strategy and product design",
+      "evidence": "Every one of those codas can then be easily copied and adapted to your organization without knowing who originally even wrote it, so they're embedding the sharing of best practices of scaling companies into their core product and growth loops",
+      "applicability": "B2B productivity tools, template-based products, knowledge management platforms"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Content loops for viral growth",
+      "details": "Users create shareable content (templates, frameworks) that others can discover, copy, and adapt, creating a self-reinforcing growth mechanism",
+      "evidence": "someone can create a Coda and share it publicly for the world. This can be how you create LKRs, run annual planning, build your roadmap, whatever. Every one of those codas can then be easily copied and adapted",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Non-scalable growth tactics should only be used as stepping stones to unlock scalable mechanisms, not as end goals"
+  ],
+  "actionable_takeaways": [
+    "Identify which of your growth tactics are 'Kindle strategies' (non-scalable) vs 'Fire strategies' (scalable) and ensure the former only exist to unlock the latter",
+    "Consider how to embed knowledge sharing and best practices directly into your product's core loops",
+    "Look for opportunities to make user-generated content easily copyable and adaptable to create viral growth"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Coda",
+      "context": "Recommended by Casey as an example of excellent content loops and by Lenny as his daily writing and podcasting tool"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__casey-winters",
+    "input_tokens": 1868,
+    "output_tokens": 916,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "episode_title": "How to win in the AI era: Ship a feature every week, embrace technical debt, ruthlessly cut scope, and create magic your competitors can't copy",
+  "episode_date": "2025-03-27",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Gaurav Misra",
+    "role": "CEO and co-founder of Captions",
+    "expertise_areas": [
+      "AI video generation",
+      "consumer social products",
+      "product design",
+      "startup growth",
+      "technical debt management"
+    ],
+    "background": "Former early employee at Snap where he led the design engineering team, previously engineer at Microsoft. Built Captions, a successful consumer AI product for video generation with over 10 million users and $100M+ raised."
+  },
+  "core_topics": [
+    "AI-first product development",
+    "Rapid shipping methodology",
+    "Technical debt as competitive advantage",
+    "Consumer social product insights from Snap",
+    "AI video generation and safety",
+    "Product roadmap strategies (public vs secret)",
+    "Design-led product development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "One Marketable Feature Per Week Framework",
+      "description": "Every engineer ships a marketable product feature every week - something users would subscribe or pay for the app just to use",
+      "application": "Forces extreme scope cutting while maintaining quality. Cut everything non-essential until removing more would make the product useless",
+      "evidence": "Our engineering goal is every engineer should ship a marketable product every week... We slice the hell out of it. We take the design and we cut, cut, cut until we can really say that it's going to be useless if we cut anymore.",
+      "source_attribution": "Gaurav Misra / Captions"
+    },
+    {
+      "name": "Technical Debt as Startup Leverage",
+      "description": "Strategic technical debt enables startups to operate faster than larger companies by deferring problems to future engineers",
+      "application": "Take on debt that future engineers can solve rather than current team. Use Q4 as infrastructure quarter to pay down debt",
+      "evidence": "I actually think as a startup your job is to take on technical debt because that is how you operate faster than a bigger company... is this a problem we need to solve today or is this a problem that the 50th engineer or the hundredth engineer or the 500th engineer can solve?",
+      "source_attribution": "Gaurav Misra / Captions"
+    },
+    {
+      "name": "Dual Roadmap Strategy (Public vs Secret)",
+      "description": "Separate roadmaps: public roadmap contains user-requested features that competitors also know about; secret roadmap contains novel ideas nobody asked for",
+      "application": "Public roadmap for table stakes, secret roadmap for game-changing differentiation. Secret ideas come from company-wide quarterly brainstorming",
+      "evidence": "We have what we think of as the public roadmap... But these are all features that every competitor knows about... So we have a second roadmap which we think of as a secret roadmap... nobody has ever asked for it",
+      "source_attribution": "Gaurav Misra / Captions"
+    },
+    {
+      "name": "Technical Debt Interest Model",
+      "description": "Every piece of technical debt requires ongoing 'interest payments' in the form of time spent on bugs, crashes, and maintenance",
+      "application": "Monitor the percentage of time spent paying technical debt interest. If it reaches 80-90%, you're just keeping lights on",
+      "evidence": "every piece of debt that you take on you have to pay interest on... 1% or 2% of your time that is going to be taken away every day... If you take on enough debt, you'll be paying 80 or 90% interest",
+      "source_attribution": "Gaurav Misra / Captions"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "In the AI era, look for user demand through virality rather than traditional research",
+      "reasoning": "With so many possible AI features, traditional prioritization breaks down. What goes viral indicates real user interest and provides market validation before building",
+      "context": "Overwhelming number of AI possibilities requiring new prioritization methods",
+      "evidence": "Our general framework for it is to look for user demand, and actually the easiest way to check for user demand is to just see what has virality",
+      "applicability": "AI-first products and startups with many possible feature directions"
+    },
+    {
+      "insight": "Consumer social products require singular product vision maintained at the CEO level",
+      "reasoning": "Successful consumer products like Snap succeed because one person (CEO) maintains context of entire app and makes all product decisions through small design team",
+      "context": "Building breakthrough consumer social products",
+      "evidence": "he surrounded himself with the design team... he could meet with a set of 10 or 12 people and know every change that was happening that was user impacting",
+      "applicability": "Consumer social products and apps requiring strong product vision"
+    },
+    {
+      "insight": "AI enables solving problems that couldn't be solved before, creating new market opportunities",
+      "reasoning": "Unlike incremental improvements, AI creates entirely new capabilities that open previously impossible use cases",
+      "context": "Current AI revolution creating new product possibilities",
+      "evidence": "There's rarely a time like this where so much is possible... everything you try just works... We're building for the person who could not have created video before",
+      "applicability": "Any product category where AI enables new capabilities"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Accidental product-market fit validation through revenue growth",
+      "details": "Captions app generated $500K revenue over 18 months with zero attention, employees, or customer support - pure organic growth",
+      "evidence": "I went back to my personal account... I saw that there was $500,000 in there... No employees, no releases, no bug fixes, no customer support... and great reviews",
+      "metrics_mentioned": [
+        "$500,000 revenue",
+        "2,000 unanswered support tickets",
+        "18 months of growth"
+      ]
+    },
+    {
+      "topic": "AI-generated ads outperforming human-created content",
+      "details": "AI video ads can generate 30-40 variations to find winners, and perform better than single human-created ads through testing volume",
+      "evidence": "you could get performance that was even better than actually recording with a person because you could just try more things. You could just generate 30, 40 possibilities and one of them would win",
+      "metrics_mentioned": [
+        "30-40 ad variations possible"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Design-engineering hybrid roles create unique innovation opportunities",
+      "context": "Created design engineering function at Snap to enable rapid prototyping and testing",
+      "evidence": "I eventually joined the design team... create this function called design engineering... The person who can think of the UX design it and also build it and launch it",
+      "level": "director"
+    },
+    {
+      "lesson": "Internal virality can create company-wide alignment more effectively than traditional processes",
+      "context": "Large organizations struggling with alignment on new product directions",
+      "evidence": "you can actually create alignment by causing internal virality... we would just share the build and it would explode. It would just go viral inside the company",
+      "level": "VP/executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Extreme scope cutting to enable weekly shipping",
+      "description": "Cut features until the product would be useless with any more cuts, then ship that minimal version",
+      "evidence": "We look at every element that's going to take any time to build and we just say, what if we remove this? Is the product still useful?",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Designer-PM hybrid roles for granular product control",
+      "description": "Designers who also do PM work enable CEO to maintain control over all user-facing changes through small team",
+      "evidence": "These were designers who were actually PMs as well... they also had to have the leadership skills to go figure out the roadmap, write all the documents",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Cut scope aggressively, never compromise quality",
+      "description": "When time-pressured, cut features rather than quality. Quality should work perfectly for what remains",
+      "evidence": "when time is being pressured downward, a lot of times engineers, PMs, designers, they will cut on quality rather than cutting on scope. And actually you can cut on scope"
+    },
+    {
+      "principle": "Design-first exploration for discovering unexpected product directions",
+      "description": "Start with designs without product specs, then work with PMs to find interesting ideas that emerge",
+      "evidence": "a lot of times we'll also start the opposite way. We'll first design something without even having any idea of what or why we're doing it... until we find interesting things and ideas that pop out"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Technical debt is a competitive advantage for startups, not something to avoid",
+    "PMs should own marketing, not just product development",
+    "Cut scope ruthlessly but never compromise on quality",
+    "The easiest way to be the best is to be first",
+    "Internal company virality can replace traditional alignment processes",
+    "Future engineers (possibly AI agents) will solve current technical debt"
+  ],
+  "actionable_takeaways": [
+    "Implement weekly shipping goal: every engineer ships one marketable feature per week",
+    "Create dual roadmaps: public (user requests) and secret (novel ideas)",
+    "Cut features aggressively but maintain quality - ask 'is this still useful?' for each element",
+    "Use Q4 as infrastructure quarter to pay down technical debt",
+    "Look for virality as a signal of user demand rather than relying solely on surveys",
+    "Have company-wide quarterly brainstorming sessions including all functions",
+    "Monitor technical debt 'interest rate' - time spent on maintenance vs new features",
+    "Consider design-engineering hybrid roles for rapid prototyping"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Linear",
+      "context": "Gaurav's favorite product for daily use due to excellent design and usability"
+    },
+    {
+      "title": "Superhuman",
+      "context": "Praised as a well-designed product that's used daily without frustration"
+    },
+    {
+      "title": "Cursor",
+      "context": "AI coding tool that acts as a huge multiplier for the engineering team"
+    },
+    {
+      "title": "Devin",
+      "context": "Advanced AI engineer that solves bugs, described as $500/month AI engineer you chat with in Slack"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__gaurav-misra",
+    "input_tokens": 24822,
+    "output_tokens": 2655,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

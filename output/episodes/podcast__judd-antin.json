@@ -1,0 +1,207 @@
+{
+  "episode_title": "The UX research reckoning is here | Judd Antin (Airbnb, Meta)",
+  "episode_date": "2024-01-04",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Judd Antin",
+    "role": "Consultant, former Head of Research at Airbnb and Meta",
+    "expertise_areas": [
+      "User Research",
+      "UX Strategy",
+      "Organizational Design",
+      "Product Strategy",
+      "Crisis Management"
+    ],
+    "background": "Built user research practice at Facebook, longtime head of research at Airbnb, head of design studio. His direct reports have gone on to lead research teams at Figma, Notion, Slack, Robinhood, Duolingo, and other major companies."
+  },
+  "core_topics": [
+    "User research discipline crisis and evolution",
+    "Macro vs middle range vs micro research framework",
+    "User-centered performance vs genuine learning",
+    "Business-oriented research approach",
+    "PM-researcher partnership dynamics",
+    "Research integration in product development",
+    "Skills needed for modern researchers"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Macro-Middle Range-Micro Research Framework",
+      "description": "Three-tier classification of research types: Macro (strategic, business-focused, forward-looking), Middle Range (user understanding questions that are interesting but not pointed enough), and Micro (technical usability, pixel-perfect execution)",
+      "application": "Use to evaluate what type of research will drive maximum business impact. Focus more on macro and micro, less on middle range.",
+      "evidence": "Macro research is big picture, strategic, business focused, forward-looking innovation... Middle range space is like, 'We want to know how Airbnb hosts feel about their payment options.' That's a really interesting, reasonable question... but it's not quite pointed enough.",
+      "source_attribution": "Judd Antin"
+    },
+    {
+      "name": "Five Tools for Great Researchers",
+      "description": "Multi-method approach requiring: 1) Formative/generative UX research, 2) Evaluative research (usability), 3) Rigorous survey design, 4) Applied statistics, 5) Technical skills (SQL/dashboards/prompt engineering)",
+      "application": "Evaluate researchers and build teams with these capabilities. Avoid researchers who only have one tool.",
+      "evidence": "The best researchers I think are first of all, multi method... if all you have is a hammer, then everything looks like a nail.",
+      "source_attribution": "Judd Antin"
+    },
+    {
+      "name": "User-Centered Performance",
+      "description": "Research and design work done symbolically to signal customer obsession rather than to drive learning and different decisions",
+      "application": "Recognize when research is being used for validation rather than falsification. Push back on 'check the box' research.",
+      "evidence": "User-centered performance refers to customer obsession or user-centered practice that is symbolic rather than focused on learning... Every time a PM comes to a researcher at the end of a product process and says, 'Can you just run a quick user study just to validate our assumptions,' that's user-centered performance.",
+      "source_attribution": "Judd Antin"
+    },
+    {
+      "name": "Validate vs Falsify Mindset",
+      "description": "Research should aim to prove hypotheses wrong rather than confirm them, embracing being wrong as learning",
+      "application": "Approach research with the explicit goal of finding what's wrong with your assumptions",
+      "evidence": "One of my big mantras was, 'We don't validate, we falsify. We are looking to be wrong.' Many PMs, many designers are not in that place. They do not want to be wrong.",
+      "source_attribution": "Judd Antin"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Research must be integrated from beginning to end of product development, not used as a service function",
+      "reasoning": "When research is called in reactively at the end, it cannot impact the most important decisions and becomes performative rather than influential",
+      "context": "The broken system where research is marginalized and then seen as non-impactful",
+      "evidence": "As long as research is a service discipline, I think we're going to be stuck in this spot... We need to restructure the way we make products in a way which integrates research much more fully.",
+      "applicability": "All product teams, especially those struggling to get value from research"
+    },
+    {
+      "insight": "Researchers need to be profit and business-focused, not just user-focused",
+      "reasoning": "Pure user advocacy without business context leads to research that's interesting but not actionable or impactful",
+      "context": "The traditional UX research approach that prioritizes user empathy over business outcomes",
+      "evidence": "Did you read the last quarterly report? Did you listen to the shareholder call?... That's the language you need to learn. Scour your Google Drive folder... What are the OKRs? Understand the metrics and the conversion funnel.",
+      "applicability": "All researchers, especially those in growth-stage companies"
+    },
+    {
+      "insight": "Most product teams do too much middle-range research that appears valuable but lacks business impact",
+      "reasoning": "Middle-range research feels important and customer-obsessed but is too blobular and not pointed enough at specific business problems",
+      "context": "Companies hired many researchers during ZIRP era without clear frameworks for maximizing impact",
+      "evidence": "It's this devastating mix of really interesting to many, including researchers, and not impactful enough for the business... it's too blobular in that middle level and it ends up not driving impact.",
+      "applicability": "Product teams doing generative user research without clear business objectives"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Micro research can drive massive business impact quickly",
+      "details": "Small usability improvements discovered through rapid research can significantly impact conversion metrics",
+      "evidence": "We did a thing at Airbnb... we call it the multimillion dollar button... We changed the text on the button with help from our amazing content design... We basically changed seven characters and made Airbnb millions of dollars... And that happened in like 48 hours.",
+      "metrics_mentioned": [
+        "1% conversion improvement",
+        "millions of dollars"
+      ]
+    },
+    {
+      "topic": "NPS is fundamentally flawed as a metric",
+      "details": "NPS has poor survey properties and customer satisfaction (CSAT) is a better predictor of business outcomes",
+      "evidence": "NPS is the best example of the marketing industry marketing itself... Customer satisfaction, a simple CSAT metric, is better. It has better data properties, it is more precise, it is more correlated to business outcomes.",
+      "metrics_mentioned": [
+        "0-11 scale problems",
+        "precision drops after 5-7 items"
+      ]
+    },
+    {
+      "topic": "Research can answer the 'why' behind A/B test results",
+      "details": "A/B tests show what happened but not why, leading to endless testing cycles without understanding",
+      "evidence": "AB tests are great, but... they just start speculating about why that is, because the AB test rarely tells you why it changed in the way it did... you don't have to guess. I know somebody who can get you an answer.",
+      "metrics_mentioned": [
+        "statistical significance"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Researchers should aim to be indispensable to decision-making processes",
+      "context": "Building influence and trust through consistent partnership rather than service delivery",
+      "evidence": "My metric for success is when they won't have that meeting without you. That's my metric for success. If they cannot have that decision making meeting without the researcher there, that means you've developed influence, strong, trusting relationships.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Great leaders should focus only on what they can control",
+      "context": "Dealing with stress and organizational challenges",
+      "evidence": "Focus on the things you can control and ignore the rest... So much of the stress, and pain, and worry that we have in life comes from things we can't control. So I try to let those things go.",
+      "level": "general"
+    },
+    {
+      "lesson": "Research leaders should organize around relationships, not coverage",
+      "context": "Structuring research teams for maximum impact",
+      "evidence": "The organizing principle for me was always relationships. You know you have enough when the people who need to have a concept research partner have them... Don't try to create a researcher to cover this entire product space.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Effective communication is as important as rigorous research",
+      "context": "Research leaders need to tailor their message to different audiences",
+      "evidence": "It's not just rigorous research. It's like if a tree fell in the forest and no one was there to hear it, you need to communicate it effectively, and you need to do it in a way that's appropriate to the audience.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Integration over Service Model",
+      "description": "Structure product development so research is embedded throughout the process rather than called in reactively",
+      "evidence": "Integrate researchers into a unified, lean process. So if the researcher is not there from beginning to end, if there are not strong relationships... we're going to fall back into this problem where we're just a service discipline.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Unified Insights Function",
+      "description": "Combine different insights disciplines (UX research, market research, data science, customer service feedback) rather than creating silos",
+      "evidence": "I set out to create an integrated insights function where it's like, 'Let's do UX research, let's talk about the market and competitors when we have to. Let's integrate smartly with data science functions.'",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Research Hiring from Day One",
+      "description": "Even early-stage companies can benefit from research capabilities to avoid costly mistakes and pivots",
+      "evidence": "A researcher can drive incredible value no matter what stage a company is at, because a good researcher makes you go faster, not slower... you don't have to guess.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Swiss Army Knife Approach to Research Skills",
+      "description": "Researchers should be multi-method rather than specialists in one approach",
+      "evidence": "I've interviewed hundreds or thousands of researchers, and the way I usually approach that is you want a researcher who's got a Swiss army knife, because if all you have is a hammer, then everything looks like a nail.",
+      "applicability": "Hiring and developing research talent"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "NPS is fundamentally flawed and customer satisfaction (CSAT) is better",
+    "Most user research done today (middle-range research) is interesting but not impactful",
+    "Dog-fooding your own product can be misleading because you're nothing like your actual users",
+    "Research should focus more on being profit-oriented, not just user-centered",
+    "Early-stage startups should consider hiring researchers among their first 10 employees",
+    "Researchers should actively push back on validation-focused research requests"
+  ],
+  "actionable_takeaways": [
+    "Read your company's quarterly reports and understand the business metrics and OKRs",
+    "Replace NPS surveys with customer satisfaction (CSAT) questions",
+    "Limit researchers to 2-3 projects maximum to ensure quality over quantity",
+    "Integrate researchers into product planning from the beginning, not at the end",
+    "Focus research on macro (strategic) and micro (usability) rather than middle-range questions",
+    "Approach research with a falsification mindset - actively seek to be proven wrong",
+    "Build strong 1:1 relationships between researchers and key product stakeholders",
+    "Create unified insights functions that combine UX research, data science, and customer feedback"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Everything is Obvious If You Already Know the Answer by Duncan Watts",
+      "context": "Recommended by Judd for understanding hindsight bias and over-reliance on intuition"
+    },
+    {
+      "title": "Bad Leadership by Barbara Kellerman",
+      "context": "Business book focusing on what makes bad leaders, providing valuable lessons by examining failures"
+    },
+    {
+      "title": "Demon Copperhead by Barbara Kingsolver",
+      "context": "Pulitzer Prize winner for understanding rural poverty and social issues"
+    },
+    {
+      "title": "Murderbot Diaries series",
+      "context": "Science fiction recommendation about a sarcastic killer robot"
+    },
+    {
+      "title": "Thinking Fast and Slow by Daniel Kahneman",
+      "context": "Referenced for System 1 vs System 2 thinking in decision making"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__judd-antin",
+    "input_tokens": 20433,
+    "output_tokens": 3203,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

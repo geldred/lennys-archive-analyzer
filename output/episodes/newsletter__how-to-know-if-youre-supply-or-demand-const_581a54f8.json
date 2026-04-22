@@ -1,0 +1,176 @@
+{
+  "episode_title": "How To Know If You're Supply or Demand Constrained - Phase 2 of Kickstarting and Scaling a Marketplace Business",
+  "episode_date": "2019-12-10",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Various marketplace executives and product leaders",
+    "expertise_areas": [
+      "marketplace growth",
+      "product strategy",
+      "scaling operations",
+      "supply-demand dynamics"
+    ],
+    "background": "Collection of insights from executives at major marketplace companies including Lyft, Uber, DoorDash, Airbnb, GrubHub, Thumbtack, OpenTable, Rover, TaskRabbit, AngelList, Zillow, and Instacart"
+  },
+  "core_topics": [
+    "Supply vs demand constraints in marketplaces",
+    "Marketplace scaling strategies",
+    "Growth metrics and measurement",
+    "Post-PMF marketplace dynamics",
+    "Resource allocation in two-sided markets",
+    "Market health indicators",
+    "Geographic and category-specific constraints"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Supply vs Demand Constraint Framework",
+      "description": "A method to determine whether your marketplace's biggest constraint to driving additional transactions is a lack of supply or demand, recognizing that resources should be focused on the constraining side",
+      "application": "Analyze which side of your marketplace is the bottleneck and focus resources accordingly rather than spreading efforts across both sides equally",
+      "evidence": "It simply means that your biggest constraint to driving additional transactions is a lack of supply (e.g. Airbnb Homes, Uber drivers) or a lack of demand (e.g. Rover dog owners, TaskRabbit customers). In theory, you always want more of both, but in many cases adding more of one side doesn't actually lead to growth.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "3-Minute ETA Rule",
+      "description": "The inflection point where ride-sharing experience feels instantaneous vs. incentivizing customers to seek alternatives",
+      "application": "Use as a north star metric for supply adequacy - maintain ETAs under 3 minutes for optimal conversion and retention",
+      "evidence": "The aha moment, or inflection point, was a 3 minutes ETA. Under 3 minutes felt instantaneous. When it was over 3 minutes, you were incentivized to shop around, take the bus, walk, or take another ride sharing company.",
+      "source_attribution": "Benjamin Lauzier (ex-Product Lead for Driver at Lyft)"
+    },
+    {
+      "name": "Surge Pricing Constraint Indicator",
+      "description": "Using surge pricing percentage as a proxy for supply constraint levels in ride-sharing",
+      "application": "Keep surge pricing below 20-30% of trips to maintain healthy supply-demand balance and user experience",
+      "evidence": "less than a certain percentage of trips should be surged in a market (~20% - 30%). The idea is that any market that was over that percentage was under-supplied, and vice versa.",
+      "source_attribution": "Andrew Chen (Uber)"
+    },
+    {
+      "name": "Market Graduation Model",
+      "description": "A framework for determining when a new market has achieved sustainable scale based on daily transaction volume",
+      "application": "Set a specific daily delivery threshold (e.g., 100 deliveries per day) within a defined geographic area as the graduation criteria for new markets",
+      "evidence": "When we launch markets our focus is to get to a small, defined number of deliveries per day (for example, 100 deliveries per day), within a relatively defined space... When markets hit that level, they 'graduate' as a market.",
+      "source_attribution": "Micah Moreau (DoorDash)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Most successful marketplaces remain supply-constrained throughout their entire history",
+      "reasoning": "40% of scaling marketplaces stayed supply-constrained indefinitely because the ROI of adding supply consistently outweighed demand investments, indicating that supply quality and availability drives marketplace success more than demand generation",
+      "context": "Post-PMF marketplace scaling decisions about resource allocation",
+      "evidence": "About 40% of the companies I talked to started off supply-constrained and then continued to be supply-constrained throughout all of their history. For these companies, the ROI of adding new supply greatly outweighed investing in driving new demand.",
+      "applicability": "On-demand services, ride-sharing, food delivery, and reservation-based marketplaces"
+    },
+    {
+      "insight": "Geographic and category variations require dynamic constraint models rather than one-size-fits-all approaches",
+      "reasoning": "Nearly half of marketplaces experience different supply vs demand imbalances across locations and categories, requiring sophisticated models to optimize resource allocation rather than blanket strategies",
+      "context": "Multi-market marketplace expansion and resource allocation",
+      "evidence": "About 40% of marketplaces I looked at had differing levels of supply vs. demand imbalance across geography and/or category. In some places these marketplaces were supply-constrained, and in others demand.",
+      "applicability": "Multi-geographic marketplaces with category diversity"
+    },
+    {
+      "insight": "Demand-constrained marketplaces are rare and typically involve behavior change barriers",
+      "reasoning": "Only 3 companies were consistently demand-constrained because they required significant customer behavior changes (trusting strangers with pets, homes, tasks), while supply was naturally motivated by earning opportunities",
+      "context": "Marketplaces requiring trust and behavior change from consumers",
+      "evidence": "Supply was easy... if you are someone who loves dogs, you work from home, you are in a situation where an extra $50 is meaningful, why wouldn't you sit on Rover? It's a no-brainer. Demand was much harder because we had to change customer behavior.",
+      "applicability": "Trust-based service marketplaces, peer-to-peer platforms"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Restaurant penetration model for supply constraint identification",
+      "details": "Track percentage of total market restaurants on platform and orders per restaurant to identify supply-constrained markets",
+      "evidence": "We created a model that looked at restaurant coverage in a market to tell us which markets were supply constrained: (1) What % of restaurants in a market are on GrubHub vs. not, and (2) the number of orders per GrubHub restaurant.",
+      "metrics_mentioned": [
+        "restaurant penetration percentage",
+        "orders per restaurant"
+      ]
+    },
+    {
+      "topic": "Hire Rate as NPS predictor",
+      "details": "Discovered that hire rate directly correlates with customer satisfaction scores, with 60% of searches needing 3+ quotes for healthy marketplace",
+      "evidence": "We went through a process to find a metric what was most predictive of consumer satisfaction (NPS in out case), and found that 'Hire Rate' was directly correlated with the NPS score they ended up giving later",
+      "metrics_mentioned": [
+        "hire rate",
+        "NPS score",
+        "60% healthy search rate",
+        "3+ quotes per search"
+      ]
+    },
+    {
+      "topic": "Availability metric for immediate fulfillment",
+      "details": "Track customer ability to order for immediate delivery as a key marketplace health indicator",
+      "evidence": "One metric we use is called Availability. When Availability is high, it means customers can order for immediate delivery. We worked hard to make sure availability is high so that customers are able to order and get value from our service immediately after they sign up.",
+      "metrics_mentioned": [
+        "availability percentage"
+      ]
+    },
+    {
+      "topic": "Occupancy rate evolution at Airbnb",
+      "details": "Evolved from simple occupancy rate thresholds to econometric models comparing incremental revenue from supply vs demand additions",
+      "evidence": "initially we used occupancy rate — if it was above a certain % we were supply constrained. Then, we moved to a model where we looked at occupancy rate vs. bookings rate... Most recently, we use an econometrics model that tells you for each market — do you get more incremental revenue from one additional unit of supply or demand.",
+      "metrics_mentioned": [
+        "occupancy rate",
+        "bookings rate",
+        "incremental revenue per unit"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on the constraining resource rather than spreading efforts across both sides equally",
+      "context": "Resource allocation decisions in scaling marketplaces",
+      "evidence": "Your resources are better spent elsewhere... In theory, you always want more of both, but in many cases adding more of one side doesn't actually lead to growth.",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "Data-driven inflection point discovery drives strategic north stars",
+      "context": "Finding key metrics that define user experience quality",
+      "evidence": "This goal gave our local teams a north star. We found this number by looking at the data – app open to ride conversion, and long-term retention. We saw an inflection point there.",
+      "level": "director"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Market Graduation System",
+      "description": "Establish clear criteria for when new markets become self-sustaining and graduate from launch phase investment",
+      "evidence": "When we launch markets our focus is to get to a small, defined number of deliveries per day (for example, 100 deliveries per day), within a relatively defined space... When markets hit that level, they 'graduate' as a market.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Dynamic Constraint Modeling",
+      "description": "Develop market-specific models to determine resource allocation rather than applying uniform strategies across all markets",
+      "evidence": "these companies developed models or heuristics to help them understand which side needed their focus. Though never perfect, and constantly evolving, these models were instrumental in helping them focus their resources.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Very few marketplaces are consistently demand-constrained - supply constraints dominate most successful marketplaces",
+    "Adding application fees for supply can actually improve marketplace health by increasing quality and managing costs",
+    "Geographic expansion requires market-by-market constraint analysis rather than uniform growth strategies"
+  ],
+  "actionable_takeaways": [
+    "Identify your 3-minute ETA equivalent - the inflection point where your service feels instantaneous vs. prompting users to seek alternatives",
+    "Create a simple model to track supply vs demand health in each market using 2-3 key metrics specific to your marketplace type",
+    "Set clear graduation criteria for new markets (e.g., daily transaction volume, supply density) before scaling investment",
+    "Track occupancy rates, availability, or utilization metrics as proxies for supply constraint levels",
+    "Use surge pricing, wait times, or quote availability as real-time indicators of supply-demand imbalance",
+    "Consider charging application fees for oversupplied market sides to improve quality and manage costs"
+  ],
+  "recommended_resources": [
+    {
+      "title": "All Markets Are Not Created Equal article by Bill Gurley",
+      "context": "Recommended by Lenny for understanding product-market fit in marketplaces"
+    },
+    {
+      "title": "Starting Greatness podcast episode with Mike Maples",
+      "context": "Recommended by Lenny for advice on determining product-market fit"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-know-if-youre-supply-or-demand-const_581a54f8",
+    "input_tokens": 5112,
+    "output_tokens": 2800,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

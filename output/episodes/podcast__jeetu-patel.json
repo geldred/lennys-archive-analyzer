@@ -1,0 +1,180 @@
+{
+  "episode_title": "Jeetu Patel",
+  "episode_date": "2026-02-26",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Jeetu Patel",
+    "role": "Chief Product Officer and President at Cisco",
+    "expertise_areas": [
+      "product strategy",
+      "AI transformation",
+      "enterprise infrastructure",
+      "company scaling",
+      "leadership at scale"
+    ],
+    "background": "CPO and President at Cisco managing 30,000+ people, former executive at Box, led transformation of 90,000-person Cisco into AI-first company, immigrant from India who built career from Sizzler waiter to tech executive"
+  },
+  "core_topics": [
+    "AI transformation at enterprise scale",
+    "Cisco's role in AI infrastructure build-out",
+    "Leadership and communication at massive scale",
+    "Product strategy frameworks",
+    "Company culture transformation",
+    "Career development and persistence"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Six-Part Framework for Great Companies",
+      "description": "Stack-ranked framework with six essential elements: 1) Timing (most important, least controllable), 2) Market (large addressable market), 3) Team (well-rounded, complementary skills), 4) Product (soul of company), 5) Brand (trust and reputation), 6) Distribution (scaled go-to-market)",
+      "application": "Use to evaluate new business opportunities or assess existing businesses. All six elements required to win, but timing trumps market, market trumps team, etc.",
+      "evidence": "Timing trumps market, market trumps team. Team trumps product, product trumps brand, brand trumps distribution. You don't have all six, you don't win.",
+      "source_attribution": "Jeetu Patel"
+    },
+    {
+      "name": "Permission to Play / Right to Win",
+      "description": "Strategic framework asking whether a company has logical permission to enter a market and route to market for mass distribution",
+      "application": "Before building new products, ask: Is it logical for people that our company built this versus another company? Do we have distribution channels and market access?",
+      "evidence": "We're building this new category or we're building this new capability. Is it going to be logical for people that Box built it versus another company building it?",
+      "source_attribution": "Jeetu Patel (learned with Aaron Levie at Box)"
+    },
+    {
+      "name": "Megatrend vs Hype Cycle Distinction",
+      "description": "Heuristic to distinguish transformational trends from temporary hype cycles based on accessibility and understandability",
+      "application": "If you need a PhD to understand what someone's saying, it's likely hype. Megatrends are easy to understand and impact large populations",
+      "evidence": "When you feel like you need a PhD to understand what someone's saying, chances are it ain't going to be a megatrend, because by definition, a megatrend is it's going to impact a large population of the world.",
+      "source_attribution": "Jeetu Patel"
+    },
+    {
+      "name": "AI as Teammate Framework",
+      "description": "Mental model shift from thinking of AI as a tool to thinking of it as a teammate added to your team",
+      "application": "Stop trying to think of AI as a tool. Think of it as a teammate that got added to your team, and your framing will change, and the way you use the technology will change",
+      "evidence": "Stop trying to think of this as a tool. Think of this as a teammate that got added to your team, and your framing will change, and the way in which you actually use the technology will change.",
+      "source_attribution": "Former OpenAI engineer (shared with Jeetu)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Innovation is a daily choice, not a company characteristic",
+      "reasoning": "Large companies can innovate just as well as small ones - it's a binary choice made every hour of every day about whether to be creative or not",
+      "context": "Addressing the common belief that large companies can't innovate",
+      "evidence": "Innovation in my mind is a choice. Every day you come into work and you can choose to be thinking about being creative, or you can choose to not be creative. It's like a little binary choice You can make every hour, every minute of every day.",
+      "applicability": "Any company size or stage - innovation mindset applies universally"
+    },
+    {
+      "insight": "Large companies experiment but don't double down when experiments work",
+      "reasoning": "The key difference between large and small companies isn't experimentation capacity - it's the willingness to go all-in when something works rather than continuing to hedge",
+      "context": "Cisco's decision to go all-in on AI transformation",
+      "evidence": "What large companies don't do is when an experiment works, they don't go all in and double down. They try to keep hedging. We didn't hedge on AI. We said we were going to go all in.",
+      "applicability": "Large enterprise companies making technology bets"
+    },
+    {
+      "insight": "Platform companies require tightly integrated but loosely coupled architecture",
+      "reasoning": "Customers should feel the same emotion across all products (tight integration) but don't need to buy everything at once (loose coupling)",
+      "context": "Cisco's transformation from holding company to platform company",
+      "evidence": "Loosely coupled, but tightly integrated. You don't have to buy everything all at once, but boy, when you do buy two things together, they work like magic.",
+      "applicability": "Enterprise companies with multiple product lines or acquisitions"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI infrastructure scaling constraints",
+      "details": "Three main constraints holding back AI: infrastructure (power, compute, network), trust deficit (hallucination, unpredictability), and data gap (running out of human-generated training data)",
+      "evidence": "There's three things where we feel like we can have a direct impact that can hold AI back. Number one is there's an infrastructure constraint. Number two is, there's a trust deficit. And then the third area is a data gap.",
+      "metrics_mentioned": [
+        "60% of population in older demographic"
+      ]
+    },
+    {
+      "topic": "AI code generation capabilities",
+      "details": "First product 100% written with AI expected within two weeks, demonstrating practical AI application in software development",
+      "evidence": "we just had our first product that we think we'll be in the next two weeks, 100% written with AI.",
+      "metrics_mentioned": [
+        "100% AI-written product"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Stamina trumps intellect in career success",
+      "context": "Observation from working with highly successful leaders like Aaron Levie",
+      "evidence": "Stamina trumps intellect. It's very important to have smart people, but you can become smart if you have curiosity and hunger and staying power and persistence. You can't teach hunger.",
+      "level": "general"
+    },
+    {
+      "lesson": "Critique in public, build trust in private (opposite of conventional wisdom)",
+      "context": "Managing 30,000 people requires different communication approach than traditional management books suggest",
+      "evidence": "Every management book that you read will tell you in public criticize in private. I fundamentally disagree with that notion. What you have to do is, is establish enough trust among the team so that you are comfortable critiquing and debating in public.",
+      "level": "executive"
+    },
+    {
+      "lesson": "Always own the storytelling, never delegate it",
+      "context": "Advice from board member about communication in large organizations",
+      "evidence": "Whatever you do, don't think about your story of the company as a marketing exercise. Think about it as the most intrinsic foundational exercise of the company. And always be the custodian of the message.",
+      "level": "executive"
+    },
+    {
+      "lesson": "Don't be stingy with words - explicitly tell people how you feel",
+      "context": "Learning from mother's deathbed that even close family may not know how much you care",
+      "evidence": "Don't be stingy with words. Because even my mother that knows me inside and out didn't know how much I loved her, that there's no chance that people in the business world are going to know how you feel if you're not explicit with them.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI-first transformation requires top-down clarity on non-negotiables",
+      "description": "When transforming large organizations, some things must be declared not up for debate to prevent pocket vetoes",
+      "evidence": "being very clear on what is up for debate and what is not up for debate. Because what can end up happening is you can always have a pocket veto in a large company where if you ask enough number of people, people say no.",
+      "stage": "mature"
+    },
+    {
+      "pattern": "Infrastructure companies must optimize for ecosystem success over individual glory",
+      "description": "Infrastructure providers don't get glory when things work but always get blame when they don't - must be hardwired for others' success",
+      "evidence": "you don't always get the glory, but you always get the blame. And you have to be comfortable with the fact that you are working in a way that other people get the glory.",
+      "stage": "mature"
+    },
+    {
+      "pattern": "Communication packet loss prevention in large organizations",
+      "description": "Large companies suffer from telephone game effect - leaders must create direct communication paths to front lines",
+      "evidence": "You have to preserve ... the sanctity of the message, and you got to preserve the clarity of the message so that everyone is clear on the direction we're going down.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Criticize in public, build trust in private (opposite of traditional management advice)",
+    "AI survival is essential for humanity due to demographic shifts and declining birth rates",
+    "Large companies have advantage over small companies due to resource allocation flexibility",
+    "Experience can be harmful when it creates too much bias - combination of experience and inexperience creates magic",
+    "Infrastructure companies should be comfortable never getting credit when things work well"
+  ],
+  "actionable_takeaways": [
+    "Apply the six-part company framework when evaluating new opportunities: timing, market, team, product, brand, distribution",
+    "Before building new products, ask if your company has 'permission to play' in that market",
+    "Use the PhD test to distinguish megatrends from hype cycles - if it requires advanced degree to understand, it's likely hype",
+    "Think of AI as a teammate added to your team, not as a tool",
+    "Choose harder problems to attract better teams - business is a team sport",
+    "Be explicit about telling people how you value them - don't assume they know",
+    "Plan for AI capabilities 6 months ahead, not current state",
+    "Establish what's up for debate vs. non-negotiable when making major company transformations"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Innovator's Dilemma and The Innovator's Solution by Clayton Christensen",
+      "context": "Recommended by Jeetu as essential reading that should be revisited every few years"
+    },
+    {
+      "title": "The Hard Thing About Hard Things by Ben Horowitz",
+      "context": "Recommended for learning how to manage psychology when things get difficult"
+    },
+    {
+      "title": "The Bible",
+      "context": "Listed as one of Jeetu's top book recommendations"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__jeetu-patel",
+    "input_tokens": 23661,
+    "output_tokens": 2854,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "episode_title": "Interview Q Compilation",
+  "episode_date": "2023-11-29",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Compilation from 100+ previous podcast guests",
+    "expertise_areas": [
+      "interviewing",
+      "hiring",
+      "talent assessment"
+    ],
+    "background": "This is a special compilation episode featuring the favorite interview questions from over 100 guests who have appeared on Lenny's Podcast, including top product leaders, founders, designers, and growth experts from companies like Airbnb, Spotify, Stripe, Figma, Notion, Linear, and Duolingo."
+  },
+  "core_topics": [
+    "Interview questions and techniques",
+    "Hiring best practices",
+    "Candidate evaluation methods",
+    "Lightning round compilation"
+  ],
+  "frameworks_and_mental_models": [],
+  "product_strategy_insights": [],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Great interview questions from top practitioners are a valuable resource for improving hiring outcomes",
+      "context": "Compilation of favorite interview questions from 100+ podcast guests across product, growth, design, and leadership roles",
+      "evidence": "Ever since I started this podcast, one of people's favorite segments continues to be the lightning round, and in particular, a question I ask guests around their favorite interview question that they like to ask candidates and what they look for in a good answer.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Curated interview question compilation",
+      "description": "Collecting and sharing the best interview questions from successful leaders across different companies and roles to improve hiring practices",
+      "evidence": "Out of over a hundred guests on the podcast, we've got 17 of my favorite interview questions all combined in this one episode.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [],
+  "actionable_takeaways": [
+    "Use this compilation when preparing to interview candidates",
+    "Reference these questions to improve your existing interview process",
+    "Study these questions if you're preparing to be interviewed"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Sendbird - all-in-one communications API platform",
+      "context": "Mentioned as episode sponsor for building in-app communication experiences that drive engagement, conversion and retention"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__interview-q-compilation",
+    "input_tokens": 1715,
+    "output_tokens": 623,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

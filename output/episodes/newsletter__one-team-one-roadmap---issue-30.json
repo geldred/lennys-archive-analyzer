@@ -1,0 +1,100 @@
+{
+  "episode_title": "One team, one roadmap",
+  "episode_date": "2020-06-16",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "team coordination",
+      "roadmap planning",
+      "cross-functional collaboration"
+    ],
+    "background": "Former Airbnb growth PM who writes a popular newsletter about product management, growth, and company building"
+  },
+  "core_topics": [
+    "roadmap alignment",
+    "cross-functional team coordination",
+    "product management best practices",
+    "tool consolidation",
+    "team transparency"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "PM as Orchestra Conductor",
+      "description": "Product managers are like conductors of an orchestra, leading cross-functional teams to create something beautiful together",
+      "application": "Use this mental model to understand the PM's role in coordinating different functions toward a unified outcome",
+      "evidence": "I like to think of PM as the conductors of an orchestra — they both lead a cross-functional team to create something beautiful. In that sense, a roadmap is like the musical score. It tells everyone on the team who's responsible what, when they need to start and finish, and how all of the parts come together to create something great.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Five Benefits of Roadmaps",
+      "description": "Framework for understanding why roadmaps are essential: prioritization, alignment, transparency, accountability, and dependencies",
+      "application": "Use these five dimensions to evaluate whether your roadmap is serving its purpose and to justify roadmap consolidation efforts",
+      "evidence": "To zoom out, what's even the point of a roadmap doc? I see five main benefits: 1. Prioritization: It's a great forcing function to prioritize all of your team's great ideas 2. Alignment: Everyone on the team can always see what those priorities are 3. Transparency: Everyone on the team can always see who's working on what 4. Accountability: Visible dates and deadlines for each project and person 5. Dependencies: Highlight which tracks of work are dependent on others",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Multiple roadmaps for a single team substantially reduce the benefits of having a roadmap",
+      "reasoning": "Roadmaps provide value through prioritization, alignment, transparency, accountability, and dependency tracking. When teams use separate roadmaps, these benefits are diminished because information is fragmented and teams may work toward different priorities.",
+      "context": "Cross-functional teams in high-growth companies often develop separate planning documents and tools",
+      "evidence": "If your team is using multiple roadmaps for a single team/project, you substantially reduce each of these benefits.",
+      "applicability": "Any cross-functional product team with design, engineering, and product management functions"
+    },
+    {
+      "insight": "Single source of truth is vital for cross-functional teams while functional sub-teams can maintain internal roadmaps",
+      "reasoning": "Cross-functional coordination requires shared understanding of priorities and timelines, but individual functions may need more granular planning for their specific work streams",
+      "context": "Balancing team autonomy with cross-functional alignment",
+      "evidence": "Note, it's totally fine for individual functions (e.g. the research team) to keep their own internal roadmap to keep track of their internal sub-tasks (e.g. schedule a focus group), but it's vital that your cross-functional teams always come back to a single source-of-truth roadmap with each team members's projects and timelines.",
+      "applicability": "Teams with multiple specialized functions that need both autonomy and coordination"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Look for opportunities to streamline tools and processes, especially during high-growth periods",
+      "context": "High-growth companies naturally accumulate more tools than people and multiple tracking documents",
+      "evidence": "Though it's normal for high-growth companies to go through periods where there are more tools than people, and for teams to have a Google Doc who's sole purpose is to keeps track of all of the other Google Docs, you should always look for opportunities to streamline your tools and processes.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Tool Proliferation in High-Growth",
+      "description": "High-growth companies naturally accumulate more tools than people and develop meta-documents to track other documents",
+      "evidence": "Though it's normal for high-growth companies to go through periods where there are more tools than people, and for teams to have a Google Doc who's sole purpose is to keeps track of all of the other Google Docs",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [],
+  "actionable_takeaways": [
+    "Audit your team's roadmap documents and consolidate multiple roadmaps into a single source of truth",
+    "Use Lenny's roadmap template which includes both prioritized project lists and visual timelines",
+    "Allow individual functions to maintain internal roadmaps while ensuring cross-functional teams use one shared roadmap",
+    "Evaluate your current roadmap against the five benefits framework: prioritization, alignment, transparency, accountability, and dependencies"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Lenny's roadmap template (Google Sheets)",
+      "context": "Recommended by Lenny as a practical tool that includes both flat prioritized lists and visual timelines"
+    },
+    {
+      "title": "The Alternative to Roadmaps by Marty Cagan",
+      "context": "Additional resource provided by Lenny for roadmap best practices"
+    },
+    {
+      "title": "How to build a breakthrough by Mike Maples, Jr.",
+      "context": "Inspirational reading/listening recommendation for the week"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__one-team-one-roadmap---issue-30",
+    "input_tokens": 3002,
+    "output_tokens": 1504,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

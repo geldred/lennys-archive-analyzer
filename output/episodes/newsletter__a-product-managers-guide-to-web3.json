@@ -1,0 +1,188 @@
+{
+  "episode_title": "A product manager's guide to web3",
+  "episode_date": "2022-02-15",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Jason Shah",
+    "role": "Product leader at Alchemy (web3 infrastructure company)",
+    "expertise_areas": [
+      "web3 product management",
+      "blockchain infrastructure",
+      "crypto/DeFi",
+      "product strategy",
+      "startup scaling"
+    ],
+    "background": "Former Airbnb PM who transitioned to web3, now leads product at Alchemy (valued at $10B), working with hundreds of web3 startups. Made a methodical transition from web2 to web3 PM role."
+  },
+  "core_topics": [
+    "Web3 product management differences from web2",
+    "Skills and competencies needed for web3 PMs",
+    "When web3 startups hire product managers",
+    "Community-first approach vs metrics-driven approach",
+    "Career transition path into web3",
+    "Challenges and opportunities in web3 PM role",
+    "Web3 product development constraints and considerations"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Hearts Over Charts Model",
+      "description": "Web3 PMs prioritize community success over traditional acquisition, engagement, or revenue metrics. Success is measured by community health rather than company-first KPIs.",
+      "application": "Focus on making the community (NFT creators, liquidity providers, developers) successful rather than optimizing for traditional growth metrics",
+      "evidence": "Web3 PMs are responsible for the success of communities rather than increasing acquisition, engagement, or revenue. Hearts over charts.",
+      "source_attribution": "Jason Shah"
+    },
+    {
+      "name": "Three Pillars of Web3 PM Differentiation",
+      "description": "Web3 product management differs in being more versatile (owning incentives, partnerships, community), more art than science (less data, more intuition), and more public (decisions happen in Discord, Twitter, public proposals).",
+      "application": "Web3 PMs must develop skills in community engagement, high-ambiguity decision making, and public communication rather than just analytical skills",
+      "evidence": "Web3 product management is different in three primary ways: 1. It's more versatile 2. It's more art than science 3. It's more public",
+      "source_attribution": "Jason Shah"
+    },
+    {
+      "name": "Execution Over Vision Priority Framework",
+      "description": "Unlike web2 where PM careers reward long-term vision and strategy, web3 requires 95/5 focus on execution vs vision due to the rapid pace of change.",
+      "application": "Prioritize building, marketing, and iterating rather than planning, managing, and measuring. Focus on quick spec creation, smart contract audits, Twitter hype, and rapid launches.",
+      "evidence": "Web3 instead requires PMs to be more focused on execution: quickly hammering out a spec over Telegram with devs, QA'ing carefully and setting up a smart contract audit given the risk of vulnerabilities, building hype on Twitter, launching—and repeating.",
+      "source_attribution": "Jason Shah"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Web3 products compete on details and quality rather than feature breadth",
+      "reasoning": "Web3 doesn't depend on advertising or freemium models that require extensive engagement. Success depends on specific attributes like APY, security, artwork quality, or liquidity availability rather than UI engagement.",
+      "context": "Web3 business models don't incentivize maximizing user engagement like web2 models do",
+      "evidence": "It's the quality of the artwork for a collection like Bored Ape Yacht Club, or the ease of setup for a DAO, or the availability of liquidity on a DEX to minimize price impact that determines the success of a web3 project.",
+      "applicability": "DeFi protocols, NFT projects, DAOs, and other web3 applications"
+    },
+    {
+      "insight": "Product managers are not essential for web3 0-1 phase but valuable for 1-10 scaling",
+      "reasoning": "Early web3 success depends more on technical infrastructure, cryptoeconomics, and community rather than product experience. PMs become valuable when engineering teams grow too large, products become complex, or there's need for versatile external-facing work.",
+      "context": "Many successful web3 projects have launched without PMs, focusing on protocol specialists, community managers, and developers",
+      "evidence": "Web3 0-1 is more about technical infrastructure, cryptoeconomics, and/or online community to find product-market fit. At this time, PMs in web3 are usually better for 1-10, not web3 0-1 when you are going from an idea to initial product-market fit.",
+      "applicability": "Early-stage web3 startups and protocols"
+    },
+    {
+      "insight": "Web3 PMs must design around blockchain constraints rather than controlling the full stack",
+      "reasoning": "Unlike web2 where PMs control most of the user experience, web3 products are subject to the behavior of underlying Layer 1/Layer 2 protocols, affecting costs, speed, and accessibility.",
+      "context": "Blockchain choice directly impacts user adoption and product viability",
+      "evidence": "Web3 products are largely subject to the behavior of the Layer 1/Layer 2 protocol they're built on top of, like the fast transactions on Solana or high gas fees on Ethereum Layer 1.",
+      "applicability": "All web3 applications built on blockchain infrastructure"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Limited data and A/B testing capabilities in web3",
+      "details": "Web3 PMs can't rely on traditional analytics tools, email tracking, or A/B testing due to decentralization ethos and user data portability. Must use qualitative feedback, network-wide data like TVL, and pseudonymous wallet information.",
+      "evidence": "In web3, users can take their data with them at any time and use multiple wallets that can't easily be linked despite blockchain transparency, and the ethos around decentralization limits one's ability to use something like Google Analytics, Mixpanel, or Amplitude",
+      "metrics_mentioned": [
+        "TVL (Total Value Locked)",
+        "floor prices",
+        "NFT holder distribution"
+      ]
+    },
+    {
+      "topic": "Incentivized engagement complicates product-market fit measurement",
+      "details": "Airdrop farming and liquidity incentives make it difficult to determine true product-market fit, as user behavior may be driven by token rewards rather than genuine utility.",
+      "evidence": "Moreover, airdrop farming and liquidity incentives can make it difficult to tell if you truly have product-market fit.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Web3 requires unlearning web2 PM skills and starting over",
+      "context": "Transitioning from established web2 PM practices to web3 requires fundamental mindset shifts",
+      "evidence": "Think you know PM? Web3 is so different, you must unlearn what you worked so hard to develop.",
+      "level": "general"
+    },
+    {
+      "lesson": "Making viral memes is more important than writing good emails in web3",
+      "context": "Web3 values public attention and community engagement over internal alignment and communication",
+      "evidence": "Making a viral meme is more important than writing a good email. That is because getting positive attention in the frenetic world of web3 is more valuable than 'alignment.'",
+      "level": "general"
+    },
+    {
+      "lesson": "Web3 PMs must become versatile generalists handling multiple specialized functions",
+      "context": "Early-stage web3 teams lack traditional organizational structure and specialized roles",
+      "evidence": "Web3 requires one person to do all of this right now, because the tasks above are uniquely technical and interdependent such that they can't be easily unbundled.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Community-governed product development",
+      "description": "Web3 products often require community approval for major decisions through DAO governance, limiting unilateral product management decisions.",
+      "evidence": "User ownership over the protocol or dapp means that the community is a participant in decision-making. Communities need to be engaged early and often as opposed to being an afterthought or just part of a launch marketing campaign.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Open source and composable competitive landscape",
+      "description": "Web3 prevents traditional moats through open source code and data portability, requiring continuous innovation and community building for competitive advantage.",
+      "evidence": "Everything is open source and composable in web3, preventing incumbency/market domination: whether it's Sushi forking Uniswap and dropping tokens to all of its users to jump-start usage in a vampire attack",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Security-first design in web3",
+      "description": "Every interaction involves funds at stake, requiring PMs to prioritize user security even at the expense of user experience convenience.",
+      "evidence": "Security is paramount in the space because all transactions stem from the same place: the web3 wallet. Moreover, in web3, users realistically cannot audit every smart contract, so the burden of ensuring that an app is secure and trustworthy on behalf of your users is higher"
+    },
+    {
+      "principle": "Immutable code deployment considerations",
+      "description": "Unlike web2 where bugs can be quickly patched, web3 smart contracts are immutable, requiring careful planning and audits before deployment.",
+      "evidence": "In web3, you can't just do a quick patch if it's buggy. In blockchain, code is immutable. This can slow development time and require you to plan around audits."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Product managers aren't necessary for most web3 0-1 phases - successful projects have launched without them",
+    "Making viral memes is more important than writing good internal emails for web3 PMs",
+    "Web3 PMs should focus 95% on execution vs 5% on vision, opposite of web2 ratios",
+    "Traditional user engagement metrics don't matter in web3 - community success is the primary measure",
+    "Web3 PMs are less important than engineers, community leaders, and artists in the ecosystem"
+  ],
+  "actionable_takeaways": [
+    "Start learning by reading Bitcoin and Ethereum whitepapers, following Crypto Twitter, and watching a16z Crypto School",
+    "Get hands-on experience by buying crypto, using a web3 wallet, swapping tokens, buying NFTs, and joining Discord communities",
+    "Create a spreadsheet of top web3 VC portfolios to identify potential teams to join",
+    "Try building something through Buildspace projects or mint an NFT to understand the technical side",
+    "Join DAOs like Developer DAO or Friends with Benefits to start contributing to the ecosystem",
+    "Focus your outreach on the specific value you can add based on the project's current status and needs",
+    "DM founders or core contributors with concise 3-sentence pitches rather than formal applications"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Bitcoin whitepaper",
+      "context": "Starting point for understanding web3 fundamentals"
+    },
+    {
+      "title": "a16z Crypto School",
+      "context": "Comprehensive web3 education resource"
+    },
+    {
+      "title": "Bankless podcast",
+      "context": "Key web3 industry podcast for staying current"
+    },
+    {
+      "title": "The Sovereign Individual book",
+      "context": "Philosophical context for understanding web3 implications"
+    },
+    {
+      "title": "Buildspace projects",
+      "context": "Hands-on way to learn web3 development"
+    },
+    {
+      "title": "Linda Xie essays",
+      "context": "Insightful web3 content and frameworks"
+    },
+    {
+      "title": "Ethereum Name Service (ENS)",
+      "context": "Example of community governance in action"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__a-product-managers-guide-to-web3",
+    "input_tokens": 10754,
+    "output_tokens": 3005,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

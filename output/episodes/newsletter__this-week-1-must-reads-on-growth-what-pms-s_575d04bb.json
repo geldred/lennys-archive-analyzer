@@ -1,0 +1,134 @@
+{
+  "episode_title": "This Week #1: Must reads on growth, what PMs should focus on when joining a new team, and the value of an MBA",
+  "episode_date": "2019-09-17",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "career development",
+      "product strategy"
+    ],
+    "background": "Former Airbnb growth PM creating a newsletter to answer product management questions from the community"
+  },
+  "core_topics": [
+    "Growth marketing resources and learning materials",
+    "Product manager onboarding and early-stage focus areas",
+    "MBA value for product managers and career alternatives",
+    "Building trust and credibility as a new PM",
+    "Product management career development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "New PM 30-60-90 Day Framework",
+      "description": "A structured approach for new product managers to build credibility and impact over their first three months",
+      "application": "First 30 days focus on building trust through questions, customer research, and quick wins. Days 30-60 focus on improving execution and driving impact. Days 60-90 focus on developing strategic point of view and roadmaps.",
+      "evidence": "First 30 days — Focus on building trust... First 60 days — Focus on improving execution and driving tangible impact... First 90 days — Focus on developing your point of view on strategy and vision",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "New Roommate Analogy for PM Integration",
+      "description": "Comparing a new PM joining a team to a new roommate moving in - building trust before expecting full access and influence",
+      "application": "Used to frame the mindset and approach for new PMs understanding team dynamics and trust-building",
+      "evidence": "I like to think of a new PM joining your team much like a new roommate moving in to your apartment — even though you've interviewed them and did extensive reference checks, you're still a little skeptical, not sure you want to trust them with the keys to the house",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Experience beats education for product management roles",
+      "reasoning": "Practical PM experience provides more valuable skills than theoretical business education. When evaluating candidates, actual job performance and learning trumps formal credentials.",
+      "context": "Comparison between MBA education versus PM work experience for career advancement",
+      "evidence": "When I'm looking at PMs for a potential role, nothing beats experience doing the actual job",
+      "applicability": "Hiring managers evaluating PM candidates, PMs considering career development paths"
+    },
+    {
+      "insight": "New PMs should focus on learning before leading",
+      "reasoning": "Building context and understanding before making recommendations prevents early mistakes and builds team trust. Asking questions demonstrates humility and genuine interest in understanding the problem space.",
+      "context": "New product managers joining established teams",
+      "evidence": "Ask lots of questions. Learn about the team, the business, and the product. Make it clear you aren't coming in to tell everyone what to do, particularly before you have context",
+      "applicability": "New PMs at any company stage, especially those joining existing teams"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Growth learning resources compilation",
+      "details": "Curated list of essential growth resources including online content, books, videos, and thought leaders to follow",
+      "evidence": "Growth Marketing by Julian Shapiro, Everything by Brian Balfour, Everything on Reforge's website, Everything Andrew Chen has written",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Build trust through small wins before attempting big changes",
+      "context": "New PM integration strategy for first 30 days",
+      "evidence": "Find 2-3 quick wins that make the lives of the team better. This can be unblocking a blocker, resolving a lingering decision, or improving an annoying process",
+      "level": "manager"
+    },
+    {
+      "lesson": "Alternative career acceleration methods are often more effective than formal education",
+      "context": "PM career development without pursuing MBA",
+      "evidence": "Talk to your manager — work together on a plan to level you up, Find a PM mentor (or two) and meet monthly — ask hard questions, Work on a variety of products and teams",
+      "level": "general"
+    },
+    {
+      "lesson": "Learning by doing is more effective than consuming theory",
+      "context": "Growth learning approach for new practitioners",
+      "evidence": "Don't let yourself get overwhelmed. It may seem like the folks you're reading have it all figured out — but they don't. They've learned a few things, and wrote about them, by going through the same process you're about to go through. Take a few ideas at a time, discuss them with your team, and try them out in the real world. You'll learn most by doing",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "MBA programs are generally not worth it for current PMs looking to accelerate their careers",
+    "Two years of PM experience is more valuable than two years of business school for PM roles"
+  ],
+  "actionable_takeaways": [
+    "Ask lots of questions and learn about the team, business, and product in your first 30 days",
+    "Talk to customers directly to build product knowledge and user empathy",
+    "Find 2-3 quick wins that improve team processes or remove blockers",
+    "Work with your manager on a career development plan before considering MBA",
+    "Find a PM mentor and meet monthly to ask hard questions",
+    "Subscribe to PMHQ and Mind The Product newsletters for ongoing learning",
+    "Tee up strategic thinking with stakeholders early to avoid presenting plans that flop"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Growth Marketing by Julian Shapiro",
+      "context": "Recommended as a top online resource for learning growth"
+    },
+    {
+      "title": "Everything by Brian Balfour",
+      "context": "Essential growth reading, particularly starting with the Growth Machine article"
+    },
+    {
+      "title": "Reforge classes and blog",
+      "context": "Highly recommended for growth education and frameworks"
+    },
+    {
+      "title": "High Growth Handbook",
+      "context": "Top book recommendation for growth learning"
+    },
+    {
+      "title": "Hacking Growth by Sean Ellis",
+      "context": "Favorite book for understanding growth fundamentals"
+    },
+    {
+      "title": "PMHQ community",
+      "context": "Alternative to MBA for PM career development"
+    },
+    {
+      "title": "Mind The Product newsletter",
+      "context": "Essential reading for ongoing PM learning"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__this-week-1-must-reads-on-growth-what-pms-s_575d04bb",
+    "input_tokens": 4089,
+    "output_tokens": 1751,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

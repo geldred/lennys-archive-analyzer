@@ -1,0 +1,81 @@
+{
+  "episode_title": "AI and product management",
+  "episode_date": "2023-02-05",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Marily Nika",
+    "role": "Product Lead at Meta (Metaverse, avatars and identity)",
+    "expertise_areas": [
+      "AI product management",
+      "computer vision",
+      "machine learning",
+      "speech recognition",
+      "product education"
+    ],
+    "background": "Former Google PM for 8+ years working on Google Glass, computer vision, and ML. Currently teaches the most popular Maven course on AI and product management. Now leads product at Meta focusing on Metaverse and avatars."
+  },
+  "core_topics": [
+    "AI in product management",
+    "Avoiding the shiny object trap in AI",
+    "Problem-first approach to AI implementation",
+    "AI tools for product managers",
+    "Understanding AI models and training"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Problem-First AI Framework",
+      "description": "A structured approach to implementing AI that starts with identifying genuine problems and pain points before considering AI solutions",
+      "application": "First identify the problem and pain point, then define a high-level solution, and only then reach out to figure out implementation details",
+      "evidence": "Make sure there is a problem there. Make sure there is a pain point that needs to be solved in a smart way. Once you have identified what that problem is and what that very, very high-level solution is, then reach out and try to figure out how to actually implement it.",
+      "source_attribution": "Marily Nika"
+    },
+    {
+      "name": "Shiny Object Trap",
+      "description": "The tendency to implement AI technology for its own sake rather than to solve actual business problems",
+      "application": "Always ask whether there's a genuine problem to solve before implementing AI solutions",
+      "evidence": "There is something called the shiny object trap, and I'm always telling people, 'Hey, don't do AI for the sake of doing AI.'",
+      "source_attribution": "Marily Nika"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI implementation should be problem-driven, not technology-driven",
+      "reasoning": "Starting with technology leads to solutions in search of problems, whereas starting with genuine user pain points ensures AI adds real value",
+      "context": "Product managers being tempted to use AI without clear use cases",
+      "evidence": "don't do AI for the sake of doing AI. Make sure there is a problem there. Make sure there is a pain point that needs to be solved in a smart way.",
+      "applicability": "Any product team considering AI integration, especially in early stages of AI adoption"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Teaching and education can establish thought leadership and expertise in emerging fields",
+      "context": "Marily teaching the most popular Maven course on AI and product management while working full-time",
+      "evidence": "teaches the most popular course on Maven on AI and product management",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Don't implement AI just because it's trendy - many teams fall into the 'shiny object trap' of using AI without identifying genuine problems to solve"
+  ],
+  "actionable_takeaways": [
+    "Before implementing any AI solution, clearly identify and document the specific problem or pain point you're trying to solve",
+    "Define your high-level solution approach before diving into technical implementation details",
+    "Actively resist the 'shiny object trap' by questioning whether AI is truly needed for each use case",
+    "Take courses or educational programs to build AI literacy as a product manager"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Maven AI and Product Management course by Marily Nika",
+      "context": "Mentioned as the most popular course on Maven for learning AI and product management"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__marily-nika",
+    "input_tokens": 1617,
+    "output_tokens": 1006,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

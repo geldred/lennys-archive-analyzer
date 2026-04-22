@@ -1,0 +1,153 @@
+{
+  "episode_title": "Everyone should be using Claude Code more",
+  "episode_date": "2025-01-14",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "AI tools",
+      "productivity"
+    ],
+    "background": "Product advisor and newsletter author who synthesizes insights from his extensive network of product professionals, featuring contributions from 500+ readers sharing their Claude Code use cases"
+  },
+  "core_topics": [
+    "AI productivity tools",
+    "Claude Code applications",
+    "Non-technical automation",
+    "Workflow optimization",
+    "File management and organization",
+    "Content creation and research",
+    "Business process automation"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Claude Code as Claude Local/Agent",
+      "description": "Reframing Claude Code not as a coding tool but as a super-intelligent AI running locally with access to your computer's files and interfaces",
+      "application": "Use it for file organization, content creation, research, and business processes rather than just coding",
+      "evidence": "The key is to forget that it's called Claude Code and instead think of it as Claude Local or Claude Agent. It's essentially a super-intelligent AI running locally, able to do stuff directly on your computer",
+      "source_attribution": "Lenny Rachitsky, inspired by Dan Shipper"
+    },
+    {
+      "name": "Self-Driving Documentation",
+      "description": "Using AI agents to automatically explore software, identify knowledge gaps in documentation, and create improvements independently",
+      "application": "Give an Agent responsibility for figuring out how/where documentation can be better and use tools like Playwright to automatically explore software",
+      "evidence": "how can we give an Agent the responsibility of figuring out how/where our documentation can be better and more comprehensive. We've been experimenting with using Claude Code together with Playwright to automatically explore our software independently, identify knowledge gaps in our documentation, and then create those changes itself",
+      "source_attribution": "James Pember"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI tools are most powerful when they have context and can operate on your actual work artifacts",
+      "reasoning": "Claude Code's power comes from its ability to access local files and run longer than cloud-based chatbots, making it more effective for complex, context-heavy tasks",
+      "context": "Comparison between cloud-based AI chatbots and locally-running AI tools",
+      "evidence": "Since it's running on your machine, it can handle much larger files, run much longer than the cloud-based Claude/ChatGPT/Gemini chatbots, and it's fast and versatile. Claude Code is basically Claude with superpowers",
+      "applicability": "Any knowledge work requiring file processing, organization, or analysis of existing work products"
+    },
+    {
+      "insight": "Product research can be dramatically accelerated by having AI synthesize customer interactions across multiple touchpoints",
+      "reasoning": "AI can process large volumes of customer transcripts, tickets, and feedback to identify patterns and validate assumptions faster than manual analysis",
+      "context": "Product managers need to synthesize customer feedback from multiple sources to make decisions",
+      "evidence": "My current Claude Code jam is synthesizing transcripts of calls with customers to compile evidence that supports or invalidates a running tally of assumptions/requirements/hypotheses/whatever",
+      "applicability": "Product teams with regular customer interactions and feedback collection processes"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Lead generation through code analysis",
+      "details": "Using AI to analyze GitHub repositories to find companies that have sensitive data in their code and use coding agents, providing instant value to prospects",
+      "evidence": "My product masks sensitive data in code assistant queries. So Claude Code proposed the idea to find potential leads in the GitHub repos, by searching for the actual sensitive values in them",
+      "metrics_mentioned": [
+        "priority score",
+        "LinkedIn URL extraction"
+      ]
+    },
+    {
+      "topic": "Competitor research automation",
+      "details": "Automatically extracting and analyzing competitor ads to identify working problems, use cases, and copy for repurposing",
+      "evidence": "Extract ads from competitors to find the problem, use case, or copy/asset that's working for them, and then repurpose it for my ads. Claude Code built out these scripts that would screen-grab all ads running on the ad library",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "AI can help identify blind spots in leadership behavior through pattern analysis",
+      "context": "Using AI to analyze meeting recordings to identify behavioral patterns like conflict avoidance",
+      "evidence": "I download all of my meeting recordings, put them in a folder, and ask Claude Code to tell me all of the times I've subtly avoided conflict",
+      "level": "executive"
+    },
+    {
+      "lesson": "Personal organization systems can dramatically reduce cognitive load when automated",
+      "context": "Managing the mental overhead of file organization and decision-making about where to store information",
+      "evidence": "For me, staying organized is a huge chore. The cognitive load of figuring out where to store files and keeping everything clean and up to date was insane... It's like having a thoughtful assistant who actually understands context and can make smart decisions about file organization",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Self-improving feedback loop systems",
+      "description": "Creating automated systems that analyze personal performance data and suggest systematic improvements based on patterns between stated intentions and actual behavior",
+      "evidence": "I created a slash command that analyzes my journal entries + Git commits (for the past 7 days; usually I use this weekly), spots gaps between what I said vs. did, and suggests system improvements. Like having a COO that learns from my patterns",
+      "stage": "general"
+    },
+    {
+      "pattern": "Automated changelog generation",
+      "description": "Using AI to scan code commits and generate user-facing changelogs following company guidelines, reducing manual documentation overhead",
+      "evidence": "I ask Claude Code to scan all commits from a specific time period, then pull in my changelog guidelines. It drafts a clean, structured changelog that usually needs few quick edits. What earlier took me hours is now down to 10–15 minutes",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Context-aware content creation",
+      "description": "Using AI tools that have access to your existing work and voice to maintain consistency across different content formats",
+      "evidence": "Fed it rambling voice notes from stroller walks → It organized them into coherent research themes → Wrote a full article in my exact voice (pulled from my own examples!) → Created LinkedIn versions automatically"
+    },
+    {
+      "principle": "Template-driven presentation design",
+      "description": "Creating reusable HTML templates for presentations that maintain consistent branding and format while allowing for rapid iteration",
+      "evidence": "When I get it the way I want it, I ask Claude Code to make a template that I can use to ensure all future slides added are the same format, branding, look, and feel"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Claude Code is actually not about coding - it's a local AI agent that non-technical people should be using for everyday tasks",
+    "The most powerful AI applications come from having context about your actual work rather than starting from scratch each time",
+    "Voice recordings from casual moments (like stroller walks) can be transformed into professional content when processed by AI with sufficient context"
+  ],
+  "actionable_takeaways": [
+    "Install Claude Code using the provided terminal commands and start with simple file organization tasks",
+    "Create a folder structure for meeting transcripts and ask Claude Code to analyze them for patterns in your behavior",
+    "Use Claude Code to organize your Downloads folder and suggest better directory structures",
+    "Set up automated invoice organization by having Claude Code rename and sort files based on content",
+    "Create templates for repetitive tasks like changelogs, job descriptions, or presentations",
+    "Use Claude Code to download and process content from external sources like YouTube videos or Google Docs",
+    "Set up customer research workflows by feeding transcripts and tickets to Claude Code for synthesis",
+    "Create custom commands for recurring tasks specific to your role and workflow"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Warp Terminal",
+      "context": "Recommended by Lenny as a replacement for local terminal app that automagically solves installation issues - free with newsletter subscription"
+    },
+    {
+      "title": "Granola meeting notes",
+      "context": "Recommended for downloading meeting notes into folders for analysis by Claude Code - first year free with subscription"
+    },
+    {
+      "title": "Playwright",
+      "context": "Mentioned by James Pember for creating self-driving documentation systems that can explore software automatically"
+    },
+    {
+      "title": "VS Code",
+      "context": "Recommended by Teresa Torres as the environment for using Claude Code for content creation and writing iteration"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__everyone-should-be-using-claude-code-more",
+    "input_tokens": 8013,
+    "output_tokens": 2219,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

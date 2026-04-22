@@ -1,0 +1,170 @@
+{
+  "episode_title": "State of the product job market, part 2",
+  "episode_date": "2024-09-24",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "job market analysis",
+      "career development",
+      "data analysis"
+    ],
+    "background": "Former Airbnb growth PM who now advises companies and writes a leading product management newsletter, analyzing industry trends through exclusive data partnerships"
+  },
+  "core_topics": [
+    "Product management job market trends",
+    "Senior vs junior PM hiring patterns",
+    "Geographic distribution of PM roles",
+    "Remote work trends",
+    "Technical skills demand",
+    "AI and ML hiring patterns",
+    "Layoffs and market recovery"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Job Market Recovery Tracking",
+      "description": "Framework for measuring job market health by tracking absolute numbers of open roles over time, comparing to historical peaks and troughs",
+      "application": "Used to identify recovery phases and predict market direction by analyzing open role counts relative to historical data",
+      "evidence": "After a peak in early 2022 (with over 10,000 open roles) and a significant slowdown through 2023 (to about 4,000 open roles), there are currently 5,752 open product manager roles at tech companies globally",
+      "source_attribution": "Lenny Rachitsky via TrueUp data"
+    },
+    {
+      "name": "Down-leveling as Market Health Indicator",
+      "description": "Using the frequency of candidates accepting lower-level positions as an indicator of market stress and recovery",
+      "application": "Track down-leveling trends to gauge candidate desperation and market competitiveness",
+      "evidence": "This down-leveling spiked in early 2022 and is now at nearly the lowest levels since 2019. That's great news.",
+      "source_attribution": "Live Data Technologies analysis"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Companies are prioritizing senior PM talent over junior talent in the current market",
+      "reasoning": "Data shows Senior and Lead/Senior++ PM roles are growing at faster rates than entry-level roles, suggesting companies prefer experienced PMs who can deliver immediate impact rather than invest in developing junior talent",
+      "context": "Post-2022 market correction where companies are being more selective about hiring",
+      "evidence": "If you look at the light blue and dark blue segments below (i.e. Senior and Lead/Senior++ roles), you can see they have definitely grown from early 2023 in the percentage of PMs being hired. In particular, Lead/Senior++ roles are growing their percentage of open roles the fastest.",
+      "applicability": "Relevant for PM career planning and company hiring strategies across tech companies"
+    },
+    {
+      "insight": "AI companies are heavily engineering-focused but not PM-focused in their hiring",
+      "reasoning": "Despite massive growth in AI, these companies prioritize technical roles over product roles, suggesting either PM needs aren't scaling with technical complexity or AI companies haven't matured to need extensive PM functions",
+      "context": "AI boom and rapid scaling of AI-focused companies",
+      "evidence": "However, they are almost exclusively hiring engineers and data scientists. Of the 16,935 job openings at the top AI companies (including AI teams at non-AI-first companies), most of the open roles are engineering and data science, followed by business ops and then sales. However, there are 456 AI PM openings",
+      "applicability": "Relevant for PMs considering AI company opportunities and understanding AI company organizational priorities"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "PM job market recovery metrics",
+      "details": "Job market showing steady recovery from 2023 lows, with current levels at 5,752 open roles compared to 4,000 at the trough",
+      "evidence": "We are in the middle of a slow recovery that started in Q1 of this year, and the recovery is holding steady.",
+      "metrics_mentioned": [
+        "5,752 current open roles",
+        "10,000+ peak roles in 2022",
+        "4,000 roles at 2023 low"
+      ]
+    },
+    {
+      "topic": "Geographic concentration trends",
+      "details": "San Francisco Bay Area increasing its dominance in PM job market, growing from 15.4% to over 20% of all open roles",
+      "evidence": "In just the past two years, the share of open PM roles in the Bay Area went from 15.4% to over 20%—up 25% year over year!",
+      "metrics_mentioned": [
+        "20% Bay Area share",
+        "25% year-over-year growth",
+        "15.4% two years ago"
+      ]
+    },
+    {
+      "topic": "Remote work decline",
+      "details": "Remote PM opportunities shrinking rapidly, down 35% from peak levels",
+      "evidence": "Over a fifth of open PM roles globally are OK with remote, but this number is quickly declining—from over 35% of open PM roles two years ago to 22.5% today—nearly a 35% drop.",
+      "metrics_mentioned": [
+        "22.5% current remote roles",
+        "35% peak remote roles",
+        "35% decline"
+      ]
+    },
+    {
+      "topic": "Layoffs trending downward",
+      "details": "Tech layoffs affecting 30% fewer people in 2024 compared to previous year",
+      "evidence": "The good news is that we are on pace to have 30% fewer people affected by layoffs in tech this year. So far in 2024, there have been 859 layoff events at tech companies, with 213,879 people impacted.",
+      "metrics_mentioned": [
+        "30% fewer layoffs",
+        "859 layoff events",
+        "213,879 people impacted"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Entry-level PMs still have opportunities despite senior PM preference",
+      "context": "Market analysis showing senior hiring preference but significant entry-level opportunities remaining",
+      "evidence": "That being said, Entry/Mid-level make up over a third of open PM roles and are recovering at a rate similar to Senior roles. So there are still plenty of opportunities for early-career PMs.",
+      "level": "IC"
+    },
+    {
+      "lesson": "SQL remains the most important technical skill for PMs",
+      "context": "Analysis of job description requirements across thousands of PM roles",
+      "evidence": "SQL is (and continues to be) the most mentioned hard skill in PM job descriptions. Although it's declining over time, it's still far above any other term.",
+      "level": "IC"
+    },
+    {
+      "lesson": "LLM experience is becoming crucial for PM career advancement",
+      "context": "Rapid growth in AI-related requirements for PM roles",
+      "evidence": "The fastest-growing term in PM job descriptions is, unsurprisingly, LLMs.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Tech company vs non-tech company role evolution",
+      "description": "Different types of companies are hiring for different PM-adjacent roles, with non-tech companies driving growth in roles like Product Owner",
+      "evidence": "POs are indeed growing quickly at non-tech companies (e.g. banks, telecoms). POs are essentially irrelevant at tech companies. There are only 230 open product owner roles at tech companies, and not a single one at a FAANG company",
+      "stage": "general"
+    },
+    {
+      "pattern": "AI company organizational structure",
+      "description": "AI-focused companies prioritize technical talent over product management roles in their scaling phase",
+      "evidence": "However, they are almost exclusively hiring engineers and data scientists. Of the 16,935 job openings at the top AI companies (including AI teams at non-AI-first companies), most of the open roles are engineering and data science",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Product Owner roles are irrelevant at tech companies despite growing rapidly at non-tech companies",
+    "Bengaluru, India is now the #4 location globally for PM roles, ahead of major US cities",
+    "Recruiters are one of the fastest-growing roles in tech despite being down 48% from peak",
+    "Security roles are surprisingly among the slowest-growing tech functions",
+    "Blockchain terms are declining slower than expected in job descriptions"
+  ],
+  "actionable_takeaways": [
+    "Learn SQL as it remains the most in-demand technical skill for PMs",
+    "Gain experience with LLMs as it's the fastest-growing requirement in PM job descriptions",
+    "Consider relocating to or focusing job search on San Francisco Bay Area where 20%+ of PM roles are located",
+    "If seeking remote work, act quickly as remote PM opportunities are declining 35% from peak",
+    "For senior PMs, leverage the market preference for experienced talent",
+    "Consider AI PM specialization as 456 roles are available across AI companies",
+    "Look beyond pure tech companies for Product Owner opportunities if interested in that path"
+  ],
+  "recommended_resources": [
+    {
+      "title": "TrueUp job search platform",
+      "context": "Custom one-stop page with 16,500 open product and growth roles at top tech companies, recommended for comprehensive job searching"
+    },
+    {
+      "title": "SQL courses for PMs",
+      "context": "Referenced as advice for getting more technical since SQL is the most mentioned hard skill in PM job descriptions"
+    },
+    {
+      "title": "LLM tools training",
+      "context": "Recommended for improving with AI tools as LLM experience is the fastest-growing requirement in PM jobs"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__state-of-the-product-job-market-part-2",
+    "input_tokens": 4437,
+    "output_tokens": 2406,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

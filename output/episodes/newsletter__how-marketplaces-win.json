@@ -1,0 +1,142 @@
+{
+  "episode_title": "How marketplaces win",
+  "episode_date": "2021-08-03",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "marketplace strategy",
+      "product management",
+      "growth",
+      "product-market fit"
+    ],
+    "background": "Former growth PM at Airbnb with deep expertise in marketplace dynamics, now advising startups and writing influential product strategy content"
+  },
+  "core_topics": [
+    "marketplace strategy",
+    "competitive advantages for marketplaces",
+    "demand-side value propositions",
+    "supply-side value propositions",
+    "marketplace product-market fit",
+    "marketplace business models",
+    "convenience vs. price vs. unique supply"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three Routes to Marketplace Success",
+      "description": "A framework identifying three primary ways marketplaces can win: (1) Increasing convenience through aggregation and trust, (2) Lowering price through inventoryless models and economies of scale, (3) Unlocking desirable supply that creates new markets",
+      "application": "Use this framework to evaluate your marketplace strategy and focus on the route that best fits your market opportunity and capabilities",
+      "evidence": "The marketplace model provides certain advantages which provide three routes to success: 1. Increasing convenience 2. Lowering price 3. Unlocking desirable supply",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Supply-Side Value Proposition Framework",
+      "description": "A framework distinguishing between two types of marketplace supply and their different value propositions: People-as-supply need 'life-changing income opportunity' while businesses-as-supply need 'incremental revenue'",
+      "application": "Tailor your supply-side messaging and onboarding based on whether your suppliers are individuals or businesses",
+      "evidence": "People-as-supply value prop: life-changing income opportunity... Businesses-as-supply value prop: incremental revenue",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Variety + Trust Combination",
+      "description": "The marketplace model's competitive advantage comes from offering the unbeatable combination of variety (aggregated supply) and trust (verified, reliable transactions)",
+      "application": "Focus on building both breadth of supply options and mechanisms for trust/safety to create a defensible position",
+      "evidence": "The marketplace model allows you to offer the unbeatable combination of (1) variety and (2) trust, and when a startup can deliver these reliably and on-demand, they win",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Marketplaces must find product-market fit twice - once for supply and once for demand",
+      "reasoning": "Unlike single-sided businesses, marketplaces serve two distinct customer segments with different needs and motivations, making PMF significantly more complex",
+      "context": "The fundamental challenge that makes marketplaces harder than other business models",
+      "evidence": "marketplaces have to find PMF twice (for their supply and their demand), kickstart an impossibly hard flywheel",
+      "applicability": "All marketplace businesses regardless of stage or vertical"
+    },
+    {
+      "insight": "Most successful marketplaces win through convenience rather than price",
+      "reasoning": "Price-based advantages are harder to sustain and defend, while convenience through aggregation and trust creates stronger moats",
+      "context": "Strategic positioning for new marketplaces entering competitive markets",
+      "evidence": "The first, and most common, route to marketplace success is to deliver a significantly more convenient experience... Surprisingly, very few marketplaces win because of this route [price]",
+      "applicability": "Early-stage marketplaces choosing their competitive positioning"
+    },
+    {
+      "insight": "Unlocking exclusive supply can be more valuable than competing on existing supply",
+      "reasoning": "Creating new markets around previously untapped supply avoids direct competition and can transform entire categories",
+      "context": "Strategic approach for marketplaces looking to create new categories rather than compete in existing ones",
+      "evidence": "If you can find untapped 'supply' that people didn't know they wanted, but do, you'll have a real shot at building a transformative marketplace",
+      "applicability": "Marketplaces with access to unique or underutilized assets/services"
+    },
+    {
+      "insight": "Long-term marketplace success comes from aggregating demand, not supply",
+      "reasoning": "Controlling demand gives you leverage over supply and creates stronger network effects and defensibility",
+      "context": "Strategic focus for mature marketplaces building sustainable competitive advantages",
+      "evidence": "In large part, this is because, long-term, you win as a marketplace if you aggregate the demand in your market",
+      "applicability": "Post-PMF marketplaces scaling and building defensibility"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Supply-side economics for people vs. businesses",
+      "details": "People-as-supply are motivated by hourly rates and flexible income opportunities (e.g., $50/hour dog-sitting, $20/hour driving, $100/hour teaching), while businesses focus on incremental revenue percentages",
+      "evidence": "Dog-sit for $50/hour, drive people around for $20/hour, or teach kids math for $100/hour... We'll drive (or save you) some percentage additional revenue for your existing business",
+      "metrics_mentioned": [
+        "$50/hour",
+        "$20/hour",
+        "$100/hour"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Don't limit yourself to established patterns - new routes to success can emerge",
+      "context": "Observing how companies like Snackpass and Whatnot succeeded through making experiences more fun rather than following the three traditional routes",
+      "evidence": "Snackpass and Whatnot, for example, seem to have succeeded going a fourth, rarely seen, route: making the experience of ordering food and buying collectibles, respectively, simply more fun. Don't limit yourself to what's been done before",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Multiple advantage accumulation doesn't guarantee success",
+      "description": "Even when a marketplace achieves all competitive advantages (cheapest, most convenient, unique supply), it may still struggle if the underlying unit economics or defensibility are weak",
+      "evidence": "only Lyft and Uber seem to have achieved all three options (cheapest, most convenient, and unlocking new supply)... but at the same time, these companies aren't anywhere near the biggest marketplace companies. This may be because they have one of the weakest moats and the worst unit economics",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Make economic opportunity feel real and achievable for individual suppliers",
+      "description": "For people-as-supply marketplaces, the design should emphasize the tangible income potential and ease of getting started",
+      "evidence": "If you fall in this bucket, your job as a marketplace is to make this money feels real and achievable"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Very few marketplaces actually win on price despite it seeming like an obvious advantage",
+    "Having more competitive advantages doesn't necessarily lead to bigger marketplace success (Uber/Lyft example)",
+    "The supply side value proposition is always about money, despite the complexity on the demand side"
+  ],
+  "actionable_takeaways": [
+    "Evaluate your marketplace strategy using the three routes framework: convenience, price, or unique supply",
+    "Ask yourself the key diagnostic questions for each route to assess viability",
+    "Tailor your supply-side messaging based on whether you're targeting individuals or businesses",
+    "Focus on aggregating demand rather than just supply for long-term competitive advantage",
+    "Look for underutilized fixed assets that could become new marketplace supply",
+    "Make economic opportunities feel tangible and achievable in your supplier onboarding"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Kevin Kwok's piece on underutilized fixed assets",
+      "context": "Recommended by Lenny as a great primer for the route of unlocking desirable supply in marketplaces"
+    },
+    {
+      "title": "Turner's overview of Pinduoduo's business",
+      "context": "Cited as an amazing overview explaining how Pinduoduo built a $100B company by winning on price through group buying"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-marketplaces-win",
+    "input_tokens": 5047,
+    "output_tokens": 2130,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

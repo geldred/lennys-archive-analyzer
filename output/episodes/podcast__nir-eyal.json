@@ -1,0 +1,185 @@
+{
+  "episode_title": "Strategies for becoming less distracted and improving focus",
+  "episode_date": "2023-12-29",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Nir Eyal",
+    "role": "Author and behavioral design expert",
+    "expertise_areas": [
+      "behavioral psychology",
+      "habit formation",
+      "product design",
+      "distraction management",
+      "technology ethics"
+    ],
+    "background": "Author of bestselling books 'Hooked' and 'Indistractable', former Stanford MBA, expert on the psychology of habit formation and distraction. Spent 5 years researching distraction after struggling with focus issues himself."
+  },
+  "core_topics": [
+    "Understanding distraction vs. traction",
+    "Four-step framework for becoming indistractable",
+    "Managing internal triggers and emotional discomfort",
+    "Time-boxing and calendar-based productivity",
+    "Creating indistractable workplaces",
+    "Technology addiction myths vs. reality",
+    "Building habit-forming products ethically"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Traction vs. Distraction Framework",
+      "description": "Both words come from the Latin root 'trahare' (to pull). Traction is any action that pulls you towards what you say you were going to do. Distraction is any action that pulls you away from what you planned to do. The difference is intent.",
+      "application": "Before calling something a distraction, you must know what it distracted you from. Anything done with intent is traction, everything else is distraction.",
+      "evidence": "You cannot call something a distraction unless you know what it distracted you from.",
+      "source_attribution": "Nir Eyal"
+    },
+    {
+      "name": "Four Steps to Becoming Indistractable",
+      "description": "1) Master internal triggers, 2) Make time for traction, 3) Hack back external triggers, 4) Prevent distraction with pacts",
+      "application": "Must be done in this specific order. Each step builds on the previous one for maximum effectiveness.",
+      "evidence": "Step number one, master internal triggers. Step number two, make time for traction. Step number three is hack back the external triggers... and then finally prevent distraction with pacts.",
+      "source_attribution": "Nir Eyal"
+    },
+    {
+      "name": "10-Minute Rule",
+      "description": "When feeling the urge to get distracted, set a timer for 10 minutes. During this time, either return to the intended task or 'surf the urge' by acknowledging the discomfort without acting on it.",
+      "application": "Tell yourself 'not yet' instead of 'no'. Use the time to either work on the task or experience the uncomfortable feeling until it passes.",
+      "evidence": "What I tell myself is, 'Okay, I'm just going to wait 10 minutes before I check email, before I scroll social media... I can do that. I'm a grown man. I can do whatever I want. I can do that in 10 minutes.'",
+      "source_attribution": "Nir Eyal"
+    },
+    {
+      "name": "Values-to-Time Conversion",
+      "description": "Turn values into time by creating a time-boxed calendar covering three life domains: You (self-care), Relationships, and Work (both reactive and reflective work).",
+      "application": "Schedule weekly planning sessions to align calendar with values. Include time for everything important, not just work tasks.",
+      "evidence": "What you got to do is you look at your calendar for the week ahead and you ask yourself, 'Does this schedule reflect my values?' Values are attributes of the person you want to become.",
+      "source_attribution": "Nir Eyal"
+    },
+    {
+      "name": "Schedule Syncing (Managing Up)",
+      "description": "Show your boss your time-boxed calendar and a list of additional requests that don't fit. Ask them to help prioritize rather than saying no.",
+      "application": "Print your calendar, meet with your boss for 10 minutes, show what fits and what doesn't, ask for help prioritizing.",
+      "evidence": "You don't tell your boss no, you ask your boss to help you prioritize. That is your boss' most important job is to prioritize.",
+      "source_attribution": "Nir Eyal"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The root cause of distraction is emotional discomfort, not technology",
+      "reasoning": "90% of distractions come from internal triggers (boredom, loneliness, fatigue, uncertainty, anxiety), only 10% from external triggers. Even when removing all technology, people still get distracted by internal discomfort.",
+      "context": "People blame technology for distraction but continue getting distracted even without devices",
+      "evidence": "I went to Alibaba and I bought myself one of these flip phones... And even when I stopped using all the technology, even when I got rid of all the apps, I would sit down on my desk and I'd say, 'Oh, you know what? There's that book...'",
+      "applicability": "Anyone struggling with focus and productivity, regardless of their technology usage"
+    },
+    {
+      "insight": "Procrastination is an emotion regulation problem, not a character flaw",
+      "reasoning": "All human motivation stems from the desire to escape discomfort. Even pursuing pleasure (craving, desire) is psychologically destabilizing. High performers feel the same discomfort but use it as fuel rather than escaping it.",
+      "context": "Understanding why people don't do what they say they'll do",
+      "evidence": "The carrot is the stick... Everything you do, even the pursuit of pleasurable sensations, the carrot is the stick, because even wanting to feel good, craving, lusting, desire, hunger, that desire for something that feels good is itself psychologically destabilizing.",
+      "applicability": "Knowledge workers, anyone struggling with procrastination and task avoidance"
+    },
+    {
+      "insight": "Focus quality matters more than task completion",
+      "reasoning": "Measuring 'did I finish' creates false productivity. The better metric is 'did I do what I said for as long as I said without distraction' because it provides feedback on time estimation and efficiency.",
+      "context": "Traditional productivity systems that focus on checking off completed tasks",
+      "evidence": "Did I do what I said I was going to do for as long as I said I would without distraction? Because that is the only way to understand how long things take you.",
+      "applicability": "Knowledge workers, anyone using to-do lists or task management systems"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Planning Fallacy in Task Estimation",
+      "details": "Studies show tasks take people three times longer to finish than estimated because there's no feedback loop to understand actual time investment without distractions",
+      "evidence": "Studies have found that tasks take people three times longer to finish than they estimate. Why does that happen? Because... you never actually track how long that thing took you to finish",
+      "metrics_mentioned": [
+        "3x longer than estimated",
+        "90% internal vs 10% external triggers"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Leaders must model indistractable behavior because culture flows downhill",
+      "context": "Building indistractable workplaces requires leadership commitment and example-setting",
+      "evidence": "Management must exemplify what it means to be indistractable because culture is like water. It flows downhill.",
+      "level": "executive"
+    },
+    {
+      "lesson": "Pay people to do small projects instead of relying on interview questions",
+      "context": "Hiring practices and evaluating candidate capabilities",
+      "evidence": "I'm not a big fan of interviews in general. I'm a huge fan of small projects. So, what I'll oftentimes do is pay people to do a small project and then I can see their work output.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Ask for prioritization help rather than saying no to requests",
+      "context": "Managing workload and expectations with supervisors",
+      "evidence": "If you want to be better at time management, you need to learn how to say no. What kind of stupid advice is that? Only a tenured professor who can't get fired would give you that kind of stupid advice.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Three Traits of Indistractable Companies",
+      "description": "1) Provide psychological safety to discuss distraction problems, 2) Create forums for addressing these issues, 3) Leadership must exemplify indistractable behavior",
+      "evidence": "Indistractable companies have three traits... psychological safety... a forum to talk about this problem... and management must exemplify what it means to be indistractable",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Social Antibodies for Behavioral Change",
+      "description": "Society develops norms and manners to overcome antisocial behaviors, similar to how smoking became socially unacceptable without laws",
+      "evidence": "Social antibodies are when society spreads norms or manners that help us overcome otherwise antisocial or destructive behaviors... just like my mom did around smoking",
+      "stage": "mature"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Insert mindfulness into mindless behaviors",
+      "description": "Add friction or effort pacts to create pause moments before engaging in potentially distracting activities",
+      "evidence": "What I've done is if all else fails... I've inserted a bit of mindfulness in something that I used to be mindless about."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Technology addiction is largely a myth - only 3-5% are pathologically addicted, but we overuse the term",
+    "To-do lists are harmful to productivity because they lack constraints and create false sense of failure",
+    "The problem isn't technology, it's our inability to deal with emotional discomfort",
+    "Willpower depletion only affects people who believe willpower is limited",
+    "Most people know what to do but don't know how to get out of their own way"
+  ],
+  "actionable_takeaways": [
+    "Set a 10-minute timer when feeling distracted and either work or 'surf the urge'",
+    "Create a time-boxed weekly calendar covering you, relationships, and work domains",
+    "Turn on do-not-disturb mode by default on all devices",
+    "Buy a $10 outlet timer to automatically shut off your internet router at bedtime",
+    "Schedule 10-minute weekly meetings with your boss to sync calendars and priorities",
+    "Install the Forest app to add friction to phone usage during focus time",
+    "Create a 'concentration signal' (like a crown) for family members to respect focus time",
+    "Use Focusmate to work alongside someone virtually during focus sessions",
+    "Replace your identity from 'I'm bad at focus' to 'I am indistractable'",
+    "Print out a sign for your monitor: 'I'm indistractable at the moment. Please come back later.'"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Forest app",
+      "context": "Recommended by Nir as an effort pact tool that plants virtual trees that get cut down if you use your phone during focus time"
+    },
+    {
+      "title": "Focusmate",
+      "context": "Virtual co-working platform where you work alongside someone else to create accountability"
+    },
+    {
+      "title": "Alchemy by Rory Sutherland",
+      "context": "Book recommendation from Nir about the psychology of various experiences"
+    },
+    {
+      "title": "The Experience Machine by Andy Clark",
+      "context": "Book Nir was currently reading during the interview"
+    },
+    {
+      "title": "Empire of the Sun",
+      "context": "Nir's favorite movie that 'nobody has seen' featuring young Christian Bale, directed by Steven Spielberg"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__nir-eyal",
+    "input_tokens": 26845,
+    "output_tokens": 2971,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

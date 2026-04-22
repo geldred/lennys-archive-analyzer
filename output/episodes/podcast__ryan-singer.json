@@ -1,0 +1,187 @@
+{
+  "episode_title": "A better way to plan, build, and ship products",
+  "episode_date": "2025-03-30",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Ryan Singer",
+    "role": "Creator of 'Shape Up,' early employee at 37signals",
+    "expertise_areas": [
+      "product development methodology",
+      "product strategy",
+      "engineering-design collaboration",
+      "software delivery frameworks"
+    ],
+    "background": "One of the first few hires at 37signals, spent 17 years building product at 37signals/Basecamp. Created the Shape Up methodology and wrote the influential book 'Shape Up' based on lessons learned from scaling product development at 37signals."
+  },
+  "core_topics": [
+    "Shape Up methodology overview",
+    "Shaping sessions and collaborative planning",
+    "Appetites vs estimates approach",
+    "Engineering-product-design collaboration",
+    "Real-world implementation challenges",
+    "Company scaling and process formalization",
+    "Alternative approaches to Agile/Scrum"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Shape Up Methodology",
+      "description": "A product development framework with three core elements: (1) working backward from fixed time appetites rather than estimating scope, (2) collaborative shaping sessions to define concrete solutions before building, (3) giving teams whole problems instead of breaking them into tickets",
+      "application": "Teams commit to fixed time boxes (typically 6 weeks max), shape solutions collaboratively with product/design/engineering, then build autonomously without rituals",
+      "evidence": "We are not going to start something unless we can see the end from the beginning. We're going to go the other way around and say, what is the maximum amount of time we're willing to go before we actually finish something?",
+      "source_attribution": "Ryan Singer at 37signals/Basecamp"
+    },
+    {
+      "name": "Appetites vs Estimates",
+      "description": "Instead of estimating how long work will take, set a maximum time you're willing to spend and shape the solution to fit that constraint",
+      "application": "Define business appetite first (e.g., 'this landing page is worth 2 weeks to us'), then shape scope to fit rather than estimating scope and hoping timeline works",
+      "evidence": "It's like if you're going to buy a car or you're going to buy a house... you have to have a budget in mind, right? And the budget then is how you choose between all kinds of alternatives and make a lot of hard choices and trade-offs",
+      "source_attribution": "Ryan Singer"
+    },
+    {
+      "name": "Shaping Sessions",
+      "description": "Collaborative working sessions where product, design, and senior engineering work together to define concrete solutions that fit within time constraints before committing to build",
+      "application": "3-hour intensive sessions with product, design, and technical person who knows the system, whiteboarding concrete solutions and identifying technical risks",
+      "evidence": "What we need to do in a shaping session is we come out with some kind of diagram where engineers, product and design, they're saying, 'We understand that.'",
+      "source_attribution": "Ryan Singer"
+    },
+    {
+      "name": "Nine-Box Implementation Planning",
+      "description": "At project kickoff, building teams break the shaped work into 9 or fewer major implementation chunks to ensure the work is concrete and achievable",
+      "application": "Teams translate shaped work into 9 boxes representing major scopes of implementation, roughly 4 days per box for 6-week projects",
+      "evidence": "Take whatever was shaped and just draw a grid with nine boxes, and give me nine boxes of the nine major chunks that you think have to get implemented from an implementation standpoint",
+      "source_attribution": "Ryan Singer"
+    },
+    {
+      "name": "Framing Before Shaping",
+      "description": "Before shaping solutions, narrow down the problem from broad concepts to specific, valuable problems worth solving",
+      "application": "Don't just build 'calendar' - frame it as 'helping users see empty spaces in their schedule' before shaping specific solutions",
+      "evidence": "We narrowed it down to we understand that for our specific customers who are requesting this again and again, it's more about I need to see empty spaces and in the existing agenda view, I can only see things that are already scheduled",
+      "source_attribution": "Ryan Singer"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Most product development problems stem from insufficient upfront collaboration between product, design, and engineering before committing to build",
+      "reasoning": "When teams create detailed designs or requirements without engineering input, they encounter unexpected complexity during implementation, leading to scope creep, delays, and quality compromises. Early collaboration surfaces technical constraints that inform better trade-offs.",
+      "context": "Common failure pattern where beautiful Figma files or detailed PRDs meet engineering reality and require significant rework",
+      "evidence": "If you're doing a home renovation, you can have the most beautiful rendering of the new bedroom... but if you haven't checked if there's electricity in that wall there or not, it's going to drastically change the cost and the time",
+      "applicability": "All product teams building software features, especially those with walls between product/design and engineering"
+    },
+    {
+      "insight": "Senior engineers must be involved in solution design, not just implementation, to avoid technical debt and unrealistic commitments",
+      "reasoning": "Senior engineers understand system architecture, legacy constraints, and implementation complexity that dramatically affects scope and feasibility. Their input during shaping prevents projects from being under-scoped.",
+      "context": "Teams struggling with projects that consistently run over time or require significant scope cuts",
+      "evidence": "I like to think of it like the grumpy old plumber who's seen everything and he insists on opening up the walls and looking at the pipes before he'll give you a quote",
+      "applicability": "Teams with complex technical systems, legacy codebases, or history of scope/timeline issues"
+    },
+    {
+      "insight": "Product teams should focus upstream on problem definition and solution shaping rather than downstream project management during building",
+      "reasoning": "When PMs spend time chasing progress during implementation, they're not adding unique value. Their expertise is better applied to understanding business context, customer problems, and negotiating meaningful scope.",
+      "context": "PM role evolution and where PMs can add most value in the product development process",
+      "evidence": "What we see in Shape Up teams when they hit their stride is that the PM moves upstream... getting the deeper understanding of the business and the problem and the customer domain",
+      "applicability": "Product managers feeling stretched thin between strategy and execution, teams wanting to scale PM effectiveness"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Predictable shipping as competitive advantage",
+      "details": "Consistently delivering meaningful features creates trust with leadership and customers, more valuable than optimizing individual project metrics",
+      "evidence": "When you are consistently saying, 'We said we were going to do this and nothing finished and now, we're doing this and it's going to finish,' that's what everyone wants to see is that movement",
+      "metrics_mentioned": [
+        "six-week cycles",
+        "project completion rate"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Early constraints often force the development of superior methods that scale better than resource-rich approaches",
+      "context": "37signals developed Shape Up methodology partly because DHH only had 10 hours per week to code in early days",
+      "evidence": "David's constraint of 10 hours a week and then Jason has this... all they want to see is movement... So that combination, there was just so much urgency",
+      "level": "founder"
+    },
+    {
+      "lesson": "Successful leaders don't want to hear excuses about progress - they want to see consistent forward movement",
+      "context": "Working with Jason Fried and understanding founder/CEO expectations",
+      "evidence": "That feeling when you are with top leadership in the room and you don't have a good answer for where you are on something is like... Oh, it's brutal, right?",
+      "level": "executive"
+    },
+    {
+      "lesson": "When scaling teams, formalize the practices that made you successful rather than adopting generic frameworks",
+      "context": "37signals reached a tipping point around 10 years in when organic practices needed systematization for new hires",
+      "evidence": "We did reach a point where it's like, 'Oh, we're going to have to figure out when this goes well, why does it go well and what do we do differently and how do we formalize that so it's reproducible'",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Deliberate Slow Hiring",
+      "description": "Hire one person at a time and let the organization adapt to each new person rather than growing in batches, preserving culture and working methods",
+      "evidence": "Jason and David hired so deliberately slowly... There was never that moment of now's the moment when we grow. It was always one person. And then the organism adapts",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Architecture as Team Structure Enabler",
+      "description": "Good engineering leadership actively untangles system dependencies to allow independent team operation without coordination overhead",
+      "evidence": "It is possible for engineering leadership, good engineering leadership untangles things, so we can work on this system without having to be thinking about this other system somewhere else",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Capacity Protection",
+      "description": "Leadership must actively protect building teams from competing priorities and context switching during committed time boxes",
+      "evidence": "If you can also figure out the capacity management side of I'm going to protect this team from that other work for this number of weeks, you can really get a lot done",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Concrete over abstract in early design phases",
+      "description": "Use fat marker sketches and breadboarding to express ideas concretely without high-fidelity details that slow collaboration",
+      "evidence": "In a shaping session, you can't collaborate on something so high fidelity. So we need also some ways to collaborate, and this is where you see these techniques in the book, like breadboarding and fat marker sketching"
+    },
+    {
+      "principle": "Design-engineering integration eliminates handoff friction",
+      "description": "When designers can code, the traditional wall between design and engineering disappears, eliminating implementation disappointments",
+      "evidence": "Every designer codes... where's the wall between design and engineering? Where is the moment where you arrive with the Figma file and then the disappointment... those moments don't even exist in that world"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Don't break work into tickets during planning - give teams whole problems to decompose themselves",
+    "Senior engineers should be involved in solution design, not just implementation",
+    "Most companies calling themselves 'feature factories' would be healthier if they actually were efficient factories",
+    "Six weeks is the maximum you can see into the future for realistic planning, not an arbitrary cycle length",
+    "Detailed documentation and Figma files often create more problems than they solve in early planning phases"
+  ],
+  "actionable_takeaways": [
+    "Try a pilot project with fixed time appetite (3-6 weeks) where you shape the solution first before committing to build",
+    "Run a 3-hour shaping session with product, design, and senior engineering before your next major feature",
+    "At your next project kickoff, have the building team break the work into 9 or fewer major implementation chunks",
+    "Identify one senior engineer who understands your system architecture to participate in solution design",
+    "Frame your next feature request by narrowing down from the broad concept to the specific valuable problem",
+    "Replace your next sprint planning session with collaborative shaping that includes technical representation"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Shape Up book by Ryan Singer",
+      "context": "Core methodology for alternative to Agile/Scrum, available free online"
+    },
+    {
+      "title": "Shaping in Real Life course",
+      "context": "Practical course by Ryan Singer addressing real-world implementation challenges not covered in the original book"
+    },
+    {
+      "title": "Demand-Side Sales 101 by Bob Moesta",
+      "context": "Recommended by Ryan Singer for the framing/problem definition work that happens before shaping solutions"
+    },
+    {
+      "title": "Competing Against Luck by Clay Christensen",
+      "context": "Alternative Jobs-to-be-Done introduction for understanding customer struggle and demand-side thinking"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__ryan-singer",
+    "input_tokens": 28336,
+    "output_tokens": 3084,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

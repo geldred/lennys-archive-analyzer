@@ -1,0 +1,145 @@
+{
+  "episode_title": "How to do linear regression and correlation analysis",
+  "episode_date": "2023-05-02",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Olga Berezovsky",
+    "role": "Data Analysis expert, author of Data Analysis Journal newsletter",
+    "expertise_areas": [
+      "data analysis",
+      "product analytics",
+      "statistical modeling",
+      "cohort retention analysis"
+    ],
+    "background": "Data analyst with experience at MyFitnessPal and Change.org, known for making complex statistical concepts accessible to product teams through her Data Analysis Journal newsletter"
+  },
+  "core_topics": [
+    "Correlation analysis fundamentals",
+    "Linear regression analysis",
+    "Product analytics tools and implementation",
+    "Statistical analysis for product decisions",
+    "Predictive modeling for user behavior",
+    "Data-driven product insights",
+    "Practical statistical tools and templates"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Correlation vs. Regression Decision Framework",
+      "description": "A systematic approach to choosing between correlation and regression analysis based on the research question",
+      "application": "If you can swap X and Y and get the same result, use correlation. If changing them affects your outcome, use regression. If your analysis aims to answer if there is a relationship between X and Y, use correlation. If you aim to answer how X affects Y or have X predict Y, use regression.",
+      "evidence": "If you can swap X and Y and get the same result, use correlation. If changing them affects your outcome, use regression.",
+      "source_attribution": "Olga Berezovsky"
+    },
+    {
+      "name": "Correlation-First Analysis Approach",
+      "description": "Always run correlation analysis before linear regression to validate that a relationship exists",
+      "application": "Run correlation analysis first to confirm whether there is a correlation between X and Y, and if it's a positive or negative correlation. Once you know if X and Y are related, then you can expand the analysis and predict Y using linear regression.",
+      "evidence": "If you jump straight to doing a linear regression and the values are not correlated, you'll often find an inconclusive pattern. That's why I recommend running a correlation analysis first—to confirm whether there is a correlation between X and Y, and if it's a positive or negative correlation.",
+      "source_attribution": "Olga Berezovsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Correlation analysis is the fastest way to identify which features drive user engagement when starting fresh with data",
+      "reasoning": "When coming to new data without prior assumptions, correlation analysis quickly reveals which metrics and features have relationships with key outcomes like retention or activation",
+      "context": "Product managers analyzing new datasets or exploring feature impact on user behavior",
+      "evidence": "In my work, I like to run a correlation analysis first thing when I am coming fresh to the data and looking for connections between metrics.",
+      "applicability": "Any product team analyzing user behavior data, especially when exploring new feature relationships"
+    },
+    {
+      "insight": "Neither correlation nor regression proves causation, but they provide confidence levels for feature impact decisions",
+      "reasoning": "Statistical relationships indicate strong connections between variables and help predict behavioral changes, even without proving direct causation",
+      "context": "Making product decisions about feature development and user experience optimization",
+      "evidence": "Neither correlation nor linear regression implies causation. They help you locate which features or metrics correlate the most with user engagement and answer whether there's a strong connection between variables, and if this connection will change if you increase or decrease variables.",
+      "applicability": "All product decisions involving feature impact analysis and user behavior prediction"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Food logging frequency impact on retention at MyFitnessPal",
+      "details": "Analysis showed that users need to log food at least 2 times within 3 days of registration to impact second-week retention, with a 0.78 correlation score",
+      "evidence": "Mixpanel suggests that this action needs to be completed at least 2 times within 3 days of registration to have an impact on user retention",
+      "metrics_mentioned": [
+        "0.78 correlation score",
+        "2 times within 3 days",
+        "second-week retention"
+      ]
+    },
+    {
+      "topic": "Subscriber growth prediction using linear regression",
+      "details": "Linear regression can accurately predict growth milestones, as demonstrated with predicting when Lenny would reach 500,000 subscribers",
+      "evidence": "How many months will it take for Lenny to reach 500,000 subscribers? (Answer: About two months, assuming the current trend won't change and Substack won't release another killer feature. It's estimated around July 2023.)",
+      "metrics_mentioned": [
+        "500,000 subscribers",
+        "two months prediction",
+        "July 2023"
+      ]
+    },
+    {
+      "topic": "User milestone prediction accuracy",
+      "details": "At Change.org, regression analysis predicted reaching 200 million users within 10 minutes of actual occurrence",
+      "evidence": "For example, at Change.org I used regression to forecast the day and time when we hit 200 million users (and I was within 10 minutes right!).",
+      "metrics_mentioned": [
+        "200 million users",
+        "within 10 minutes accuracy"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Product analytics tools have democratized statistical analysis that previously required specialized training",
+      "context": "Evolution from requiring Excel, R, SPSS, or STATA training to using intuitive product analytics platforms",
+      "evidence": "Unlike my early years as an analyst, having to run such analysis in Excel, R, SPSS, or STATA software that required training and had a steep learning curve, today we can take advantage of product analytics tools that are intuitive and help you confirm the relationship between variables in seconds.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Feature Impact Validation Process",
+      "description": "Systematic approach to validating which product features actually drive key metrics before investing in optimization",
+      "evidence": "My next step here was to run the same analysis for other user activities and see if there is as strong a relationship for other MyFitnessPal features: water intake logging, plan activation, intermittent fasting, logging an exercise, etc. As you can see below, many other features don't show as strong a correlation with retention",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Many product teams jump straight to complex analysis when simple correlation analysis first would be more effective and revealing",
+    "Product analytics tools like Amplitude and Mixpanel can effectively replace traditional statistical software for most product analysis needs"
+  ],
+  "actionable_takeaways": [
+    "Always run correlation analysis before linear regression to validate relationships exist",
+    "Use Amplitude's Compass feature or Mixpanel's Signal report for quick correlation analysis",
+    "Download the provided Google Sheets template for correlation and linear regression calculations",
+    "Address outliers when running manual regression analysis in Excel to avoid skewed results",
+    "Test multiple features against your key metrics to identify which have strongest correlations",
+    "Use online calculators like DATAtab or Statistics Kingdom for quick statistical analysis"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Correlation and Linear regression template (Google Sheets)",
+      "context": "Olga provided a template to help readers get started with their own analysis"
+    },
+    {
+      "title": "Wizard (statistical application)",
+      "context": "Recommended by Olga for exploring outliers, different types of regressions, and distributions"
+    },
+    {
+      "title": "DATAtab, Statistics Kingdom, Social Science Statistics (online calculators)",
+      "context": "Alternative tools for running correlation and linear regression without Excel"
+    },
+    {
+      "title": "Data Analysis Journal newsletter",
+      "context": "Olga's newsletter for ongoing actionable advice on data analysis and product analytics"
+    },
+    {
+      "title": "Analysis ToolPak for Excel",
+      "context": "Required Excel add-in for running regression analysis"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-do-linear-regression-and-correlation-analysis",
+    "input_tokens": 6585,
+    "output_tokens": 1992,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

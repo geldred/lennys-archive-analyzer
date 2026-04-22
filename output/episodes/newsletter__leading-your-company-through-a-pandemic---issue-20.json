@@ -1,0 +1,179 @@
+{
+  "episode_title": "Leading your company through a pandemic - Issue 20",
+  "episode_date": "2020-03-31",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Experts",
+    "role": "Various growth experts, advisors, and executives",
+    "expertise_areas": [
+      "growth",
+      "product strategy",
+      "crisis management",
+      "company leadership",
+      "marketing"
+    ],
+    "background": "Lenny curated advice from leaders at Reforge, Harvard Business Review, Sequoia Capital, and other growth experts dealing with the COVID-19 pandemic impact on businesses"
+  },
+  "core_topics": [
+    "Crisis management and business continuity",
+    "Scenario planning and cash management",
+    "Growth strategy during downturns",
+    "Customer retention and messaging pivots",
+    "Team leadership and communication",
+    "Marketing cost optimization",
+    "Business model adaptation"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three-Bucket Business Classification",
+      "description": "A framework to categorize businesses into growth, falling apart, or stable buckets during crisis to determine appropriate response strategy",
+      "application": "Assess which bucket your business falls into: seeing growth (20%), falling apart (20%), or chugging along (60%), then apply corresponding strategies",
+      "evidence": "When you look at your business, you'll fall into one of three buckets: 1. You are seeing growth 2. You are falling apart 3. You are chugging along. Figure out which bucket you are in.",
+      "source_attribution": "Elena Verna"
+    },
+    {
+      "name": "Three-Scenario Planning Matrix",
+      "description": "Planning framework using best case, worst case, and moderate scenarios to preserve optionality during uncertainty",
+      "application": "Sketch out at least three scenarios—a modest downturn, a more severe recession, and a full-blown depression, defined by duration and severity",
+      "evidence": "Job #1 is to build and understand a worst case scenario. What would happen if you had to sustain 6 months of zero revenue, and 18 more without the ability to profitably acquire new customers?",
+      "source_attribution": "Dan Hockenmaier and Harvard Business Review"
+    },
+    {
+      "name": "Lakes and Rivers Customer Retention Model",
+      "description": "Metaphor for managing free vs paid customers during crisis - lakes are free users, rivers flow them to paid conversion",
+      "application": "Fill the lakes (free users) by removing friction during crisis, storing monetization potential for recovery",
+      "evidence": "Lakes are your free active subscribers, your freemium users. Generally, you send them down the stream to convert into paid users. If you have cash, now is the time to fill the lakes.",
+      "source_attribution": "Brian Balfour, originally inspired by Chris O'Donnell"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Crisis periods create uneven recovery patterns based on customer churn vs dormancy and behavioral change",
+      "reasoning": "Different industries will see different recovery shapes (V, U, L) depending on whether customers actually churned or went dormant, and whether underlying behavior permanently changed",
+      "context": "Planning for post-crisis recovery and market positioning",
+      "evidence": "The recovery will not be evenly distributed... There are two questions to ask yourself: First, have many of your customers actually churned, or just gone dormant? Second, has the underlying customer behavior actually changed?",
+      "applicability": "All product companies planning for crisis recovery and long-term positioning"
+    },
+    {
+      "insight": "Preserve optionality through balanced cost-cutting that maintains team capability",
+      "reasoning": "Uncertainty requires maintaining ability to execute across scenarios while extending runway through disciplined spending",
+      "context": "Managing resources during uncertain business conditions",
+      "evidence": "Before you know which scenario you're in, it's about preserving optionality. For most companies this means cutting spend to extend runway, and balancing that with keeping as much of the team in place as possible to be able to execute.",
+      "applicability": "Startups and growth companies with limited runway facing market uncertainty"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Social media advertising cost shifts during crisis",
+      "details": "Facebook CPM down 45%, CPC down 40%, but on-site conversion down 53%, resulting in CAC up 28% overall",
+      "evidence": "Facebook CPM is down 45%, dropping 20% each week, since start of March... However, on-site conversion is also down 53% (more people browsing, less people buying). As a result overall, CAC is up actually up 28%",
+      "metrics_mentioned": [
+        "CPM down 45%",
+        "CPC down 40%",
+        "conversion down 53%",
+        "CAC up 28%",
+        "CPM down 23%"
+      ]
+    },
+    {
+      "topic": "Channel optimization during crisis",
+      "details": "Shift spend towards prospecting away from retention, as returning users convert worst during uncertainty",
+      "evidence": "Shift spend towards prospecting, away from retention — According to the data, returning users are converting the worst.",
+      "metrics_mentioned": [
+        "returning user conversion worst performing"
+      ]
+    },
+    {
+      "topic": "Messaging optimization for crisis conditions",
+      "details": "Test time-sensitive messaging around staying home, remote work, and direct delivery to leverage current consumer mindset",
+      "evidence": "We're seeing early results showing that 'Staying home?' - type messaging is resonating with consumers and driving costs down further.",
+      "metrics_mentioned": [
+        "costs down from crisis-relevant messaging"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Create incident response teams with full authority to make rapid changes",
+      "context": "Managing business during crisis requires operational speed and decisiveness",
+      "evidence": "Assign one person as DRI. Give them full capacity to change anything that needs changing. Blow up your OKRs. Cut initiatives. Set new priorities, tops-down.",
+      "level": "executive"
+    },
+    {
+      "lesson": "Transparent communication reduces uncertainty and builds team cohesion",
+      "context": "Leading teams through crisis and uncertainty",
+      "evidence": "Clear communication internally is critically important. Any thoughts you're having in your head — more than likely someone else in the company is thinking about it. Not talking about it creates more uncertainty and stress.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Vulnerability and openness build trust during difficult times",
+      "context": "Leading through crisis while maintaining team morale and trust",
+      "evidence": "Take care of your people — be transparent, be vulnerable, be open about how worried you are and what you are considering. Lack of information creates a lot of uncertainty and anxiety.",
+      "level": "executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Crisis-driven operational restructuring",
+      "description": "Rapidly restructure operations with daily standups, single decision-maker authority, and elimination of non-essential processes",
+      "evidence": "Have daily standups with the team, reviewing performance and market changes. The most important thing is that you move really fast. Fail fast. Win fast. Don't wait. One day today is worth a month later.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Scenario-based cash management",
+      "description": "Implement rolling cash reporting and centralized cash management with detailed inflow/outflow projections across multiple scenarios",
+      "evidence": "Produce a rolling report on your cash position (either weekly or monthly, depending on the volatility of your business) that details expected near-term payments and receipts. You may need to establish a centralized cash management system.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Crisis-sensitive creative and messaging review",
+      "description": "Immediately audit all external messaging and creative to remove inappropriate imagery and test crisis-relevant positioning",
+      "evidence": "Review every single channel (e.g. paid ads, automated emails, landing pages), removing pictures of people in crowds, hanging out in public, etc.",
+      "applicability": "All customer-facing communications during crisis periods"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Crisis periods can create better long-term upside scenarios than pre-crisis forecasts due to legacy competitor weakness and behavior shifts",
+    "Focus marketing spend on prospecting rather than retention during crisis, as returning users convert worst",
+    "Offering free extra months instead of percentage discounts is more effective for cash flow management",
+    "Companies in growth markets should pursue land-grab strategies during crisis when CAC is low"
+  ],
+  "actionable_takeaways": [
+    "Categorize your business into growth/declining/stable bucket to determine crisis response strategy",
+    "Create worst-case scenario plan assuming 6 months zero revenue and 18 months unprofitable acquisition",
+    "Form incident response team with single decision-maker and daily standups",
+    "Audit all marketing creative to remove crowd/public gathering imagery",
+    "Test 'staying home' and 'work from home' messaging in ad campaigns",
+    "Shift ad spend from retention to prospecting campaigns",
+    "Offer customers short-term contracts with 30-day outs instead of long commitments",
+    "Remove friction from freemium offerings to 'fill the lakes' during crisis",
+    "Implement weekly or monthly rolling cash position reports",
+    "Communicate transparently with team about concerns and considerations"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Growth in Turbulent Times webinar series by Reforge",
+      "context": "Referenced as source for crisis growth strategies and frameworks"
+    },
+    {
+      "title": "COVID-19 Scenario Planning by Dan Hockenmaier",
+      "context": "Comprehensive framework for scenario planning during crisis"
+    },
+    {
+      "title": "Social Fulcrum advertising data analysis",
+      "context": "Real-time data on advertising cost and conversion changes during crisis"
+    },
+    {
+      "title": "Harvard Business Review crisis leadership articles",
+      "context": "Academic frameworks for leading businesses through crisis"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__leading-your-company-through-a-pandemic---issue-20",
+    "input_tokens": 7724,
+    "output_tokens": 2480,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "episode_title": "5 questions to ask when your product stops growing | Jason Cohen (2x unicorn founder)",
+  "episode_date": "2026-01-25",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Jason Cohen",
+    "role": "Four-time founder, including two unicorns (WP Engine and one other), author",
+    "expertise_areas": [
+      "product strategy",
+      "growth diagnosis",
+      "SaaS business models",
+      "pricing strategy",
+      "company building",
+      "bootstrapping"
+    ],
+    "background": "Serial entrepreneur who built four companies including two unicorns. Has been writing product wisdom at asmartbear.com for almost 20 years and invested in about 60 startups. Author of upcoming book 'Hidden Multipliers'."
+  },
+  "core_topics": [
+    "Diagnosing stalled growth through systematic questioning",
+    "Logo churn analysis and customer retention",
+    "Pricing strategy and positioning",
+    "Net Revenue Retention (NRR) optimization",
+    "Marketing channel saturation and diversification",
+    "Growth philosophy and when not to grow"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "5-Question Growth Diagnostic Framework",
+      "description": "A sequential framework for diagnosing why product growth has stalled, addressing problems in order of impact",
+      "application": "Work through questions in order: 1) Are customers leaving? 2) Is pricing correct? 3) Are existing customers growing? 4) Are acquisition channels saturated? 5) Do you need to grow?",
+      "evidence": "There's a series of questions that I asked to diagnose why is growth slowing... it's one of these things where the first one that's a problem, if you don't fix that, it doesn't matter if you fix one of the ones below.",
+      "source_attribution": "Jason Cohen"
+    },
+    {
+      "name": "Growth Ceiling Formula",
+      "description": "Mathematical formula to calculate the maximum possible customer base given current churn rate",
+      "application": "Calculate: New customers per month ÷ Monthly churn rate = Maximum possible customers",
+      "evidence": "So it's simply the amount of new customers you add divided by that cancellation rate. That is the limit. So let's suppose you add 100 customers a month and you have 5% cancellation. So 100 divided by 5% is 2,000. So a company like that will never have more than 2,000 customers.",
+      "source_attribution": "Jason Cohen"
+    },
+    {
+      "name": "Elephant Curve vs S-Curve",
+      "description": "Marketing channels don't just plateau (S-curve) but actually decline over time due to saturation and competition",
+      "application": "Expect marketing channels to eventually sag after initial growth, plan for channel diversification before decline",
+      "evidence": "What happens is it starts with an S-curve and then it starts sagging. Its butt starts sagging down. So I wrote an article about this called the elephant curve, which is what I named it, because it's like this trunk, but then it's this butt.",
+      "source_attribution": "Jason Cohen"
+    },
+    {
+      "name": "Value Creation and Splitting Framework",
+      "description": "Approach pricing and expansion by first creating more value for customers, then splitting that value",
+      "application": "Focus on generating measurable value for customers first, then determine how to split that value through pricing",
+      "evidence": "How do we create more value for the customer and then split that with them? And when you do that, you're keeping the customer forefront in mind. You are taking some. Splitting means you get some.",
+      "source_attribution": "Jason Cohen"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Customer churn represents the most critical growth problem because it creates an exponential drag on growth while acquisition remains linear",
+      "reasoning": "Churn grows automatically as you scale (5% of 1000 customers = 50 lost customers) while marketing doesn't scale automatically. This creates a mathematical ceiling on growth that compounds over time.",
+      "context": "When product growth stalls and teams focus on acquisition",
+      "evidence": "Cancellations automatically grow as you grow, even if you're doing everything right, but marketing doesn't. Marketing grows only as fast as you can improve marketing.",
+      "applicability": "All subscription/recurring revenue businesses, especially B2B SaaS"
+    },
+    {
+      "insight": "Pricing is positioning - changing price changes your market segment and can increase rather than decrease demand",
+      "reasoning": "Price signals quality and market positioning. Low prices can actually reduce demand from higher-value segments who assume low price means low quality or insufficient capabilities for their needs.",
+      "context": "When companies are afraid to raise prices due to traditional supply/demand thinking",
+      "evidence": "What often happens is you raise prices and signups don't change... Or signups go up. This happens all the time... if they see a product that's $2 a month or even $100 a month, the thought is like, well, that can't be good enough.",
+      "applicability": "Early-stage products with unvalidated pricing, B2B products targeting enterprise segments"
+    },
+    {
+      "insight": "The same product can be priced 8x higher by repositioning from cost savings to growth enablement",
+      "reasoning": "Companies value growth more than cost savings. Positioning around growth unlocks larger budgets and creates stronger business cases for renewal and expansion.",
+      "context": "Products that solve problems through efficiency or cost reduction",
+      "evidence": "So the way I could pitch Double Down is double the leads per month, period... So if I give Double Down 40K, not five for the same product... So Double Down gets 8x the money because it gets 40K for this product, not 5K for this product.",
+      "applicability": "B2B products that can be framed as growth enablers rather than cost savers"
+    },
+    {
+      "insight": "NRR above 100% is mandatory for scaling SaaS companies, but logo churn must be controlled first",
+      "reasoning": "Mathematical analysis of public SaaS companies shows median NRR of 119% at IPO. However, if too many customers leave, there aren't enough left to upgrade, making NRR insufficient alone.",
+      "context": "SaaS companies trying to scale beyond early stage",
+      "evidence": "There's over a hundred SaaS public companies, and something like two of them have NRR less than 100%... the median for an IPO SaaS company, like at IPO, the median NRR is 119%.",
+      "applicability": "B2B SaaS companies aiming for significant scale or seeking investment"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Customer churn calculation and thresholds",
+      "details": "Monthly logo churn above 3% is problematic. Use the formula: new customers per month ÷ churn rate = maximum possible customers to understand growth ceiling",
+      "evidence": "Anything above 3% per month cancellation is terrible... So it's simply the amount of new customers you add divided by that cancellation rate. That is the limit.",
+      "metrics_mentioned": [
+        "3% monthly churn threshold",
+        "2,000 customer ceiling example with 100 new/month and 5% churn"
+      ]
+    },
+    {
+      "topic": "Net Revenue Retention benchmarks",
+      "details": "NRR above 100% is required for scaling SaaS. Median for IPO companies is 119%. NRR slightly understates the problem due to compounding math of losses vs gains",
+      "evidence": "The median for an IPO SaaS company, like at IPO, the median NRR is 119%... if it goes down 20% and up 20%, it does not come back to zero. It's worse.",
+      "metrics_mentioned": [
+        "100% NRR minimum",
+        "119% median NRR at IPO",
+        "20% down requires 25% up to recover"
+      ]
+    },
+    {
+      "topic": "Onboarding impact on retention",
+      "details": "Small improvements in early onboarding can have disproportionate effects on long-term retention due to the shape of the retention curve",
+      "evidence": "Almost all companies have a whole lot more cancellation in the first day, 30 days, 90 days... small changes in the onboarding can have large effects on cancellation",
+      "metrics_mentioned": [
+        "50% drop-off in first 30 seconds (YouTube analogy)",
+        "5% onboarding improvement can yield 20-30% retention improvement"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Quality over consistency in content creation - only publish work you're proud of rather than adhering to regular schedules",
+      "context": "Jason's approach to blogging over 20 years, publishing 150-200 posts he's proud of",
+      "evidence": "I will only put out stuff if it's the best that I can do... That's the way it is. And so there's years where I've published once or twice only the whole year.",
+      "level": "general"
+    },
+    {
+      "lesson": "Growth at all costs isn't always the right strategy - sometimes maintaining quality and values matters more than scaling",
+      "context": "Discussion of when companies should or shouldn't prioritize growth",
+      "evidence": "If you're not growing, you're dying... Is that true or is that the kind of thing that investors use to make founders try to grow even when they shouldn't?",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Sequential Problem Solving",
+      "description": "Address growth problems in order of impact - fixing downstream issues won't help if upstream problems persist",
+      "evidence": "It's one of these things where the first one that's a problem, if you don't fix that, it doesn't matter if you fix one of the ones below.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Late-Joining Co-founder Recognition",
+      "description": "Recognize and formally acknowledge key executives who join after founding but have co-founder level impact",
+      "evidence": "I often call Heather a late joining co-founder, because that's what... Reid Hoffman called Jeff Wiener, because Jeff was four years in, but was so impactful to everything",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Ask 'What made you cancel?' instead of 'Why did you cancel?' for better customer feedback",
+      "description": "Open-ended questions focused on product causation yield more actionable responses than reason-based questions",
+      "evidence": "They changed the same email to what made you cancel, and it's 20% usable responses... you really want them thinking about the product and not just coming up with an excuse."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "A/B testing doesn't work well for most companies and wastes enormous time due to false positives and statistical inaccuracy",
+    "Raising prices often increases rather than decreases signups by changing your market segment",
+    "'Too expensive' is never the real reason customers cancel - they already saw your pricing and decided to buy",
+    "Marketing channels decline over time (elephant curve) rather than just plateauing (S-curve)",
+    "Sometimes companies shouldn't grow if it compromises their values or market positioning"
+  ],
+  "actionable_takeaways": [
+    "Calculate your maximum possible customer base using: new customers per month ÷ monthly churn rate",
+    "Ask churning customers 'What made you cancel?' instead of 'Why did you cancel?' in open-ended format",
+    "Focus on onboarding improvements first if you don't know where to start with retention",
+    "Audit which marketing channels are saturated vs. still growing before investing more in acquisition",
+    "Reposition cost-saving products as growth-enabling products to unlock higher pricing",
+    "Track both logo churn and revenue churn - NRR alone can be misleading",
+    "Interview customers who seem 'in trouble' before they churn to gather better feedback"
+  ],
+  "recommended_resources": [
+    {
+      "title": "On Writing Well by William Zinsser",
+      "context": "Jason's top recommendation for improving writing skills"
+    },
+    {
+      "title": "Crossing the Chasm by Geoffrey Moore",
+      "context": "Recommended for understanding market definition and product positioning, though Jason notes most people haven't actually read the full book"
+    },
+    {
+      "title": "Hidden Multipliers (Jason's upcoming book)",
+      "context": "Available for pre-order at hiddenmultipliers.com, focuses on small changes with big business impact"
+    },
+    {
+      "title": "Wispr Flow",
+      "context": "Jason's favorite recent product discovery for dictation with good keyboard shortcuts"
+    },
+    {
+      "title": "Anker products",
+      "context": "Recommended for high-quality charging equipment and power stations"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__jason-cohen",
+    "input_tokens": 31830,
+    "output_tokens": 3167,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "episode_title": "Setting goals",
+  "episode_date": "2020-04-28",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "goal setting",
+      "team leadership"
+    ],
+    "background": "Former Airbnb growth PM who now writes about product management and advises companies on growth and product strategy"
+  },
+  "core_topics": [
+    "Goal setting frameworks",
+    "Team alignment and motivation",
+    "Business strategy execution",
+    "Metric selection and prioritization",
+    "Leadership and organizational effectiveness"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Mission-Vision-Strategy-Goals-Roadmap Framework",
+      "description": "A hierarchical framework that flows from company mission down to execution roadmap, with goals serving as the measurement mechanism for strategy execution",
+      "application": "Start with mission (what you're trying to achieve), then vision (what success looks like), strategy (how to get there), goals (how to measure progress), and finally roadmap (what to build)",
+      "evidence": "Mission → Vision → Strategy → Goals → Roadmap. You start with your Mission (what are you trying to achieve), which informs your Vision (what does the world look like when you achieve it), which then leads to your Strategy (how you plan to get there).",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Silver Burrito Metaphor",
+      "description": "A metaphor for how teams can appear aligned when they're actually pursuing different goals, like how a wrapped burrito looks appealing because everyone imagines their favorite filling inside",
+      "application": "Product leaders must 'unwrap the burrito' by making goals explicit and concrete to ensure everyone sees the same thing",
+      "evidence": "That burrito looks delicious because we're all picturing our favorite burrito inside the silver wrapping. Similarly, projects often look delicious to team members because they're each imagining different goals. A product leader's job is to unwrap the burrito and make sure everyone is seeing the same thing.",
+      "source_attribution": "Lenny Rachitsky (inspired by former colleague)"
+    },
+    {
+      "name": "Video Game Goal Setting",
+      "description": "Goals should be like video game levels - challenging enough to motivate continued effort but not so difficult that people give up",
+      "application": "Set goals that push teams beyond comfort zones while maintaining achievability",
+      "evidence": "You want your goal to motivate your team to push beyond what's comfortable, but never make it feel impossible. Brian Chesky (CEO of Airbnb) liked to say that goals should feel 'uncomfortable, but not impossible.'",
+      "source_attribution": "Brian Chesky (Airbnb CEO)"
+    },
+    {
+      "name": "Growth Model Lever Analysis",
+      "description": "Break down your north star metric into component levers, identify the biggest constraint, then focus goals on moving that constraint",
+      "application": "Map all levers that drive your north star metric, find the biggest bottleneck, then set goals around moving that specific lever",
+      "evidence": "Start with your business' north star metric and figure out what set of levers move that metric... Ask yourself: what's the one thing that, if moved, would unlock the most growth?",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Goals are primarily a measurement tool for strategy execution, not standalone objectives",
+      "reasoning": "Goals sit between strategy and roadmap in the hierarchy - they exist to tell whether you're successfully executing your strategy, not as ends in themselves",
+      "context": "Many teams set goals without connecting them to broader strategic objectives",
+      "evidence": "You need to find a way to tell whether you're successfully executing your Strategy (and thus your vision and mission). That's where goals come in.",
+      "applicability": "All product teams and companies regardless of stage"
+    },
+    {
+      "insight": "The biggest constraint in your growth model should determine your primary goal focus",
+      "reasoning": "Since all levers contribute to growth, focusing on the bottleneck will unlock the most overall impact rather than optimizing non-constraining factors",
+      "context": "Teams often work on metrics that are easy to move rather than those that matter most to the business",
+      "evidence": "Ask yourself: what's the one thing that, if moved, would unlock the most growth? Finally, determine the best concrete metric to track that lever.",
+      "applicability": "Growth-stage companies and mature products with established user bases"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "North star metric identification and lever breakdown",
+      "details": "Identify your business's primary metric (like nights booked for Airbnb), then break it into component levers (demand, supply, dynamics) to find optimization opportunities",
+      "evidence": "At Airbnb our north star metric was nights booked. The levers that moved this metric were loosely broken up into demand, supply, and the dynamics between the two.",
+      "metrics_mentioned": [
+        "nights booked",
+        "site visits",
+        "conversion rate",
+        "cancellation rate",
+        "new listings that received at least one booking"
+      ]
+    },
+    {
+      "topic": "Good goal attributes for measurement",
+      "details": "Effective goals should be simple (everyone understands), concrete (obvious success), worthwhile (business impact), stable (not drowned by noise), and have quick feedback loops",
+      "evidence": "A good goal has the following attributes: Simple, Concrete, Worthwhile, Stable, Quick feedback loop",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Leaders must actively ensure team alignment rather than assuming it exists",
+      "context": "Many leaders fall into the trap of assuming team members are aligned on goals when they're actually pursuing different objectives",
+      "evidence": "One of the biggest traps I see leaders fall into: assuming that everyone on their team is aligned on what success looks like.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Goal setting requires balancing top-down business needs with bottom-up team capabilities",
+      "context": "Setting realistic but ambitious goals that motivate teams while serving business objectives",
+      "evidence": "Tops-down: In order for your business to achieve the ideal level of growth required for long-term success, how much does this metric need to move? Bottoms-up: Knowing what you know today, what impact could your team realistically deliver?",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Goal Operationalization Process",
+      "description": "A systematic approach to implementing goals: get buy-in, instrument measurement, prioritize based on impact, operationalize into workflows, and regularly revisit",
+      "evidence": "Get buy-in: Make sure everyone on your team (as well as the folks above), buy into it. Instrument: Implement a tool that allows your team to easily watch this metric. Prioritize: Decide what to prioritize based on what will have the most impact on your goal.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Don't get stuck trying to find the perfect metric - figure out as concretely as possible what success looks like and go with that",
+    "Goals should feel 'uncomfortable, but not impossible' - pushing beyond comfort zones while maintaining achievability"
+  ],
+  "actionable_takeaways": [
+    "Map your mission → vision → strategy → goals → roadmap hierarchy to ensure alignment",
+    "Break down your north star metric into component levers and identify the biggest constraint",
+    "Use the five goal attributes (simple, concrete, worthwhile, stable, quick feedback) to evaluate potential metrics",
+    "Combine top-down business needs with bottom-up team capabilities when setting goal thresholds",
+    "Build a dashboard to track your goal metric and make it easily accessible to the team",
+    "Establish regular check-ins on goal progress both within your team and with management",
+    "Give yourself permission to revisit and adjust goals if they're not working as intended"
+  ],
+  "recommended_resources": [
+    {
+      "title": "OnDeck accelerator program",
+      "context": "Recommended by Lenny for people who recently left jobs and are thinking about starting something of their own"
+    },
+    {
+      "title": "UX Conversations YouTube channel",
+      "context": "Rich discussions about user research between Noam Segal and seasoned researchers from major companies"
+    },
+    {
+      "title": "Mixpanel blog post on goal setting",
+      "context": "Lenny's original guest post that this newsletter evolved from"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__setting-goals",
+    "input_tokens": 3827,
+    "output_tokens": 2157,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "episode_title": "LinkedIn's product evolution and the art of building complex systems | Hari Srinivasan (LinkedIn)",
+  "episode_date": "2023-07-16",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Hari Srinivasan",
+    "role": "VP of Product, Talent Solutions at LinkedIn",
+    "expertise_areas": [
+      "product management",
+      "marketplace design",
+      "complex systems",
+      "talent/hiring products",
+      "learning platforms"
+    ],
+    "background": "8+ year LinkedIn veteran leading the Talent Solutions Product Team, LinkedIn's biggest business including hiring and learning products. Previously worked at Ford on hybrid vehicles. Teaches product management and builds side projects."
+  },
+  "core_topics": [
+    "LinkedIn's product evolution and feed improvements",
+    "Skills-first hiring transformation",
+    "Building and managing complex product ecosystems",
+    "LinkedIn Learning marketplace",
+    "Product management frameworks and processes",
+    "Career advice for PMs and job seekers",
+    "Decision-making in complex systems"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Skills-First Hiring",
+      "description": "A hiring approach that translates people's experiences into a set of skills rather than focusing on specific job titles, enabling better marketplace balance",
+      "application": "Used to help job seekers transition between industries by identifying transferable skills and helping recruiters find candidates based on capabilities rather than just titles",
+      "evidence": "We made a pretty big push in something we call skills-first hiring. This was the idea that we could translate people's experiences into a set of skills, and by that we could help them really start balancing the marketplace with a much different system.",
+      "source_attribution": "Developed at LinkedIn during COVID-19 response"
+    },
+    {
+      "name": "RAPID Decision Framework",
+      "description": "A structured approach to clarify decision-making roles where R=Recommender, A=Agreement required, P=?, I=Input, D=Decision maker",
+      "application": "Used to avoid decision paralysis in complex organizations by assigning clear ownership",
+      "evidence": "We have something called RAPID, which is a really easy way to know who the decision-maker is. Just, you line up who's a recommender, who has to agree, who's a decision-maker.",
+      "source_attribution": "LinkedIn organizational process"
+    },
+    {
+      "name": "Five-Day Escalation Rule",
+      "description": "A process requiring managers to resolve or escalate issues within five days to prevent bottlenecks",
+      "application": "Applied to ensure swift resolution of blocked decisions in complex organizational structures",
+      "evidence": "Five-day alignment is, you should hold your managers accountable. That in five days if someone has something that they haven't been able to escalate and solve, that's probably then on the next level of person.",
+      "source_attribution": "LinkedIn organizational process"
+    },
+    {
+      "name": "PM Skills Triangle",
+      "description": "Product managers need three core skill areas: creative/design (Steven Spielberg), data science/analytics, and general management, with great PMs typically excelling at the edges rather than the center",
+      "application": "Used for hiring and developing product managers by identifying their strongest skill area",
+      "evidence": "Skills are on a triangle... You need to be a Steven Spielberg type creator. Something around data science and the ability to really look at data and see patterns and then see the future. And then especially get more senior. I think it's a lot of general management... I've actually never seen a great PM who's in the center of it. I find the great PMs live on the edges.",
+      "source_attribution": "Hari Srinivasan's framework"
+    },
+    {
+      "name": "Orange and Red Priorities",
+      "description": "A planning approach that identifies the biggest rocks (priorities) first before bottom-up planning, providing clarity on what must be accomplished",
+      "application": "Used in quarterly planning to set clear expectations and reduce frustration from changing priorities",
+      "evidence": "We said, these are the big rocks we got to get done. We're going to get those things done first. We're going to be upfront and honest with you, and these are the things and these are price. And then you can plan from there.",
+      "source_attribution": "Hari Srinivasan's team process"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Complex product ecosystems require a clear North Star to make decisions effectively across multiple business lines and stakeholders",
+      "reasoning": "When you have multiple interconnected products and business models, decision-making becomes exponentially complex. A clear mission statement that everyone understands provides a framework for resolving conflicts and setting priorities.",
+      "context": "LinkedIn operates multiple marketplaces (hiring, learning, content) with different stakeholders and business models",
+      "evidence": "I think LinkedIn is very special because no matter what it is, it's got a very good North Star... as long as you get that North Star ahead of you, you're going to be just fine.",
+      "applicability": "Complex multi-product companies, platform businesses, marketplaces"
+    },
+    {
+      "insight": "Marketplace interventions can reshape entire industries when implemented at scale",
+      "reasoning": "As the largest professional networking platform, LinkedIn's product decisions influence how hiring happens globally. When they shifted toward skills-based hiring, it created a new pathway for job matching that benefits both job seekers and employers.",
+      "context": "COVID-19 created a mismatch between available workers in hospitality and open roles in customer service",
+      "evidence": "At this point, roughly 47% of our recruiters will come in, explicitly use skills when they start looking for candidates. That's a pretty big change that we're actually seeing hold.",
+      "applicability": "Large marketplace platforms, industry-leading products with network effects"
+    },
+    {
+      "insight": "Feed algorithms should optimize for connecting people to opportunity rather than just engagement",
+      "reasoning": "Unlike social media platforms that optimize for time spent, LinkedIn's feed success comes from helping users build relationships and gain knowledge that leads to economic opportunity.",
+      "context": "LinkedIn's transformation from a 'cringey' platform to one with valuable content",
+      "evidence": "We've really, really been focused on driving those two systems. How does someone connect to opportunity both through the people and through the content that they actually want?",
+      "applicability": "Professional platforms, B2B social networks, career-focused products"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Skills-first hiring adoption metrics",
+      "details": "LinkedIn tracks recruiter behavior shift toward using skills in candidate searches as a key indicator of marketplace evolution",
+      "evidence": "At this point, roughly 47% of our recruiters will come in, explicitly use skills when they start looking for candidates.",
+      "metrics_mentioned": [
+        "47% of recruiters use skills-based search"
+      ]
+    },
+    {
+      "topic": "Marketplace success metrics",
+      "details": "LinkedIn measures talent marketplace success through hiring outcomes and skill development",
+      "evidence": "We basically look at number of hires, converting hires. How many people did we match? And then number of people who learned a skill, which is usually in this world measured more by time than anything if you learn.",
+      "metrics_mentioned": [
+        "number of hires",
+        "hiring conversion rates",
+        "skill learning time"
+      ]
+    },
+    {
+      "topic": "Tech hiring market conditions",
+      "details": "Tech hiring has declined significantly year-over-year, with PM roles performing slightly worse than software engineering roles",
+      "evidence": "If you look at tech, it's down about 50% year-over-year... the PM data seems to be trending just slightly even maybe below software engineers and data as well.",
+      "metrics_mentioned": [
+        "50% year-over-year decline in tech hiring"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Own your product and speak up about where you want to drive it, even if it feels scary",
+      "context": "Advice for PMs who want to improve and grow in their roles",
+      "evidence": "First, it is that feeling of, you got to own your product and you got to speak up and say this is where I want to drive it. Because a lot of times I think people are scared to do that, or worried about doing that, or don't feel that's their actual role.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Building side projects keeps your core PM skills sharp and prevents atrophy",
+      "context": "Maintaining product-building capabilities while in leadership roles",
+      "evidence": "I spend a lot of my time on the side, just trying to build different things. Try different clay, think through different ideas. I think that is a really important skill to have... It's a muscle, like anything else. It can atrophy.",
+      "level": "general"
+    },
+    {
+      "lesson": "Working on products that people truly love early in your career creates a valuable bar for what great products should achieve",
+      "context": "Career development advice for aspiring and junior PMs",
+      "evidence": "Being able to work on something that people loved, really loved early on, and see what that felt like and look like and that success was, it created a bar for what I would hope my products could do.",
+      "level": "IC"
+    },
+    {
+      "lesson": "In complex systems, hire for ability to see and understand systems rather than just domain expertise",
+      "context": "Talent strategy for complex product organizations",
+      "evidence": "I often really do try to suss out during interviews or in how we promote people, just their ability to see systems. Because again, I do think it's a different skillset and a different capability.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Members First Principle in Marketplaces",
+      "description": "When operating complex ecosystems with multiple stakeholders, establish clear hierarchy with end users at the top to guide decision-making",
+      "evidence": "There's this concept of members first. I think anytime you run an ecosystem as complex as we do... having clarity on which piece of the ecosystem is going to be where the focus is, it helps us make sure we establish a relationship of trust first.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Connected Ecosystem Thinking",
+      "description": "All products within a platform should be designed as interconnected systems rather than independent features",
+      "evidence": "Everything at LinkedIn is a very connected ecosystem... It's so hard at LinkedIn to separate one product from the other. It's really the way we run. It's the way we think about the product.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Process Innovation for Complexity Management",
+      "description": "Regularly iterate on internal processes like planning and reviews to prevent bureaucracy buildup in complex organizations",
+      "evidence": "Every quarter or six months, sit down and say, what can we get better at?... when we keep our product review process live too long, it gets a little institutionalized and people start making long documents.",
+      "stage": "mature"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Turn moments of annoyance into moments of joy",
+      "description": "Great products don't just solve pain points - they transform negative experiences into delightful ones",
+      "evidence": "What I loved about it, because I think it's what all great products do, it turns a moment of annoyance to a moment of joy. It went not even just like you solved a pain point. It was an unreasonable experience."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "The best PMs live on the edges of the skills triangle rather than being well-rounded in all areas",
+    "Complex systems require more decision-making processes, not fewer, to function effectively",
+    "Job market changes from COVID (like skills-first hiring) are permanent shifts, not temporary adjustments",
+    "LinkedIn Learning is a hidden gem that most people miss because it's sold through enterprises",
+    "Product reviews should be shortened to 15 minutes instead of lengthened to prevent over-documentation"
+  ],
+  "actionable_takeaways": [
+    "Use LinkedIn's 'Open to Work' feature and company interest signals to improve job search success",
+    "Add evidence and credentials to skills on your LinkedIn profile, especially for PM roles",
+    "Focus on industry experience when applying for PM roles if you lack functional experience",
+    "Implement a 5-day escalation rule for your team to prevent decision bottlenecks",
+    "Use RAPID framework to clarify decision-making roles in complex projects",
+    "Identify your strongest area in the PM skills triangle and lean into it rather than trying to be well-rounded",
+    "Build side projects to keep your product-building muscles sharp",
+    "Establish clear 'big rocks' before bottom-up planning in quarterly reviews",
+    "Add skills and evidence to your LinkedIn profile as hiring shifts toward skills-first approaches"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Thinking in Systems book",
+      "context": "Recommended by Hari as his most-given book for understanding how to intervene in complex systems"
+    },
+    {
+      "title": "Tomorrow, and Tomorrow, and Tomorrow book",
+      "context": "Recent read that Hari found phenomenal and reflective"
+    },
+    {
+      "title": "An Immense World book",
+      "context": "About animal senses and perception, recommended for expanding perspective on how different beings experience the world"
+    },
+    {
+      "title": "LinkedIn Learning",
+      "context": "Hari's own product but genuinely recommends it as an underutilized resource for professional skill development"
+    },
+    {
+      "title": "Case 63 podcast",
+      "context": "Sci-fi podcast with 10-minute episodes that Hari recently enjoyed"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__hari-srinivasan",
+    "input_tokens": 21040,
+    "output_tokens": 3337,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

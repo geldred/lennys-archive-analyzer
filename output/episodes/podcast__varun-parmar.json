@@ -1,0 +1,201 @@
+{
+  "episode_title": "An inside look at how Miro builds product: Lessons on outmaneuvering competitors, team structure, product quality, and moving fast",
+  "episode_date": "2023-04-20",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Varun Parmar",
+    "role": "Chief Product Officer at Miro",
+    "expertise_areas": [
+      "Product Strategy",
+      "Competitive Strategy",
+      "Product-Led Growth",
+      "Team Organization",
+      "Product Quality",
+      "Cross-functional Leadership"
+    ],
+    "background": "Senior product leader with 24+ years in collaboration and productivity apps. Previously CPO at Box, led Adobe Document Cloud. Expert in building products in highly competitive markets and scaling product organizations."
+  },
+  "core_topics": [
+    "Competitive product strategy",
+    "Product team structure and culture",
+    "Quality measurement and velocity optimization",
+    "Cross-functional collaboration (AMPED framework)",
+    "Product development processes and roadmapping",
+    "Product-led growth at scale",
+    "Leadership accountability and feedback culture"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Chess Points Framework",
+      "description": "Every product release either makes you gain or lose competitive advantage points relative to competitors from the customer's perspective",
+      "application": "Use this lens when making product decisions to evaluate whether each release moves you ahead or behind competitors in customer minds",
+      "evidence": "Every single day, every single time somebody is pushing your code to production and you're releasing a feature or an enhancement, you are making the product better or you're making the product worse, but the products never remain same... with every release that your competitor is making and every release that you're making, you are either making chess points, moves against them, positive points, or you're going negative.",
+      "source_attribution": "Varun Parmar"
+    },
+    {
+      "name": "AMPED Cross-functional Structure",
+      "description": "Product organization includes Analytics, Marketing, Product, Engineering, and Design as integrated functions rather than separate teams",
+      "application": "Embed product marketing deeply into product streams to bring positioning, competitive, and go-to-market perspectives into product decisions",
+      "evidence": "AMPED stands for analytics, marketing, product, engineering and design. And everything that we do in the product org... we actually don't mean product managers, designers and engineers. What we mean by product org in Miro is this AMPED function.",
+      "source_attribution": "Miro"
+    },
+    {
+      "name": "First to Hit the Brick Wall Philosophy",
+      "description": "Move fast to be the first to discover what doesn't work, giving you learning advantages over competitors",
+      "application": "Prioritize speed of experimentation and learning over perfection, especially when building new experiences in competitive markets",
+      "evidence": "What you want to do is that you want to be the first one to hit the brick wall... speed is the single biggest determinant, in my experience, in terms of who ends up being more successful versus not.",
+      "source_attribution": "Varun Parmar"
+    },
+    {
+      "name": "Design Sprint Validation",
+      "description": "Use Jake Knapp's 5-day Design Sprint framework to rapidly validate hypotheses before building",
+      "application": "Run 5-day sprints to mock up concepts, prototype, and validate with users before committing to full development",
+      "evidence": "We are big fans of the Design Sprint framework, what Jake Knapp has done I think is really amazing. In a short five-day window, you can get a small set of people to quickly mock up a concept, convert it into some sort of a prototype and then go out there and get some sort of a validation.",
+      "source_attribution": "Jake Knapp"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Success is directly related to what competition allows you to do",
+      "reasoning": "Competition is the biggest variable affecting growth acceleration or deceleration. Companies must consider competitive dynamics, not just customer needs, when making strategic decisions.",
+      "context": "Operating in highly competitive collaboration software market with players like Microsoft entering the space",
+      "evidence": "The success of a company is a direct relation of what the competition allows you to do... every single instance when I looked at a company accelerated their growth or there was a deceleration of growth, it was a direct relation to what the competition allowed you to do.",
+      "applicability": "Any company operating in competitive markets, especially those facing large incumbents with distribution advantages"
+    },
+    {
+      "insight": "Team-centric architecture creates sustainable competitive advantage",
+      "reasoning": "Building for cross-functional teams rather than individual personas creates broader applicability and harder-to-replicate value",
+      "context": "Competing against persona-specific tools by focusing on team collaboration needs",
+      "evidence": "The fundamental value that Miro provides is that we enable teams... we take a team-centric lens. So we're not saying, 'Hey, we're building a tool that just works for designers,' or 'Hey, we're building a tool that just works for engineers.'",
+      "applicability": "B2B products serving collaborative workflows across multiple roles and functions"
+    },
+    {
+      "insight": "Products never remain the same - they only get better or worse",
+      "reasoning": "Every release impacts competitive position from customer perspective. This creates urgency and clarity around impact of all product decisions.",
+      "context": "Maintaining competitive advantage in fast-moving market with frequent releases",
+      "evidence": "Products either get better over a period of time or they get worse. Products never remain the same... every single time somebody is pushing your code to production and you're releasing a feature or an enhancement, you are making the product better or you're making the product worse.",
+      "applicability": "Any product team operating in competitive markets with regular release cycles"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Product-led growth with viral loops",
+      "details": "Growth driven by collaborative use cases where one person invites many others (workshops with 10-300 participants). Templates and Miroverse create additional acquisition channels.",
+      "evidence": "There are specific use cases where people get introduced to the product and then go and sign up for it... generally one person is using Miro, but they invite 10, 15, 20, 50, 200, 300 people to that workshop.",
+      "metrics_mentioned": [
+        "100,000+ template views",
+        "15,000+ template copies",
+        "50 million+ users on platform"
+      ]
+    },
+    {
+      "topic": "Cycle time measurement and optimization",
+      "details": "Track time from idea to impact across P-strat (strategy), P0 (problem), P1 (solution), P2 (metrics) stages. Classify projects as small/medium/large and benchmark against organizational averages.",
+      "evidence": "From the time that you have an insight... how long does it take for you to actually deliver that value? We have a product process that we follow, which starts with a P-strat... then we go into P0... P1... P2.",
+      "metrics_mentioned": [
+        "Small projects: <1 month",
+        "Stage gate cycle times tracked across 50+ product teams"
+      ]
+    },
+    {
+      "topic": "Quality measurement through design review",
+      "details": "Monthly design leadership team reviews classify all shipped features as high quality or not high quality using pattern matching and examples rather than written criteria.",
+      "evidence": "On a regular basis, like when we ship stuff on a monthly basis, our design leadership team does a triage of everything that got shipped into high quality or not high quality. It's just like a binary function.",
+      "metrics_mentioned": [
+        "Monthly binary quality classifications for all shipped features"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Product leaders have dual personas: drive accountability with peers, drive improvement with teams",
+      "context": "Managing product leadership team while also leading individual product streams",
+      "evidence": "You have two personas that you have to think about... The fundamental thing that you have to do is drive accountability... The other persona that they have is that they are a stream leader... your number one goal is drive improvement.",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "Practice vulnerability and open feedback to build trust",
+      "context": "Building high-performing leadership teams through transparent feedback sessions",
+      "evidence": "Every offsite that I do with my leadership team, usually there is a one to two hour session where it is feedback to Varun, and I actually do it openly... because I do it in an open way, it brings a lot of trust.",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "Speed comes from removing roadblocks, not pushing people harder",
+      "context": "Helping product teams move faster in competitive environments",
+      "evidence": "My fundamental approach to solving that is to ensure that the product leads who are working on these capabilities can instantly raise their hand and call out that there are challenges that they are running into. Then the job of the leadership team... is to essentially go and quickly resolve those issues.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Cross-cultural empathy as core competency",
+      "description": "Global teams practice empathy both internally and externally to understand diverse perspectives and incorporate them into product decisions",
+      "evidence": "Practicing empathy to gain insights... given our distributed nature... we have to make sure that we actually practice that internally.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Miro Connect community showcasing",
+      "description": "Bi-weekly informal sessions where product teams present work to each other, leading to spontaneous collaboration and knowledge sharing",
+      "evidence": "Every other Friday... you've got a bunch of product teams sitting around tables... people are coming in, they're having a good time... teams that are actually showing all the amazing work... this engineer had actually worked on that particular problem in their prior life... in the next three or four hours goes and codes the entire thing.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Rolling roadmap with confidence intervals",
+      "description": "6-month rolling roadmaps updated every 3 months with 80% confidence for first 3 months, 50% for months 4-6, allowing flexibility while meeting enterprise needs",
+      "evidence": "We have a rolling six month roadmap that gets updated every three months and the first three months of that roadmap, we have a 80% position level... For the next three months... is 50%.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Quality through pattern recognition rather than documentation",
+      "description": "Use classification and examples to build shared understanding of quality standards rather than lengthy documentation",
+      "evidence": "We had a bunch of our leaders go and write documents, really long documents... It felt like it was a very heavy way of solving that problem. Then we just came up with this approach, which is like, 'What's great versus not great' and just start classifying it."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Competition should be a primary consideration in product strategy, not ignored in favor of only focusing on customers",
+    "Speed is more important than perfection when building new experiences in competitive markets",
+    "Quality can be taught through classification examples rather than detailed documentation",
+    "Product marketing should be embedded directly in product teams, not separate",
+    "Six-month OKRs work better than quarterly for giving teams sufficient execution time"
+  ],
+  "actionable_takeaways": [
+    "Create a simple product motto (like 'deliver customer value faster with high quality') and align all processes, reviews, and rewards to it",
+    "Track cycle times from idea to impact across standardized project stages and share benchmarks transparently across teams",
+    "Implement monthly binary quality reviews where leadership classifies shipped features as high/low quality to build pattern recognition",
+    "Establish regular forums (like Miro Connect) for cross-team knowledge sharing and spontaneous collaboration",
+    "Use rolling 6-month roadmaps with confidence intervals rather than rigid quarterly planning",
+    "Practice Design Sprints for rapid validation before building new features",
+    "Ask empathetic questions to understand decision-making reasoning rather than just outcomes",
+    "Create dual accountability: drive accountability with peers, drive improvement with direct reports"
+  ],
+  "recommended_resources": [
+    {
+      "title": "When Breath Becomes Air by Paul Kalanithi",
+      "context": "Recommended by Varun as an emotional, impactful read"
+    },
+    {
+      "title": "Amp It Up by Frank Slootman",
+      "context": "Referenced for creating urgency and acceleration in organizations"
+    },
+    {
+      "title": "Hit Refresh by Satya Nadella",
+      "context": "Philosophical inspiration for leadership approach"
+    },
+    {
+      "title": "Design Sprint framework by Jake Knapp",
+      "context": "Used extensively at Miro for rapid validation of new concepts"
+    },
+    {
+      "title": "Ted Lasso TV show",
+      "context": "Varun's recent favorite for positive, uplifting leadership messages"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__varun-parmar",
+    "input_tokens": 22241,
+    "output_tokens": 3175,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

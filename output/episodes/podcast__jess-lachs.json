@@ -1,0 +1,204 @@
+{
+  "episode_title": "Building a world-class data org | Jessica Lachs (VP of Analytics and Data Science at DoorDash)",
+  "episode_date": "2024-07-14",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Jessica Lachs",
+    "role": "VP of Analytics and Data Science at DoorDash",
+    "expertise_areas": [
+      "data analytics",
+      "data science",
+      "organizational structure",
+      "metrics design",
+      "marketplace dynamics"
+    ],
+    "background": "10+ years at DoorDash, first GM responsible for launching new markets, founded GiftSimple startup, started in investment banking at Lehman Brothers, self-taught data scientist who built one of tech's largest data teams"
+  },
+  "core_topics": [
+    "Data organization structure and centralized vs embedded models",
+    "Hiring and building high-performing data teams",
+    "Metrics design and incentive alignment",
+    "Business impact through analytics",
+    "Early DoorDash culture and extreme ownership",
+    "Global data team management",
+    "AI integration in analytics workflows"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Central Analytics Model",
+      "description": "A centralized reporting structure for analytics teams organized in pods that map to business functions, rather than embedding analysts within business units",
+      "application": "Analytics team reports through central org but works embedded with partner teams, sharing same goals and incentives",
+      "evidence": "I believe a central model, a center of excellence is superior... we have a central analytics team, but we are divided up into pods that map perfectly with how product engineering, operations marketing are structured",
+      "source_attribution": "Jessica Lachs"
+    },
+    {
+      "name": "Proxy Metrics Framework",
+      "description": "Find short-term metrics that can be measured and moved quickly while driving long-term business outcomes",
+      "application": "Instead of goaling on retention (hard to move short-term), identify and goal on the inputs that drive retention",
+      "evidence": "Ultimately, you want to find a short-term metric you can measure that drives a long-term output. Retention is a terrible thing to goal on. It's almost impossible to drive in a meaningful way in a short term",
+      "source_attribution": "Jessica Lachs"
+    },
+    {
+      "name": "Common Currency Translation",
+      "description": "Quantify all business levers in terms of a common metric to enable trade-off decisions across teams",
+      "application": "Translate all initiatives into Gross Order Value (GOV) and volume to compare effectiveness of different investments",
+      "evidence": "we spend a lot of time quantifying things in terms of a common currency... if I were to lower price by a dollar, what would I get in terms of volume? Well, what if I lowered delivery times by a minute?",
+      "source_attribution": "Jessica Lachs"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Analytics should be a business impact driving function with a seat at the table, not just a service function",
+      "reasoning": "Service-oriented analytics teams that just answer questions through tickets don't drive meaningful business impact. Analytics needs to find opportunities and recommend actions, not just explain what happened.",
+      "context": "Many companies treat analytics as a support function that answers questions rather than as strategic business partners",
+      "evidence": "For me, analytics is a business impact driving function and not purely a service function, not just answering the why, but answering the, 'What do we do now that we know this?'",
+      "applicability": "Any company looking to maximize the impact of their data investments"
+    },
+    {
+      "insight": "Averages can be incredibly misleading - look for bimodal distributions and edge cases",
+      "reasoning": "Business metrics often hide important segments. What appears as poor average performance may actually be great performance from one group dragged down by problematic behavior from another group.",
+      "context": "DoorDash's referral channel appeared to underperform on average, but investigation revealed fraud was dragging down otherwise strong performance",
+      "evidence": "referral as a channel was a bit misleading when you would look at the average... it was really a bimodal distribution and you had one group of really great consumers who were referring other really great consumers, and the payback on those consumers was really strong",
+      "applicability": "Any business analyzing channel performance, customer segments, or marketing effectiveness"
+    },
+    {
+      "insight": "Focus on fail states and edge cases even when they're rare",
+      "reasoning": "Rare terrible experiences like never-delivered orders cause disproportionate damage through churn and costs, but get missed when looking at averages. They're invisible in aggregate metrics but critical to business health.",
+      "context": "DoorDash's never-delivered orders are extremely rare but cause significant churn and operational costs",
+      "evidence": "just because something doesn't happen frequently doesn't mean that it's not important... this is leading directly to churn and it's also costing a lot of money far more than its frequency would suggest",
+      "applicability": "Marketplace businesses, any company with critical failure modes that impact customer retention"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Referral channel optimization through fraud detection",
+      "details": "Deep dive revealed referral channel had bimodal distribution - legitimate referrals performed very well, but fraud from people posting codes online dragged down averages. Solution included better fraud checks and caps.",
+      "evidence": "we uncovered a lot of fraudulent behavior through this deep dive... you had this other group of consumers that were not as good people who were posting referral codes online",
+      "metrics_mentioned": [
+        "payback period",
+        "engagement rates",
+        "referral fraud rates"
+      ]
+    },
+    {
+      "topic": "Never Delivered metric as edge case focus",
+      "details": "Created specific goals around eliminating rare but expensive failure cases that cause churn and high operational costs despite low frequency",
+      "evidence": "we have part of our quality analytics team... Their goal is to eradicate Never Delivered",
+      "metrics_mentioned": [
+        "Never Delivered rate",
+        "churn from failed deliveries",
+        "operational costs of failures"
+      ]
+    },
+    {
+      "topic": "Common currency framework for cross-functional optimization",
+      "details": "All business levers quantified in terms of Gross Order Value and volume to enable trade-off decisions between marketing, logistics, product improvements",
+      "evidence": "We measure things in terms of GOV, so Gross Order Value, and also volume... we are able to look across the whole business and figure out what is the right mix of actions to take",
+      "metrics_mentioned": [
+        "Gross Order Value (GOV)",
+        "order volume",
+        "price elasticity",
+        "delivery time impact"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "You don't need formal training to succeed in a technical field if you focus on solving problems",
+      "context": "Jessica became a data scientist out of necessity at DoorDash despite having an art/finance background, learning SQL and Python to solve business problems",
+      "evidence": "I became a data scientist out of necessity. I completely self-taught in terms of SQL and Python and I did it because there was a need at DoorDash",
+      "level": "general"
+    },
+    {
+      "lesson": "Extreme ownership means doing whatever needs to be done regardless of job title",
+      "context": "Early DoorDash culture where everyone took responsibility for outcomes, from taking out garbage to doing customer support during outages",
+      "evidence": "Yes, you are a data scientist, but your goal is to figure out what's happening. And if that means that you're going to pick up the phone and call customers, then that is what you're going to do",
+      "level": "general"
+    },
+    {
+      "lesson": "Communicate trade-offs explicitly when managing priorities and saying no",
+      "context": "Managing constant requests for ad-hoc analysis while maintaining time for strategic work",
+      "evidence": "always share the trade-offs. Don't suffer in silence... bring it up and say, 'Hey, this is what I was planning to do. If you want me to do this extra new thing, then one of these other things is going to have to drop'",
+      "level": "manager"
+    },
+    {
+      "lesson": "Hire for curiosity and diversity of backgrounds, not just technical skills",
+      "context": "Building teams with different expertise areas and company stage experiences to create learning opportunities",
+      "evidence": "You can't teach curiosity... Somebody who is just self-motivated to pull on the threads when they find them... we are a net importer of talent as opposed to a net exporter of talent",
+      "level": "director"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Customer-First Crisis Response",
+      "description": "During major outages, entire company drops everything to do customer support, with leadership participating directly in damage control",
+      "evidence": "there was a huge site outage and the whole company... jumped online to do customer support, to answer the phones, to make sure that folks were getting refunds",
+      "stage": "general"
+    },
+    {
+      "pattern": "WeDash Program",
+      "description": "Quarterly program where all employees experience the product as dashers or do customer support to build empathy and catch bugs",
+      "evidence": "four times a year all the employees go out and go dashing or do customer support... it's important because you get to use the product, you build empathy with all the audiences",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Office Hours Model",
+      "description": "Analytics team provides regular open office hours for company-wide support, teaching, and collaboration rather than just handling tickets",
+      "evidence": "we started... eight years ago... we would go sit in a room and we'd say, 'Come on in and we'll help you with anything you need help with. We'll help teach you SQL'",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Simplicity over perfection in metrics design",
+      "description": "Choose simple, understandable metrics over complex composite scores that nobody can interpret or act on",
+      "evidence": "I always encourage folks, just pick something simple, even if it's not perfect and your composite would be more perfect. If people understand it... it's going to be a much better metric"
+    },
+    {
+      "principle": "Hackathons for exploratory data work",
+      "description": "Carve out dedicated time through hackathons for self-directed analysis to find opportunities beyond immediate business requests",
+      "evidence": "We would do hackathons for our team to carve out days to just go and look into these really interesting things and find opportunities"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Centralized data organizations are superior to embedded models despite conventional wisdom favoring embedded teams",
+    "Retention is a terrible metric to goal on because it's impossible to drive in the short term",
+    "Composite metrics with coefficients are usually worse than simple metrics people can understand",
+    "You should actively goal teams on eliminating rare edge cases and failure modes",
+    "Sleep can solve complex business problems - put down difficult decisions and revisit after sleeping"
+  ],
+  "actionable_takeaways": [
+    "Set up regular hackathons for your data team to explore self-directed opportunities",
+    "Create goals around eliminating edge cases and failure modes, not just improving averages",
+    "Translate all business initiatives into a common currency metric for comparison",
+    "When someone asks for urgent ad-hoc analysis, explicitly discuss what existing priorities would be dropped",
+    "Look for bimodal distributions when a metric seems to underperform - there may be hidden segments",
+    "Interview candidates with case studies that have intentional errors to test curiosity",
+    "Implement regular 'office hours' for data teams to provide company-wide education and support",
+    "Hire data people from different backgrounds and company stages for complementary skills"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Rose Code by Kate Quinn",
+      "context": "Historical fiction about women code breakers in WWII, recommended by Jessica for problem-solving themes"
+    },
+    {
+      "title": "Libby app",
+      "context": "For accessing books through public libraries, recommended as alternative to book purchasing"
+    },
+    {
+      "title": "Korean sunscreens (Beauty of Joseon brand)",
+      "context": "Superior sunscreen products mentioned as favorite recent discovery"
+    },
+    {
+      "title": "The West Wing (TV series)",
+      "context": "Frequently re-watched series for shutting down brain after work"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__jess-lachs",
+    "input_tokens": 19711,
+    "output_tokens": 3051,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

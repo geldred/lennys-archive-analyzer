@@ -1,0 +1,169 @@
+{
+  "episode_title": "Building a referrals program",
+  "episode_date": "2020-03-03",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product growth",
+      "marketplace strategy",
+      "referral programs",
+      "supply growth"
+    ],
+    "background": "Former Airbnb growth PM who led supply growth work and oversaw the host referrals program, taking it from nascent to the biggest driver of attributable supply growth"
+  },
+  "core_topics": [
+    "Referral program design and implementation",
+    "Marketplace growth strategies",
+    "Growth metrics and optimization",
+    "User incentive structures",
+    "Program scalability and efficiency"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "WHAT-WHY-WHO-HOW Referral Framework",
+      "description": "A structured approach to building referral programs covering definition, rationale, target audience, and implementation",
+      "application": "Use this framework to systematically evaluate and build referral programs from concept to execution",
+      "evidence": "Below, you'll find the WHAT, WHY, WHO, and HOW of referral programs, along with a bunch of pro tips.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Three-Phase Referral Program Evolution",
+      "description": "Progressive development of referral programs: 1) It exists (basic functionality), 2) Optimized (improved conversion), 3) Expanded (scaled and personalized)",
+      "application": "Build referral programs incrementally, starting simple and adding sophistication based on learnings",
+      "evidence": "At Airbnb, we went through three phases: 1. It exists! 2. Optimized (on the guest side) 3. Expanded (to host side)",
+      "source_attribution": "Airbnb referral program team"
+    },
+    {
+      "name": "Five-Factor Referral Optimization Model",
+      "description": "Framework for optimizing referral programs across five dimensions: Eligibility, Discoverability, Motivation, Conversion, and Efficiency",
+      "application": "Use these five factors as optimization levers to systematically improve referral program performance",
+      "evidence": "Ways to optimize referrals: 1. Eligibility: Who is allowed to send referrals? 2. Discoverability: Do users know it exists? 3. Motivation: Do users have a reason to spend time on this? 4. Conversion: Do users invite the right (and enough) people? 5. Efficiency: Incremental revenue divided by incremental spend.",
+      "source_attribution": "Lenny Rachitsky/Airbnb"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Referral programs only work when there's already strong word-of-mouth growth",
+      "reasoning": "Referral incentives amplify existing behavior rather than create new behavior. If users aren't already recommending your product organically, adding incentives won't change that fundamental lack of product-market fit or user satisfaction.",
+      "context": "Companies considering whether to invest in building a referral program",
+      "evidence": "The added incentive that a referral program offers simply adds fuel to an existing fire. I haven't seen referrals work when there wasn't strong existing WOM.",
+      "applicability": "All product types, especially important for marketplaces and consumer products"
+    },
+    {
+      "insight": "Referral programs are most effective for products requiring trust",
+      "reasoning": "When a product involves risk or uncertainty, recommendations from trusted sources carry more weight and conversion power than traditional marketing channels.",
+      "context": "Products that are 'scary' to use or involve personal risk",
+      "evidence": "Referrals and WOM are highest leverage when your product is a little bit scary to use (e.g. staying in a stranger's home, leaving your dog with someone you just met), and benefit from someone they trust recommending it.",
+      "applicability": "Sharing economy platforms, financial services, healthcare, childcare, and other high-trust products"
+    },
+    {
+      "insight": "Referral program success requires meaningful network density among your users",
+      "reasoning": "If your users don't naturally know many potential users, the referral funnel will be fundamentally constrained regardless of incentive size.",
+      "context": "B2B vs consumer products and specialized vs general use cases",
+      "evidence": "Airbnb hosts know other folks with homes, and Dropbox users have friends who would love cheap cloud storage. On the other hand, a head of HR may not know a ton of other heads of HR. Referral programs are most effective when your customers are consumers or small business owners (not enterprises).",
+      "applicability": "Consumer and SMB products rather than enterprise software"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Referral program impact benchmarks",
+      "details": "At successful companies, referrals drive 15-50% of new user growth and were the second most common early growth lever for marketplace supply",
+      "evidence": "At companies where referrals work best (see below for more on this), anywhere from 15% to 50% of their new user growth comes from referrals.",
+      "metrics_mentioned": [
+        "15-50% new user growth from referrals",
+        "<10% user conversion rate"
+      ]
+    },
+    {
+      "topic": "Referral conversion expectations",
+      "details": "Less than 10% of existing users will successfully convert a referral, requiring substantial user base for meaningful impact",
+      "evidence": "Expect less than 10% of your users to convert a successful referral.",
+      "metrics_mentioned": [
+        "<10% conversion rate"
+      ]
+    },
+    {
+      "topic": "Airbnb referral program metrics structure",
+      "details": "Two-tier metrics approach with output metrics (business impact) and input metrics (program mechanics)",
+      "evidence": "Output metrics: 1. New listings (that came through a referral) 2. Bookings (to a listing that came through a referral). Input: 1. Visits to the referral landing page 2. Total invites sent 3. Invites sent per user 4. Conversion of an invite to signup 5. Cost efficiency of the program",
+      "metrics_mentioned": [
+        "$25 flat-fee travel credit",
+        "$75 travel credit",
+        "$100 for referer",
+        "$50 for referee"
+      ]
+    },
+    {
+      "topic": "Incentive plateau effect",
+      "details": "Doubling referral bonuses doesn't necessarily double results - there's a point of diminishing returns where additional incentive doesn't drive proportional behavior change",
+      "evidence": "We tested doubling the bonus in some markets and found that it occasionally didn't make a big dent. Our takeaway was that there's a point at which you aren't going to motivate people any further (while still having positive ROI on the program).",
+      "metrics_mentioned": [
+        "doubling the bonus"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Small teams can drive massive growth impact with the right program",
+      "context": "Building and scaling referral programs with minimal resources",
+      "evidence": "It takes a very small team to build and operate a referrals program. At Airbnb, we initially had just three people (eng, design, PM), and you can get started with even less.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Dedicated team ownership for growth programs",
+      "description": "Successful referral programs require dedicated resources rather than being a side project",
+      "evidence": "Dedicated resources: Fully dedicated a team to this program",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Persistent discoverability across all touchpoints",
+      "description": "Don't expect users to immediately discover, understand, and act on referral opportunities - repeat the pitch everywhere",
+      "evidence": "Pitch referrals everywhere: Don't expect your users to immediately (1) discover, (2) understand, and (3) be motivated to refer friends. Repeat the pitch at every touch-point, highlighting the incentive, and don't rely on one-off campaigns."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Doubling referral incentives doesn't necessarily double results due to motivation plateau effects",
+    "Cash incentives can be more effective than product credits for certain user segments",
+    "Referral programs require fraud prevention systems that make fraud more expensive than the potential benefit"
+  ],
+  "actionable_takeaways": [
+    "Do the math on your existing user base - you need thousands of users to drive meaningful referral volume",
+    "Test your referral incentive with actual users before building the program to ensure it's genuinely motivating",
+    "Start with basic functionality (phase 1) before investing in optimization",
+    "Include referral pitches at multiple touchpoints throughout your product experience",
+    "Calculate cannibalization rates - not all referred users are truly incremental",
+    "Build fraud prevention into your referral system from the start",
+    "Involve a data scientist in the planning and iteration process",
+    "Track both output metrics (business impact) and input metrics (program mechanics)"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Referrals At Airbnb: Driving Sustainable & Scalable Growth with Jimmy Tang and Gustaf Alstromer",
+      "context": "Video deep-dive into Airbnb's referral program approach"
+    },
+    {
+      "title": "Hacking Word-of-Mouth: Making Referrals Work for Airbnb",
+      "context": "Medium article on Airbnb's technical implementation of referrals"
+    },
+    {
+      "title": "Under the Microscope: How Airbnb Thinks About Product/Market Fit, Team & More",
+      "context": "Video on Airbnb's broader product strategy including referrals"
+    },
+    {
+      "title": "How Airbnb Built One Of The Most Successful Referral Programs Ever",
+      "context": "CloudSponge case study analysis of Airbnb's referral program"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__building-a-referrals-program",
+    "input_tokens": 3517,
+    "output_tokens": 2523,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

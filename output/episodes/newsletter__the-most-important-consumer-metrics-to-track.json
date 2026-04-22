@@ -1,0 +1,162 @@
+{
+  "episode_title": "The most important consumer metrics to track",
+  "episode_date": "2021-11-23",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "consumer metrics",
+      "product strategy",
+      "growth analytics",
+      "subscription business models"
+    ],
+    "background": "Former growth PM at Airbnb, now writes influential newsletter for product leaders and advises companies on growth and product strategy"
+  },
+  "core_topics": [
+    "Consumer business metrics frameworks",
+    "Subscription business models (trial-based and freemium)",
+    "Ad-based product metrics",
+    "Marketplace metrics",
+    "Direct-to-consumer (DTC) metrics",
+    "Growth spend efficiency and retention",
+    "North star metric selection"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Five Consumer Business Model Framework",
+      "description": "A classification system that groups consumer businesses into five distinct models based on monetization strategy: trial-based subscription, freemium subscription, ad-based, marketplaces, and DTC",
+      "application": "Use this framework to identify your business model first, then apply the corresponding metrics framework for that model type",
+      "evidence": "There are many types of consumer businesses, and the metrics you focus on depend heavily on the type of consumer product you're building. In particular, how you make money.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Metric Focus Prioritization Principle",
+      "description": "The principle of narrowing focus to 2-3 metrics that most directly drive business success rather than tracking everything",
+      "application": "Start with the suggested metrics for your business model, then focus on the specific levers that most impact your business health and growth",
+      "evidence": "Try to narrow in on the two or three metrics that most directly drive your business's success. I've learned this lesson many times over: greater focus leads to greater impact.",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Consumer metric selection should be driven by monetization model, not product category",
+      "reasoning": "Different monetization models have different success drivers (e.g., trial conversion vs. engagement vs. transaction frequency), which requires different measurement approaches",
+      "context": "Product teams often track generic engagement metrics without considering how their business model creates value",
+      "evidence": "the metrics you focus on depend heavily on the type of consumer product you're building. In particular, how you make money",
+      "applicability": "All consumer businesses across different stages and categories"
+    },
+    {
+      "insight": "Freemium models require tracking both user and customer metrics separately",
+      "reasoning": "Freemium models have two distinct funnels - free user engagement and conversion to paid - each requiring different optimization approaches",
+      "context": "Many freemium businesses focus only on paying customer metrics and miss optimizing the free user experience",
+      "evidence": "Freemium-based subscription products generally succeed through building large pools of free users (generally through WOM/virality), a high-enough conversion rate from free to paid, and high retention",
+      "applicability": "Freemium subscription businesses like Duolingo, Spotify"
+    },
+    {
+      "insight": "Ad-based products should prioritize engagement intensity over absolute user counts",
+      "reasoning": "Ad revenue depends on engaged users who generate repeated impressions, making DAU/MAU ratio more important than total DAU",
+      "context": "Many social/content products focus on vanity metrics like total users rather than engagement quality",
+      "evidence": "Ad-based products generally succeed through virality-driven (aka cheap) user growth, large percentages of daily/weekly engagement, and high retention",
+      "applicability": "Social media, content platforms, and other ad-monetized consumer products"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Trial-based subscription metrics hierarchy",
+      "details": "Six core metrics: trials growth, conversion rate, customer retention (Month 1/3/6), MRR, CAC for trials, and payback period",
+      "evidence": "Trial-based subscription products generally succeed through low acquisition costs, a high conversion rate from trial to paid, and high retention",
+      "metrics_mentioned": [
+        "Month 1/3/6 cohort retention",
+        "CAC",
+        "MRR",
+        "conversion rate"
+      ]
+    },
+    {
+      "topic": "Freemium conversion timing benchmark",
+      "details": "Track percentage of free users converting to paid customers within 1-3 months as a key conversion metric",
+      "evidence": "Conversion: % of free users that end up converting to customers after 1-3 months",
+      "metrics_mentioned": [
+        "1-3 months conversion rate"
+      ]
+    },
+    {
+      "topic": "Ad-based engagement intensity measurement",
+      "details": "Use L7/L30 or DAU/MAU ratios to measure engagement intensity rather than just absolute user counts",
+      "evidence": "Intensity: DAU/MAU, WAU/MAU, or L7/L30",
+      "metrics_mentioned": [
+        "DAU/MAU",
+        "WAU/MAU",
+        "L7/L30"
+      ]
+    },
+    {
+      "topic": "Marketplace dual-sided retention tracking",
+      "details": "Track both buyer and supplier retention separately at Month 1/3/6 intervals since marketplace health depends on both sides",
+      "evidence": "Buyer retention: Month 1/3/6 purchaser retention and Supply retention: Month 1/3/6 supply cohort retention",
+      "metrics_mentioned": [
+        "Month 1/3/6 retention"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Greater focus on fewer metrics leads to greater business impact",
+      "context": "Learning from experience tracking too many metrics across different business contexts",
+      "evidence": "I've learned this lesson many times over: greater focus leads to greater impact",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Metrics Framework Adaptation by Business Model",
+      "description": "Different consumer business models require fundamentally different metric frameworks aligned with their success drivers and monetization mechanisms",
+      "evidence": "Don't look at these suggestions as the one and only answer. Instead, use them as a starting point. As you learn more about what levers most impact the health and growth of your business (e.g. retention, margins, acquisition, etc.), focus on those",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Focus on 2-3 metrics rather than comprehensive dashboards for better business impact",
+    "Freemium businesses should track free user metrics as seriously as paying customer metrics",
+    "Ad-based products should prioritize engagement intensity (DAU/MAU) over absolute user growth"
+  ],
+  "actionable_takeaways": [
+    "Identify your specific consumer business model first (trial subscription, freemium, ad-based, marketplace, or DTC)",
+    "Implement the core metrics framework for your identified business model",
+    "Focus on 2-3 metrics that most directly drive your business success rather than tracking everything",
+    "For freemium businesses, separately track both free user engagement and paid conversion metrics",
+    "For ad-based products, prioritize DAU/MAU or L7/L30 ratios over absolute user counts",
+    "For marketplaces, track both buyer and supplier retention at Month 1/3/6 intervals",
+    "Calculate payback period or CAC/LTV for growth spend efficiency across all paid acquisition"
+  ],
+  "recommended_resources": [
+    {
+      "title": "What is good retention? - Lenny's Newsletter Issue 29",
+      "context": "Referenced as further study on retention benchmarks"
+    },
+    {
+      "title": "DTC Metrics, Explained by Zachariah Reitano",
+      "context": "Deep dive on direct-to-consumer business metrics"
+    },
+    {
+      "title": "10 Factors to Consider When Evaluating Consumer Subscriptions by Nikhil Basu Trivedi",
+      "context": "Additional framework for subscription business evaluation"
+    },
+    {
+      "title": "The Power User Curve by Andrew Chen",
+      "context": "Referenced for understanding L7/L30 engagement intensity metrics"
+    },
+    {
+      "title": "Choosing Your North Star Metric by a16z",
+      "context": "Guide for selecting primary business metrics"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__the-most-important-consumer-metrics-to-track",
+    "input_tokens": 3873,
+    "output_tokens": 2124,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

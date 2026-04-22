@@ -1,0 +1,82 @@
+{
+  "episode_title": "An inside look at how CNN builds product",
+  "episode_date": "2023-02-23",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Upasna Gautam",
+    "role": "Product Manager at CNN",
+    "expertise_areas": [
+      "News product management",
+      "Content management systems",
+      "Newsroom operations",
+      "Mindfulness in product work"
+    ],
+    "background": "Product manager at CNN leading the team responsible for the content management system that journalists use to write and publish stories. Active in elevating product management discipline in newsrooms through News Product Alliance. Also a longtime meditation and mindfulness teacher."
+  },
+  "core_topics": [
+    "News product management",
+    "Breaking news operations",
+    "Content management systems",
+    "Journalist-product team collaboration",
+    "Mindfulness in product work",
+    "Newsroom product processes"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Breaking News Pivot Framework",
+      "description": "A mental model for handling unexpected disruptions in news environments where breaking news takes priority over all planned activities",
+      "application": "Always maintain backup plans and buffers when working in news environments, expect planned sessions to be cancelled, and build flexibility into product processes",
+      "evidence": "You can be frustrated, absolutely it's frustrating. But we always have to have the ability to A, pivot of course, but also have backup and buffers in those types of scenarios.",
+      "source_attribution": "Upasna Gautam"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "In news product management, breaking news will always override planned product activities and user research",
+      "reasoning": "Breaking news is the core business priority → editors must prioritize coverage over other activities → product teams must design processes around this reality",
+      "context": "Managing product development in newsroom environments where editorial priorities can change instantly",
+      "evidence": "It happens all the time, right? That is the nature of breaking news. I mean, you have to be ready to pivot at the drop of a hat.",
+      "applicability": "News organizations, media companies, and any product serving time-sensitive content creators"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Product managers in news environments must build emotional resilience and accept that frustration from cancelled plans is natural but manageable",
+      "context": "Dealing with frequent disruptions to planned user research and product activities due to breaking news",
+      "evidence": "You can be frustrated, absolutely it's frustrating. But we always have to have the ability to A, pivot of course, but also have backup and buffers in those types of scenarios.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Editorial-First Product Operations",
+      "description": "In news organizations, editorial priorities must always take precedence over product development activities, requiring flexible and resilient product processes",
+      "evidence": "I had a big working session planned with my users to do research with them, or do user testing, and breaking news breaks, and it takes so much time and effort to gather a team of editors across the globe to do a user testing session. And when breaking news happens, they have to prioritize that over everything.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Mindfulness and meditation practices can be directly applicable and beneficial for product management work",
+    "In news organizations, product teams should expect and design around constant disruption rather than trying to minimize it"
+  ],
+  "actionable_takeaways": [
+    "Always build backup plans and buffers into your product processes when working in time-sensitive environments",
+    "Accept that frustration from cancelled plans is normal and focus on building pivot capabilities",
+    "When coordinating with global teams, expect that breaking news or urgent priorities may override scheduled sessions",
+    "Consider incorporating mindfulness practices into your product management routine for better resilience"
+  ],
+  "recommended_resources": [
+    {
+      "title": "News Product Alliance",
+      "context": "Organization mentioned by Lenny as where Upasna works to elevate product management discipline within newsrooms"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__upasna-gautam",
+    "input_tokens": 1635,
+    "output_tokens": 1038,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

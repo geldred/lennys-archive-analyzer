@@ -1,0 +1,175 @@
+{
+  "episode_title": "How to get better at influence",
+  "episode_date": "2022-09-20",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "Product Management",
+      "Growth",
+      "Leadership",
+      "Influence"
+    ],
+    "background": "Former Airbnb growth PM who worked on initiatives like the Superhost program, now writes influential newsletter on product management and strategy"
+  },
+  "core_topics": [
+    "Influence and persuasion for product managers",
+    "Building trust and credibility",
+    "Authority vs influence in leadership",
+    "Evidence-based decision making",
+    "Relationship building and likability",
+    "Goal alignment strategies",
+    "Leadership through influence"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Trust Battery Framework",
+      "description": "Trust exists on a spectrum rather than as an on/off switch. You can charge your battery by doing trust-building actions and tap into reserves when you need people to trust you.",
+      "application": "Build trust through consistent actions like keeping commitments, listening, helping others, and assuming good intentions. Use this accumulated trust when you need influence.",
+      "evidence": "People sort of think about trust as almost an on/off kind of thing. Like, I trust my mother, I don't trust the NSA. But it's really a gradient … with a lot of different points on [the] spectrum.",
+      "source_attribution": "Tobi Lütke (CEO of Shopify)"
+    },
+    {
+      "name": "Seven Influence Strategies Framework",
+      "description": "A comprehensive approach to building influence through: making their goals your goals, charging your trust battery, helping them see what you see, showing success, bringing evidence, leveraging authority, and being likable.",
+      "application": "Apply these strategies systematically to increase your ability to lead without formal authority, particularly useful for product managers who need to influence across functions.",
+      "evidence": "The best product leaders are incredibly good at the art of influence. Just look at any effective leader within your organization—they are almost certainly the best at getting done what they want done.",
+      "source_attribution": "Lenny Rachitsky (synthesized framework)"
+    },
+    {
+      "name": "Goal Alignment Strategy",
+      "description": "Frame your requests in terms of what the other person wants to achieve, rather than your own goals. Connect your objectives to their motivations and incentives.",
+      "application": "Before asking someone to do something, reflect on their motivations and frame your ask around how it will help them hit their goals, move faster, help the company, make customers happier, or help them individually.",
+      "evidence": "Talk to someone about themselves and they'll listen for hours.",
+      "source_attribution": "Dale Carnegie"
+    },
+    {
+      "name": "Slow is Fast Principle",
+      "description": "Taking time to help people truly understand your perspective leads to more committed and lasting agreement than rushing them into quick decisions.",
+      "application": "Loop colleagues in early, explain the why, invite them to kickoffs, address their objections, and give them a chance to provide input rather than jumping straight to the ask.",
+      "evidence": "With people, slow is fast and fast is slow. Rush people into a quick decision, and they'll either quickly change their mind or it'll later likely blow up in your face.",
+      "source_attribution": "Stephen Covey"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product managers have more authority than they realize, but leading by authority alone isn't effective",
+      "reasoning": "While PMs do have implicit authority at most companies, the best product leaders combine this with strong influence skills to be more effective",
+      "context": "Common PM challenge of feeling like they have no authority",
+      "evidence": "PMs at most companies actually do have more authority than other functions. Though not explicit, it's usually there. Nevertheless, leading by authority alone isn't ever a great idea",
+      "applicability": "All product management roles, especially those in matrix organizations"
+    },
+    {
+      "insight": "Evidence-driven influence is more powerful than personal opinion",
+      "reasoning": "Hard data and research findings provide objective basis for decisions, removing personal bias from influence attempts",
+      "context": "Convincing stakeholders to support product decisions or changes",
+      "evidence": "Often we think someone disagrees with us because of a personal issue, when in reality you just don't have a convincing case.",
+      "applicability": "Product decisions requiring stakeholder buy-in, especially high-risk changes"
+    },
+    {
+      "insight": "Past success creates compound influence effects",
+      "reasoning": "Demonstrating consistent success builds credibility that makes future influence attempts more effective, as people trust your judgment",
+      "context": "Building long-term influence as a product leader",
+      "evidence": "If you've often been right before (e.g. have hit your goals, shipped great stuff, made the right calls), people are more likely to trust that you know what you're doing, and go along with your suggestions.",
+      "applicability": "Career progression for product managers, especially moving to senior roles"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "A/B testing for stakeholder buy-in",
+      "details": "Used A/B testing promise to convince search team to add Superhost badges, framing it around their goal of increasing conversion rather than host retention goals",
+      "evidence": "I told them this had a good shot at actually increasing conversion, and that we would run a specific A/B test to find out. They finally agreed, the results ended up being positive, and everyone was happy.",
+      "metrics_mentioned": [
+        "guest-side conversion",
+        "host retention",
+        "host engagement"
+      ]
+    },
+    {
+      "topic": "Review system optimization",
+      "details": "Changed Airbnb review system to only show reviews after both parties submitted theirs, leading to more honest reviews and higher review completion rates",
+      "evidence": "It not only increased review honesty, it also increased the percentage of people who left a review 📈",
+      "metrics_mentioned": [
+        "review honesty",
+        "percentage of people who left a review"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Influence skills compound over time through consistent success",
+      "context": "Observing how senior PMs can get things done more easily than junior ones",
+      "evidence": "This is why more-senior PMs can get things done more easily a lot of times—they've shown success many times. The more you succeed, the more influence you'll have.",
+      "level": "general"
+    },
+    {
+      "lesson": "Relying too heavily on borrowed authority diminishes your own influence",
+      "context": "Using support from executives or influential people to get things done",
+      "evidence": "The more you rely on authority, the more your authority fades. You start to become just a middle person, without your own voice or decision-making powers.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Likability significantly impacts influence effectiveness",
+      "context": "Understanding that people are more persuaded by those they like",
+      "evidence": "The more you like someone, the more you'll be persuaded by them. Winning friends begins with friendliness.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Early stakeholder engagement",
+      "description": "Bring key stakeholders on your thought journey from the beginning rather than presenting finished conclusions",
+      "evidence": "When you're starting on a project, think ahead to who may end up being involved. Start informally bringing them on your thought journey.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Cross-functional goal alignment",
+      "description": "Frame initiatives in terms of what other teams care about rather than your team's metrics",
+      "evidence": "Initially, my pitch was around my team's goals: increasing host retention and host engagement. But after a bit of back-and-forth, I adjusted my pitch to focus on what I knew the search team cared about most: increasing guest-side conversion.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Product managers actually have more authority than they think they do at most companies",
+    "Being likable is one of the most powerful ways to build influence, not just a nice-to-have",
+    "Taking more time to convince people (slow is fast) leads to better outcomes than quick decisions"
+  ],
+  "actionable_takeaways": [
+    "Before making any request, spend 10 seconds reflecting on what the other person wants and frame your ask accordingly",
+    "Identify specific ways to charge your trust battery this week with influential people",
+    "When facing influence challenges, ask the person what evidence would convince them",
+    "Start looping in stakeholders early in projects rather than presenting finished conclusions",
+    "Track and highlight your successes more consistently to build credibility for future influence attempts",
+    "Practice one likability behavior from the list: smile, ask about people's lives, give compliments, etc."
+  ],
+  "recommended_resources": [
+    {
+      "title": "Influence: The Psychology of Persuasion by Robert B. Cialdini",
+      "context": "Referenced as foundational reading for understanding influence principles"
+    },
+    {
+      "title": "How to Win Friends and Influence People by Dale Carnegie",
+      "context": "Quoted throughout for principles on likability and influence"
+    },
+    {
+      "title": "The 7 Habits of Highly Effective People by Stephen Covey",
+      "context": "Source of the 'slow is fast' principle for influence"
+    },
+    {
+      "title": "Great at Work: The Hidden Habits of Top Performers by Morten T. Hansen",
+      "context": "Listed as further study for influence skills"
+    },
+    {
+      "title": "Tobi Lütke: The Trust Battery by The Knowledge Project",
+      "context": "Podcast episode explaining the trust battery concept in detail"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-get-better-at-influence",
+    "input_tokens": 5205,
+    "output_tokens": 2457,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

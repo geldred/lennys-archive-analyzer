@@ -1,0 +1,177 @@
+{
+  "episode_title": "How Devin replaces your junior engineers with infinite AI interns that never sleep | Scott Wu (Cognition CEO)",
+  "episode_date": "2025-09-08",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Scott Wu",
+    "role": "Co-founder and CEO of Cognition",
+    "expertise_areas": [
+      "AI agents",
+      "autonomous coding",
+      "software engineering",
+      "reinforcement learning",
+      "product development"
+    ],
+    "background": "Previously ran Lunchclub (AI-powered professional networking) for 5 years. Co-founded Cognition in late 2023 to build autonomous coding agents. Team includes former engineers from Scale AI, Cursor, Waymo, and competitive programming backgrounds."
+  },
+  "core_topics": [
+    "Autonomous AI software engineering",
+    "The future of software development",
+    "AI agent workflows and integration",
+    "Building and scaling AI coding agents",
+    "Engineering team transformation with AI",
+    "Product strategy for AI agents",
+    "Company building in the AI era"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Bricklayer to Architect Transition",
+      "description": "Engineers will shift from doing implementation work (bricklaying) to high-level system design and specification (architecture) as AI handles more routine coding tasks",
+      "application": "Focus on the 10% of engineering that involves defining problems and solutions, while AI handles the 90% of debugging, implementation, and maintenance",
+      "evidence": "One of the ways that we've kind of thought about Devin in building Devin is really allowing engineers to go from bricklayer to architect, so to speak.",
+      "source_attribution": "Scott Wu / Cognition team"
+    },
+    {
+      "name": "Jagged Intelligence Model",
+      "description": "AI capabilities are uneven - significantly better than humans at some tasks while much worse at others, rather than uniformly distributed intelligence",
+      "application": "Design AI workflows and expectations around these capability peaks and valleys rather than assuming uniform competence",
+      "evidence": "I really like the phrase jagged intelligence for example, because obviously there are certain things that it is much better at than a human. There are certain things that it's much worse at than a human.",
+      "source_attribution": "Industry term adopted by Scott Wu"
+    },
+    {
+      "name": "Tasks vs Problems Framework",
+      "description": "AI agents work best when given well-defined tasks with clear success criteria rather than open-ended problems requiring exploration",
+      "application": "Scope AI agent work as specific, testable tasks rather than broad problem statements",
+      "evidence": "The way that we often describe it is, I think, Devin is best when it is working on tasks that are well-defined. One way to put it is, you want to be giving Devin tasks, not problems.",
+      "source_attribution": "Scott Wu / Cognition team"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI product experiences will shift from text completion to autonomous agents",
+      "reasoning": "Text completion served the first wave of AI (ChatGPT, Copilot) but the next paradigm requires systems that can make decisions, interact with real world, take feedback, and iterate across multiple steps",
+      "context": "Transition from imitation learning models to reinforcement learning-based agents",
+      "evidence": "The big shift that we really felt we would see is moving from kind of this text to text model to an actual autonomous system that can make decisions, that can interact with the real world, that can take in feedback, that can iterate and take multiple steps to solve problems.",
+      "applicability": "Companies building AI products across all domains, not just coding"
+    },
+    {
+      "insight": "Anthropomorphizing AI products creates better user adoption and workflow integration",
+      "reasoning": "Treating AI as a named entity with personality makes it easier for teams to integrate into existing workflows and manage asynchronously, similar to working with human team members",
+      "context": "Decision to name and personify Devin rather than keep it as an abstract tool",
+      "evidence": "Devin as a name really is our attempt to kind of capture the soul of that as a product where it really is treating it like a bit more of an autonomous entity that you can hand off tasks, that you can work with, that you should be teaching and learning with over time.",
+      "applicability": "AI agent products that need to integrate into team workflows"
+    },
+    {
+      "insight": "AI capabilities growth is exponentially faster than hardware-dependent tech revolutions",
+      "reasoning": "Unlike PC, internet, and mobile which were limited by hardware distribution, AI has no physical distribution constraints, enabling explosive rather than gradual adoption",
+      "context": "Comparing AI adoption curve to previous technology shifts",
+      "evidence": "One of the things which is already I'd say different in AI, is just how explosive the technology can be. There's no weight on hardware distribution. It means that the space is just growing so exponentially.",
+      "applicability": "All AI companies and traditional companies adopting AI"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Engineering team productivity multiplication through AI agents",
+      "details": "15-person engineering team uses multiple Devin agents, with each engineer working with up to 5 Devins simultaneously. Devin contributes ~25% of pull requests currently, expected to exceed 50% by year end",
+      "evidence": "Most folks on the team are definitely working with up to five Devins at once, and so Devin merges like several hundred pull requests into production in the Devin code bases every month.",
+      "metrics_mentioned": [
+        "25% of PRs from Devin currently",
+        "Expected >50% by end of year",
+        "Several hundred PRs per month",
+        "15 engineers total",
+        "Up to 5 Devins per engineer"
+      ]
+    },
+    {
+      "topic": "Stickiness through accumulated knowledge and workflow integration",
+      "details": "AI agents become more valuable over time by learning codebase-specific knowledge and integrating with team processes, similar to how senior engineers accumulate institutional knowledge",
+      "evidence": "As you use Devin and as your whole team uses Devin, it's the same thing with an engineer. If you're joining on day one versus you've been at the company for five years, you wrote half the code yourself, you've touched every file you've built every single piece, you know all the engineers.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Startup success comes from extreme execution on basic principles rather than discovering secret advanced tactics",
+      "context": "Reflection on building multiple companies and seeing the pattern that clichéd startup advice (move fast, hire great people, build what people want) are actually the core differentiators when executed at extremes",
+      "evidence": "Building companies well sometimes just comes down to doing those three to five things just even more than you could possibly expect.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Go to extraordinary lengths to hire the right people, including personal relationship building with candidates and their families",
+      "context": "Flying to North Carolina to have dinner with a candidate's parents to convince them to let their son work at the startup while finishing college",
+      "evidence": "We flew to North Carolina, went straight from the airport to his parents' house, had dinner with him and his parents, we talked a lot, a really nice Gujarati family, we gave them some gifts and just talked to them about it",
+      "level": "founder"
+    },
+    {
+      "lesson": "Maintain emotional detachment from outcomes while giving maximum effort",
+      "context": "Balancing the need to be focused and driven with not tying personal worth to company success/failure",
+      "evidence": "You really want to do your best, and put everything you can into it, and do everything you can to... Basically, you want to put it all out on the field. But at the same time, you want to be okay with both wins and losses",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Pivot within domain expertise rather than across domains",
+      "description": "Going through 8 pivots within coding agents space while maintaining core thesis about autonomous coding and reinforcement learning",
+      "evidence": "Even with that, I feel like we've pivoted eight times or something within coding agents over the last year and a half, so.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Hacker house to hacker house company building",
+      "description": "Using intensive co-working sessions in shared spaces to rapidly prototype and iterate on product concepts",
+      "evidence": "The story of the whole company for us in some sense has been going from hacker house to hacker house.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "High-experience founding team composition",
+      "description": "Building teams with founders who have significant prior startup experience rather than first-time entrepreneurs",
+      "evidence": "I think of our 26 or 27 people total on the team, I think 18 of us have started our own company before this.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design for asynchronous workflows in AI agent products",
+      "description": "Building interfaces that support handing off tasks and checking in periodically rather than synchronous monitoring",
+      "evidence": "The best workflow really as a team building a lot of stuff was to work with multiple Devins and to run them asynchronously and to kick them off and to only jump in basically as you needed to provide feedback or steer the plan",
+      "level": "product"
+    },
+    {
+      "principle": "Build suite of complementary tools rather than single monolithic agent",
+      "description": "Creating specialized tools (Devin search, Devin wiki, Linear integration) that work together while giving users control over specific workflows",
+      "evidence": "I think as time has gone on, we've seen it more and more as really building this suite of tools... users actually really, really like having this access of control",
+      "level": "product"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI will lead to more programmers and engineers, not fewer, due to Jevons Paradox - as programming becomes easier and more efficient, demand for software will increase even faster",
+    "People should absolutely still learn to code despite AI advancement, as the fundamental skills of logical problem breakdown and understanding computer abstractions remain essential",
+    "Base AI intelligence is already sufficient for most coding tasks - the work is now in teaching models the idiosyncrasies of real-world engineering rather than increasing raw capability",
+    "Anthropomorphizing AI products with names and personalities is a feature, not a bug, for team workflow integration"
+  ],
+  "actionable_takeaways": [
+    "Treat AI coding agents like junior engineers - start with easier tasks, teach them your codebase, and scale up responsibility over time",
+    "Focus on giving AI agents well-defined tasks with clear success criteria rather than open-ended problems",
+    "Set up multiple AI agents working in parallel on different tasks rather than trying to do everything with one agent",
+    "Invest time in teaching AI agents your specific codebase, tools, and workflows to maximize long-term value",
+    "For startup hiring: be willing to go to extraordinary lengths for the right candidates, including personal relationship building",
+    "Execute basic startup principles (move fast, hire great people, build what people want) at extreme levels rather than seeking advanced tactics",
+    "Design AI products for asynchronous handoff workflows rather than synchronous monitoring"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Power Law by Sebastian Mallaby",
+      "context": "Recommended by Scott Wu for understanding the history of Silicon Valley and how fundamental startup concepts were invented"
+    },
+    {
+      "title": "Aura Frame",
+      "context": "Digital picture frame that Scott Wu uses and recommends for sharing photos with family"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__scott-wu",
+    "input_tokens": 27985,
+    "output_tokens": 2893,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "episode_title": "The ultimate guide to OKRs | Christina Wodtke (Stanford)",
+  "episode_date": "2023-03-16",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Christina Wodtke",
+    "role": "Lecturer at Stanford and OKR consultant",
+    "expertise_areas": [
+      "OKRs",
+      "product management",
+      "strategy",
+      "storytelling",
+      "company building"
+    ],
+    "background": "Multi-time author, lecturer at Stanford teaching product management and game design, consultant specializing in OKR processes. Former product leader at LinkedIn, MySpace, Zynga, Yahoo, and founder of three companies plus Boxes and Arrows online magazine."
+  },
+  "core_topics": [
+    "OKR fundamentals and implementation",
+    "OKR process and cadence",
+    "Common OKR failures and fixes",
+    "Strategy alignment with OKRs",
+    "Storytelling for product leaders",
+    "Product management career advice"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "OKR Weekly Check-in Question",
+      "description": "A simple question to maintain focus: 'What am I doing this week to get closer to our goals?'",
+      "application": "Ask this question every Monday to maintain alignment between daily work and strategic objectives",
+      "evidence": "The biggest question is, why? Why do we get up in the morning? What are we trying to actually do? Are we making a difference at all? And if you can say, 'This week I'm going to do this,' and then at the end of the week you say, 'Oh, that worked or that didn't work,' and you can try something new or keep going. That's just invaluable.",
+      "source_attribution": "Christina Wodtke"
+    },
+    {
+      "name": "OKR 'How Do We Know' Framework",
+      "description": "A method for deriving key results by asking 'How do we know?' after setting an objective",
+      "application": "Start with an inspiring objective, then ask 'How do we know we succeeded?' to generate measurable key results",
+      "evidence": "I love, how do we know? That's how you get to outcomes. So, what does it mean to have a vision for a product we believe will be successful and meet our mission, whatnot? Well, what would it be? How are we going to figure this out?",
+      "source_attribution": "Christina Wodtke"
+    },
+    {
+      "name": "Three-Point Key Results Triangulation",
+      "description": "Structure key results using three categories: hardcore numbers, quality metrics, and financial impact",
+      "application": "For each objective, create key results that cover quantitative metrics, qualitative measures, and business impact",
+      "evidence": "I like three. I think about it as triangulating. I always like something that's really hardcore numbers. I like something that's a little squishier, like a quality, make sure you don't forget about it. And I usually like something that involves a dollar sign.",
+      "source_attribution": "Christina Wodtke"
+    },
+    {
+      "name": "OKR Peer Review Process",
+      "description": "Alternative to hierarchical approval where teams get feedback from three peer teams within 24 hours",
+      "application": "Replace boss approval with peer review from 3 teams who understand your work, with 24-hour turnaround",
+      "evidence": "Instead of having your boss approve it, you write your OKRs, you get three... teams that work with you enough to know what you're up to, to look them over and they just look them over, 24 hour turnaround. They say, 'This looks right, but I don't think this is possible.'",
+      "source_attribution": "Christina Wodtke"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "OKRs are vitamins, not medicine - they amplify existing organizational health rather than fix broken systems",
+      "reasoning": "Companies need foundational elements (strategy, empowered teams, psychological safety) before OKRs can be effective. Without these, OKRs just reveal existing problems rather than solving them.",
+      "context": "Organizations struggling with basic dysfunction trying to implement OKRs",
+      "evidence": "OKRs are more of a vitamin, they're not a medicine. So, if you take OKRs and you're like, 'Oh, this will fix everything that's wrong with you.' No, that's not going to happen. It's just going to reveal everything that's wrong with your company.",
+      "applicability": "All companies considering OKR implementation, especially those with organizational dysfunction"
+    },
+    {
+      "insight": "Strategy should be a half-built framework that provides direction without over-constraining",
+      "reasoning": "Too much strategy ties teams down and prevents adaptation, while too little strategy makes teams overly responsive to every stimulus. A middle ground allows for structured progress with flexibility.",
+      "context": "Balancing strategic planning with agility in product development",
+      "evidence": "I call it sort of a half-built strategy because too much strategy ties you down and too little strategy, you're too responsive to everything.",
+      "applicability": "Product teams and companies needing to balance planning with adaptability"
+    },
+    {
+      "insight": "Product managers must prioritize business understanding over user empathy",
+      "reasoning": "While UX and engineering roles focus on their domains, product managers uniquely serve the business. Without business acumen, no one ensures company sustainability and growth.",
+      "context": "Product management education and career development",
+      "evidence": "The reality is the product manager serves the business. That's their role... If product's over here messing with the user experience or products over there, messing with engineering, who's taking care of the business?",
+      "applicability": "Product managers at all levels, especially those early in their careers"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "OKR grading and learning cycles",
+      "details": "Focus on retrospectives and learning rather than precise numerical grading. Aim for 70% success rate to balance ambition with achievability.",
+      "evidence": "Don't try to make it really precise. Just go ahead and say, 'Ah, hand wave, hand wave, 80%.' What matters is, why 80%? Really focus on the learning.",
+      "metrics_mentioned": [
+        "70% success rate",
+        "80% achievement threshold"
+      ]
+    },
+    {
+      "topic": "Weekly status email format",
+      "details": "Three-part format: confidence level on key results, what you did last week, what you're doing next week. Helps identify blockers and accelerate learning.",
+      "evidence": "They were like, 'What's your confidence level on your key results? What did you do last week? And what are you doing next week?' And the last week, next week is great because it allows you to start noting down what stops you from getting shit done.",
+      "metrics_mentioned": [
+        "Weekly cadence",
+        "3-part status format"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Product sense is overrated for junior PMs - focus on learning business fundamentals instead",
+      "context": "Young product managers trying to develop intuition without sufficient experience",
+      "evidence": "Product sense is intuition, intuition is compressed experience, compressed experience comes from having lots of experience. And if you're young and you don't have a lot of experience, the smartest thing you could do is learn.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Don't start in product management - gain domain expertise first",
+      "context": "Career advice for people wanting to enter product management",
+      "evidence": "I think I agree with my friend Ken Norton on this, in that you shouldn't probably start in product. Go be an engineer or be a designer, work, get to know businesses.",
+      "level": "general"
+    },
+    {
+      "lesson": "Product managers need strong interpersonal skills and conflict resolution abilities",
+      "context": "Core requirements for product management success beyond technical skills",
+      "evidence": "If you can't solve the fight between two of your coworkers, don't be a product manager. If you can't go out and talk to somebody in a Starbucks line and say, 'Hey, we're working on this new thing, what do you think?' Don't be a product manager.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Speed in decision-making and process implementation is crucial for leadership effectiveness",
+      "context": "Organizational efficiency and avoiding analysis paralysis",
+      "evidence": "Time you're planning is not the time you're shipping, and the best is the enemy of the good... I'm just obsessed with speed.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Physical proximity for innovation teams",
+      "description": "Seating product trios together with dedicated wall space creates shared memory and accelerates decision-making",
+      "evidence": "There's nothing like getting the product trio to sit together, and preferably with walls... if you can give them a war room where they can put stuff on the wall... it becomes part of your memory.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Celebration cadence for team momentum",
+      "description": "Weekly Friday celebrations asking 'what was the most awesome thing that happened' builds team cohesion and motivation",
+      "evidence": "The simple act of getting together and saying, 'What was the most awesome thing that happened to you this week? What's the most awesome thing that happened in marketing?' It makes people feel like they're part of something really special.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Pilot with high-performing teams first",
+      "description": "Start new processes with your best teams who can adapt and provide feedback, rather than trying to fix struggling teams",
+      "evidence": "The best team always wants to be better. I love piloting with the best team... they'll figure out where OKRs in your culture don't fit. They'll figure out where it's helpful.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Visual communication accelerates shared understanding",
+      "description": "Drawing badly on whiteboards with teams creates faster alignment than detailed documentation",
+      "evidence": "I just found if I got on the whiteboard and drew really badly, and I think it's almost important to draw badly, make some marks, make some squares. Somebody else will go, 'No, no, no, it doesn't work that way. Give me this pen,' and start doing it.",
+      "level": "general"
+    },
+    {
+      "principle": "Storytelling requires feedback loops for improvement",
+      "description": "Ask trusted listeners 'What could I have done to make the story better?' after telling stories to continuously improve",
+      "evidence": "When you finish telling a story, if you're telling it to someone you can trust, say, 'What's something I could have done to make the story better?' You're going to find out, do I just blather on forever, or do I not give enough details?",
+      "level": "general"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Product managers should prioritize business knowledge over user empathy - the business perspective is often neglected",
+    "Product sense is overvalued and often doesn't exist in junior PMs - focus on learnable business skills instead",
+    "Everything can be measured to some degree - don't avoid fuzzy metrics, learn how to measure them",
+    "Scale is merely a tactic, not a virtue - smaller companies often have stronger product cultures",
+    "Remote work is overrated for innovation - physical proximity accelerates creative collaboration"
+  ],
+  "actionable_takeaways": [
+    "Ask yourself every Monday: 'What am I doing this week to get closer to our goals?'",
+    "Start OKR rollout with your highest-performing team as a pilot, not struggling teams",
+    "Limit OKR planning to one week maximum - don't let perfect be the enemy of good",
+    "Replace hierarchical OKR approval with 24-hour peer review from 3 relevant teams",
+    "Send weekly status emails with: confidence level, what you did last week, what you're doing next week",
+    "Hold Friday celebrations asking teams what awesome things happened each week",
+    "Brainstorm key results for 10 minutes to get past obvious answers to creative insights",
+    "Focus OKR grading on learning and retrospectives, not precise numerical scoring",
+    "Seat product trios together with wall space for shared visual memory",
+    "Ask 'What questions should I have asked you?' in interviews for honest responses"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Radical Focus (second edition)",
+      "context": "Christina's book on OKRs combining business fable with practical implementation guide"
+    },
+    {
+      "title": "The Fearless Organization",
+      "context": "Christina's top book recommendation on psychological safety"
+    },
+    {
+      "title": "The Overstory",
+      "context": "Christina's fiction recommendation, described as mind-blowing book about trees"
+    },
+    {
+      "title": "Five Dysfunctions of a Team by Patrick Lencioni",
+      "context": "Recommended for fixing team dynamics that may be underlying OKR failures"
+    },
+    {
+      "title": "eleganthack.com",
+      "context": "Christina's blog with thoughts on product management and OKRs since 2000"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__christina-wodtke",
+    "input_tokens": 22428,
+    "output_tokens": 3284,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

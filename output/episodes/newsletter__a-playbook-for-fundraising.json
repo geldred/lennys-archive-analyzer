@@ -1,0 +1,167 @@
+{
+  "episode_title": "A playbook for fundraising",
+  "episode_date": "2020-09-01",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Marc McCabe",
+    "role": "Angel investor, former colleague of Lenny Rachitsky",
+    "expertise_areas": [
+      "fundraising",
+      "startup investing",
+      "venture capital",
+      "company building"
+    ],
+    "background": "Prolific angel investor who has personally helped dozens of startups raise capital, did fundraising consulting full-time for several years, experienced in pre-seed to Series C rounds"
+  },
+  "core_topics": [
+    "Series A fundraising process",
+    "Fundraising preparation and materials",
+    "VC outreach and relationship building",
+    "Navigating investor diligence",
+    "Partner meetings and closing",
+    "Fundraising timing and strategy",
+    "Building trust with investors"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Four-Step Fundraising Process",
+      "description": "A systematic approach to fundraising broken into: 1) Preparation, 2) Outreach, 3) Navigating the process, 4) Partner meetings + closing",
+      "application": "Provides structure and timeline management for founders going through Series A fundraising",
+      "evidence": "I typically break up a fundraising process into 4 steps: 1. Preparation 2. Outreach 3. Navigating the process 4. Partner meetings + closing",
+      "source_attribution": "Marc McCabe"
+    },
+    {
+      "name": "Trust-Building Exercise",
+      "description": "Fundraising as fundamentally an exercise in building trust with investors who make very few investments per year",
+      "application": "Frame all fundraising activities around building confidence that you can use capital effectively to build a huge business",
+      "evidence": "Ultimately, fundraising is an exercise in building trust... each partner at a fund generally only makes 1-3 early-stage investments per year, and their career is ultimately staked to how successful these investments are",
+      "source_attribution": "Marc McCabe"
+    },
+    {
+      "name": "Product-Market Fit Round Concept",
+      "description": "Series A viewed as the round where you prove a credible value hypothesis and show product-market fit",
+      "application": "Use Series A to demonstrate that you've convinced a slice of your market that your product is valuable and that this user base is growing",
+      "evidence": "I often describe Series A as the 'Product-Market Fit Round': You want to show that you've convinced a slice of your market that your product is valuable enough to pay for... and that this user base is growing",
+      "source_attribution": "Marc McCabe"
+    },
+    {
+      "name": "Hardening the Pitch",
+      "description": "Testing pitch materials with 4-6 experienced people before going to market to VCs",
+      "application": "Prepare materials to 70% completion, then test with founders who've raised Series A, friendly investors, or growth stage investors",
+      "evidence": "An important component in building this content is a part of the process I like to call 'Hardening the Pitch'... Find 4-6 people in your network, who have either fundraised at Series A for their own startup... Practice your pitch with them",
+      "source_attribution": "Marc McCabe"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Series A readiness is about proving a credible value hypothesis, not just hitting ARR milestones",
+      "reasoning": "While $1M ARR is common for SaaS Series A, growth rate matters too and ARR doesn't apply to consumer businesses. The key is showing market fit across multiple factors.",
+      "context": "Founders often focus too narrowly on revenue metrics without considering the broader value hypothesis",
+      "evidence": "Generally the way to think about whether you are ready for a Series A is whether you've proven a credible value hypothesis. This is a combination of factors including the market you're attacking, the features you've built to exploit the opportunity, and how well your product is finding its fit in the market",
+      "applicability": "Early-stage technology companies preparing for Series A fundraising"
+    },
+    {
+      "insight": "Investors want to invest in growth, not companies running out of money",
+      "reasoning": "VCs invest because they believe their equity stake will be worth more in the future, not out of charity for cash-strapped companies",
+      "context": "Many founders only start fundraising when running low on cash, which puts them in a weak position",
+      "evidence": "VC's don't invest because you're running out of money – they invest because they believe their equity stake will be worth a lot more in the future",
+      "applicability": "All stages of fundraising, but particularly relevant for growth-stage companies"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Series A fundraising success rates and process scale",
+      "details": "Founders should expect to speak with 50-60 funds and plan for high rejection rates",
+      "evidence": "You'll be ideally speaking to 50-60 funds for your Series A... Having five VC partners still interested in investing after the diligence phase is a success... Y Combinator estimates you need to speak to 30 funds to get one term sheet",
+      "metrics_mentioned": [
+        "50-60 funds for Series A",
+        "5 interested VCs = success",
+        "30 funds per 1 term sheet"
+      ]
+    },
+    {
+      "topic": "Fundraising timeline and runway management",
+      "details": "Plan 8-16 weeks from start to term sheet, have at least 8 months runway when starting",
+      "evidence": "I generally think you should plan to spend somewhere between 8-16 weeks working on your fundraise from start to term-sheet... Generally I recommend having at least 8 months of runway when going out to raise",
+      "metrics_mentioned": [
+        "8-16 weeks total process",
+        "8+ months runway recommended"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Founders should find external support during fundraising to handle the emotional burden",
+      "context": "Fundraising is lonely and emotionally challenging, with frequent rejection",
+      "evidence": "Fundraising can be a lonely experience, especially as you will want to protect those in the company from the highs and lows during your round. Finding some good external people to lean on for vetting your pitch or providing introductions can really help relieve some of the burden on founders",
+      "level": "founder"
+    },
+    {
+      "lesson": "Project management skills are critical during the fundraising process",
+      "context": "Managing multiple VC relationships and timelines simultaneously",
+      "evidence": "Approach this with the eyes of a project manager. You should be building a calendar and keeping notes for each VC's progress and feedback... and be in regular contact with each fund you're speaking to",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Synchronized VC Process Management",
+      "description": "Coordinate outreach so all first meetings happen within 2-3 weeks and keep all funds on similar timelines throughout the process",
+      "evidence": "You should coordinate your outreach to have first meetings with all of these funds within a 2-3 week period... try to keep all the funds on similar timelines",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "VC Partner as Co-conspirator",
+      "description": "Once a VC partner is interested, they become aligned with you in getting the deal done with their partnership",
+      "evidence": "The partner you've been working with now generally turns into your co-conspirator. They've invested months into this process and want to get the deal over the line... Once your 'inside sponsor' has gotten over the line, then you are actually on the same team",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Narrative-driven pitch construction",
+      "description": "Materials should tell a compelling story that ties together vision, strategy, and data points rather than presenting disparate metrics",
+      "evidence": "The key is that your materials tell a compelling story. They need to explain what you're building, why you're building it, and how your strategy will capture considerable revenue in the future. The better this story ties everything together, the more your business will seem insightful"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Most founders should not share which fund offered a term sheet or the valuation during negotiations",
+    "Success in fundraising means failing with 90%+ of the funds you speak to",
+    "COVID has made relationship building harder, requiring more digital content to build trust",
+    "You should spend 4+ weeks just building pitch materials and testing them before going to market"
+  ],
+  "actionable_takeaways": [
+    "Prepare 5 core materials: business blurb, teaser deck (3-7 slides), presentation deck (12-15 slides), 2-3 year forecast, optional metrics deck",
+    "Build a list of 50-60 target funds with specific partner names and warm introduction paths",
+    "Practice your pitch with 4-6 experienced people before going to VCs",
+    "Coordinate all first meetings within a 2-3 week window to keep VCs on similar timelines",
+    "Ask specific questions at the end of each VC meeting: what diligence they need, next steps, timing, what resonated",
+    "Have at least 8 months of runway when starting the fundraising process",
+    "Plan 4 weeks for pitch preparation and 8-16 weeks total for the process",
+    "Don't celebrate or announce until money is in the bank - term sheet to funding takes 3-6 weeks"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Marc McCabe fundraising tracker template",
+      "context": "Spreadsheet template for managing VC outreach and progress tracking during fundraising process"
+    },
+    {
+      "title": "Sequoia Capital business plan writing guide",
+      "context": "Reference for building pitch decks mentioned by Marc McCabe"
+    },
+    {
+      "title": "YC Library: Standard and Clean Series A Term Sheet",
+      "context": "Guide to understanding ideal Series A terms and what to negotiate"
+    },
+    {
+      "title": "Rippling Series A pitch deck and memo",
+      "context": "Example of metrics deck and data room materials for Series A"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__a-playbook-for-fundraising",
+    "input_tokens": 8562,
+    "output_tokens": 2554,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

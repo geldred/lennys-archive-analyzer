@@ -1,0 +1,146 @@
+{
+  "episode_title": "Become a more technical product manager",
+  "episode_date": "2024-03-26",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Colin Matthews",
+    "role": "Instructor at Maven, Technical Foundations for Product Managers course",
+    "expertise_areas": [
+      "technical product management",
+      "software engineering education",
+      "API design",
+      "software development lifecycle"
+    ],
+    "background": "Instructor of the popular Maven course 'Technical Foundations for Product Managers', specializing in helping product managers build technical foundations to better collaborate with engineering teams"
+  },
+  "core_topics": [
+    "Application architecture and APIs",
+    "Software development lifecycle (SDLC)",
+    "Version control and Git workflows",
+    "Testing strategies for product managers",
+    "Deployment practices and CI/CD",
+    "Technical collaboration with engineering teams"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three-Tier Application Architecture",
+      "description": "Every software product is built with the same three parts: a client (website/app used by end user), a server (processes requests from client), and a database (permanent storage of data)",
+      "application": "Use this mental model to understand how any software system works at a high level and identify where changes need to be made for new features",
+      "evidence": "Almost every software product is built with the same three parts: a client, a server, and a database. Things can get a lot more complicated as you grow, but these fundamental ideas stay the same.",
+      "source_attribution": "Colin Matthews"
+    },
+    {
+      "name": "API Request Pattern Framework",
+      "description": "APIs follow predictable patterns with GET requests (retrieve data) and POST requests (submit new data), structured with base URL + endpoint + query parameters + body",
+      "application": "Use this to understand and test any API by breaking it into components: base URL, endpoint, query parameters, and request body",
+      "evidence": "GET requests do what you think they would: get stuff... POST requests are used to submit new data to the server",
+      "source_attribution": "Colin Matthews"
+    },
+    {
+      "name": "Git Branch and Merge Workflow",
+      "description": "Engineers create branches (copies of code) to make changes in isolation, submit pull requests for review, then merge approved changes back to main branch",
+      "application": "Understand how code changes flow through review and integration processes to better plan feature delivery timelines",
+      "evidence": "When an engineer wants to make a change, they commit it from their local copy to the copy in GitHub... engineers create branches. A branch is a copy of the code. Engineers use these to make their changes in isolation from each other.",
+      "source_attribution": "Colin Matthews"
+    },
+    {
+      "name": "Four-Layer Testing Pyramid",
+      "description": "Testing progresses from unit tests (individual functions) → integration tests (between components) → end-to-end tests (full workflows) → user acceptance tests (customer validation)",
+      "application": "Determine appropriate testing levels for features and collaborate with engineering on testing strategy before releases",
+      "evidence": "There are many types of testing, but we'll focus on the following: Unit tests, Integration tests, End-to-end tests, User acceptance tests",
+      "source_attribution": "Colin Matthews"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Technical knowledge is increasingly critical for product managers, especially with AI integration into products",
+      "reasoning": "PMs with technical background make better decisions, understand trade-offs, make accurate estimates, and communicate confidently with engineers, creating more career opportunities",
+      "context": "AI is increasingly infused into products, making technical understanding more important for product managers",
+      "evidence": "A technical background is a superpower for product managers... You'll make better decisions, understand trade-offs, make more accurate estimates, and communicate with engineers with more confidence, while also creating more career opportunities for yourself. And now that AI is increasingly infused into products, it's even more important that product managers understand the basics.",
+      "applicability": "All product managers, especially those working on AI-enabled products"
+    },
+    {
+      "insight": "Testing is a high-leverage area for PMs to quickly improve product quality",
+      "reasoning": "Engineers don't know the whole codebase and may lack context beyond PM requirements, making PM involvement in testing essential for catching issues",
+      "context": "Many engineers work on the same codebase and often have to learn specific sections before implementing changes",
+      "evidence": "You might be surprised to learn that any one engineer doesn't actually know how the whole codebase works at any given time... Testing is a high-leverage area for PMs to quickly improve your product quality. A quick round of end-to-end testing with your engineering team before a major release will help them build context on the workflow and catch issues before you ship to production.",
+      "applicability": "All product managers working with engineering teams on feature releases"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Continuous integration and deployment velocity",
+      "details": "Companies with robust CI/CD can achieve extremely high deployment frequencies with automated testing",
+      "evidence": "Stripe's annual letter highlights their robust deployment and testing methodologies, with more than 400 deployments per day and 1.4 million automated tests!",
+      "metrics_mentioned": [
+        "400 deployments per day",
+        "1.4 million automated tests"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Technical skills enable better collaboration and reduce communication overhead with engineering teams",
+      "context": "Product managers need to bridge technical and business domains effectively",
+      "evidence": "Building a strong foundation of technical skills improves your ability to bridge technical and business domains, uncover implementation issues before they're in production, and improve your working relationships with your technical counterparts... The purpose of this isn't to micromanage engineers or take responsibility for feasibility. It's to help you be a better collaborator with your technical team by reducing communication overhead between you and them.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Environment-based deployment pipeline",
+      "description": "Code moves through multiple environments (dev → staging → production) with different purposes and access levels",
+      "evidence": "Usually you would move your current version of the code to at least two of these environments: Dev: Servers dedicated for developers to use, Staging: A close replica of production for testing and internal use, Production: The main environment used by customers every day",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "API design should support customer workflows",
+      "description": "APIs should be tested from the customer perspective to ensure they perform as expected and support intended use cases",
+      "evidence": "Have you tested your API from the perspective of your customer? How well does your API support customer workflows? Test internal and external APIs yourself. Do they perform the way you expect? What bottlenecks are there (if any)?"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Individual engineers don't actually know how the whole codebase works at any given time",
+    "Testing is a high-leverage area for PMs rather than just an engineering responsibility",
+    "Product managers should actively test APIs themselves rather than relying solely on engineering"
+  ],
+  "actionable_takeaways": [
+    "Sign up for OpenAI API and practice making POST requests to generate images using DALL-E",
+    "Complete the free GitHub pull request exercise to understand branching and merging workflows",
+    "Ask engineers to walk you through implementation at a high level for new features",
+    "Test your company's internal and external APIs from a customer perspective",
+    "Conduct end-to-end testing with your engineering team before major releases",
+    "When writing PRDs, consider what changes need to be made to each tier (client, server, database)",
+    "Determine appropriate testing levels and types for each feature you ship"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Technical Foundations for Product Managers (Maven course)",
+      "context": "Colin Matthews' course for PMs to build technical skills, with 25% discount available"
+    },
+    {
+      "title": "Postman",
+      "context": "Tool recommended for practicing API requests"
+    },
+    {
+      "title": "Free web-based API request tool",
+      "context": "Alternative to Postman for practicing API calls"
+    },
+    {
+      "title": "GitHub pull request practice exercise",
+      "context": "Free 15-minute exercise with 5 videos to learn branching and pull requests"
+    },
+    {
+      "title": "OpenAI API platform",
+      "context": "Recommended for hands-on practice with API requests and image generation"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__become-a-more-technical-product-manager",
+    "input_tokens": 5478,
+    "output_tokens": 2116,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

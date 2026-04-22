@@ -1,0 +1,172 @@
+{
+  "episode_title": "How Figma builds product",
+  "episode_date": "2022-11-15",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Yuhki Yamashita",
+    "role": "Chief Product Officer at Figma",
+    "expertise_areas": [
+      "product strategy",
+      "product development processes",
+      "design leadership",
+      "team organization"
+    ],
+    "background": "CPO at Figma leading product and design teams. Previously spent 4+ years at Uber leading redesign of rider and driver apps, and worked at Google on YouTube iOS app. Authority on product development processes at high-growth design tools companies."
+  },
+  "core_topics": [
+    "Product planning cycles and roadmapping",
+    "OKR evolution and goal-setting frameworks",
+    "Design crits and product review processes",
+    "Product team structure and organization",
+    "PM role definition and customer proximity",
+    "Cross-functional collaboration between product and design",
+    "Planning tools and processes"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Headlines Framework",
+      "description": "Instead of traditional OKRs, teams define 'headlines' - claims they want to make by end of time period (e.g. 'Figma is the most efficient way to design') with both quantitative and qualitative evaluation methods",
+      "application": "Used for goal-setting when traditional metrics are insufficient or when you want to encourage philosophical alignment and creative measurement approaches",
+      "evidence": "I asked teams to instead define headlines—essentially, claims that they'd like to make by the end of some time period. For example, it might be something like 'Figma is the most efficient way to design,' and the team offers both quantitative and qualitative ways to evaluate that claim.",
+      "source_attribution": "Yuhki Yamashita at Figma"
+    },
+    {
+      "name": "Option Space Framework",
+      "description": "Before making decisions, present the complete 'option space' - mapping all possible solutions or problems as a framework to discuss high-level tradeoffs and philosophical differences",
+      "application": "Used in product reviews when trying to align on problems or solutions, helps structure decision-making conversations",
+      "evidence": "One thing I encourage for both is to first present the 'option space'—it's really powerful to have a framework that maps all possible solutions or problems and use that as a device to discuss high-level tradeoffs or philosophical differences.",
+      "source_attribution": "Yuhki Yamashita at Figma"
+    },
+    {
+      "name": "Silent Feedback First",
+      "description": "Start collaborative sessions with 10 minutes of silent individual feedback before group discussion to ensure broader input and reduce influence from loudest voices",
+      "application": "Used in design crits and can be applied to any collaborative feedback session",
+      "evidence": "we spend 10 minutes heads-down silently leaving stickies and comments to give feedback on the designs before discussing live",
+      "source_attribution": "Figma design process"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "PMs should own the 'why' while ideas and execution methods can come from anywhere",
+      "reasoning": "Clear understanding of 'why' empowers entire team to make great decisions since they understand underlying motivation. When why isn't clear, teams lack direction and decision-making framework.",
+      "context": "Defining PM role and responsibilities in cross-functional product development",
+      "evidence": "It's my belief that PMs are responsible for the 'why.' Ideas of what we build come from anywhere (including our community!), and the 'how' often comes from design and engineering. But I'm pretty insistent that PMs make it crystal clear *why* we're solving a particular problem and *why* it's important over anything else we could do.",
+      "applicability": "All product teams, especially those struggling with unclear priorities or poor cross-functional alignment"
+    },
+    {
+      "insight": "Traditional OKRs can become bureaucratic task lists that obscure strategic intent",
+      "reasoning": "Spreadsheet tracking of hundreds of individual contributor OKRs creates accountability but loses sight of why work matters. Teams need flexibility to measure what actually indicates success.",
+      "context": "Goal-setting and performance measurement in product teams",
+      "evidence": "We had dreadful companywide OKR meetings where we went through a spreadsheet tracker of hundreds of OKRs that were really more like tasks assigned to individual contributors. While it was good at creating some level of accountability, it was hard to understand why any of this mattered.",
+      "applicability": "Companies using OKRs, especially those experiencing OKR fatigue or over-bureaucratization"
+    },
+    {
+      "insight": "Product team structure should evolve with company stage and product portfolio",
+      "reasoning": "Single product companies need different organization than multi-product companies. Structure must balance product focus with platform efficiency.",
+      "context": "Organizing product teams as company grows from single to multiple products",
+      "evidence": "Right now, we organize around products and platforms. We have two products—Figma Design and FigJam—so we have two teams solely focused on the respective product. We then have 'horizontal' platform teams... This has changed a bit over the years, especially when we were a single-product company.",
+      "applicability": "Growing product companies transitioning from single to multiple products"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Commitment-based OKR rebranding",
+      "details": "Figma rebranded OKRs as 'commitments' to ensure teams felt responsible for achieving goals versus just technical measurement",
+      "evidence": "we've played around with branding OKRs more as a 'commitment' to make sure that teams actually felt responsible for achieving these goals (versus it just feeling like the technical measurement of success but not something teams are indexed on day-to-day)",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Community proximity as growth driver",
+      "details": "Maintaining close relationships with user community through direct engagement, social media outreach, and accessible feedback channels",
+      "evidence": "Some of our leaders regularly reach out to the community (e.g. on Twitter) to ask what they want to see us do better... Some of our PMs are close enough to customers where we can just text them to ask for feedback on an idea",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Leaders should encourage experimentation with new tools, especially when building tools themselves",
+      "context": "Figma's approach to choosing internal tools and processes",
+      "evidence": "We love trying new things, especially as makers of tools ourselves!",
+      "level": "executive"
+    },
+    {
+      "lesson": "CEO involvement in customer feedback creates company-wide customer focus",
+      "context": "Dylan Field's direct engagement with customer feedback",
+      "evidence": "Dylan spends a lot of time looking at customer feedback because he wants to have a pulse on how our users feel and build intuitions around what's important to them",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Dual planning cycles with adjustment periods",
+      "description": "Annual strategic priorities, bi-annual detailed planning, with quarterly adjustment opportunities based on learnings",
+      "evidence": "A bigger planning cycle happens twice a year, with product teams revisiting their own goals and roadmaps. Halfway through each half—or in the alternating quarters—teams have an opportunity to adjust those plans based on learnings and new information.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Cross-company design culture exposure",
+      "description": "Encouraging all employees regardless of role to attend design crits at least once per year to understand design thinking",
+      "evidence": "We encourage every employee to attend at least one crit per year, regardless of their role or position.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Product-design unified organization",
+      "description": "Product Management, Design, and Research all report to same leader (CPO) rather than separate orgs",
+      "evidence": "Design, Research, and Product Management are all part of Figma's larger Product organization. PMs ultimately report to me.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Separate generative feedback from decision-making",
+      "description": "Design crits are explicitly not for making decisions but for generating ideas, while product reviews are for alignment and decisions",
+      "evidence": "Design crits are intended to be very generative, and are explicitly *not* about making decisions... Product reviews are more about making decisions and debating directions."
+    },
+    {
+      "principle": "Structured critique with multiple feedback entry points",
+      "description": "Design crits follow structured format: presentation, questions, silent writing/commenting to give different ways for people to contribute",
+      "evidence": "~10-15 minutes of presenting... ~5 minutes of lingering questions... ~5 minutes of silent writing and commenting on the file... We find that this format gives presenters a greater breadth of feedback, while offering a few different entry points for attendees."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Deprecated OKRs entirely when first joining, replacing with 'headlines' framework",
+    "Switched from memo culture to deck presentations to encourage storytelling",
+    "Some important things like core product experience are hard to measure and shouldn't be reduced to single metrics",
+    "Ideas for what to build can come from anywhere, including community - PM's job is not idea generation"
+  ],
+  "actionable_takeaways": [
+    "Try silent feedback sessions: have people spend 10 minutes writing comments before discussing",
+    "Present the 'option space' before making decisions to map all possible solutions",
+    "Use alignment widgets or voting tools to prevent loudest voices from dominating decisions",
+    "Rebrand OKRs as 'commitments' to increase team ownership",
+    "Encourage employees from all functions to attend design critiques",
+    "Text customers directly for quick feedback on ideas if possible",
+    "Define clear 'headlines' or claims your team wants to make rather than just metrics",
+    "Set up bi-annual planning with quarterly adjustment periods",
+    "Have PMs focus on clearly articulating the 'why' behind every decision"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Figma Roadmap Review Template",
+      "context": "Yuhki shared their actual FigJam template for planning process"
+    },
+    {
+      "title": "Figma Product Review Template",
+      "context": "Template for product review meetings shared by Yuhki"
+    },
+    {
+      "title": "Design critiques at Figma blog post",
+      "context": "Noah Levin (VP Design) wrote detailed process description recommended by Yuhki"
+    },
+    {
+      "title": "Alignment widget for FigJam",
+      "context": "Yuhki recommends this for gauging sentiment in meetings rather than letting loudest voices dominate"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-figma-builds-product",
+    "input_tokens": 4799,
+    "output_tokens": 2693,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

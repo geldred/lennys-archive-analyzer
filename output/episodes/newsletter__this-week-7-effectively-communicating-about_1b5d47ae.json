@@ -1,0 +1,161 @@
+{
+  "episode_title": "This Week #7: Effectively communicating about a failure to execs, managing founder expectations, and hiring a Director of PM",
+  "episode_date": "2019-10-29",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "leadership",
+      "company building"
+    ],
+    "background": "Former growth PM at Airbnb, now writes influential newsletter on product management and advises companies on product strategy"
+  },
+  "core_topics": [
+    "Communicating failure to executives",
+    "Managing founder expectations around product pivots",
+    "Hiring Director-level Product Managers",
+    "Stakeholder management in challenging situations",
+    "Product leadership frameworks",
+    "Interview processes for senior PM roles"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Failure Communication Framework",
+      "description": "A structured approach to delivering bad news about failed projects that separates the person from the project and focuses on learnings",
+      "application": "Use when communicating project failures to leadership by being upfront, staying positive, separating idea from execution, describing the journey, sharing learnings, and having clear next steps",
+      "evidence": "Be up front: The truth will come out. Don't try to hide it. More than that, I'd encourage you to lean into it: 'This project failed. Let me tell you what happened, what we've learned, and what we're recommending as next steps.'",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Founder Mind-Change Journey",
+      "description": "A gradual process for convincing founders to pivot by bringing them along the same discovery journey that convinced you, rather than trying to change their mind immediately",
+      "application": "Bring founders on the journey with you, align on key hypotheses to test, stay optimistic, show irrefutable data, leverage trusted advisors, and give them a chance to save face",
+      "evidence": "It takes time to change someone's mind. Particularly something as big as a founder's core idea. How might you bring them along the same journey you went on that convinced you that this was the wrong direction?",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Director PM Interview Framework",
+      "description": "Eight key skill areas to assess when hiring Director-level Product Managers, focusing on management, strategy, and senior stakeholder interaction",
+      "application": "Structure interviews around strategic thinking, people leadership, stakeholder management, impact, communication, decision making, vision, and hiring capabilities",
+      "evidence": "What is different between hiring a Director of PM vs. an IC PM? I'd say the top three differences are that they will be (1) managing PMs, (2) taking on large scope, and (3) working closely with senior leaders.",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Most technology projects fail because they involve doing something that has never been done before",
+      "reasoning": "The inherent uncertainty and novelty in product development makes failure statistically normal rather than exceptional",
+      "context": "When product managers feel devastated about a failed launch or project",
+      "evidence": "A large percentage of technology projects fail. I would venture to say MOST projects fail, in one way another. Why? Because you're doing something that has never been done before. That's what makes them worth doing.",
+      "applicability": "All product development stages, especially early-stage and innovative projects"
+    },
+    {
+      "insight": "Separate the idea from the execution when analyzing project failure",
+      "reasoning": "Projects can fail due to poor execution of a good idea or good execution of a bad idea - understanding which helps determine next steps",
+      "context": "Post-mortem analysis of failed product launches",
+      "evidence": "When a project fails, sometimes it's because the idea was bad, but sometimes it's because it was executed badly. It's easy to assume that it was a bad idea, especially if you were the one executing it, but I'd encourage you to take a hard look at the project and decide if it's worth taking another shot at it with a different approach.",
+      "applicability": "Post-launch analysis for all product types and company stages"
+    },
+    {
+      "insight": "The best way to measure progress of new endeavors is by how much you've learned",
+      "reasoning": "In uncertain environments, learning velocity is more valuable than traditional success metrics",
+      "context": "Evaluating the value of failed experiments or projects",
+      "evidence": "As Eric Ries taught us, the best way to measure the progress of new endeavors by how much you've learned.",
+      "applicability": "Early-stage products, experiments, and innovation projects"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Measuring impact for Director-level PMs",
+      "details": "Directors should be able to articulate measurable impact they've had at previous companies and how they measure impact in their role",
+      "evidence": "What measurable impact have you had at your previous companies? How do you measure the impact of someone in your role?",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Don't equate project success with personal success",
+      "context": "When dealing with failed product launches or initiatives",
+      "evidence": "You aren't the project: Don't equate a project's success with your personal success. You are doing a job, to the best of your abilities. You've had successful projects in the past, and you will again.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Leaders respect people who are clear-headed, up-front, and take responsibility",
+      "context": "Communicating failures or bad news to executives",
+      "evidence": "Leaders respect people who are clear-headed, up-front, and take responsibility.",
+      "level": "manager"
+    },
+    {
+      "lesson": "When dealing with low performers, communicate clearly what's wrong and provide help for improvement",
+      "context": "Managing underperforming team members",
+      "evidence": "Tell me about a time you've had to deal with a low-performer. How did you communicate something was wrong? And what did you do to help them improve?",
+      "level": "manager"
+    },
+    {
+      "lesson": "Some founders and CEOs are extremely stubborn and impossible to convince they are wrong",
+      "context": "Working with inflexible leadership on strategic decisions",
+      "evidence": "I have many friends who have worked for founders are CEOs who are extremely stubborn and essentially are impossible to convince they are wrong. If you begin to feel that's the case in your company, step one is to recognize that, and step two is to decide if you want to continue working in that environment.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Failure Normalization",
+      "description": "Creating an environment where failure is treated as a normal part of innovation rather than something to hide or be ashamed of",
+      "evidence": "Failure is super normal: A large percentage of technology projects fail. I would venture to say MOST projects fail, in one way another... It's not that big of a deal: I'm going to assume no one died, no one got hurt, and that you didn't blow a bunch of money and resources.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Learning-Oriented Project Evaluation",
+      "description": "Measuring project success not just by traditional metrics but by learning velocity and hypothesis validation",
+      "evidence": "Share what worked: What did you learn through this experience? What theories did you disprove? What surprised you and your team most?",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Most technology projects fail, making failure the norm rather than the exception",
+    "Some founders are impossible to convince they're wrong, and recognizing this is important for career decisions",
+    "Project failures often aren't that big of a deal in the context of a large company's resources and timeline"
+  ],
+  "actionable_takeaways": [
+    "When communicating failure, lead with 'This project failed. Let me tell you what happened, what we've learned, and what we're recommending as next steps'",
+    "Create a visual timeline showing the journey of a failed project to help executives understand the context",
+    "Test founder assumptions one by one rather than trying to change their mind all at once",
+    "Have someone the founder trusts help influence them toward a pivot if direct persuasion isn't working",
+    "Structure Director PM interviews around 8 key areas: strategic thinking, people leadership, stakeholder management, impact, communication, decision making, vision, and hiring",
+    "Give candidates 2 hours to tackle a real company challenge and present their solution to the interview panel",
+    "Always have a clear recommendation for next steps when delivering bad news about projects"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Jackie Bavaro's articles on hiring Product Managers",
+      "context": "Recommended by Lenny for stellar content on PM hiring, specifically 'How to hire great product managers' series"
+    },
+    {
+      "title": "First Round's roundup of PM hiring advice",
+      "context": "Mentioned as a great resource with 6 must-reads for hiring product managers"
+    },
+    {
+      "title": "General Magic documentary",
+      "context": "Bonus recommendation to show how beneficial failure can sometimes be"
+    },
+    {
+      "title": "Eric Ries and The Lean Startup",
+      "context": "Referenced for the principle that progress in new endeavors should be measured by learning"
+    },
+    {
+      "title": "Nir Eyal on Below the Line podcast",
+      "context": "Weekly inspiration for practical tips to become less distractable"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__this-week-7-effectively-communicating-about_1b5d47ae",
+    "input_tokens": 5062,
+    "output_tokens": 2445,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

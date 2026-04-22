@@ -1,0 +1,157 @@
+{
+  "episode_title": "When to sunset a feature",
+  "episode_date": "2022-09-13",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "Product Management",
+      "Product Strategy",
+      "Growth",
+      "Feature Development"
+    ],
+    "background": "Former Airbnb growth PM who witnessed many product launches and sunsets, now writes influential product newsletter and advises companies"
+  },
+  "core_topics": [
+    "Feature sunsetting decisions",
+    "Product portfolio management",
+    "Resource allocation",
+    "User experience optimization",
+    "Strategic alignment",
+    "Product complexity management"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Feature Sunset Decision Framework",
+      "description": "A 5-criteria checklist to evaluate whether a feature should be sunset, where meeting 3 out of 5 criteria indicates it's time to shut down",
+      "application": "Evaluate features against: low usage (<5%), high maintenance cost (>10% team resources), UX degradation, strategic misalignment, and few vocal users",
+      "evidence": "If the product or feature checks three of these five boxes, it's probably time to shut it down",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Product Complexity Tipping Point",
+      "description": "Recognition that products naturally evolve from simple to robust to complicated, with a tipping point where 'robust' becomes 'complicated'",
+      "application": "Watch for signs like launching features without killing any, running out of surface area, or users being unclear about product purpose",
+      "evidence": "The first version of your product is usually simple. As you keep building, the product becomes more robust in quality, utility, and experience. But there's a tipping point after which 'robust' can sneakily switch to 'complicated.'",
+      "source_attribution": "Anu Atluru"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Strategic alignment can override other sunset criteria if a feature supports long-term company strategy",
+      "reasoning": "Even poorly performing features may be worth keeping if they align with strategic priorities, as investment priorities can shift and features may become important later",
+      "context": "When evaluating whether to sunset features that have poor metrics but strategic value",
+      "evidence": "A product may be rarely used, hard to maintain, and degrade the user experience, but if it supports your company strategy, then it can still be worth keeping around",
+      "applicability": "All product stages where strategic focus and resource allocation decisions are critical"
+    },
+    {
+      "insight": "Teams consistently wait too long to kill underperforming products rather than killing them too early",
+      "reasoning": "Sunk cost fallacy and attachment to work invested makes teams reluctant to sunset, but retrospectively sunset decisions are rarely regretted",
+      "context": "Product portfolio management and resource optimization",
+      "evidence": "Looking back, not once do I recall that anyone regretted a product or feature being sunset. If anything, teams waited too long to kill these products",
+      "applicability": "Established companies with multiple features and products in their portfolio"
+    },
+    {
+      "insight": "Usage metrics can be deceiving - passive usage doesn't indicate user value",
+      "reasoning": "Users may engage with a feature without caring if it disappears, making complaint volume when features break a better indicator than raw usage",
+      "context": "When evaluating feature usage and user attachment",
+      "evidence": "Usage can sometimes be deceiving, in that a customer may use a feature passively but be totally OK with it going away. Another way to track usage is how many people complain about it when it isn't working",
+      "applicability": "Products with features that have ambient or passive user interaction"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Feature usage threshold for sunset consideration",
+      "details": "Less than 5% of active users engaging with a feature makes it a sunset candidate, but should be compared against success thresholds for new features",
+      "evidence": "Five percent is a good starting point, but I encourage you to think about it this way: if you were to launch a new product/feature, what percentage of adoption would you consider success?",
+      "metrics_mentioned": [
+        "5%",
+        "10%"
+      ]
+    },
+    {
+      "topic": "Resource allocation threshold for maintenance cost",
+      "details": "If maintaining a legacy feature consumes 10% or more of team resources without contributing to goals, it becomes a sunset candidate",
+      "evidence": "I'll suggest a threshold of 10% of your team's resources. If 1 out of 10 engineers are taken up maintaining a legacy feature that no one is planning to invest in, it's a great sunset candidate",
+      "metrics_mentioned": [
+        "10%"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Product leaders must overcome attachment to features they built and make objective sunset decisions",
+      "context": "Lenny's experience with the Milestones product that took 5 months to build but had zero measurable impact",
+      "evidence": "I was really proud of the product, and there was a lot of confidence internally that it would meaningfully impact host engagement, retention, and satisfaction. It did none of these things. Zero measurable impact",
+      "level": "manager"
+    },
+    {
+      "lesson": "Effective product management requires regular pruning and simplification, not just building",
+      "context": "General principle about product complexity management",
+      "evidence": "Folks love to build stuff. From time to time, though, you need to prune your product. Get rid of stuff that is no longer relevant. If you don't, your product will quickly get filled with bloated complexity",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Feature lifecycle management",
+      "description": "Successful companies regularly evaluate and sunset features that no longer serve strategic purposes or user needs, treating feature removal as important as feature addition",
+      "evidence": "While at Airbnb, I saw many products launched, and surprisingly many sunset. Including many that had launched with much fanfare",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Strategic alignment as sunset protection",
+      "description": "Features aligned with long-term company strategy can survive poor initial metrics if there's potential for future investment, while strategically misaligned features become sunset candidates regardless of other factors",
+      "evidence": "The Superhost program, on the other hand, also saw little measurable impact initially and took a lot of work to maintain, but it was squarely aligned with our long-term strategy... So that program continued, and has become a core part of Airbnb's DNA",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Simplicity over comprehensive feature coverage",
+      "description": "In consumer software, maintaining simplicity is almost always better than trying to solve everyone's problems, both for users and business",
+      "evidence": "In consumer software, keeping things simple is almost always better than solving everyone's problems, for both the consumer and business"
+    },
+    {
+      "principle": "Feature interference with core user flows",
+      "description": "Features that distract users from completing important tasks should be sunset even if individually well-designed or beloved",
+      "evidence": "It turns out, though, people get distracted reading about all of the interesting neighborhoods and end up not booking an Airbnb at all. Though the product, and the content, was beloved, it increased friction for the most important user flow"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Many famously launched features at successful companies like Airbnb were eventually sunset",
+    "No one at Airbnb ever regretted sunsetting a feature, but teams waited too long rather than too early",
+    "Features can be beloved by users but still hurt the business by interfering with core flows",
+    "Strategic alignment can override poor metrics when making sunset decisions"
+  ],
+  "actionable_takeaways": [
+    "Apply the 5-criteria checklist to evaluate underperforming features (usage, maintenance cost, UX impact, strategic alignment, user vocal minority)",
+    "Set specific thresholds: <5% usage and >10% maintenance resources as sunset triggers",
+    "Compare feature usage against what you'd consider successful adoption for new features",
+    "Track user complaints when features break as a better usage indicator than passive engagement",
+    "Audit your product for features launched without any being killed - a sign of increasing complexity",
+    "Talk to users still using sunset-candidate features to understand if you're missing strategic value",
+    "Push through user blowback if you're confident the change improves the core experience"
+  ],
+  "recommended_resources": [
+    {
+      "title": "How to sunset a feature by Intercom",
+      "context": "Further reading on feature sunsetting recommended by Lenny"
+    },
+    {
+      "title": "The art of unshipping: How to deprioritize features, phase out projects and sunset products by Planio",
+      "context": "Further reading on product sunsetting recommended by Lenny"
+    },
+    {
+      "title": "Quick Guide: Sunsetting a Product by Krishnan Hariharan",
+      "context": "Further reading on product sunsetting recommended by Lenny"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__when-to-sunset-a-feature",
+    "input_tokens": 4314,
+    "output_tokens": 2297,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

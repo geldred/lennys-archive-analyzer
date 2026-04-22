@@ -1,0 +1,172 @@
+{
+  "episode_title": "Content-driven growth",
+  "episode_date": "2021-03-02",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Founders and heads of content at Slidebean, Ahrefs, HubSpot, Intercom, and Webflow",
+    "expertise_areas": [
+      "content marketing",
+      "SEO",
+      "growth",
+      "video content",
+      "editorial strategy"
+    ],
+    "background": "Leaders from companies that have successfully scaled through content-driven growth strategies, including Caya (Slidebean), Tim Soulo (Ahrefs), Kieran Flanagan (HubSpot), John Collins (Intercom), and Mischa Vaughn (Webflow)"
+  },
+  "core_topics": [
+    "Content-driven growth strategies",
+    "SEO vs virality optimization",
+    "User-generated vs editorial content",
+    "Team building for content marketing",
+    "Video content for user activation",
+    "Long-term content investment strategies"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Content-Driven Growth 2x2 Matrix",
+      "description": "A framework that maps content strategies based on two dimensions: what you're optimizing for (SEO vs. virality) and who's generating the content (users vs. employees)",
+      "application": "Use to classify and choose between five distinct content strategies: UGSO, EGSO, DGSO, UGVO, and EGVO",
+      "evidence": "I posit that there are five unique content-driven growth strategies: User-Generated SEO-Optimized (UGSO), Editorially generated SEO-optimized (EGSO), Data-generated SEO-optimized (DGSO), User-generated virality-optimized (UGVO), Editorially generated virality-optimized (EGVO)",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Content vs Competition Reframe",
+      "description": "Thinking of content competition not as other SaaS brands, but as all media competing for audience attention",
+      "application": "Evaluate content quality against all media outlets, not just direct competitors",
+      "evidence": "The thing brands need to realize is they're not only competing with direct competitors. They're competing with every tweet, post, podcast that is vying for some of their audience's precious time.",
+      "source_attribution": "Kieran Flanagan (HubSpot)"
+    },
+    {
+      "name": "SEO Content TAM Model",
+      "description": "Calculating quarterly Total Addressable Market for search traffic to understand content opportunity size",
+      "application": "Build quarterly editorial calendars based on available search traffic and expected conversion rates",
+      "evidence": "We know how much net new search traffic is available for new editorial calendars, so we know roughly how much net new traffic we can expect to acquire. Think of this as a quarterly TAM",
+      "source_attribution": "Kieran Flanagan (HubSpot)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Content marketing is a long-term supertanker strategy, not a speedboat tactic",
+      "reasoning": "Content initiatives take months to years to show returns, requiring sustained investment and patience before seeing significant results",
+      "context": "Companies expecting quick returns from content marketing often abandon the strategy prematurely",
+      "evidence": "Content marketing initiatives don't generate returns as quickly as other forms of marketing, so be sure to hold your nerve... content is a supertanker, not a speedboat.",
+      "applicability": "All companies considering content marketing, especially those needing faster customer acquisition"
+    },
+    {
+      "insight": "Start with one content channel and master it before expanding",
+      "reasoning": "Spreading resources across multiple content formats dilutes effectiveness and prevents achieving excellence in any single channel",
+      "context": "Companies often try to do everything at once when starting content marketing",
+      "evidence": "don't be afraid to focus on that particular medium rather than trying to do everything at once, i.e. if you've started to have some success with a podcast, don't suddenly start to try spinning up a YouTube channel",
+      "applicability": "Early-stage companies and teams new to content marketing"
+    },
+    {
+      "insight": "Content goals must be clearly defined and aligned across the organization",
+      "reasoning": "Without clear goals, teams can't measure success or make strategic decisions about content investment",
+      "context": "Many companies create content without clear objectives or success metrics",
+      "evidence": "I would also be intentional about the goals you want your media efforts to serve... Being intentional about the goals ensures everyone is aligned on the purpose of the different media you'll create",
+      "applicability": "Any company investing in content marketing"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Content-driven growth benchmarks and traffic volumes",
+      "details": "Leading content-driven companies achieve significant monthly traffic: Ahrefs (1.5M visits/month), Slidebean (160K visits/month), Intercom (100K+ visits/month)",
+      "evidence": "Ahrefs: Have published 300+ posts with 1.5M visits/month... Slidebean: Have published 250+ videos with 160K visits/month... Intercom: Have published 870 posts and 262 podcasts, with 100K+ visits/month",
+      "metrics_mentioned": [
+        "1.5M visits/month",
+        "160K visits/month",
+        "100K+ visits/month",
+        "300+ posts",
+        "250+ videos",
+        "870 posts",
+        "262 podcasts"
+      ]
+    },
+    {
+      "topic": "Content marketing conversion impact on customer quality",
+      "details": "Customers acquired through high-quality editorial content spend more and have higher retention",
+      "evidence": "the customers who came to us through the blog and podcast spent more and hung around for longer, as they bought into the product and business philosophy we shared through our content",
+      "metrics_mentioned": [
+        "higher spend",
+        "longer retention"
+      ]
+    },
+    {
+      "topic": "Video content investment and production costs",
+      "details": "Slidebean invested approximately $125K in video production for 2020, with a team of 6+ people dedicated to YouTube content",
+      "evidence": "We are publishing a video this week on how much we spent on video production—it came to ~$125K for 2020",
+      "metrics_mentioned": [
+        "$125K",
+        "6+ team members"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Give content creation responsibility to people who genuinely care about the product and business",
+      "context": "Content quality suffers when created by people who don't have passion for the subject matter",
+      "evidence": "The best content will be produced by people who truly care about the product/business/topic—normally, the founders or a passionate full-time employee",
+      "level": "manager"
+    },
+    {
+      "lesson": "Incentivize all employees to create content, not just dedicated content teams",
+      "context": "Intercom's early success came from making content creation part of everyone's job responsibilities",
+      "evidence": "everyone at the company was incentivized to create content—whether that was writing blog posts, speaking at events, hosting podcasts, etc... by adding content creation to personal and team goals, it was clear it was part of your job",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Content-first company building",
+      "description": "Starting content creation before having a product to sell, using content to build audience and validate market",
+      "evidence": "HubSpot started publishing before they even had a product to sell... Through that site's success, both Dharmesh and Brian saw how much of an audience you could grow to your content if it provided value",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Gradual content team scaling",
+      "description": "Starting with founders/single person creating content, then gradually building dedicated teams of 5+ people",
+      "evidence": "For the first year, I was the entire team... Eventually you'll need at least five people dedicated to this effort, even more if you're doing video",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Content must be genuinely valuable and well-produced to compete for attention",
+      "description": "In a saturated content landscape, 'good' content is no longer sufficient - it must be excellent to stand out",
+      "evidence": "You need to publish media that is great. Good no longer gets you results"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "SEO content is easier to create than viral content because keyword research provides clear topic direction",
+    "Companies should think of their content competition as all media outlets, not just direct competitors",
+    "Video content for activation can be more valuable than video content for acquisition",
+    "Content marketing requires years of patience, making it unsuitable for companies needing fast customer acquisition"
+  ],
+  "actionable_takeaways": [
+    "Map your content strategy using the 2x2 matrix (SEO vs virality, user vs editorial)",
+    "Start with one content format and master it before expanding to others",
+    "Do keyword research to identify underserved search topics in your domain",
+    "Calculate the potential search traffic TAM for your content topics",
+    "Add content creation to employee goals and performance reviews",
+    "Invest at least $125K annually if pursuing serious video content strategy",
+    "Build a dedicated content team of 5+ people for meaningful impact",
+    "Create quarterly editorial calendars based on available search traffic"
+  ],
+  "recommended_resources": [
+    {
+      "title": "YouTube suggestion tool by Slidebean",
+      "context": "Recommended by Caya at Slidebean for deciding what videos to make based on audience demand"
+    },
+    {
+      "title": "Webflow University courses",
+      "context": "Example of using video content for user activation rather than just acquisition"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__content-driven-growth",
+    "input_tokens": 10196,
+    "output_tokens": 2449,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

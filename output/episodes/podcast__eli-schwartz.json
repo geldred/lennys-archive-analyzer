@@ -1,0 +1,202 @@
+{
+  "episode_title": "Rethinking SEO in the age of AI | Eli Schwartz (SEO advisor, author)",
+  "episode_date": "2024-09-19",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Eli Schwartz",
+    "role": "SEO growth advisor and author",
+    "expertise_areas": [
+      "SEO strategy",
+      "product-led growth",
+      "programmatic SEO",
+      "AI impact on search"
+    ],
+    "background": "Growth advisor specializing in SEO who has helped companies like Quora, Coinbase, Tinder, LinkedIn, WordPress, and Zapier develop SEO strategies. Author of 'Product-Led SEO' with over a decade of experience in the field."
+  },
+  "core_topics": [
+    "AI's impact on SEO and search results",
+    "Product-led approach to SEO",
+    "Programmatic vs editorial SEO strategies",
+    "When SEO is and isn't worth investing in",
+    "Google's AI Overviews and search monopoly",
+    "User journey-focused SEO strategy",
+    "SEO myths and best practices"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Product-Led SEO Framework",
+      "description": "Treating SEO as a product question where product managers collaborate with marketing to understand what users are searching for and position the product accordingly",
+      "application": "Product people need to think about how to position products to users doing self-discovery journeys through search",
+      "evidence": "Think of SEO as a product. The product managers are the people that should be thinking about this SEO question because it's a product question.",
+      "source_attribution": "Eli Schwartz"
+    },
+    {
+      "name": "Top-Down SEO Forecasting",
+      "description": "Using total addressable market (TAM) calculations based on population and market penetration instead of keyword volume tools",
+      "application": "Take target population, segment by demographics and buying behavior, estimate market penetration percentage to forecast SEO opportunity",
+      "evidence": "Say Japan has a hundred million people and you're selling shoes... take some percentage rate of the amount of people that are going to buy shoes on the internet and say, 'We'll take 10% of our 25 million people in our market.'",
+      "source_attribution": "Eli Schwartz"
+    },
+    {
+      "name": "User Journey Funnel Approach",
+      "description": "Categorizing search queries into top-funnel (discovery/curiosity), mid-funnel (intent), and bottom-funnel (conversion-ready) stages",
+      "application": "Focus SEO efforts on mid-funnel searches where users have intent rather than top-funnel broad queries that AI will answer",
+      "evidence": "At the top of the funnel, you're curious. You don't know if you have intent... As you move down the funnel, there is intent. So there is a user and there's less traffic.",
+      "source_attribution": "Eli Schwartz"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Most B2B SaaS companies shouldn't invest heavily in SEO because their sales motion doesn't support online conversion",
+      "reasoning": "B2B SaaS typically requires committee decisions, sales conversations, and significant friction that doesn't match the immediate conversion expectations of SEO traffic",
+      "context": "Companies often default to doing SEO after raising money without considering if their user journey supports it",
+      "evidence": "I don't think most SaaS tools should do SEO because there isn't necessarily an SEO journey... no one is going to do a search and be like, 'Oh, Google's number one for this term I searched. Let me just go buy it.' There's a decision-making process.",
+      "applicability": "B2B SaaS companies, especially those with enterprise sales motions and high-touch onboarding"
+    },
+    {
+      "insight": "AI Overviews will eliminate top-funnel SEO opportunities but create more focused mid-funnel opportunities",
+      "reasoning": "AI will answer broad informational queries directly, but users will still need specific products and services to take action on those answers",
+      "context": "Google's rollout of AI Overviews is changing how search results are displayed and where clicks go",
+      "evidence": "Up until AI Overviews, whoever won on that long form piece of content would get that first click. But now that doesn't exist anymore... now you've redirected your search somewhere else into middle of the funnel.",
+      "applicability": "All companies doing SEO, particularly those focused on informational content marketing"
+    },
+    {
+      "insight": "SEO success requires solving actual user problems, not just creating content for search engines",
+      "reasoning": "Users benefit most when SEO assets directly address their needs in their buyer journey, rather than generic content optimized for rankings",
+      "context": "Traditional SEO focused on keyword rankings rather than user value and business outcomes",
+      "evidence": "If you can't answer the question about what is it that someone's going to do a search on, then don't do SEO... This is a user that's doing their own self-discovery journey.",
+      "applicability": "Any company considering SEO investment, regardless of industry or stage"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "SEO conversion metrics vs vanity metrics",
+      "details": "Track business outcomes like MQLs, revenue, or specific conversions rather than rankings or traffic volume",
+      "evidence": "No one doing paid marketing will ever say, 'This is how many times I'm number one on this search, or this is how many clicks I get'... SEO really needs that same rigor.",
+      "metrics_mentioned": [
+        "MQLs",
+        "conversion rates",
+        "revenue attribution",
+        "rankings (as vanity metric)",
+        "traffic volume (as vanity metric)"
+      ]
+    },
+    {
+      "topic": "Keyword research tool accuracy issues",
+      "details": "Popular SEO tools can be off by 10x in either direction when estimating search volume, making bottom-up forecasting unreliable",
+      "evidence": "I worked with big companies where there were keywords that I could look at Google Search Console, some of them, the tools were overestimating by 10 times. Sometimes they're underestimating by 10 times.",
+      "metrics_mentioned": [
+        "search volume estimates",
+        "Google Search Console data",
+        "10x accuracy variance"
+      ]
+    },
+    {
+      "topic": "Quora SEO case study results",
+      "details": "Quadrupled traffic in three months by showing answers to search engines and creating better site navigation",
+      "evidence": "Within three months they had quadruple traffic... they weren't showing any answers... I encourage them to show the answers... they had no way that Google could navigate within the site.",
+      "metrics_mentioned": [
+        "4x traffic increase",
+        "3 month timeframe"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Growth advisors need to focus on sales and communication skills, not just operational expertise",
+      "context": "Transition from full-time operator to independent consultant requires different skill sets",
+      "evidence": "Don't make an assumption that because you're a good operator today, you'll also be a great growth advisor. Build that growth advising muscle... practice selling, closing, working, retaining.",
+      "level": "general"
+    },
+    {
+      "lesson": "Think big and build long-term relationships even when immediate opportunities don't materialize",
+      "context": "Career development and business development require patience and persistence",
+      "evidence": "I just started working with LinkedIn as a consulting client, and I've talked to LinkedIn about working with them for six years... You don't ever know where anything will happen.",
+      "level": "general"
+    },
+    {
+      "lesson": "Validate the strategic fit before investing in any marketing channel, including SEO",
+      "context": "Resource allocation decisions for startups and growth teams",
+      "evidence": "Really thinking about what are the trade-offs. Again, from a product standpoint, there's always trade-offs. So what are the trade-offs to investing in this channel versus another channel?",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Product-Marketing Collaboration in SEO",
+      "description": "Successful SEO requires product managers to work directly with marketing to understand user search behavior and product positioning",
+      "evidence": "Product people need to think about how do we position this to the user that is not going to find out about this from a social channel, that's not going to be attracted by an ad.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Channel-Specific Resource Allocation",
+      "description": "Different growth channels require different investment levels and have different payback periods, requiring strategic evaluation",
+      "evidence": "If they took that exact same million dollars and put it into brand ads, or they put it into influencer campaigns... would you make that million dollars or $1,000,001 back faster?",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "User Journey-Based Product Development",
+      "description": "Building products and features based on where users are in their discovery and buying journey rather than internal product logic",
+      "evidence": "We discovered that Tinder is a loneliness-solving problem... So because you're in a new city, it occurred to us that this is a local thing.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Programmatic page design requires balancing scale with user value",
+      "description": "Successful programmatic SEO combines data sources in ways that create genuine value for users at scale",
+      "evidence": "TripAdvisor took in all these data sources of, 'This is the hotel, these are the cities,' and then it allowed UGC to combine into one comprehensive page about each property."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Most B2B SaaS companies should not invest in SEO because their sales motion doesn't support online conversion",
+    "Restaurants typically shouldn't have websites because users don't browse restaurant websites to make dining decisions",
+    "Keyword research tools are often off by 10x in either direction, making bottom-up SEO forecasting unreliable",
+    "AI Overviews will create more SEO opportunity in mid-funnel searches, not less overall opportunity",
+    "Link building through guest posts and paid placements is largely ineffective - focus on brand building instead",
+    "Technical SEO audits are often unnecessary solutions to content quality problems",
+    "Google's search monopoly is unlikely to be disrupted by ChatGPT or other AI tools due to distribution advantages"
+  ],
+  "actionable_takeaways": [
+    "Before investing in SEO, ask: 'What will users search for to find our product?' If you can't answer, don't do SEO",
+    "Focus SEO efforts on mid-funnel searches where users have purchase intent, not top-funnel informational queries",
+    "Use top-down forecasting based on total addressable market rather than keyword research tools for SEO planning",
+    "Track business metrics (MQLs, revenue) from SEO rather than vanity metrics (rankings, traffic)",
+    "Treat SEO as a product development exercise requiring PM, engineering, and design resources",
+    "For programmatic SEO, ensure each page solves a real user problem at scale, not just creates content volume",
+    "Build milestone-based timelines for SEO projects to track progress and decide when to continue or pivot",
+    "Consider SEO opportunity cost against other channels like paid ads, PR, or trade shows for your specific business model"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Product-Led SEO (book by Eli Schwartz)",
+      "context": "Eli's own book covering his approach to SEO strategy"
+    },
+    {
+      "title": "Small Data by Martin Lindstrom",
+      "context": "Recommended by Eli for understanding users and user journeys through observational research"
+    },
+    {
+      "title": "Start With Why by Simon Sinek",
+      "context": "Recommended by Eli for understanding what a product or business should accomplish for users"
+    },
+    {
+      "title": "Million Dollar Consulting",
+      "context": "Recommended by Eli for growth advisors on building a consulting brand and business"
+    },
+    {
+      "title": "Google Search Console",
+      "context": "More accurate than third-party keyword research tools for actual search volume data"
+    },
+    {
+      "title": "BlackBerry (movie)",
+      "context": "Eli's favorite recent movie showing how dominant companies can lose everything without continuous user focus"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__eli-schwartz",
+    "input_tokens": 34670,
+    "output_tokens": 3080,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

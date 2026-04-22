@@ -1,0 +1,180 @@
+{
+  "episode_title": "My favorite decision-making frameworks",
+  "episode_date": "2024-02-06",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "decision-making frameworks",
+      "organizational strategy",
+      "company building"
+    ],
+    "background": "Former growth PM at Airbnb, now writes influential newsletter on product management and interviews industry leaders. Curates advice from experts across the tech industry."
+  },
+  "core_topics": [
+    "Decision-making frameworks",
+    "Organizational decision processes",
+    "Leadership and accountability in decisions",
+    "Structured decision-making tools",
+    "Consensus vs accountability models",
+    "Prioritization frameworks",
+    "Mental models for better decisions"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "S.P.A.D.E Framework",
+      "description": "A structured decision-making framework that forces clarification of the problem, identifies roles, lays out timelines, and explores alternatives while avoiding consensus thinking",
+      "application": "Best used for major company or strategy-level decisions. Ensures the person responsible for executing makes the decision while keeping everyone heard.",
+      "evidence": "What is important isn't that everyone agrees, it's that everyone is listened to. And then the right person makes a decision, communicates it clearly, and rallies everyone around it.",
+      "source_attribution": "Gokul Rajaram"
+    },
+    {
+      "name": "Coinbase's Decision-Making Framework",
+      "description": "A compact framework similar to S.P.A.D.E that fits in a single Google Sheet, includes multiple deciders and expiration dates for decisions",
+      "application": "Flexible across both big and small decisions. Can run from start to finish in under 15 minutes or over multiple weeks for bigger decisions.",
+      "evidence": "I've seen it run from start to finish in under 15 minutes, live during a meeting, but it can also be used over multiple weeks for bigger decisions.",
+      "source_attribution": "Brian Armstrong"
+    },
+    {
+      "name": "Dory and Pulse",
+      "description": "A two-part meta-framework with 14 variations designed to equalize voices and remove groupthink in meetings",
+      "application": "Best for real-time decision making during meetings. Different variations solve different problems like scaling all-hands, product reviews, or hard prioritization.",
+      "evidence": "It's a simple yet impactful ritual for supercharging decisions by equalizing voices and removing groupthink in meetings.",
+      "source_attribution": "Shishir Mehrotra"
+    },
+    {
+      "name": "RAPID Framework",
+      "description": "Framework standing for Recommend, Agree, Perform, Input, and Decide - designed to clarify roles in decision-making process",
+      "application": "Best when you need to clarify people's roles in decision-making versus needing a full plug-and-play process. Start with high-value or high-frequency decisions.",
+      "evidence": "Successful adopters start by applying RAPID to high-value or high-frequency decisions. They create positive and visible impact on priority decisions while enhancing decision-making skills across the organization.",
+      "source_attribution": "Bain & Company"
+    },
+    {
+      "name": "Eisenhower Matrix",
+      "description": "A 2x2 grid that maps tasks into quadrants based on urgency and importance to help identify what's truly important versus just urgent",
+      "application": "Use when you need help prioritizing tasks, projects, or investments",
+      "evidence": "It's a simple tool to help you prioritize tasks, using a 2x2 grid... helps you identify what's truly important (not just urgent).",
+      "source_attribution": "Stephen Covey (inspired by Dwight D. Eisenhower)"
+    },
+    {
+      "name": "One-way-door vs Two-way-door Decisions",
+      "description": "Mental model distinguishing between irreversible decisions (one-way doors) that require careful consideration versus reversible decisions (two-way doors) that can be made quickly",
+      "application": "Use to determine how much time and process to invest in a decision based on its reversibility",
+      "evidence": "Save frameworks for big (one-way-door) decisions",
+      "source_attribution": "Jeff Bezos"
+    },
+    {
+      "name": "The Kombucha Scale",
+      "description": "A humorous framework capturing two variables - importance and urgency - to determine if a decision warrants a formal decision-making process",
+      "application": "Use to filter which decisions need structured frameworks versus quick unilateral decisions",
+      "evidence": "If the choice is as simple as selecting a flavor of kombucha, everyone can save the time and effort spent on a thorough decision-making process.",
+      "source_attribution": "Gokul Rajaram (from Square)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Consensus decision-making is impractical and ineffective because consensus means no ownership",
+      "reasoning": "When everyone agrees but no one is accountable, decisions lack clear ownership and execution suffers. Instead, the right person should make decisions after everyone is heard.",
+      "context": "Companies struggling with slow, ineffective decision-making processes",
+      "evidence": "consensus is impractical and ineffective for one clear reason: consensus means no ownership. What is important isn't that everyone agrees, it's that everyone is listened to.",
+      "applicability": "All company stages, particularly relevant as companies scale and stakeholder count increases"
+    },
+    {
+      "insight": "Employee frustration with decision-making stems from lack of transparency in the process, not the decisions themselves",
+      "reasoning": "When employees don't understand how decisions are made, they become frustrated even if the decisions are good. Transparency in process creates buy-in.",
+      "context": "Square employee survey identifying decision-making as top frustration",
+      "evidence": "It's not the decisions themselves employees are frustrated with, it's the lack of transparency around how decisions are made. And employees crave transparency.",
+      "applicability": "Growing companies with multiple stakeholders and complex decision processes"
+    },
+    {
+      "insight": "Most decisions in a company are low-risk and should be made unilaterally by area owners",
+      "reasoning": "The vast majority of decisions don't warrant formal frameworks - they should be made quickly by the person closest to the problem to maintain velocity.",
+      "context": "Companies over-processing simple decisions and slowing down execution",
+      "evidence": "The vast majority of decisions in a company are low-risk and should be made unilaterally by the owner of that area",
+      "applicability": "All companies, particularly important for maintaining execution speed"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Decision-making framework adoption metrics",
+      "details": "Shishir Mehrotra used Dory/Pulse over a thousand times in a single year, showing high adoption when frameworks provide clear value",
+      "evidence": "I did some quick math, and in the past year I've used Dory/Pulse over a thousand times.",
+      "metrics_mentioned": [
+        "1000+ uses per year"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Before implementing decision-making frameworks, examine if the underlying issue is lack of trust in your judgment",
+      "context": "Teams frequently asking for formal decision frameworks may indicate trust issues rather than process needs",
+      "evidence": "If your team is asking you to use a decision-making framework on many decisions, it could be a sign they don't super-trust your judgment.",
+      "level": "manager"
+    },
+    {
+      "lesson": "High-functioning organizations need mechanisms and culture that support truth-telling, which requires energy and intentionality",
+      "context": "Jeff Bezos discussing the challenge of getting to truth in organizations where people are social rather than truth-seeking animals",
+      "evidence": "humans are social animals. Not truth-seeking animals. Important truths can be uncomfortable and make people defensive. Any high-functioning organization has to have mechanisms and a culture that supports truth-telling.",
+      "level": "executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Structured Decision-Making Implementation",
+      "description": "Start with high-value or high-frequency decisions to create positive impact and build decision-making skills, then expand framework use over time",
+      "evidence": "Successful adopters start by applying RAPID to high-value or high-frequency decisions. They create positive and visible impact on priority decisions while enhancing decision-making skills across the organization.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Framework Customization",
+      "description": "Teams adapt decision-making frameworks to solve their specific problems rather than using one-size-fits-all approaches",
+      "evidence": "In each case, a team was solving a slightly different problem and thus arrived at different solutions... Many teams mix and match these techniques",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Consensus decision-making is actually harmful because it eliminates accountability",
+    "Employee frustration with decisions is usually about process transparency, not the actual decisions",
+    "Most decisions don't need formal frameworks - the majority should be made unilaterally by area owners"
+  ],
+  "actionable_takeaways": [
+    "Assess whether your team's request for decision frameworks indicates a trust issue before implementing processes",
+    "Save formal decision-making frameworks only for high-stakes, one-way-door decisions",
+    "Start framework implementation with your highest-value or highest-frequency decisions to build positive momentum",
+    "Customize decision-making frameworks to fit your specific team and company needs rather than using them as-is",
+    "Use the Eisenhower Matrix to prioritize tasks by mapping them on urgent vs important dimensions",
+    "Apply the 'kombucha scale' test - if a decision is as simple as choosing kombucha flavors, skip the formal process",
+    "Focus on transparency in your decision-making process to address employee frustrations"
+  ],
+  "recommended_resources": [
+    {
+      "title": "S.P.A.D.E Template and Instructions by Gokul Rajaram",
+      "context": "Complete toolkit for implementing the S.P.A.D.E framework with templates and examples"
+    },
+    {
+      "title": "Coinbase Decision-Making Framework Template",
+      "context": "Simple Google Sheet template for compact decision-making process recommended by Brian Armstrong"
+    },
+    {
+      "title": "14 Ways to Dory/Pulse by Shishir Mehrotra",
+      "context": "Comprehensive guide to variations of the Dory/Pulse framework for different decision-making scenarios"
+    },
+    {
+      "title": "Thinking in Bets by Annie Duke",
+      "context": "Book recommended for improving decision-making by thinking probabilistically"
+    },
+    {
+      "title": "Eigenquestions by Shishir Mehrotra",
+      "context": "Framework for better problem framing to improve decision quality"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__my-favorite-decision-making-frameworks",
+    "input_tokens": 5316,
+    "output_tokens": 2727,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

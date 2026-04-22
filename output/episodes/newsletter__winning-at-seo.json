@@ -1,0 +1,169 @@
+{
+  "episode_title": "Winning at SEO",
+  "episode_date": "2020-07-14",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Brian Ta",
+    "role": "SEO expert, currently at AngelList",
+    "expertise_areas": [
+      "SEO strategy",
+      "programmatic content creation",
+      "organic growth",
+      "technical SEO"
+    ],
+    "background": "Led SEO efforts at five different companies including Airbnb, Strava, and AngelList. Expert in scaling organic traffic from minimal volumes to hundreds of thousands of monthly visitors through programmatic SEO strategies."
+  },
+  "core_topics": [
+    "Competing with SEO incumbents as a startup",
+    "Programmatic content creation at scale",
+    "Identifying winnable keyword spaces",
+    "Technical SEO fundamentals",
+    "Long-tail keyword strategy",
+    "Internal linking and site architecture",
+    "Common SEO myths and misconceptions"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Programmatic SEO Strategy",
+      "description": "Create many valuable web pages in a scalable and cheap way by using existing data to programmatically generate content that targets long-tail keywords",
+      "application": "Instead of manually creating blog posts, create page templates that use your unique data (listings, routes, professionals, etc.) to generate hundreds or thousands of targeted pages",
+      "evidence": "SEO is all about creating web pages. Lots of web pages. But not just any web pages. The secret is to create pages that are as helpful to search engines as they are to your users.",
+      "source_attribution": "Brian Ta"
+    },
+    {
+      "name": "Long-tail Keyword Capture",
+      "description": "Focus on capturing specific, niche keyword combinations rather than competing for broad, high-competition terms",
+      "application": "Target keyword formulas like '{flower type} for sale in {location}' rather than broad terms like 'flowers'",
+      "evidence": "SEO isn't about capturing the top keywords — it's about capturing the long-tail of keywords. Sure, you won't catch the white whale of 'flowers', but if you can capture all of the keywords that follow a common formula such as '{flower type} for sale in {location}', you're going to be capturing valuable, high converting traffic",
+      "source_attribution": "Brian Ta"
+    },
+    {
+      "name": "Data Quality Scaling Framework",
+      "description": "Ensure programmatic pages maintain quality standards by evaluating best-case vs worst-case scenarios for data availability",
+      "application": "Create content quality matrices to identify which pages have sufficient data and which need to be blocked from search engines or enhanced with additional data sources",
+      "evidence": "Since we're creating one template to generate potentially hundreds or thousands of pages, you need to think about what the pages look like in the best AND worst-case scenario",
+      "source_attribution": "Brian Ta"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Startups can compete with SEO incumbents by leveraging their unique data assets programmatically rather than trying to outspend on content creation",
+      "reasoning": "Incumbents have advantages in authority and resources, but startups can win by identifying unique data they possess and turning it into scalable content that serves specific user intents",
+      "context": "Early-stage companies competing against established players with strong SEO presence",
+      "evidence": "What you are looking for is unique and valuable data points that your business/product already has that can be turned into useful web pages. For example, Thumbtack has thousands of pages like the best electricians in Seattle, using data that their pros input.",
+      "applicability": "Companies with unique datasets (marketplace, user-generated content, location data, product catalogs)"
+    },
+    {
+      "insight": "SEO success comes from serving specific user intent rather than chasing high-volume generic keywords",
+      "reasoning": "Generic keywords have no clear user intent and are extremely competitive, while specific long-tail keywords indicate clear intent and are more convertible",
+      "context": "Keyword strategy for companies starting their SEO programs",
+      "evidence": "We should not be trying to rank for keywords such as 'flowers' or 'red roses'. Not only are those terrible keywords because they have no user intent, they're also extremely competitive",
+      "applicability": "Any company building an SEO strategy, especially those in competitive markets"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Programmatic SEO results and timeline",
+      "details": "Both SpotAngels and Upsolve grew from less than 1,000 organic visitors/month to over 250,000 by implementing programmatic SEO strategies",
+      "evidence": "In the case of both SpotAngels and Upsolve, each grew from less than 1,000 organic visitors/month to over 250,000 after investing in an SEO strategy like the one I will describe below",
+      "metrics_mentioned": [
+        "<1,000 organic visitors/month",
+        "250,000+ organic visitors/month"
+      ]
+    },
+    {
+      "topic": "SEO timeline expectations",
+      "details": "Results can be seen within 1 month if done correctly, with meaningful progress typically within 3 months rather than the commonly cited 6 months",
+      "evidence": "This number is probably closer to 3 months, but if you're doing things right and are in the right space, you'll see progress within a month",
+      "metrics_mentioned": [
+        "1 month for initial progress",
+        "3 months for meaningful results"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Don't outsource core growth channels too early - founders and small teams can learn and execute SEO effectively",
+      "context": "Common misconception that SEO requires specialized full-time hires",
+      "evidence": "You don't need to hire a full-time SEO to get it right. SEO is not that hard. Especially if you're a small startup with complete control of your entire site",
+      "level": "founder"
+    },
+    {
+      "lesson": "Focus on 0-80% execution rather than perfectionism in growth channels",
+      "context": "Advice for startup founders prioritizing growth initiatives",
+      "evidence": "Don't overcomplicate your SEO strategy. Your goal should be to get from 0 - 80%, and that's usually more than enough to get competitive in your space",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Data-Driven Content Moats",
+      "description": "Companies can build sustainable competitive advantages by turning their unique datasets into programmatically generated content that serves user needs",
+      "evidence": "Strava has popular running routes, Airbnb has unique listings, Pinterest has user-generated images. What do you have?",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Technical Debt as Growth Blocker",
+      "description": "JavaScript-heavy frontends can significantly hurt SEO performance, requiring architectural decisions early in company development",
+      "evidence": "If you care about SEO at all, figure out a way to make sure that your logged-out pages are served server-side. You can do your fancy Javascript stuff once a user signs in",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Content Template Design",
+      "description": "Design page templates like 'elaborate Mad Libs' that can be populated with data programmatically while maintaining quality",
+      "evidence": "Think of your page as a very elaborate page from a Mad Libs, and you're using internal and publicly available data to fill in the blanks"
+    },
+    {
+      "principle": "User-Generated Content Optimization",
+      "description": "Leverage user-generated content as it provides natural, keyword-rich content useful to both users and search engines",
+      "evidence": "If you have access to user-generated content, this is the best kind of content to use — it provides natural, keyword-rich content that is useful to both your users and Google"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "You don't need to build backlinks - they're probably not holding you back and unlikely to be game-changers",
+    "SEO results can be seen within 1 month, not the commonly cited 6 months",
+    "You don't need to hire a full-time SEO specialist - startups can learn and execute SEO effectively",
+    "JavaScript rendering is still problematic for SEO despite Google's improvements",
+    "Traffic is a vanity metric - focus on traffic that converts"
+  ],
+  "actionable_takeaways": [
+    "Identify your unique data assets and map them to potential keyword opportunities",
+    "Create a content quality matrix to evaluate which programmatic pages have sufficient data",
+    "Implement proper title tags on every page - this is the most important SEO element",
+    "Set up comprehensive internal linking between related pages",
+    "Configure robots.txt to prevent Google from wasting time on low-value pages",
+    "Ensure logged-out pages are served server-side rather than requiring JavaScript rendering",
+    "Start with niche keyword spaces rather than trying to compete for broad terms",
+    "Use tools like Google Keyword Planner, SEMRush, or Ahrefs to validate search volumes"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Google Keyword Planner",
+      "context": "Free tool recommended by Brian Ta for researching search volumes for potential keywords"
+    },
+    {
+      "title": "SEMRush",
+      "context": "Paid tool recommended for keyword research and competitive analysis"
+    },
+    {
+      "title": "Ahrefs",
+      "context": "Paid tool recommended for keyword research and SEO analysis"
+    },
+    {
+      "title": "Google's SEO documentation",
+      "context": "Official resource for going deeper into SEO best practices"
+    },
+    {
+      "title": "Airbnb Engineering blog on SEO experimentation",
+      "context": "Reference for how to run proper SEO experiments rather than just shipping changes"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__winning-at-seo",
+    "input_tokens": 7245,
+    "output_tokens": 2457,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

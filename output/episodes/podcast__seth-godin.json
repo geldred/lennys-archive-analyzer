@@ -1,0 +1,97 @@
+{
+  "episode_title": "Seth Godin's best tactics for building remarkable products, strategies, brands and more",
+  "episode_date": "2024-12-08",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Seth Godin",
+    "role": "Author, Entrepreneur, and Marketing Expert",
+    "expertise_areas": [
+      "marketing",
+      "branding",
+      "strategy",
+      "product development",
+      "entrepreneurship",
+      "leadership"
+    ],
+    "background": "Published 21 books including 18 international bestsellers, blogged daily for almost 10,000 days, founded companies including Yoyodyne and Squidoo, started the altMBA program, and began career as a product manager"
+  },
+  "core_topics": [
+    "AI company differentiation and branding",
+    "Strategy development with tension at the center",
+    "Product development insights",
+    "Brand building in crowded markets",
+    "Customer and distribution strategy choices"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Tension-Centered Strategy",
+      "description": "Great strategies have tension at their center, similar to how tension drives art forms and innovation",
+      "application": "When launching products, create tension by presenting what users' lives could be like, making them fall in love with that possibility",
+      "evidence": "Tension is at the heart of every art form and every innovation. What we do when we launch a new product, we say, we have this thing that can do X, and now the person is imagining what their life might be like if that were true.",
+      "source_attribution": "Seth Godin"
+    },
+    {
+      "name": "AI as Utility Framework",
+      "description": "AI will become a background utility rather than a differentiating feature, similar to how electricity evolved",
+      "application": "Companies should focus on user value and remarkable promises rather than highlighting AI capabilities",
+      "evidence": "AI very soon is going to stop being a feature the same way electricity is not a feature. What AI companies and all companies need to do is say, what's in this for the user?",
+      "source_attribution": "Seth Godin"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product success depends more on strategic choices outside of building than the product itself",
+      "reasoning": "There are four critical strategic insights that determine outcomes beyond product development that product managers often overlook",
+      "context": "Product managers focus heavily on building but miss crucial strategic decisions",
+      "evidence": "For a product person, these are the critical choices and you probably have glossed over them.",
+      "applicability": "All product managers and product development teams"
+    },
+    {
+      "insight": "Companies must make difficult, remarkable promises to differentiate",
+      "reasoning": "When features become commoditized, differentiation comes from the promises you make and your ability to keep them",
+      "context": "AI and other technologies becoming standard features across industries",
+      "evidence": "What promise do I want to make a difficult promise, a remarkable promise, and then how do I keep it?",
+      "applicability": "Companies in commoditizing markets, especially AI startups"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Product managers should focus on strategic choices beyond product building",
+      "context": "Many product managers concentrate on development while missing critical strategic decisions",
+      "evidence": "For a product person, these are the critical choices and you probably have glossed over them.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Promise-Based Differentiation",
+      "description": "As technologies commoditize, companies must differentiate through difficult promises they make and keep",
+      "evidence": "What AI companies and all companies need to do is say, what's in this for the user? What promise do I want to make a difficult promise, a remarkable promise, and then how do I keep it?",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "AI will soon stop being a differentiating feature, similar to how electricity became a background utility",
+    "Product managers often miss the most critical strategic choices that determine success"
+  ],
+  "actionable_takeaways": [
+    "Focus on what's in it for the user rather than highlighting AI capabilities",
+    "Identify and make difficult, remarkable promises to customers",
+    "Create tension by helping users imagine what their life could be like with your product",
+    "Examine the four critical strategic choices beyond product building that Seth mentions in his book"
+  ],
+  "recommended_resources": [
+    {
+      "title": "This is Strategy (Seth Godin's new book)",
+      "context": "Mentioned as covering strategy with tension at the center and four critical insights for product people"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__seth-godin",
+    "input_tokens": 2545,
+    "output_tokens": 1190,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

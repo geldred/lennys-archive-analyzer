@@ -1,0 +1,96 @@
+{
+  "episode_title": "Managing up",
+  "episode_date": "2020-11-03",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "career development",
+      "workplace effectiveness"
+    ],
+    "background": "Former Airbnb growth PM turned product advisor and newsletter author, helping product managers and leaders advance their careers and build better products"
+  },
+  "core_topics": [
+    "managing up tactics",
+    "communication strategies",
+    "expectation setting",
+    "proactive work management",
+    "priority management",
+    "performance optimization"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "State of The Me Email Framework",
+      "description": "A structured weekly communication format with three components: current priorities, things on your mind, and blockers needing help",
+      "application": "Send weekly to your manager to maintain alignment and surface issues early",
+      "evidence": "I suggest sending a simple weekly 'State of The Me' email to your boss with (1) your current priorities, (2) things on your mind, and (3) blockers you need help with. Try it for two weeks — it'll work wonders.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Priority Communication Framework",
+      "description": "When asked to take on new work, explicitly prioritize it against existing work and communicate the trade-offs to your manager",
+      "application": "Share updated priorities showing what will suffer, who will be upset, and your recommendation when taking on new work",
+      "evidence": "When asked to take on new work, particularly last-minute, prioritize it amongst your existing priorities and most importantly share your updated priorities with your manager. Don't assume your manager knows what else you've got on your plate, or how you're prioritizing your work.",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Performance is judged not just on results but on how results compare to expectations",
+      "reasoning": "Setting realistic expectations creates a framework for success because it allows you to meet or exceed what your manager anticipates, rather than disappointing with unrealistic commitments",
+      "context": "When taking on new work or projects and needing to manage manager relationships effectively",
+      "evidence": "Remember, your performance will be judged not just based on the results, but also on how the results compared to your manager's expectations. Be ambitious, but be realistic.",
+      "applicability": "All product roles and seniority levels"
+    },
+    {
+      "insight": "Proactive anticipation of manager needs is a high ROI investment",
+      "reasoning": "By anticipating looming asks, deliverables, and problems before they become urgent, you demonstrate strategic thinking and reduce last-minute stress for both you and your manager",
+      "context": "Managing workload and demonstrating strategic value to leadership",
+      "evidence": "Is yearly planning around the corner? Get started on your strategy now. Is a board meeting approaching? Start gathering data that your manager will ask for. You don't always need to get this right, but spending a bit of time looking around corners is often a high ROI investment.",
+      "applicability": "All product management roles, especially those supporting leadership"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Over-communication is nearly impossible and creates alignment",
+      "context": "Managing relationships with managers and reducing stress through transparency",
+      "evidence": "Regularly share what you're doing, what you plan to do, and what you've done with your manager. It's nearly impossible to over-communicate.",
+      "level": "general"
+    },
+    {
+      "lesson": "High performance creates freedom and influence through trust",
+      "context": "Building trust and autonomy in manager relationships",
+      "evidence": "The better you do —> the more your manager will trust you —> the more freedom and influence you will have. If you feel micro-managed, and others around you don't, it's likely because you aren't performing well.",
+      "level": "general"
+    },
+    {
+      "lesson": "Don't assume your manager understands your workload or priorities",
+      "context": "Managing competing priorities and workload expectations",
+      "evidence": "Don't assume your manager knows what else you've got on your plate, or how you're prioritizing your work. What project will suffer if you take on this new work? Who will be upset? What would you recommend?",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "It's nearly impossible to over-communicate with your manager",
+    "If you feel micro-managed while others don't, it's likely due to your performance rather than your manager's style"
+  ],
+  "actionable_takeaways": [
+    "Send a weekly 'State of The Me' email to your manager with current priorities, things on your mind, and blockers",
+    "When taking on new work, explicitly prioritize it against existing work and share the trade-offs with your manager",
+    "Anticipate upcoming planning cycles, board meetings, and manager asks by starting preparation early",
+    "Set realistic expectations around time, resources, and quality when committing to new work",
+    "Highlight material changes to priorities from week to week to make it easier for your manager to track"
+  ],
+  "recommended_resources": [],
+  "_meta": {
+    "custom_id": "newsletter__managing-up",
+    "input_tokens": 3380,
+    "output_tokens": 1355,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

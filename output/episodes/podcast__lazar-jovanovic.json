@@ -1,0 +1,196 @@
+{
+  "episode_title": "The rise of the professional vibe coder (a new AI-era job) | Lazar Jovanovic (Professional Vibe Coder)",
+  "episode_date": "2026-02-08",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Lazar Jovanovic",
+    "role": "Professional Vibe Coder at Lovable",
+    "expertise_areas": [
+      "AI-assisted development",
+      "vibe coding",
+      "product building",
+      "rapid prototyping",
+      "AI tool optimization"
+    ],
+    "background": "First official vibe coding engineer at Lovable, non-technical background (forestry engineer), builds internal and external products using AI tools, teaches others through courses and YouTube"
+  },
+  "core_topics": [
+    "Professional vibe coding as an emerging career",
+    "AI-assisted development workflows and best practices",
+    "Building products without traditional coding skills",
+    "The future of engineering, PM, and design roles",
+    "Debugging and problem-solving with AI tools",
+    "Building in public and career development",
+    "Product taste and design judgment in the AI era"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Aladdin and the Genie Analogy",
+      "description": "A mental model for understanding AI limitations where AI is like a genie that grants wishes but requires specific, clear requests to avoid unintended outcomes",
+      "application": "Use this to remember to be extremely specific with AI prompts, provide context and references, and avoid vague requests that lead to poor outputs",
+      "evidence": "I like to use the Aladdin and the Genie analogy. You rub the lamp, a genie comes out, 'I'll grant you three wishes.' The first wish is, 'I want to be taller.' Genie makes me 13 feet tall because I was not specific.",
+      "source_attribution": "Lazar Jovanovic"
+    },
+    {
+      "name": "Four Parallel Build Process",
+      "description": "Start multiple versions of the same project simultaneously using different approaches to achieve better clarity and avoid getting locked into suboptimal directions",
+      "application": "Build 4-5 versions: brain dump prompt, refined typed prompt, design reference with mockups, and code template reference. Compare results and pick the best direction.",
+      "evidence": "I would do the four parallel builds... Very quickly, after you've built hundreds of projects like I did, you see the winner. The winner is so obvious, it's not even a competition.",
+      "source_attribution": "Lazar Jovanovic"
+    },
+    {
+      "name": "PRD-First Development",
+      "description": "Spend significant time creating multiple project requirement documents before coding to provide AI with comprehensive context and reduce token waste",
+      "application": "Create master plan, implementation plan, design guidelines, user journeys, and tasks.md files. Use these as reference points throughout development to maintain context.",
+      "evidence": "When these are built, I read them. That's the planning, chatting part. That's where I'll spend a lot of time now on. When I nail down that first design, I'll spend an entire day if I need to just planning this part out.",
+      "source_attribution": "Lazar Jovanovic"
+    },
+    {
+      "name": "Four by Four Debugging Framework",
+      "description": "A systematic approach to debugging AI-generated code using four different methods, attempting each only once to avoid getting stuck",
+      "application": "1) Use tool's auto-fix feature 2) Add console logging for awareness 3) Use external code review tool (like Codex) 4) Revert and retry with better prompts",
+      "evidence": "Four different ways to debug. Attempt one of each only once... Four by four, if you have it on your car, you're going to get yourself out of the mud much easier than the other way around.",
+      "source_attribution": "Lazar Jovanovic"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI amplifies existing judgment - good judgment produces great results, poor judgment produces garbage faster",
+      "reasoning": "AI tools are powerful accelerators that don't inherently improve decision-making quality. Someone with poor product sense will just build bad products faster, while someone with good taste and judgment will build exceptional products quickly.",
+      "context": "The democratization of building tools through AI means everyone can now build, making quality and judgment the key differentiators",
+      "evidence": "AI, regardless of your background, is an amplifier. If you don't know what you're doing, you're just going to produce garbage faster.",
+      "applicability": "All stages and product types - the principle applies universally to anyone using AI tools for product building"
+    },
+    {
+      "insight": "In a world where everyone can build 'good enough', the competitive advantage shifts entirely to producing 'world-class' experiences",
+      "reasoning": "AI has commoditized the ability to create functional products, so the gap between good enough and world-class becomes the only meaningful differentiator in the market",
+      "context": "The barrier to creating basic functionality has been eliminated, creating a new competitive landscape",
+      "evidence": "In the old world, good enough was good enough... Today, if good enough was here... everybody produces good enough with AI. So now, learning and optimizing for, how do I produce world-class and magic, is the key lesson.",
+      "applicability": "All product categories, especially relevant for consumer-facing products where user experience is critical"
+    },
+    {
+      "insight": "Non-technical backgrounds can be advantageous in AI-assisted development because they don't carry preconceptions about what's 'impossible'",
+      "reasoning": "Technical knowledge can create mental barriers about what should or shouldn't work, while non-technical people approach AI tools with fewer assumptions and more experimentation",
+      "context": "Traditional software development limitations don't necessarily apply to AI-assisted development",
+      "evidence": "I honestly feel that it is because people like me don't know that they are not supposed to be building X, Y, Z. And that's how we actually are able to build it.",
+      "applicability": "Particularly relevant for rapid prototyping and exploring new use cases with AI development tools"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Building in public as a career growth strategy",
+      "details": "Sharing knowledge, failures, and projects publicly through social media, YouTube, and courses to demonstrate expertise and attract opportunities",
+      "evidence": "For me, I feel it became a job by building in public. I did chat with Elena once, only once on like, 'Why me? There are so many good vibe coders that how did you pick me out of the crowd?' And I think obviously, she gave me a couple of reasons, but to translate it into one concept, I was building in public and sharing.",
+      "metrics_mentioned": [
+        "S&P 500 companies using Lovable",
+        "fastest growing startup in history"
+      ]
+    },
+    {
+      "topic": "Using actual product builds as job applications",
+      "details": "Instead of traditional resumes, candidates are building Lovable apps that demonstrate their skills and fit for specific roles",
+      "evidence": "A couple of hires stood up by not sending resumes, but sending Lovable apps. They built Lovable apps to show why they're good fit for a role. And we, as Lovable employees, will always open an app that uses Lovable.app domain.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Optimize for skills that require judgment rather than raw output speed, as AI will continue to improve at execution",
+      "context": "Recognizing that his manual workflows for context management and planning would eventually be automated by AI improvements",
+      "evidence": "I'm optimizing 100% of my time today on good judgment, clarity, quality, taste... I don't obsess over these things that I'm talking today because I know what's coming. The agents are going to get better.",
+      "level": "IC"
+    },
+    {
+      "lesson": "You can hire yourself as a professional in an emerging field before companies create the role officially",
+      "context": "Becoming a professional vibe coder by doing the work publicly before the job title existed",
+      "evidence": "You don't need a company to hire you. You can hire yourself as a professional vibe coder first... All I did, I just changed the vehicle, but I was already doing it professionally before I got hired.",
+      "level": "general"
+    },
+    {
+      "lesson": "Human-to-human skills and emotional intelligence will become more valuable as AI handles more technical tasks",
+      "context": "Predicting which skills will remain valuable as AI capabilities expand",
+      "evidence": "Emotional intelligence for sure. Just understanding human nature. Real life stuff. I think we're all going to get so tired of everything fake... humans just craving humans, naturally are going to want to do live stuff more.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Cross-functional rover role for rapid execution",
+      "description": "Having a dedicated person who can quickly build across all departments without being tied to a specific team structure",
+      "evidence": "I started in growth... But then obviously when you're able to ship fast, everybody needs that... So now I'm shifting a little bit into some of the go-to-market roles and even building some, again, internal tools for enterprise team.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Build vs buy decision shifting toward internal building",
+      "description": "When AI tools make building faster than configuring enterprise solutions, companies shift to building custom tools internally",
+      "evidence": "At this point, I'm at a stage where if it takes me an hour or two hours to set up a big enterprise account somewhere, I'm just going to build it myself faster. So I'm in that position of build versus buy. I'm in the build boat.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Font choice is critically important and undervalued in AI-generated designs",
+      "description": "Typography has outsized impact on perceived quality of AI-built applications",
+      "evidence": "People don't talk about fonts at all that work with AI. They're 60% in my mind, maybe even more in how your output's going to look like. That's my obsession."
+    },
+    {
+      "principle": "World-class design requires understanding the complexity behind apparently simple elements",
+      "description": "What appears to be simple design often involves many layers and careful attention to detail",
+      "evidence": "I wanted to steal one of their designs... I went in and realized that what could be interpreted as a pretty simple or rather simple gradient, took 50 different layers to produce... this is not three colors. This is 50 colors."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Not having a technical background is an advantage when using AI development tools",
+    "People should not learn to code if they haven't already - it's optimizing for the wrong skill",
+    "AI will never be able to write good comedy or jokes",
+    "Coding will become like calligraphy - an art form rather than a necessary skill",
+    "Tech stack choice no longer matters at all for product success"
+  ],
+  "actionable_takeaways": [
+    "Start 4-5 versions of any project in parallel using different approaches before committing to one direction",
+    "Spend a full day creating PRD documents before building anything substantial with AI tools",
+    "Use the agent's thinking output as a learning tool rather than focusing on generated code",
+    "Create rules.md and tasks.md files to provide consistent context for AI agents",
+    "Follow designers on social media and study how they work to improve taste and judgment",
+    "Build something in public today using AI tools to start developing the skillset",
+    "When debugging, follow the four-step process: auto-fix, console logging, external review, revert and retry",
+    "Ask AI tools to help you write better prompts when you're stuck",
+    "Apply to jobs by building demo applications rather than sending traditional resumes"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Lovable PRD Generator (ChatGPT)",
+      "context": "Custom GPT built by Lazar for generating project requirement documents before building"
+    },
+    {
+      "title": "Mobbin",
+      "context": "For finding design references and mockups to feed into AI tools"
+    },
+    {
+      "title": "Dribbble",
+      "context": "For finding design inspiration and references"
+    },
+    {
+      "title": "21st.dev and DotBuild",
+      "context": "For finding code snippets and templates to use as AI input"
+    },
+    {
+      "title": "Codex (OpenAI)",
+      "context": "For advanced debugging when other AI tools can't solve complex problems"
+    },
+    {
+      "title": "Repomix",
+      "context": "Tool for compressing entire codebase into single file for external AI analysis"
+    },
+    {
+      "title": "UIstyle.lovable.app",
+      "context": "Lazar's app for learning different design styles with prompts to replicate them"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__lazar-jovanovic",
+    "input_tokens": 27711,
+    "output_tokens": 3207,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

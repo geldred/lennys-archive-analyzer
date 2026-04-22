@@ -1,0 +1,200 @@
+{
+  "episode_title": "Building AI products that actually work: A framework for success",
+  "episode_date": "2026-01-11",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Aishwarya Naresh Reganti + Kiriti Badam",
+    "role": "AI product consultant and researcher (Aishwarya) + Kodex team at OpenAI (Kiriti)",
+    "expertise_areas": [
+      "AI product development",
+      "ML infrastructure",
+      "AI agent deployment",
+      "product strategy",
+      "AI evaluation"
+    ],
+    "background": "Aishwarya is an early AI researcher at Alexa and Microsoft with 35+ published papers. Kiriti works on Kodex at OpenAI and spent a decade building AI/ML infrastructure at Google and Kumo. Together they've led 50+ AI product deployments and teach the top-rated AI course on Maven."
+  },
+  "core_topics": [
+    "AI product development lifecycle",
+    "Non-deterministic systems and agency-control trade-offs",
+    "Continuous calibration continuous development (CCCD) framework",
+    "AI evaluation strategies and production monitoring",
+    "Building successful AI teams and culture",
+    "Multi-agent systems and coding agents"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Agency-Control Trade-off",
+      "description": "Every time you give an AI system more agency (ability to make decisions), you lose some control. Systems must earn trust before gaining autonomy.",
+      "application": "Start with high human control and low AI agency, then gradually increase agency as the system proves reliable",
+      "evidence": "Every time you hand over decision-making capabilities to agentic systems, you're kind of relinquishing some amount of control on your end.",
+      "source_attribution": "Aishwarya Naresh Reganti and Kiriti Badam"
+    },
+    {
+      "name": "Continuous Calibration Continuous Development (CCCD)",
+      "description": "A two-loop framework: continuous development (scope capability, curate data, deploy, evaluate) and continuous calibration (analyze behavior, spot errors, apply fixes, design new metrics)",
+      "application": "Replace traditional CI/CD with CCCD for AI products, emphasizing iterative behavior calibration over feature deployment",
+      "evidence": "The idea is pretty simple, which is we have this right side of the loop, which is continuous development, where you scope capability and curate data... And the second part is the continuous calibration",
+      "source_attribution": "Aishwarya Naresh Reganti and Kiriti Badam"
+    },
+    {
+      "name": "Problem-First Approach",
+      "description": "Focus on understanding the business problem deeply before building AI solutions, rather than getting excited about AI capabilities",
+      "application": "Start by defining the specific problem, then determine if and how AI can solve it",
+      "evidence": "When you start small, it forces you to think about what is the problem that I'm going to solve. In all this advancements of the AI, one easy, slippery slope is to keep thinking about complexities of the solution and forget the problem that you're trying to solve.",
+      "source_attribution": "Kiriti Badam"
+    },
+    {
+      "name": "Three-Stage Agency Progression",
+      "description": "Build AI products in stages: V1 (suggestions/copilot), V2 (larger actions with human review), V3 (autonomous execution)",
+      "application": "For customer support: V1 routing suggestions, V2 draft responses, V3 end-to-end resolution",
+      "evidence": "V1 would be just suggest inline completion and boilerplate snippets. V2 would be generate larger blocks like tests or refactors for humans to review. And then V3 is just apply the changes and open PRs autonomously.",
+      "source_attribution": "Aishwarya Naresh Reganti and Kiriti Badam"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI products are fundamentally different due to non-determinism on both input and output sides",
+      "reasoning": "Traditional software has predictable user flows and deterministic outputs. AI products have fluid natural language interfaces where users can express intentions in countless ways, plus non-deterministic LLM outputs, creating uncertainty on both sides of the interaction.",
+      "context": "Teams building AI products using traditional software development approaches",
+      "evidence": "You don't know how the user might behave with your product, and you also don't know how the LLM might respond to that. So you don't know how the user might behave with your product, and you also don't know how the LLM might respond to that.",
+      "applicability": "All AI products with natural language interfaces and LLM-powered backends"
+    },
+    {
+      "insight": "Building successful AI products requires rebuilding intuitions, not just applying existing product management skills",
+      "reasoning": "Leaders have built intuitions over 10-15 years that worked for traditional software, but AI's non-deterministic nature breaks many of these assumptions. Success requires vulnerability and willingness to learn from scratch.",
+      "context": "Experienced product leaders and executives adopting AI",
+      "evidence": "Leaders have to get back to being hands-on. You must be comfortable with the fact that your intuitions might not be right. And you probably are the dumbest person in the room and you want to learn from everyone.",
+      "applicability": "All companies adopting AI, especially those with experienced leadership teams"
+    },
+    {
+      "insight": "Reliability is the biggest barrier to AI product adoption, not capability",
+      "reasoning": "About 74-75% of enterprises cite reliability as their main concern. They're not comfortable deploying to end users because they can't predict or control AI behavior consistently.",
+      "context": "Enterprise AI adoption and customer-facing AI products",
+      "evidence": "About 74% or 75% of the enterprises that they had spoken to, their biggest problem was reliability. And that's also why they weren't comfortable deploying products to their end users",
+      "applicability": "Enterprise AI products and customer-facing AI applications"
+    },
+    {
+      "insight": "One-click autonomous agents are mostly marketing hype for enterprise use cases",
+      "reasoning": "Enterprise data and infrastructure is messy with tech debt, inconsistent taxonomies, and undocumented business rules. Even the best models need time to understand these systems and build reliability.",
+      "context": "Enterprise AI agent implementations",
+      "evidence": "To replace any critical workflow or to build something that can give you significant ROI, it easily takes four to six months of work, even if you have the best data layer and infrastructure layer.",
+      "applicability": "Enterprise software companies selling AI agents"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI evaluation strategy combining evals and production monitoring",
+      "details": "Use evaluation datasets to test known failure modes before deployment, and production monitoring to catch new patterns. Neither approach alone is sufficient.",
+      "evidence": "Evals are basically your trusted product thinking... And production monitoring has existed for products for a long time, just that now with the AI agents, you need to be monitoring a lot more granularity.",
+      "metrics_mentioned": [
+        "thumbs up/down rates",
+        "regeneration rates as implicit negative feedback"
+      ]
+    },
+    {
+      "topic": "Flywheel development through human-in-the-loop logging",
+      "details": "Log all human interventions and corrections when AI is in copilot mode to build training data for increasing autonomy",
+      "evidence": "You're also logging what the human is doing because you want to build a flywheel that you could use in order to improve your system.",
+      "metrics_mentioned": [
+        "human intervention rates",
+        "draft acceptance rates"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "AI era leaders must become hands-on learners and rebuild their intuitions from scratch",
+      "context": "CEO dedicating daily morning blocks to staying current with AI developments",
+      "evidence": "He would have this block every day in the morning, which would say catching up with AI 4:00 to 6:00 AM... Leaders have to get back to being hands-on.",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "Create empowering AI culture focused on augmentation rather than replacement",
+      "context": "Enterprises where subject matter experts resist helping with AI projects due to job security fears",
+      "evidence": "You want to build a culture of empowerment, of augmenting AI into your own workflows so that you can 10X at what you're doing instead of saying that probably you'll be replaced if you don't adopt AI",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "Pain tolerance and persistence become competitive moats in AI product development",
+      "context": "Successful companies iterating through multiple approaches to solve AI problems",
+      "evidence": "Persistence is extremely valuable. Successful companies right now building in any new area, they are going through the pain of learning this, implementing this and understanding what works and what doesn't work. Pain is the new moat.",
+      "level": "general"
+    },
+    {
+      "lesson": "Focus on taste, judgment, and unique perspective as implementation becomes commoditized",
+      "context": "AI making implementation cheaper and faster, shifting value to higher-level skills",
+      "evidence": "Implementation is going to be ridiculously cheap in the next few years. So really nail down your design, your judgment, your taste... After a few years, I think everybody's job becomes about your taste, your judgment and kind of what is uniquely you.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Top-down AI adoption requirement",
+      "description": "AI transformation must be led by executives who deeply understand the technology, not driven bottom-up by engineers",
+      "evidence": "It's almost always impossible for it to be bottom-up. You can't have a bunch of engineers go and get buy-in from the leader if they just don't trust in the technology",
+      "stage": "general"
+    },
+    {
+      "pattern": "Cross-functional AI development teams",
+      "description": "Traditional role boundaries break down in AI development. PMs, engineers, and data scientists must collaborate more tightly, often looking at agent traces together",
+      "evidence": "The AI lifecycle, both pre-deployment and post-deployment is very different... You're probably sitting in the same room. You're probably looking at agent traces together and deciding how your product should behave.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Behavior calibration over feature development",
+      "description": "AI products require continuous adjustment of system behavior rather than traditional feature releases",
+      "evidence": "With AI systems, it's all about behavior calibration. It's incredibly impossible to predict upfront how your system behaves."
+    },
+    {
+      "principle": "Workflow decomposition and tool selection",
+      "description": "Successful AI products require deep understanding of existing workflows to determine which parts need AI, which need traditional code, and which need human involvement",
+      "evidence": "You probably have a machine learning model that's going to do some part of the job. You have deterministic code doing some part of the job. So you really need to be obsessed with understanding that workflow"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Multi-agent peer-to-peer communication systems are misunderstood and often unsuccessful compared to single-agent or supervised multi-agent architectures",
+    "Evals are overrated as a standalone solution - the term has suffered from 'semantic diffusion' where everyone uses it differently",
+    "Coding agents remain underrated despite Twitter hype, especially outside the Bay Area where adoption is still low",
+    "One-click autonomous agents for enterprises are 'pure marketing' - reliable AI workflows take 4-6 months minimum to develop"
+  ],
+  "actionable_takeaways": [
+    "Start AI products with high human control and low AI agency, then gradually increase autonomy as reliability improves",
+    "Implement both evaluation datasets for known failure modes and production monitoring for emerging patterns",
+    "Log all human interventions when AI is in copilot mode to build training data for future autonomy increases",
+    "Have executives dedicate regular time blocks (like daily morning sessions) to staying current with AI developments",
+    "Focus on deeply understanding existing workflows before applying AI solutions",
+    "Create empowering organizational culture around AI augmentation rather than replacement messaging",
+    "Build evaluation datasets collaboratively with PMs, engineers, and subject matter experts to ensure alignment on expected behavior"
+  ],
+  "recommended_resources": [
+    {
+      "title": "When Breath Becomes Air by Paul Kalanithi",
+      "context": "Recommended by Aishwarya for perspective on balancing self-examination with actually living life"
+    },
+    {
+      "title": "The Three-Body Problem series",
+      "context": "Recommended by Kiriti for understanding the importance of abstract science to human progress and AI's potential role"
+    },
+    {
+      "title": "A Fire Upon the Deep by Vernon Vinge",
+      "context": "Recommended by Lenny as incredible sci-fi about AGI and superintelligence that's relevant to AI builders"
+    },
+    {
+      "title": "Whisper Flow",
+      "context": "Contextual transcription tool that seamlessly switches between transcription and instruction modes"
+    },
+    {
+      "title": "Raycast",
+      "context": "Productivity tool with shortcuts and CLI commands recommended by Kiriti"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__aishwarya-naresh-reganti--kiriti-badam",
+    "input_tokens": 23687,
+    "output_tokens": 3280,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

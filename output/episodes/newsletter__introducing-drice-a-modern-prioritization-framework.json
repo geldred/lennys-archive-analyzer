@@ -1,0 +1,159 @@
+{
+  "episode_title": "Introducing DRICE: a modern prioritization framework",
+  "episode_date": "2023-11-07",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Darius Contractor (CGO at Otter.ai, former head of growth at Dropbox/Facebook/Airtable/Vendr) and Alexey Komissarouk (growth engineering advisor, former growth engineering lead at MasterClass/Opendoor)",
+    "expertise_areas": [
+      "growth strategy",
+      "prioritization frameworks",
+      "product management",
+      "growth engineering",
+      "experimentation"
+    ],
+    "background": "Combined 35+ years of experience driving growth at major tech companies including Dropbox, Facebook, Airtable, Opendoor, and MasterClass. Both are recognized experts in growth methodology and prioritization processes."
+  },
+  "core_topics": [
+    "Product prioritization frameworks",
+    "RICE and DRICE methodologies",
+    "Growth team optimization",
+    "ROI estimation and impact modeling",
+    "Team culture and process improvement",
+    "Experiment success rates",
+    "Resource allocation and planning"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "RICE Framework",
+      "description": "T-shirt scoring system that evaluates ideas based on Reach (how many customers affected), Impact (effect on conversion), Confidence (likelihood to work), and Effort (time to validate)",
+      "application": "Used for initial prioritization of large numbers of ideas, with score calculated as (Reach % * Impact % * Confidence likelihood %) / Weeks of effort",
+      "evidence": "RICE-ing is the process of T-shirt scoring (i.e. S/M/L) your ideas according to their: Reach: How many of your customers would experience the new idea, Impact: If the idea pans out, how much it would affect conversion, Confidence: How likely it is to work, Effort: How much time it would take to validate",
+      "source_attribution": "Originally from Intercom, refined by Darius and Alexey"
+    },
+    {
+      "name": "DRICE Framework (Detailed RICE)",
+      "description": "Higher-fidelity evaluation process that goes from 30-second estimates to 30-minute detailed analysis, converting relative scoring to specific dollar amounts of expected annualized revenue",
+      "application": "Applied to shortlisted ideas after initial RICE scoring, includes hypothesis formation, impact modeling, engineering estimation, and ROI calculation",
+      "evidence": "During DRICE, we will go from: A 30-second estimate to a 30-minute estimate, A relative scoring (S/M/L) to a $X of expected annualized revenue, 'Wouldn't it be cool if' to 'We are shovel-ready'",
+      "source_attribution": "Developed by Darius Contractor and Alexey Komissarouk"
+    },
+    {
+      "name": "5X Idea Collection Rule",
+      "description": "Collect at least 5 times as many ideas as you could reasonably build in the next time period before starting to prioritize",
+      "application": "Used as preparation phase before running prioritization process to ensure sufficient options",
+      "evidence": "As a rule of thumb, you'll want to have at least 5x as many ideas as you could reasonably build in the next time period (typically a quarter) before starting to prioritize",
+      "source_attribution": "Darius Contractor and Alexey Komissarouk"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Proper prioritization can double a team's impact without increasing engineering or design speed",
+      "reasoning": "While you cannot increase the speed of individual contributors, selecting better projects even marginally can have exponential effects on overall team output and business results",
+      "context": "Product teams often focus on execution speed rather than project selection quality",
+      "evidence": "while you can't double the speed that engineers build at or designers design at, by picking better projects even a little bit better, you can double your team's impact",
+      "applicability": "All product teams, especially growth teams focused on moving business metrics"
+    },
+    {
+      "insight": "Teams using DRICE achieve twice the impact rate of teams using simpler prioritization methods",
+      "reasoning": "More rigorous evaluation reveals hidden high-value opportunities while eliminating apparently promising but low-value projects",
+      "context": "Comparison of prioritization methodologies across Dropbox teams",
+      "evidence": "Overall, we found that Dropbox teams that adopted DRICE were able to move their key metric by twice as much as teams that stuck to a simpler prioritization process",
+      "applicability": "Growth teams and product teams with measurable business metrics"
+    },
+    {
+      "insight": "HIPPO (Highest-Paid Person's Opinion) is better than random but far from optimal for prioritization",
+      "reasoning": "While senior experience has value, transparent frameworks create better outcomes and team buy-in than relying solely on authority-based decisions",
+      "context": "Common default mode of planning for many teams where senior person makes final calls",
+      "evidence": "HIPPO, the Highest-Paid Person's Opinion, is the default mode of planning for many teams. It's better than random—there's a reason the PM is in their position—but it's far from optimal",
+      "applicability": "All product and growth teams, especially those with hierarchical decision-making"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Experiment failure rates and impact on team performance",
+      "details": "Most growth teams have 50-80% experiment failure rate, meaning only 20% are true winners. Reducing failure rate from 80% to 60% doubles impactful experiments from 20% to 40%",
+      "evidence": "Most growth teams have more than 50% of experiments fail. Some teams have as much as 80% of experiments fail or deliver far below the hoped-for impact. This means only 20% are true winners, or one-fifth. If you can lower the failure rate from 80% to 60%, you've doubled impactful experiments from 20% to 40%",
+      "metrics_mentioned": [
+        "50-80% experiment failure rate",
+        "20% true winner rate",
+        "doubling from 20% to 40% impact rate"
+      ]
+    },
+    {
+      "topic": "ROI calculation methodology for prioritization",
+      "details": "DRICE enables teams to calculate specific ROI per engineering week, allowing for direct resource allocation conversations with leadership",
+      "evidence": "$540k in annual revenue, Eng cost of 7 days (~1.5 weeks), yielding an ROI of $360k/eng week",
+      "metrics_mentioned": [
+        "$360k/eng week ROI",
+        "$540k annual revenue",
+        "7 days engineering effort"
+      ]
+    },
+    {
+      "topic": "70% win rate threshold for prioritization investment",
+      "details": "Teams with over 70% experiment win rate can postpone investing in rigorous prioritization processes, but should implement proper frameworks once obvious wins are exhausted",
+      "evidence": "If you are seeing an over 70% win rate, you are still enjoying the early days and can postpone investing in your prioritization muscle for a little while longer",
+      "metrics_mentioned": [
+        "70% win rate threshold"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Transparent prioritization frameworks increase team buy-in and idea contribution",
+      "context": "Growth engineers often don't contribute ideas because they assume PMs will pick their own preferences anyway",
+      "evidence": "Growth PMs often wish their engineers contributed more ideas during planning. 'Why bother,' think engineers. 'The PM is just going to pick their own ideas anyway.' By running (and prominently communicating) a transparent prioritization framework, engineers feel that the planning game has rules",
+      "level": "manager"
+    },
+    {
+      "lesson": "Rigorous prioritization simplifies managing up and resource requests",
+      "context": "When requesting staffing across departments, executives want clear ROI projections",
+      "evidence": "Teams that have the most trustworthy and direct answer—'give us X people and we'll make you $Y dollars'—are likeliest to get the resources they ask for",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Pipeline Revenue Model for Growth Teams",
+      "description": "Growth teams should maintain a pipeline of opportunities with dollar values attached, similar to how sales teams manage sales pipeline revenue",
+      "evidence": "With DRICE, growth teams can use the same approach. 'With X engineers, we will execute on $Y of opportunities next quarter. With X+A engineers, this goes up to $Y+B. Here's the spreadsheet you can use to check our work anytime.'",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Many 'promising' projects are defeated by 30 minutes of investigation while 'nice to have' features become high-ROI winners",
+    "Teams should postpone rigorous prioritization if they have over 70% win rate - pick the obvious wins first",
+    "Engineering availability bottleneck makes it acceptable to use engineering effort as proxy for total project effort"
+  ],
+  "actionable_takeaways": [
+    "Collect 5x more ideas than you can build before starting prioritization",
+    "Use RICE for initial T-shirt sizing of all ideas in a spreadsheet",
+    "Take top 2x ideas from RICE scoring and run detailed DRICE analysis",
+    "Spend 30 minutes per shortlisted idea doing hypothesis formation, impact modeling, and engineering estimation",
+    "Calculate specific ROI per engineering week for resource allocation discussions",
+    "Communicate prioritization framework transparently to increase team buy-in and idea contribution",
+    "Always ask 'What is the least amount of engineering work required to test this idea?'"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Minimalistic RICE template (Google Sheets)",
+      "context": "Provided by Alexey for organizing RICE scoring process"
+    },
+    {
+      "title": "EVELYN - Experiment Velocity Engine (Airtable template)",
+      "context": "Batteries-included template from Darius for comprehensive prioritization tracking"
+    },
+    {
+      "title": "DRICE template (Google Docs)",
+      "context": "Template for conducting detailed DRICE estimates with hypothesis, impact modeling, and engineering estimation sections"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__introducing-drice-a-modern-prioritization-framework",
+    "input_tokens": 6315,
+    "output_tokens": 2561,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

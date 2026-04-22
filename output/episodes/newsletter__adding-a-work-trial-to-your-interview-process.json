@@ -1,0 +1,166 @@
+{
+  "episode_title": "Adding a work trial to your interview process",
+  "episode_date": "2024-01-30",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Various company founders and executives",
+    "expertise_areas": [
+      "hiring",
+      "work trials",
+      "interview processes",
+      "company building",
+      "team scaling"
+    ],
+    "background": "Founders and executives from companies known for work trial processes: Matt Mullenweg (Automattic), Jason Fried (37signals), Karri Saarinen & Cristina Cordova (Linear), Sahil Lavingia (Gumroad), James Hawkins (PostHog), and Matias Woloski (Auth0/Okta)"
+  },
+  "core_topics": [
+    "Work trial implementation",
+    "Interview process optimization",
+    "Hiring signal improvement",
+    "Candidate evaluation methods",
+    "Compensation for work trials",
+    "Scaling hiring processes",
+    "Work trial project design"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Work Trial Realism Spectrum",
+      "description": "A framework where work trial realism correlates with company size and hiring volume - smaller companies should invest more in realistic trials, larger companies can streamline",
+      "application": "The fewer people you're hiring (and thus the more important each hire is), the more time you should be investing in a work trial. As you grow, you can streamline the process.",
+      "evidence": "Where you fall on the spectrum of how close to reality your work trial should be is directly correlated with the size of your company. The fewer people you're hiring (and thus the more important each hire is), the more time you should be investing in a work trial. As you grow, you can streamline the process.",
+      "source_attribution": "Lenny Rachitsky (synthesized from interviews)"
+    },
+    {
+      "name": "Work Trial Simulation Principle",
+      "description": "The primary goal of work trials is to simulate a normal working environment as closely as possible",
+      "application": "Design trial projects to mirror actual day-to-day work, use real tools and workflows, and create authentic collaboration scenarios",
+      "evidence": "The goal with the work trial is to simulate a normal working environment as much as possible.",
+      "source_attribution": "Karri Saarinen (Linear)"
+    },
+    {
+      "name": "Hell Yes or No Decision Framework",
+      "description": "For work trial evaluations, any uncertainty should default to a 'no' decision",
+      "application": "If there's any doubt about a candidate after a work trial, don't hire them. Only hire candidates who generate enthusiastic consensus.",
+      "evidence": "Generally it's a 'hell yes' or 'no' kind of decision, though. If there's any doubt, there's no doubt.",
+      "source_attribution": "Sahil Lavingia (Gumroad)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Traditional interviews fail to predict actual work performance, especially for unique company cultures",
+      "reasoning": "Many successful hires don't interview well and many great interviewers don't perform well on the job → Work trials reveal actual capability → Better hiring decisions",
+      "context": "Companies with unique workflows or cultures struggle to assess fit through conventional interviews",
+      "evidence": "It is frequently surprising how someone performs relative to what we thought in the interviews about their skills. Some people are amazing interviewees and charm everyone they talk to. But if the job isn't going to involve charming others, their interview skills don't predict how well they'll do as employees.",
+      "applicability": "Especially relevant for startups, unique cultures, and roles requiring specific working styles"
+    },
+    {
+      "insight": "Work trials serve as a commitment and motivation filter, not just a skill assessment",
+      "reasoning": "Candidates willing to invest time in trials demonstrate genuine interest → Higher commitment candidates → Better retention and performance",
+      "context": "Startups and growing companies need highly motivated team members",
+      "evidence": "It did mean that we might miss out on some people who couldn't make the time for it, but because at a startup, commitment—and wanting it—is very important, it was a good filter.",
+      "applicability": "Particularly valuable for startups and companies requiring high commitment"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Work trial success rates and benchmarks",
+      "details": "Across companies implementing work trials, roughly 20-30% of candidates pass the trial stage",
+      "evidence": "Roughly 20% to 30% pass, FWIW, so I think the framing is important",
+      "metrics_mentioned": [
+        "20-30% pass rate"
+      ]
+    },
+    {
+      "topic": "Time-to-hire impact of work trials",
+      "details": "Implementing work trials significantly extends hiring timelines but companies accept this tradeoff for better signal",
+      "evidence": "Accept that your time to hire will be longer. The average time from first contact to offer is over 70 days at Automattic.",
+      "metrics_mentioned": [
+        "70+ days average time to hire"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Some people are better at doing the work than interviewing, and work trials reveal hidden talent",
+      "context": "Traditional interviews can disadvantage strong performers who don't interview well",
+      "evidence": "The format allows many to showcase their skills better than a typical interview—some people are better at doing the work than interviewing.",
+      "level": "general"
+    },
+    {
+      "lesson": "Hiring decisions should be based on actual work output, not abstractions or past credentials",
+      "context": "Traditional resume screening and portfolio reviews don't predict job performance",
+      "evidence": "Everything else is an abstraction. Your history is an abstraction. I have no idea if you did it or not, how much of it you did, what percentage of it you did, how many times it was redone by someone else.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Scaled Work Trial Evolution",
+      "description": "Companies start with intensive, realistic work trials and gradually streamline them as they grow to balance signal quality with hiring velocity",
+      "evidence": "We changed it to representative work because: 1. Actual work comes with tricky implications around things like IP ownership, needing to hire them as contractors, etc. 2. The codebase is now way too big and complex for this to be practical.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Two-Way Evaluation Process",
+      "description": "Work trials benefit both parties - companies get better signal on candidates while candidates get authentic preview of the work environment",
+      "evidence": "It's a two-way street. It allows us to be as confident as possible in making a decision and enables the person interviewing to do the same thing.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Build, Don't Just Design",
+      "description": "For design roles, candidates should create functional implementations, not just mockups or prototypes",
+      "evidence": "We're not making pictures here. This is not screenshot work. This is not Figma work. We don't ship Figma to customers. We ship HTML and CSS. You have to make the real thing."
+    },
+    {
+      "principle": "Open-Ended Task Design",
+      "description": "Work trial tasks should be deliberately ambiguous to assess decision-making and prioritization skills",
+      "evidence": "We don't want to be super-specific because I don't want to tell anyone what to do. This is all about choice. One of the reasons why I want it to be sort of ambiguous is because I want to see how people choose to spend their time and what they think is important to focus on."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Work trials that don't allow candidate questions reveal more authentic problem-solving approaches",
+    "Paying a flat rate ($25/hour at Automattic) regardless of role or seniority reduces complexity",
+    "Measuring work trials in hours rather than days gives candidates more flexibility to bring their authentic selves",
+    "Companies should focus more on attracting the right candidates than optimizing conversion rates",
+    "Unanimous hiring decisions should be strongly preferred over majority votes"
+  ],
+  "actionable_takeaways": [
+    "Start by defining what specific skills and behaviors you want to evaluate through work trials",
+    "Create trial projects that mirror actual work as closely as possible for your company stage",
+    "Establish clear payment structure - most companies pay between $25-200/hour",
+    "Set up dedicated communication channels (Slack groups) for trial candidates",
+    "Require blind feedback submission before group evaluation discussions",
+    "Communicate the work trial process transparently from the first interview",
+    "Have dedicated trial leads or buddies to support candidates throughout the process",
+    "Make tasks open-ended to assess prioritization and decision-making skills",
+    "Offer flexibility in scheduling to accommodate candidates' current work situations",
+    "Document your evaluation criteria and train hiring managers consistently"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Why and how we do work trials at Linear",
+      "context": "Detailed explanation of Linear's work trial process"
+    },
+    {
+      "title": "The CEO of Automattic on Holding 'Auditions' to Build a Strong Team (HBR)",
+      "context": "Harvard Business Review article on Automattic's approach"
+    },
+    {
+      "title": "Flexile",
+      "context": "Tool recommended by Gumroad for managing contractor relationships during trials"
+    },
+    {
+      "title": "CodeSignal",
+      "context": "Platform used by Auth0 for shorter coding assessments"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__adding-a-work-trial-to-your-interview-process",
+    "input_tokens": 12595,
+    "output_tokens": 2392,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

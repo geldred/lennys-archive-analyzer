@@ -1,0 +1,192 @@
+{
+  "episode_title": "How Linear builds product",
+  "episode_date": "2023-09-26",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Karri Saarinen",
+    "role": "CEO and Co-founder at Linear",
+    "expertise_areas": [
+      "product design",
+      "product management",
+      "company building",
+      "remote team management"
+    ],
+    "background": "Designer-turned-CEO who co-founded Linear, a project management tool that has become profitable without traditional product management structures. Previously worked at Airbnb and Coinbase. Notable for building a completely remote company with unique organizational approaches."
+  },
+  "core_topics": [
+    "Product organization without traditional PMs",
+    "Non-hierarchical team structures and project-based teams",
+    "Alternative approaches to metrics and A/B testing",
+    "Remote-first company building",
+    "Product planning and roadmapping",
+    "Hiring practices including paid work trials",
+    "Quality-focused development processes"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Project Team as PM Model",
+      "description": "Instead of having dedicated product managers for each team, PM duties are distributed across engineering and design within project teams",
+      "application": "Project teams (typically 1 designer + 2 engineers) take ownership of both thinking and executing, with one person acting as project lead",
+      "evidence": "One of the unique aspects to Linear is that we expect the project team to be the PM. In other companies, I'd often see that the PM is or becomes the de facto decision-maker for the team. When that's the case, it's almost like you outsource all the thinking to the PM, and the rest of the team—engineers and designers—just execute based on that thinking.",
+      "source_attribution": "Karri Saarinen / Linear"
+    },
+    {
+      "name": "Temporal Team Assembly",
+      "description": "Teams assemble around specific projects and disperse once the project is completed, rather than forming durable cross-functional teams",
+      "application": "Projects get staffed with a project lead and team members based on skills needed, then teams dissolve and reform for new projects",
+      "evidence": "Once the team finishes their project, they disperse and move to another project.",
+      "source_attribution": "Karri Saarinen / Linear"
+    },
+    {
+      "name": "Taste and Opinion-Driven Development",
+      "description": "Product decisions are made based on team taste, user feedback, and conviction rather than A/B tests or metrics",
+      "application": "Validate ideas through beta testing and feedback, build conviction through iteration, then ship based on team judgment",
+      "evidence": "We don't do A/B tests. We validate ideas and assumptions that are driven by taste and opinions, rather than the other way around where tests drive decisions.",
+      "source_attribution": "Karri Saarinen / Linear"
+    },
+    {
+      "name": "Two-Way Planning Process",
+      "description": "Planning combines top-down strategic direction from leadership with bottom-up ideas from the entire team",
+      "application": "Leadership sets 12-month direction, while team contributes ideas through FigJam sessions and surveys, then synthesized into detailed roadmaps",
+      "evidence": "For the planning process itself, it's a two-way approach, where we start with the founders and small leadership group to plan the direction we want to go as a company for the following 12 months. In parallel, we ask everyone on the team to share their thoughts and ideas in FigJam sessions or surveys",
+      "source_attribution": "Karri Saarinen / Linear"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Distributed PM responsibilities can lead to higher quality products by empowering builders to make decisions",
+      "reasoning": "When engineers and designers only execute PM decisions, you waste talent and miss opportunities that emerge during building. Having builders think and execute leads to better craft and attention to detail.",
+      "context": "Alternative to traditional product management hierarchies where PMs make decisions and others execute",
+      "evidence": "Anyone who has built things knows that a lot of ideas and opportunities emerge when you actually start building something. A good example of this is when an engineer on our team, Andreas, built the context menus. We didn't ask or spec it for him to figure out how we can make sure the context menu doesn't close if the user hovers their mouse a few pixels off. He just felt it was needed.",
+      "applicability": "Companies prioritizing craft and quality over speed, teams with senior individual contributors"
+    },
+    {
+      "insight": "Avoiding durable product-area teams prevents siloed thinking and maintains product coherence",
+      "reasoning": "Product-area-specific teams can trap people in narrow contexts and lead to work on minor details with diminishing returns, while project-based teams maintain broader product perspective.",
+      "context": "Organizational design for product teams at scale",
+      "evidence": "We have purposely avoided product-area-specific teams (e.g. the roadmaps product team, the cycles product team, etc.), as I see it can be a way for people to get too trapped in their specific product area and potentially lose the broader context and/or start working on more minor details with diminishing returns.",
+      "applicability": "Single-product companies, teams wanting to maintain product coherence"
+    },
+    {
+      "insight": "Strategic goals should be directional rather than metric-specific for B2B products",
+      "reasoning": "B2B tools take time for adoption, so specific metrics goals can be misleading and not useful for decision making. Strategic themes provide better alignment.",
+      "context": "Goal-setting for B2B products with longer adoption cycles",
+      "evidence": "For a B2B tool like ours that takes some time for a company to adopt the tool or any new feature, setting specific metrics goals and measuring progress doesn't seem that useful and more often can lead you astray. To me, product goals should be about how we add value for our existing customers or expand to a new customer base",
+      "applicability": "B2B products, tools with longer adoption cycles"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Organic growth with minimal paid marketing spend",
+      "details": "Linear has spent only $35K total on paid marketing in company history while achieving significant growth",
+      "evidence": "have spent a grand total of $35K on paid marketing in the history of the company",
+      "metrics_mentioned": [
+        "$35K total paid marketing spend",
+        "2+ years profitable",
+        "50 people team size"
+      ]
+    },
+    {
+      "topic": "North Star metric approach",
+      "details": "Uses single company-level North Star metric rather than multiple OKRs or project-level metrics",
+      "evidence": "We also don't have metrics goals for the product or any projects, but we do have a North Star company-level metric goal.",
+      "metrics_mentioned": [
+        "North Star company-level metric"
+      ]
+    },
+    {
+      "topic": "Beta customer testing program",
+      "details": "Linear Origins program gives customers early access to features for feedback before launch",
+      "evidence": "We run a beta customer testing program called Linear Origins where our customers get earlier access to new features and we can get product feedback early. Sometimes this happens a month or two before we aim to launch a feature, and sometimes it happens days before.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Hiring for scope beyond immediate role creates more capable teams",
+      "context": "Building a team where everyone can contribute beyond their specific function",
+      "evidence": "Overall, we aim to build a company where each person looks and cares beyond their immediate role and can take more scope than what is commonly expected in their role.",
+      "level": "executive"
+    },
+    {
+      "lesson": "Product thinking and taste can be assessed and should be required for technical roles",
+      "context": "Interviewing engineers and designers for product roles",
+      "evidence": "Product thinking or taste for us means that the person is interested in and can form opinions on products or specific features. For example, if the person worked at Airbnb in the past, I'd ask them if they disagreed with something they built there and why.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Work trials provide better signal than traditional interviews",
+      "context": "Evaluating candidates through paid 1-5 day working sessions on real projects",
+      "evidence": "The work trial works for us and the candidate as a way to understand how we might work together, and we can see how they approach problems, handle uncertainty, and communicate. The candidate also gets a much better sense of the company and the team they would be joining than from a traditional interview loop.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Regional Team Division for Remote Work",
+      "description": "Dividing product teams by geography (US and Europe) to manage time zone challenges in remote work",
+      "evidence": "Our product team is divided by region (U.S. and Europe). We realized early on that it's challenging to work over many different time zones with a distributed team, so we now have Europe- and U.S.-based people run as their own distinct groups.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Single Product Team Structure",
+      "description": "Maintaining one product team with one roadmap even at 50 people to ensure clarity and shared responsibility",
+      "evidence": "We only have a single product team, which means that we can keep the planning process quite centralized, and there is only one roadmap for the whole product. This makes it very clear to everyone what we are working on. Additionally, everyone feels responsible for the whole product and how it all works together.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Polishing Season",
+      "description": "Annual dedicated time for fixing bugs and paper cuts with public tracking and user notification",
+      "evidence": "Every product has bugs and little paper cuts that affect quality. At Linear, we fix these every week, but we also dedicate concentrated time at the end of the year to these efforts through Polishing Season. We have users tell us what we should fix or improve, or would make their lives easier.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Ownership enables craft excellence",
+      "description": "When builders have ownership over decisions, they can invest in details and quality that can't be specified upfront",
+      "evidence": "I don't think it would be possible to maintain the quality we have, or build some of the things we have, without this setup. Anyone who has built things knows that a lot of ideas and opportunities emerge when you actually start building something."
+    },
+    {
+      "principle": "Feature flags enable rapid iteration",
+      "description": "Robust feature flag system allows pushing features to internal testing within days or weeks of starting",
+      "evidence": "We've had a robust feature-flag system from the beginning, so we push new features to internal testing as fast as possible, sometimes in days or weeks from starting the project. At that point, everyone can try out the feature and see if something feels wrong or if they have ideas for how things could be improved."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "No A/B tests - decisions based on taste and opinions rather than data",
+    "No product managers except head of product - PM duties distributed across engineering and design",
+    "No durable cross-functional teams - teams assemble and disperse around projects",
+    "No metrics-based goals except North Star - strategic themes instead of OKRs",
+    "Paid work trials for all candidates - 1-5 day real project work as final interview step",
+    "Product sense should be assessed for all engineering hires",
+    "Going slow to go fast - prioritizing getting things right the first time over speed"
+  ],
+  "actionable_takeaways": [
+    "Use FigJam brainstorming sessions and surveys to collect bottom-up ideas during planning",
+    "Implement feature flags to enable rapid internal testing of new features",
+    "Set up beta customer programs to get early feedback before full launches",
+    "Create project update features/processes to keep teams aligned on progress",
+    "Interview engineers for product thinking, not just technical skills",
+    "Try paid work trials as final interview step for key hires",
+    "Dedicate annual time to fixing bugs and paper cuts with public tracking",
+    "Use strategic themes rather than specific metrics for goal-setting in B2B products",
+    "Consider regional team division to manage remote work across time zones"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Linear's Product Planning Brainstorm Template",
+      "context": "FigJam template Linear uses for collecting team ideas during planning process"
+    },
+    {
+      "title": "Linear's blog post on customer experience",
+      "context": "How Linear uses their own Triage feature to manage bug reports and customer requests"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-linear-builds-product",
+    "input_tokens": 6051,
+    "output_tokens": 3108,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

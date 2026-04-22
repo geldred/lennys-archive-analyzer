@@ -1,0 +1,159 @@
+{
+  "episode_title": "Introducing the GAIN framework for feedback: an evidence-based approach to giving feedback that people love, appreciate, and act on",
+  "episode_date": "2025-09-30",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Jack Cohen",
+    "role": "Executive coach, organizational behavior consultant, and founder",
+    "expertise_areas": [
+      "executive coaching",
+      "organizational behavior",
+      "feedback systems",
+      "leadership development",
+      "interpersonal skills"
+    ],
+    "background": "Over 11 years coaching hundreds of founders, executives, and managers. Developed the GAIN feedback framework through thousands of feedback conversations and extensive research across multiple domains including couples therapy, decision-making, and workplace collaboration."
+  },
+  "core_topics": [
+    "GAIN feedback framework",
+    "Evidence-based feedback approaches",
+    "Psychological safety in feedback conversations",
+    "AI-assisted feedback preparation and practice",
+    "Micromanagement and leadership dynamics",
+    "Growth mindset and behavior change",
+    "Interpersonal communication skills"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "GAIN Framework",
+      "description": "A structured approach to giving feedback with four components: Goal (what both parties want to achieve), Actions (specific behaviors to change), Impacts (consequences of those actions), and Next actions (concrete steps forward with who, what, when)",
+      "application": "Use to frame feedback conversations around gains rather than pain, focusing on desired outcomes rather than just problems",
+      "evidence": "It is profoundly more effective and inspiring to frame feedback based on the experiences or results we want to move toward (the gain) instead of focusing only on what we want to move away from (the pain).",
+      "source_attribution": "Jack Cohen"
+    },
+    {
+      "name": "Dream Within Conflict",
+      "description": "Instead of just complaining about problems, articulate what you want more of and why, making it easier to feel motivated about the future rather than frustrated about the present",
+      "application": "Open difficult conversations by focusing on shared positive outcomes rather than dwelling on current pain points",
+      "evidence": "His meticulous research, filming couples' conflicts and tracking the couples over years, shows that couples with long-term happy, stable relationships open conflict conversations with more positive and less negative emotions than doomed ones, especially focusing on sharing the 'dream within the conflict.'",
+      "source_attribution": "John Gottman"
+    },
+    {
+      "name": "Observations vs. Judgments",
+      "description": "Share specific observations of people's actions and their impacts rather than critical judgments to avoid triggering defensiveness",
+      "application": "Replace judgmental statements like 'You're being unprofessional' with specific observations like 'Response times to client emails averaged 4.2 days last month'",
+      "evidence": "This gets to the essence of feedback as I define it: creating visibility into people's actions and their impacts. Simple cause and effect is a line of sight that the actor often lacks.",
+      "source_attribution": "Jack Cohen"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Feedback is like product iteration - user feedback is indispensable for improving a product, teammate feedback is indispensable for improving a team",
+      "reasoning": "Just as products need continuous user input to improve, teams need continuous interpersonal feedback to grow and perform better",
+      "context": "Building high-performing teams and products in startup environments",
+      "evidence": "Just as user feedback is indispensable for improving a product, teammate feedback is indispensable for improving a team and the people on it.",
+      "applicability": "All product teams and organizations, especially those in high-growth phases"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Feedback effectiveness measurement",
+      "details": "Gottman could predict relationship outcomes with 93% accuracy vs. 50% for others by analyzing three minutes of conversation patterns",
+      "evidence": "Watching just three minutes of a conversation, marriage researcher John Gottman was able to predict with 93% accuracy which couples would be happy, distressed, or divorced six years down the road; most people, even couples therapists, averaged 50% accuracy.",
+      "metrics_mentioned": [
+        "93% accuracy",
+        "50% accuracy",
+        "65% of startup failures attributed to management team dynamics"
+      ]
+    },
+    {
+      "topic": "Framing impact on decision quality",
+      "details": "Approach framing vs. avoid framing significantly improves decision-making effectiveness",
+      "evidence": "One study by Amos Tversky and colleagues showed that doctors given data with an avoid framing ('The mortality rate is 10%') made the most effective treatment decision only 50% of the time, whereas those with the same inputs but using an approach framing ('The survival rate is 90%') made the most effective decision 84% of the time.",
+      "metrics_mentioned": [
+        "50% effective decisions with avoid framing",
+        "84% effective decisions with approach framing"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Acknowledge your own contributions to problems when giving feedback to avoid triggering defensiveness",
+      "context": "Leading feedback conversations as a manager or peer",
+      "evidence": "Far too often, we approach feedback conversations with the implicit attitude of 'You are the one who needs to change.' From this angle, it's no surprise that what we get back is the other person looking at us thinking, 'No, you are the one who needs to change.'",
+      "level": "manager"
+    },
+    {
+      "lesson": "Make feedback conversations dialogues, not monologues - focus on them getting the feedback, not you giving it",
+      "context": "Any feedback situation where you want actual behavior change",
+      "evidence": "The point is not you giving the feedback; it's them getting it—and ideally, you getting some insights too. In this way, communication is like a game of catch: the other person needs to actually receive and hear the feedback in order for the game to be successful.",
+      "level": "general"
+    },
+    {
+      "lesson": "Support autonomy by asking for their ideas before offering your own to increase buy-in",
+      "context": "When trying to drive behavior change through feedback",
+      "evidence": "In an often-maddening phenomenon, people will resist change that they themselves want if it appears to come at the expense of their autonomy. We may want to change, but we want to choose it.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Feedback-driven growth culture",
+      "description": "Establishing regular feedback practices across teams using structured frameworks leads to accelerated individual and organizational growth",
+      "evidence": "At my company, we also practice this in almost every meeting, and the growth it elicits is remarkable. One colleague said that after regularly getting and giving feedback using the GAIN framework, he felt 'much more driven by purpose, rather than by fear.'",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "High expectations with high support",
+      "description": "Combining challenging feedback with supportive messaging dramatically improves performance outcomes",
+      "evidence": "One randomized, double-blind controlled study from Stanford tested the impact of integrating these two qualities using the sentence 'I'm giving you these comments because I have very high expectations [challenge] and I know that you can reach them [support].' Compared with a placebo—'I'm giving you these comments so that you'll have feedback on your paper'—the first sentence more than quadrupled the number of revisions to the original work that one group of students did, and the revisions themselves were on average 26% better.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Frame feedback as experiments to reduce resistance to new behaviors",
+      "description": "When someone is considering new behavior, explicitly acknowledge it as an experiment for a set time period rather than a permanent commitment",
+      "evidence": "When someone is considering a new behavior, that means there's an element of uncertainty. Understandably, there can be some hesitance about committing to do something they've never done before, no matter how much they follow the logic. Instead of committing to something new 'forever,' explicitly acknowledge it as an experiment for a set time period."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI can deepen human relationships rather than erode them when used for feedback preparation and practice",
+    "Flattering judgments (like 'You're a rockstar') can be as destructive as critical judgments",
+    "The most effective feedback often includes the giver acknowledging their own contributions to the problem",
+    "Asking someone to brainstorm solutions themselves before offering your own ideas increases buy-in significantly"
+  ],
+  "actionable_takeaways": [
+    "Use the GAIN framework: Start with the Goal both parties care about, describe specific Actions and their Impacts, then agree on Next actions with who/what/when",
+    "Replace judgmental language with specific behavioral observations to avoid triggering defensiveness",
+    "Practice feedback conversations using AI voice mode before having the actual conversation",
+    "Always ask 'Who will do What by When?' to close feedback conversations with concrete commitments",
+    "Schedule specific check-ins after feedback conversations to track progress and provide reinforcement",
+    "Use FeedbackGPT or similar AI tools to help translate raw emotional reactions into structured feedback",
+    "Acknowledge your own contributions to problems when giving feedback to model the behavior you want to see"
+  ],
+  "recommended_resources": [
+    {
+      "title": "FeedbackGPT custom GPT",
+      "context": "AI tool created by Jack Cohen to help prepare GAIN-structured feedback conversations step by step"
+    },
+    {
+      "title": "ManagerGPT: The AI Tools and Human Systems to Scale Yourself and Your Team Fast",
+      "context": "Jack Cohen's course on using AI and human systems for leadership development"
+    },
+    {
+      "title": "Nonviolent Communication by Marshall Rosenberg",
+      "context": "Referenced for the principle that 'You can't do a don't' - feedback should specify what you want more of, not just less of"
+    },
+    {
+      "title": "John Gottman's relationship research",
+      "context": "Foundational research on communication patterns that predict relationship success, applied to workplace feedback"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__introducing-the-gain-framework-for-feedback_c033c189",
+    "input_tokens": 11066,
+    "output_tokens": 2496,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

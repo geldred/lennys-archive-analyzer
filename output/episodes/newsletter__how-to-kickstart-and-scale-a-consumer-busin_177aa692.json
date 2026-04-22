@@ -1,0 +1,166 @@
+{
+  "episode_title": "How to kickstart and scale a consumer business—Step 3: Craft your pitch",
+  "episode_date": "2022-07-19",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "consumer product strategy",
+      "growth",
+      "go-to-market",
+      "product management"
+    ],
+    "background": "Former Airbnb growth PM who now writes a leading product newsletter and advises companies on product strategy and growth"
+  },
+  "core_topics": [
+    "consumer product positioning",
+    "crafting compelling hooks",
+    "go-to-market strategy",
+    "product differentiation",
+    "early user acquisition",
+    "messaging strategy",
+    "value proposition development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Four Strategies for Crafting Your Hook",
+      "description": "A systematic approach to developing compelling product positioning through four distinct strategies: uniqueness, user language, jobs-to-be-done, and attention-grabbing elements",
+      "application": "Try all four strategies to find which resonates most with your specific audience and product. Test different approaches and iterate based on response.",
+      "evidence": "My advice is to try them all. Feel out which path leads you to something that excites *you*, grabs your *potential users'* attention, and tells your story in as few words as possible.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Jobs-to-Be-Done for Hooks",
+      "description": "Users 'hire' products to do specific jobs for them. Understanding the job helps craft the right pitch.",
+      "application": "Match user needs with your product capabilities: I need X + we have Y = magic",
+      "evidence": "So here's the question: **What are users hiring your product for?** Apple nailed this when it launched the iPod, recognizing that people didn't care about a better music player—they cared about listening to their favorite songs on the go.",
+      "source_attribution": "Jobs-to-Be-Done framework"
+    },
+    {
+      "name": "Remarkable vs Very Good Principle",
+      "description": "Products need to be remarkable (worth remarking about) rather than just very good to break through the noise",
+      "application": "Create something exceptional, new, interesting that people will talk about rather than just improving incrementally",
+      "evidence": "Competition is so fierce that you have to create something remarkable in order to succeed. Something remarkable is worth talking about. Worth noticing. Exceptional. New. Interesting. The opposite of remarkable is very good.",
+      "source_attribution": "Seth Godin"
+    },
+    {
+      "name": "Foil-Based Positioning",
+      "description": "Position your product by comparing it to existing alternatives that users currently use, highlighting what's unique",
+      "application": "List products users currently use for the same problem, then identify and emphasize what's different (not just better) about your solution",
+      "evidence": "Start by making a list of products that your users currently use to solve the same problem your product does... Now compare this alternative with your product. **What's** ***unique*** **to your solution?**",
+      "source_attribution": "Arielle Jackson / Lenny Rachitsky synthesis"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Finding the right hook can immediately transform product trajectory even without changing the product itself",
+      "reasoning": "Multiple successful companies struggled until they found the right way to position their existing product. The product stayed the same but growth accelerated dramatically once the hook resonated.",
+      "context": "Early-stage consumer products struggling to gain traction despite having a working product",
+      "evidence": "When Tony Xe launched DoorDash in 2013, he spent weeks going door to door trying to convince restaurants to sign up. It was a slog... One day, he finally found a value prop that worked: 'What I realized was that we were selling *revenue*. Unless you hated money, you should sign up with us, because you didn't pay us anything until you got a sale.'",
+      "applicability": "Early-stage consumer products that have built something but are struggling with user acquisition and engagement"
+    },
+    {
+      "insight": "The most obsessed users' language provides the best foundation for product positioning",
+      "reasoning": "Users who love your product most will naturally use words and focus on features that resonate with similar potential users. Their organic language reflects authentic value perception.",
+      "context": "Developing messaging and positioning for consumer products",
+      "evidence": "Pick your 10 most obsessed users and ask them how they describe your product. What words do they use? What functionality do they focus on? Mold those words into a pitch.",
+      "applicability": "Products with at least some engaged users who can provide feedback on how they naturally describe the product"
+    },
+    {
+      "insight": "Three root causes explain why pitches fail: bad pitch, wrong audience, or unwanted product",
+      "reasoning": "By systematically diagnosing which of these three issues is causing poor response, teams can focus their efforts more effectively rather than randomly iterating.",
+      "context": "When product pitches consistently fail to generate interest or engagement",
+      "evidence": "If you've been pitching your product and no one seems to care, one of three things could be happening: 1. Your pitch is bad. 2. You're pitching the wrong people. 3. Your product is not something people want.",
+      "applicability": "Any consumer product struggling with user adoption and engagement"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Chicken-and-egg problem solving through content strategy",
+      "details": "Behance solved their chicken-and-egg problem by interviewing top designers for a blog, then offering to build portfolios for them alongside the interview",
+      "evidence": "We contacted the 100 designers and artists we admired most and instead asked if we could interview them for a blog on productivity in the creative world. Nearly all of them said yes... This manual labor was the most important thing we ever did. It solved our chicken-or-egg problem.",
+      "metrics_mentioned": [
+        "100 top creatives",
+        "Nearly all said yes"
+      ]
+    },
+    {
+      "topic": "Netflix subscription model breakthrough",
+      "details": "After 18 months of failed experiments, Netflix found success with the combination of 'no due dates, no late fees' and 'subscription' pricing",
+      "evidence": "Hundreds of failed experiments later, and after many a sleepless night of worrying, we finally tested the unlikely combination of 'no due dates, no late fees' and 'subscription' that ultimately was the thing that ended up working. And boy, did it work. Within days of testing it, we knew we had a winner.",
+      "metrics_mentioned": [
+        "18 months",
+        "hundreds of failed experiments",
+        "within days"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Learning to sell requires understanding what you're really selling beyond product features",
+      "context": "Tony Xu's experience going door-to-door for DoorDash and struggling until he reframed the value proposition",
+      "evidence": "What I realized was that we were selling *revenue*. Unless you hated money, you should sign up with us, because you didn't pay us anything until you got a sale. It took me a while to realize this. I hadn't sold anything before, so I had to learn it.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Manual curation to bootstrap network effects",
+      "description": "Manually building high-quality initial content/users to create an attractive platform for organic growth",
+      "evidence": "This initiative yielded a v1 of Behance that was jam-packed with projects, each from 100 top creatives, built the way *we* wanted. This manual labor was the most important thing we ever did.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Extensive experimentation before breakthrough",
+      "description": "Successful companies often require hundreds of iterations and significant time investment before finding the right combination",
+      "evidence": "Hundreds of failed experiments later, and after many a sleepless night of worrying, we finally tested the unlikely combination of 'no due dates, no late fees' and 'subscription' that ultimately was the thing that ended up working.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Specificity and boldness in messaging",
+      "description": "Effective hooks are both specific and bold rather than generic, giving people something concrete to react to",
+      "evidence": "Everydae pitched acing the SAT with just 10 minutes of studying a day. How could a student not pay attention to that?",
+      "level": "messaging and positioning"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "The product itself may be perfect but still fail if the pitch/positioning is wrong",
+    "Manual labor and 'things that don't scale' are often the most important early activities",
+    "Being remarkable is more important than being very good in competitive markets"
+  ],
+  "actionable_takeaways": [
+    "Try all four hook strategies (uniqueness, user language, jobs-to-be-done, attention-grabbing) to see which resonates",
+    "Interview your 10 most obsessed users about how they describe your product and use their language",
+    "List competing products users currently use and identify what's uniquely different about your solution",
+    "If your pitch isn't working, systematically diagnose: bad pitch, wrong audience, or unwanted product",
+    "Create bold, specific claims rather than generic value propositions",
+    "Test different positioning approaches and iterate quickly based on user response"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Purple Cow by Seth Godin",
+      "context": "Referenced for the principle that products need to be remarkable rather than just very good"
+    },
+    {
+      "title": "A quick-start guide to positioning by April Dunford",
+      "context": "Recommended in-depth guide for positioning strategy"
+    },
+    {
+      "title": "Positioning Your Startup Is Vital—Here's How to Nail It by Arielle Jackson",
+      "context": "Recommended guide including foil-based positioning strategies"
+    },
+    {
+      "title": "Jobs-to-Be-Done framework guide",
+      "context": "Linked resource for understanding what job users are hiring your product to do"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-kickstart-and-scale-a-consumer-busin_177aa692",
+    "input_tokens": 5192,
+    "output_tokens": 2581,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "episode_title": "What is good retention?",
+  "episode_date": "2020-06-09",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "retention metrics",
+      "startup strategy"
+    ],
+    "background": "Former Airbnb PM who now writes a newsletter and advises startups. Collaborated with Casey Winters (former Pinterest/Grubhub growth leader) on retention research surveying 20+ growth experts."
+  },
+  "core_topics": [
+    "User retention benchmarks",
+    "Net revenue retention benchmarks",
+    "Product-market fit indicators",
+    "Growth metrics and strategy",
+    "SaaS business models",
+    "Consumer vs enterprise retention patterns"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Retention Benchmark Framework by Business Type",
+      "description": "A categorization system that provides specific retention benchmarks based on business model (consumer social, transactional, SaaS, SMB, enterprise) with GOOD and GREAT thresholds",
+      "application": "Use to evaluate your product's retention performance against industry standards and set realistic targets for improvement",
+      "evidence": "Consumer social: ~25% is GOOD, ~45% is GREAT; Consumer transactional: ~30% is GOOD, ~50% is GREAT; Consumer SaaS: ~40% is GOOD, ~70% is GREAT; SMB/mid-market SaaS: ~60% is GOOD, ~80% is GREAT; Enterprise SaaS: ~70% is GOOD, ~90% is GREAT",
+      "source_attribution": "Lenny Rachitsky and Casey Winters, based on survey of 20 growth experts"
+    },
+    {
+      "name": "Net Revenue Retention by Go-to-Market Model",
+      "description": "Different NRR benchmarks based on how companies acquire and expand revenue (bottom-up vs land-and-expand vs enterprise sales)",
+      "application": "Evaluate revenue retention performance based on your specific go-to-market strategy rather than just company size",
+      "evidence": "Bottom-up SaaS: ~100% is GOOD, ~120% is GREAT; Land and expand VSB SaaS: ~80% is GOOD, ~100% is GREAT; Enterprise SaaS: ~110% is GOOD, ~130% is GREAT",
+      "source_attribution": "Lenny Rachitsky and Casey Winters research"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Retention is the most important metric for determining business viability and product-market fit",
+      "reasoning": "Unlike other metrics, retention directly indicates whether users find sustained value in the product, drives lifetime value calculations, and enables sustainable growth strategies",
+      "context": "Many founders focus on acquisition metrics without understanding retention fundamentals",
+      "evidence": "Great retention is the scalable way to grow a product. It's the best indicator of product-market fit, it is the most important factor in a user's lifetime value, and high retention drives all of the best acquisition strategies. It's growth's equivalent of the triple word score.",
+      "applicability": "All product types and business stages"
+    },
+    {
+      "insight": "Lower retention can be acceptable in specific circumstances despite being generally problematic",
+      "reasoning": "Retention doesn't exist in isolation - it must be balanced against customer acquisition cost, unit economics, and business model constraints",
+      "context": "When founders see low retention benchmarks and feel discouraged about their metrics",
+      "evidence": "Growth is a balancing act between CAC, retention, and unit economics. If you can acquire new users cheaply (e.g. SEO, word of mouth, or virality), you can afford to lose more users.",
+      "applicability": "Early-stage startups, businesses with low CAC, non-venture-scale businesses"
+    },
+    {
+      "insight": "Business model fundamentally determines retention expectations and patterns",
+      "reasoning": "Different business models create different user behaviors, switching costs, and value propositions that directly impact retention rates",
+      "context": "Comparing retention across different business types without context",
+      "evidence": "Consumer social: ~25% is GOOD vs Enterprise SaaS: ~70% is GOOD - the denominator in this category is companies that have started a paid subscription vs registered users",
+      "applicability": "All businesses when setting retention targets and comparing to competitors"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "User retention measurement definition and timeframe",
+      "details": "User retention should be measured as percentage of users who signed up and are still active 6 months later, with 'active' meaning using the product, making a purchase, or posting content",
+      "evidence": "Let's define user retention as the percentage of users who signed up and are still active (i.e. using the product, making a purchase, posting a photo) six months later.",
+      "metrics_mentioned": [
+        "6-month user retention",
+        "percentage of active users"
+      ]
+    },
+    {
+      "topic": "Net revenue retention calculation and importance",
+      "details": "NRR should be calculated as current month's MRR from a cohort divided by that same cohort's MRR one year ago, measuring revenue expansion over time",
+      "evidence": "Let's define net revenue retention as a company's monthly recurring revenue (MRR) one year ago divided into the current month's MRR from that same group of customers. Essentially, how much revenue are you driving from one cohort of customers over time?",
+      "metrics_mentioned": [
+        "12-month net revenue retention",
+        "monthly recurring revenue",
+        "cohort revenue tracking"
+      ]
+    },
+    {
+      "topic": "Public company retention benchmarks",
+      "details": "Top-tier public companies demonstrate significantly higher retention than the 'GOOD' benchmarks, providing aspirational targets",
+      "evidence": "Facebook: 60%-70% 6-month user retention; Slack: 90%-95% 12-month customer retention; Twilio: 140%-170% net revenue retention",
+      "metrics_mentioned": [
+        "60-70% Facebook retention",
+        "90-95% Slack retention",
+        "140-170% Twilio NRR",
+        "139% PagerDuty NRR"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Collaborate with domain experts to create authoritative research rather than relying on anecdotes",
+      "context": "Lenny partnered with Casey Winters and surveyed 20 growth experts to create definitive retention benchmarks",
+      "evidence": "Together, we reached out to 20 of the most experienced growth practitioners we know and asked them two simple questions",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Retention-driven sustainable growth model",
+      "description": "Building a business where high retention enables sustainable acquisition strategies and positive unit economics",
+      "evidence": "Ultimately, what matters is that your retention supports sustained growth.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Bottom-up SaaS expansion through network effects",
+      "description": "Products like Slack and Zoom that start with individual users and expand through team adoption, driving revenue retention above 100%",
+      "evidence": "This includes companies such as Slack, Figma, and Zoom that offer a self-serve prosumer subscription product to individual contributors inside of a company... Bottom-up SaaS: ~100% is GOOD, ~120% is GREAT",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Low retention can be acceptable if you have very low customer acquisition costs through SEO, word-of-mouth, or virality",
+    "Consumer social products only need 25% retention to be considered 'good' while enterprise SaaS needs 70%",
+    "Most startups rarely increase retention significantly after launch, making it critical to get right early"
+  ],
+  "actionable_takeaways": [
+    "Use the specific retention benchmarks for your business type to set realistic targets and prioritize retention vs acquisition efforts",
+    "Measure user retention at 6 months and net revenue retention at 12 months for meaningful insights",
+    "Compare your retention metrics against the appropriate business model category, not just any successful company",
+    "If your retention is below 'good' benchmarks, prioritize retention improvements over growth acceleration",
+    "Track both user retention (behavioral) and net revenue retention (financial) as they tell different parts of the story",
+    "For early-stage companies, use these benchmarks to guide whether to focus on retention vs acquisition efforts"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Casey Winters' companion essay on increasing retention",
+      "context": "Referenced as essential reading for tactical advice on improving retention, written by Casey Winters who co-authored this research"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__what-is-good-retention",
+    "input_tokens": 8018,
+    "output_tokens": 2184,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

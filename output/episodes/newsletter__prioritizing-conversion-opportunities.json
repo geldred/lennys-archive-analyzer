@@ -1,0 +1,127 @@
+{
+  "episode_title": "Prioritizing conversion opportunities",
+  "episode_date": "2020-05-26",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Growth experts: Lex Roman (Growth Designer), Jeff Chang (Growth Engineer @ Pinterest), Isaac Silverman (Former Head of Uber Rider Growth)",
+    "expertise_areas": [
+      "conversion optimization",
+      "growth engineering",
+      "product design",
+      "user experience"
+    ],
+    "background": "Three growth experts contributing their frameworks and approaches to conversion optimization: Lex Roman specializes in growth design, Jeff Chang focuses on growth engineering at Pinterest, and Isaac Silverman led rider growth at Uber"
+  },
+  "core_topics": [
+    "conversion optimization prioritization",
+    "focus vs motivation vs friction trade-offs",
+    "ROI-based decision making for growth",
+    "funnel analysis and optimization",
+    "growth experimentation frameworks"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Focus-Motivation-Friction Framework",
+      "description": "Three primary levers for optimizing conversion funnels: maintaining user focus as they move through the flow, maintaining user motivation to keep moving, and reducing friction so they can easily move through",
+      "application": "Ideate across each lever, test a few ideas within each, see where you find the most opportunity, then double-down on what works",
+      "evidence": "I suggest focusing on three primary levers: 1. Maintaining user focus as they move through your flow 🧐 2. Maintaining user motivation to keep moving through your flow 🤗 3. Reducing user friction so that they can easily move through your flow 😄",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Intent/Ease Framework",
+      "description": "Split conversion levers into intent (motivation) and ease (focus, friction), since focus and friction are usually related. The lever to work on first depends on current intent and ease levels of each flow",
+      "application": "If intent is already high, work on ease instead. If intent is low, focus on opportunities to increase intent through education",
+      "evidence": "I split conversion levers into intent (motivation) and ease (focus, friction), since focus and friction are usually related. You will have to work on both, but the one to work on first depends on each flow and type of user.",
+      "source_attribution": "Jeff Chang"
+    },
+    {
+      "name": "Impact Calculator Method",
+      "description": "Create structured calculators to help think through where to focus conversion efforts by quantifying potential impact across different opportunities",
+      "application": "Walk through impact step by step across a big section of product, pair calculator with customer and data inputs to figure out where you'll get the most back for efforts",
+      "evidence": "I've started creating an 'Impact Calculators' to help me think through where to focus. Here's an example but you can include anything you find helpful, like Lenny's motivation/focus/friction framework or Jeff Chang's intent/ease framework. It's about structuring your thinking.",
+      "source_attribution": "Lex Roman"
+    },
+    {
+      "name": "Four-Step Conversion Audit Process",
+      "description": "Systematic approach: 1) Audit funnel to identify drop-off reasons, 2) Convert hypotheses into concrete ideas, 3) Prioritize based on ROI, 4) Create strong feedback loop",
+      "application": "Research audience, go through own flow, study others, look at data, then estimate impact/probability/cost and execute highest expected impact/cost items first",
+      "evidence": "Here's an approach I'd recommend: 1. Audit your funnel to identify potential reasons for drop-off... 2. Convert your hypotheses into concrete ideas 3. Prioritize & execute based on ROI... 4. Create a strong feedback loop",
+      "source_attribution": "Isaac Silverman"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Motivation lever typically has the most upside, followed by Focus, then Friction, but you'll spend most time on Friction due to fewer opportunities in the other levers",
+      "reasoning": "Motivation and Focus levers have limited opportunities (usually just changing copy or removing links), while Friction has many tactical improvements available",
+      "context": "When deciding resource allocation across conversion optimization levers",
+      "evidence": "I've found the most upside when optimizing Motivation (e.g. reminding the user why they should finish), followed by Focus (e.g. reducing distractions), followed by Friction (e.g. making it easier). So I'd ideate in that order... In practice though, you'll naturally end up spending most of your time reducing friction, because there are fewer opportunities in the Motivate lever (e.g. usually just changing copy) and Focus lever (e.g. usually removing links).",
+      "applicability": "Products at any stage of maturity, though depends on what's already been optimized"
+    },
+    {
+      "insight": "The optimal conversion lever depends on the user's current intent and ease levels for each specific flow",
+      "reasoning": "Different flows have different baseline intent and ease levels, so the opportunity for improvement varies - high intent flows need ease improvements, low intent flows need motivation/education",
+      "context": "Deciding which conversion lever to prioritize for different user flows",
+      "evidence": "If intent is already high (ex. somebody types your home page URL directly into their browser bar), there is less opportunity in increasing intent. Perhaps consider working on ease instead... If intent is low (ex. somebody searches a generic term and lands on your page, not knowing what your product is), opportunities like educating the user to increase intent are bigger",
+      "applicability": "All products with multiple user flows and different user intent levels"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "ROI-based prioritization for conversion optimization",
+      "details": "Always comes down to best guess at ROI - the ratio of effort to launch and expected impact. Estimate impact, probability of success, and cost (often in engineering days), then do highest expected impact/cost items first",
+      "evidence": "it always comes down to your best guess at ROI — the ratio of (1) effort to launch, and (2) expected impact... Estimate out impact, probability of success, and cost (often in terms of engineering days). Generally try to do the highest expected impact / cost items first.",
+      "metrics_mentioned": [
+        "ROI",
+        "expected impact/cost ratio",
+        "engineering days"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Mix high-risk-big-changes with low-risk-small-changes to maintain consistent progress while creating cover for potentially transformative improvements",
+      "context": "Managing conversion optimization roadmaps and team progress",
+      "evidence": "Make sure to include a mix of high-risk-big-changes and low-risk-small-changes. The small stuff usually helps you make consistent forward progress, while creating cover for the big changes (which occasionally lead to a step-function improvement).",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Always start wide then double-down",
+      "description": "Ideate across each conversion lever, test a few ideas within each, see where you find the most opportunity in your particular situation, then focus resources on what works",
+      "evidence": "Always start wide ー ideate across each of these levers, test a few ideas within each, and see where you find the most opportunity in your particular situation. Then double-down.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Home pages of mature products should be very bare and simple because users likely already know what the product is, so focus should be on ease rather than education",
+    "You'll naturally end up spending most time reducing friction despite motivation having the most upside, because there are fewer opportunities in motivation and focus levers"
+  ],
+  "actionable_takeaways": [
+    "Create an Impact Calculator spreadsheet to structure your thinking about where to focus conversion efforts",
+    "Go through your own flow putting yourself in shoes of major customer groups to identify friction points",
+    "Watch non tech-savvy friends or older relatives try to get through your experience to spot confusion points",
+    "Look at funnel data step by step comparing across user groups (device, browser, demographic, channel) for sharp drop-offs",
+    "Start wide by ideating across motivation, focus, and friction levers, then double-down where you find opportunity",
+    "Mix high-risk big changes with low-risk small changes to maintain progress while creating cover for experiments",
+    "Run lightweight tests to reduce risk for costly conversion optimization items"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Intent/Ease Framework blog post by Jeff Chang",
+      "context": "Jeff Chang recommends reading more about his intent/ease framework for conversion optimization"
+    },
+    {
+      "title": "Impact Calculator spreadsheet template by Lex Roman",
+      "context": "Example spreadsheet for structuring thinking about conversion optimization priorities"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__prioritizing-conversion-opportunities",
+    "input_tokens": 3841,
+    "output_tokens": 2199,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

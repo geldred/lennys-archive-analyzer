@@ -3,3 +3,8 @@ __pycache__/
 .env
 .DS_Store
 .venv/
+venv/
+
+# Raw archive content — paid private dataset, not redistributable.
+# See README for how to obtain it.
+lennys-newsletterpodcastdata-all/

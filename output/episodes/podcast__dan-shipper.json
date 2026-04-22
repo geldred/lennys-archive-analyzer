@@ -1,0 +1,198 @@
+{
+  "episode_title": "The AI-native startup: 5 products, 7-figure revenue, 100% AI-written code | Dan Shipper (co-founder/CEO of Every)",
+  "episode_date": "2025-07-17",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Dan Shipper",
+    "role": "Co-founder and CEO of Every",
+    "expertise_areas": [
+      "AI applications",
+      "product strategy",
+      "company building",
+      "content/media business",
+      "AI-first operations"
+    ],
+    "background": "Co-founder and CEO of Every, a company with 15 employees building AI products, publishing daily newsletters, and consulting. Previously built and sold multiple companies. Leading expert on AI adoption and AI-first company operations."
+  },
+  "core_topics": [
+    "AI-first company operations",
+    "Building products without writing code",
+    "AI adoption strategies for enterprises",
+    "Generalist vs specialist workforce evolution",
+    "Media business models in AI era",
+    "AI tool stack and workflows",
+    "Future of work and skills"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Leash Length AGI Definition",
+      "description": "AGI can be defined by how long you can let an AI work autonomously before needing intervention - from tab complete to 20-30 minutes of autonomous work",
+      "application": "Measure AI capability progression by autonomy duration rather than benchmark scores",
+      "evidence": "You can tell how much better AI is getting by how long a leash you can give it to do work... I think a good definition of AGI is when does it become economically profitable for people to run agents indefinitely?",
+      "source_attribution": "Dan Shipper"
+    },
+    {
+      "name": "Compounding Engineering",
+      "description": "For every unit of work, make the next unit of work easier to do by building reusable prompts and automations",
+      "application": "Instead of writing PRDs from scratch each time, build prompts that convert rambling thoughts into structured PRDs",
+      "evidence": "They invented the idea of compounding engineering. So basically, for every unit of work, you should make the next unit of work easier to do",
+      "source_attribution": "Kieran and Nityesh (Every team members)"
+    },
+    {
+      "name": "Allocation Economy Theory",
+      "description": "The economy is shifting from knowledge work to allocation work - managing AI agents rather than doing tasks directly",
+      "application": "Focus on developing manager skills: evaluating talent, vision, taste, knowing when to dive into details",
+      "evidence": "All that stuff is exactly how I found myself using these tools, and I was like, 'Oh, that's just managing.'",
+      "source_attribution": "Dan Shipper"
+    },
+    {
+      "name": "AI Democratization Pattern",
+      "description": "AI makes expensive services (lawyers, ghost writers, chiefs of staff) affordable for small companies and individuals",
+      "application": "Look for expensive services that only rich people/big companies can afford and build AI versions",
+      "evidence": "There are these things that were historically really expensive that only rich people or big companies could buy... that are becoming orders of magnitude cheaper",
+      "source_attribution": "Dan Shipper"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Build AI products by first using general-purpose AI tools internally, then unbundling successful use cases into dedicated apps",
+      "reasoning": "Internal usage validates real value before building dedicated product → reduces risk and ensures product-market fit",
+      "context": "Every's approach to product development across their 4+ products",
+      "evidence": "We notice that. We start to then use ChatGPT and cloud first, these general purpose tools to try it and see is this useful? Does this actually work? All that kind of stuff. And then if it does, we will unbundle it into its own separate thing",
+      "applicability": "AI-first companies building productivity tools"
+    },
+    {
+      "insight": "GPT wrappers are valuable and worth building, contrary to popular dismissal",
+      "reasoning": "They solve real workflow problems and can create significant value when done right → market dismissal creates opportunity",
+      "context": "Defense of building AI applications on top of foundation models",
+      "evidence": "GPT wrappers are amazing and they've been much maligned for absolutely no reason and people don't understand how absolutely valuable they are",
+      "applicability": "Early-stage AI product builders"
+    },
+    {
+      "insight": "AI enables much smaller teams to build multiple products simultaneously",
+      "reasoning": "AI tools provide massive leverage → 15 people can build what previously required much larger teams",
+      "context": "Every's ability to run 4+ products with 15 people",
+      "evidence": "Cora, I think all in to build Cora, we've spent maybe 300K, Maybe. That's crazy because... This product was not even technically possible even if you had billions of dollars three years ago",
+      "applicability": "Early-stage AI companies, resource-constrained startups"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Cora product success metrics",
+      "details": "2,500 active users in private beta with millions of emails processed, built by 2-person team",
+      "evidence": "Cora, it just became public. It was in private beta. It had 2,500 active users. And there's millions of emails going through it",
+      "metrics_mentioned": [
+        "2,500 active users",
+        "millions of emails processed"
+      ]
+    },
+    {
+      "topic": "Overall company revenue",
+      "details": "7-figure revenue from newsletter, products, and consulting with 15-person team",
+      "evidence": "This is pretty nascent... Last year we did about a million. Maybe it'll be more this year",
+      "metrics_mentioned": [
+        "~$1M annual revenue",
+        "15 employees",
+        "100,000 newsletter subscribers"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Young people with AI tools can accelerate learning dramatically faster than traditional methods",
+      "context": "Working with junior team members who use AI to avoid repeating mistakes",
+      "evidence": "He made a year's worth of progress in two months because every time I sat down with him and told him, 'Okay, here's how you tell a story, here's how you think about a headline,' he recorded all of it, put it into a prompt, and he never made the same mistake twice",
+      "level": "manager"
+    },
+    {
+      "lesson": "Stay true to what energizes you rather than following conventional business wisdom",
+      "context": "Dan's realization that writing should be central to his business, not secondary",
+      "evidence": "Every time I've kind of just leaned into something that feels like the most, the ultimate luxury of my hidden secret desire, it's actually worked a lot better",
+      "level": "founder"
+    },
+    {
+      "lesson": "The CEO's AI usage is the best predictor of company-wide AI adoption success",
+      "context": "Pattern observed across consulting clients about successful AI implementation",
+      "evidence": "I think the number one predictor is, 'Does the CEO use ChatGPT?' If the CEO is in it all the time, being like, 'This is the coolest thing,' everybody else is going to start doing it",
+      "level": "executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI Operations Lead Role",
+      "description": "Hire dedicated person to identify repetitive tasks and build AI automations for the entire team",
+      "evidence": "We have a head of AI operations. I sit with her once a week. And every time I'm doing something repetitively, we put it in a to-do list",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Sip Seed Funding Model",
+      "description": "Raise committed capital that can be drawn down as needed rather than taking a lump sum",
+      "evidence": "We did it as what I've been calling a sip seed round, which is basically they've committed $2 million, but we can pull it down whenever we want",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Multi-Modal Business Architecture",
+      "description": "Combine content, products, and consulting into one integrated business model",
+      "evidence": "The way that I typically talk about Every is we do ideas and apps at the edge of AI... we have a daily newsletter... suite of apps... consulting arm",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Remove interfaces and focus on delegation rather than manual interaction",
+      "description": "Move from chat interfaces where users are interleaved with AI execution to pure delegation models",
+      "evidence": "The difference with Claude Code is you never look at the code. It's not meant for coding, it's not meant for coding by hand. It's meant for you to say, 'I want you to get something done,' and it goes and does it"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI may be one of the biggest forces for reshoring American jobs by making domestic workers more cost-effective",
+    "Claude Code is dramatically underutilized by non-technical people who could benefit enormously from it",
+    "GPT wrappers are valuable and worth building, contrary to popular tech opinion",
+    "Programming skills will remain important for a long time, even in an AI-first world",
+    "Generalists will become more valuable than specialists in the AI era",
+    "Entry-level workers with AI will progress faster than traditional career paths"
+  ],
+  "actionable_takeaways": [
+    "Hire an AI operations person to systematically automate repetitive tasks across your organization",
+    "If you're a CEO, use ChatGPT daily and mention it publicly to drive adoption",
+    "Run weekly meetings where employees share AI prompts and use cases",
+    "Send weekly emails with AI usage stats and highlight successful implementations",
+    "Try Claude Code for processing large amounts of text data, even if you're non-technical",
+    "Build a library of reusable prompts using slash commands in Claude Code",
+    "Use multiple AI agents (Claude, ChatGPT, specialized tools) for different strengths",
+    "Test AI use cases internally before building dedicated products around them",
+    "Focus on developing manager skills: vision, taste, delegation, and knowing when to dive deep"
+  ],
+  "recommended_resources": [
+    {
+      "title": "War and Peace by Leo Tolstoy",
+      "context": "Dan recommends it as better than Anna Karenina, especially for tech people, for understanding technology's impact on society"
+    },
+    {
+      "title": "The Death of Ivan Ilyich by Leo Tolstoy",
+      "context": "Recommended as a Tolstoy primer for those intimidated by War and Peace"
+    },
+    {
+      "title": "A Swim in a Pond in the Rain by George Saunders",
+      "context": "Collection of Russian short stories that also teaches about writing"
+    },
+    {
+      "title": "The Master and His Emissary",
+      "context": "About how different brain hemispheres view reality, relates to AI according to Dan"
+    },
+    {
+      "title": "Claude Code",
+      "context": "Command-line AI interface that Dan says non-programmers should use for processing large amounts of text"
+    },
+    {
+      "title": "Granola",
+      "context": "Meeting recording and note-taking tool that Dan uses extensively"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__dan-shipper",
+    "input_tokens": 28632,
+    "output_tokens": 2831,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

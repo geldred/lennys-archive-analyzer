@@ -1,0 +1,185 @@
+{
+  "episode_title": "Lessons from Atlassian: Launching new products, getting buy-in, and staying ahead of the competition | Megan Cook (head of product, Jira)",
+  "episode_date": "2024-02-04",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Megan Cook",
+    "role": "Head of Product for Jira at Atlassian",
+    "expertise_areas": [
+      "product management",
+      "team leadership",
+      "product strategy",
+      "launching new products",
+      "stakeholder buy-in",
+      "remote work",
+      "psychological safety"
+    ],
+    "background": "11 years at Atlassian, previously analyst, developer, and agile coach. Leads product for Jira, which is used by 75% of Fortune 500 companies and 125,000 customers globally"
+  },
+  "core_topics": [
+    "Creating psychological safety and play on teams",
+    "Getting stakeholder buy-in for product initiatives",
+    "Remote work best practices for product teams",
+    "Launching new products at scale",
+    "Staying competitive in established markets",
+    "Building effective product team cultures",
+    "Managing conflict and difficult conversations"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Fight Club",
+      "description": "Weekly 30-minute conflict resolution meeting with key leaders to proactively address disagreements",
+      "application": "Scheduled weekly sessions between PM, engineering lead, and design lead specifically to work through conflicts before they escalate",
+      "evidence": "It's 30 minutes every week, and it's just for myself, my engineering, and my design leader; and we get together, and we know that we're going there to have a conflict.",
+      "source_attribution": "Megan Cook/Atlassian"
+    },
+    {
+      "name": "$10 Priority Game",
+      "description": "Resource allocation exercise where individuals divide $10 across their priorities to reveal actual time allocation",
+      "application": "Used between managers and reports to identify overload and misalignment on priorities",
+      "evidence": "We started trying it out with your individual priorities. So you and your manager might come in and you can list out all of your priorities and then show you through just dividing up $10 where you're spending all of your time.",
+      "source_attribution": "Megan Cook/Atlassian"
+    },
+    {
+      "name": "Wonder-Explore-Make-Impact-Scale Product Development",
+      "description": "Five-stage gated process for developing new products from idea to full launch",
+      "application": "Stage-gated investment model starting with individual contributor (wonder) scaling to 12-person team (make) to full product launch",
+      "evidence": "We changed that to create really small groups with stage gates that we call wonder, explore, make, impact, and then getting to scale.",
+      "source_attribution": "Atlassian"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product teams need psychological safety and play to generate innovative ideas",
+      "reasoning": "Fear is the opposite of play, not work. When teams operate from fear, ideas become incremental rather than bold and innovative",
+      "context": "Teams showing signs of reduced openness, more polished presentations, and reluctance to share early-stage work",
+      "evidence": "The opposite of play is fear. And I realized I think that's what I was seeing a lot of in my team and that's why the ideas were getting more incremental.",
+      "applicability": "Product teams of 15+ people where different streams of work reduce natural interaction"
+    },
+    {
+      "insight": "Getting buy-in is a journey, not a single meeting",
+      "reasoning": "Executives have different perspectives and concerns. Early engagement allows incorporating their input and creates advocates",
+      "context": "Complex product decisions that impact multiple stakeholders and products",
+      "evidence": "Most of the time when people come to me and they want to ask how to get by-in, they've got a date in mind, they've got a particular meeting and they have this idea where they're going to crop this perfect proposal, they're going to present it, everyone's going to give them thumbs up and they win. And that's the wrong attitude",
+      "applicability": "Any product initiative requiring executive or cross-functional approval"
+    },
+    {
+      "insight": "Present hypotheses, not certainties, to build credibility",
+      "reasoning": "Being transparent about what you know vs. what you're hypothesizing invites collaboration and builds trust",
+      "context": "Product proposals and strategy presentations to leadership",
+      "evidence": "I think when you come to the meeting going, okay, here's the top-back so we actually know, and here's the hypotheses and here's my plan to prove or disprove them, then you're exposing your idea for people to go, oh, here's more that I know about that hypotheses",
+      "applicability": "All product strategy and proposal presentations"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Customer satisfaction (CSAT) as a growth lever",
+      "details": "Focus on usability improvements can unlock customer acquisition and expansion by reducing onboarding friction",
+      "evidence": "If your product is hard to use in places, if some of the core actions are hard for people to do, then a new user to that product or a new customer is going to have a longer ramp up time.",
+      "metrics_mentioned": [
+        "customer satisfaction scores",
+        "usability ratings"
+      ]
+    },
+    {
+      "topic": "Connection and productivity correlation in remote work",
+      "details": "Intentional in-person gatherings boost both connection and productivity by ~30% with effects lasting months",
+      "evidence": "We found the connection and productivity, they both get boosted by about 30% when you bring people together but intentionally, and it lasts them months.",
+      "metrics_mentioned": [
+        "30% productivity improvement",
+        "quarterly gatherings frequency"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Create structured peer feedback groups to build relationships and improve craft",
+      "context": "Large product teams where not everyone knows each other well",
+      "evidence": "We divided the team into these smaller groups for peer feedback groups and the idea is that they meet every two weeks or so, somebody brings something that's in a pretty rough draft",
+      "level": "manager"
+    },
+    {
+      "lesson": "Model vulnerability by sharing failure stories",
+      "context": "Building psychological safety and encouraging risk-taking on teams",
+      "evidence": "In this last one, I actually had some senior leaders from all over the organization come and share their stories of failure.",
+      "level": "director"
+    },
+    {
+      "lesson": "Best hires often have significant failure stories they've learned from",
+      "context": "Interview process and hiring decisions",
+      "evidence": "Weird rule that I've found is that a lot of the best hires that I've had has had big failure stories that they've worked through and learned from.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Innovation from anywhere culture",
+      "description": "Company-wide hackathons and open idea submission processes that give visibility to good ideas regardless of source",
+      "evidence": "We have these hackathons, we call them shepherd. The whole company stops and everyone can play with new ideas or technologies. It's a competition. So the best ideas get visibility.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Separate new product development processes",
+      "description": "Protect new product teams from established company processes that would slow them down",
+      "evidence": "Give them freedom to move really fast and solve those problems in a different way. So there are different expectations. They don't necessarily need to be a part of that process",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Customer-driven product expansion",
+      "description": "Watch for customer signals of trying to use your product for adjacent use cases",
+      "evidence": "These other teams, the finance, the marketing teams, even design teams were sort of cobbling together their own solutions... they started using Jira, but we hadn't set it up well for them at all.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Show don't tell for getting design buy-in",
+      "description": "Use visual prototypes and customer videos to create emotional connection to problems and solutions",
+      "evidence": "Our head of design, Charlie Sutton at the moment has this great mantra of show don't tell. And in this case, it was just at the core of getting people excited because you could show the initial experience, you could show the pain, you could bring in a video of the customer trying to use it"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "The opposite of play is fear, not work",
+    "Status update meetings should be eliminated - if it's just status, make it async",
+    "Best job candidates often have significant failure stories in their background",
+    "Companies should carve off teams to explore new technologies even before clear ROI"
+  ],
+  "actionable_takeaways": [
+    "Create peer feedback groups of 4-6 PMs that meet bi-weekly to review early-stage work",
+    "Block 3-4 hour deep work sessions twice per week and sync calendars with your leadership team",
+    "Schedule weekly 30-minute 'Fight Club' meetings with engineering and design leads specifically for conflict resolution",
+    "Use the $10 priority game with your reports to identify overload and misalignment",
+    "Replace status update meetings with async documentation using tools like Atlas",
+    "When proposing new initiatives, clearly separate facts from hypotheses",
+    "Partner with affected stakeholders early in the proposal process, not just at decision time",
+    "Start small with new product ideas - prove value before scaling team size"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Inspired by Marty Cagan",
+      "context": "Most recommended book for new PMs, provides foundational product management knowledge"
+    },
+    {
+      "title": "Scaling People by Claire Hughes Johnson",
+      "context": "Recently recommended for managers, contains tactical templates and practices"
+    },
+    {
+      "title": "Atlassian's '1000 Days of Remote Work' guide",
+      "context": "Research findings on remote work best practices, available on Work Life blog at research.atlassian.com"
+    },
+    {
+      "title": "Atlas (Atlassian tool)",
+      "context": "For async status updates and goal tracking to reduce meeting overhead"
+    },
+    {
+      "title": "Loom",
+      "context": "For async video communication across time zones - became so important Atlassian acquired the company"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__megan-cook",
+    "input_tokens": 20957,
+    "output_tokens": 2613,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

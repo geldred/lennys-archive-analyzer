@@ -1,0 +1,146 @@
+{
+  "episode_title": "Mission → Vision → Strategy → Goals → Roadmap → Task",
+  "episode_date": "2022-10-18",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product strategy",
+      "product management",
+      "growth",
+      "company building"
+    ],
+    "background": "Product leader who writes extensively about product management frameworks, strategy, and growth tactics based on his experience at Airbnb and insights from his network"
+  },
+  "core_topics": [
+    "Strategic planning hierarchy",
+    "Mission and vision alignment",
+    "Strategy development",
+    "Goal setting and metrics",
+    "Roadmap prioritization",
+    "Product management frameworks"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Mission → Vision → Strategy → Goals → Roadmap → Task Framework",
+      "description": "A hierarchical framework that flows from high-level purpose down to day-to-day execution, creating alignment across all levels of product work",
+      "application": "Start with mission (what are we trying to achieve), define vision (what success looks like), develop strategy (plan to win), set goals (progress measures), create roadmap (what to build), break into tasks (units of work)",
+      "evidence": "Mission: What are we trying to achieve? Vision: What does the world look like when we've achieved it? Strategy: What's our plan for achieving it, i.e. what's our plan to win? Goals: How will we measure progress? Roadmap: What do we need to build in order to get there? Task: What's one unit of work we can tackle next?",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Teresa Torres's Opportunity Solution Tree",
+      "description": "A framework for thinking through and communicating strategy by mapping opportunities to solutions",
+      "application": "Used as a great way to think through and communicate your strategy",
+      "evidence": "Teresa Torres's opportunity solution tree framework is a great way to think through, and communicate, your strategy",
+      "source_attribution": "Teresa Torres"
+    },
+    {
+      "name": "ROI-Based Roadmap Prioritization",
+      "description": "Prioritization method that evaluates effort vs. impact against strategic goals",
+      "application": "When prioritizing ideas, look at ROI—the effort vs. the impact, where impact is measured against how much the project will affect your goals",
+      "evidence": "Because when prioritizing the many ideas your team has, you look at the ROI—the effort vs. the impact. The impact you're prioritizing against is based on how much you expect the project will impact your goals.",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Goals must be defined before roadmap prioritization to enable effective decision-making",
+      "reasoning": "Without clear goals, teams cannot properly evaluate the impact of potential initiatives → Impact assessment requires knowing what you're trying to achieve → Goals provide the measurement framework for impact → Therefore goals enable ROI-based prioritization",
+      "context": "Product teams struggling with roadmap prioritization and alignment on what to build next",
+      "evidence": "Why do you need goals before you align around a roadmap and prioritize tasks? Because when prioritizing the many ideas your team has, you look at the ROI—the effort vs. the impact. The impact you're prioritizing against is based on how much you expect the project will impact your goals.",
+      "applicability": "All product teams working on roadmap planning and prioritization"
+    },
+    {
+      "insight": "Strategy should be distilled to 3-5 concrete investments that move you toward winning",
+      "reasoning": "Strategy needs to be actionable and focused → Too many strategic priorities dilute focus → 3-5 investments provide clarity while maintaining focus → Concrete investments enable team alignment and execution",
+      "context": "Teams developing product strategy and trying to communicate their plan to win",
+      "evidence": "a strategy is essentially a short description of your plan, with 3 to 5 concrete investments that, if you get right, will bring you closer to winning (i.e. achieving your vision)",
+      "applicability": "Product teams and companies defining their strategic approach"
+    },
+    {
+      "insight": "Starting with vision before mission is acceptable and natural for some founders",
+      "reasoning": "Some leaders naturally envision the future they want to create → Mission can be developed to support that vision → The order matters less than having both elements clearly defined → Flexibility in approach accommodates different thinking styles",
+      "context": "Founders and product leaders unsure about the order of strategic planning",
+      "evidence": "If you start with your vision before your mission, that's totally OK. Elon Musk likely started with a vision of the world he wanted to see and then developed his mission around that. No problem. Don't overthink it.",
+      "applicability": "Early-stage companies and product teams developing their strategic foundation"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "North Star Metric Selection",
+      "details": "Goals should be tied to measurable outcomes that indicate progress toward the vision, with specific metrics that can track advancement",
+      "evidence": "Goals are simply a way to measure the progress of your strategy toward achieving your ultimate vision.",
+      "metrics_mentioned": [
+        "X% of homes with a computer",
+        "X% of children with education",
+        "X% decrease in Alzheimer's cases",
+        "$150,000,000"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Don't overthink the strategic planning process - flexibility in approach is more important than rigid adherence to sequence",
+      "context": "Leaders getting stuck on the perfect order of mission, vision, and strategy development",
+      "evidence": "If you start with your vision before your mission, that's totally OK. Elon Musk likely started with a vision of the world he wanted to see and then developed his mission around that. No problem. Don't overthink it.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Hierarchical Strategic Alignment",
+      "description": "Companies need clear hierarchy from high-level purpose down to daily tasks, with each level informing the next to maintain organizational alignment",
+      "evidence": "That's basically your plan as a product team, from the 10,000-foot mission to the day-to-day work of your team.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "You can start with vision before mission and that's perfectly fine",
+    "Strategy should be limited to just 3-5 concrete investments, not a comprehensive plan"
+  ],
+  "actionable_takeaways": [
+    "Define your team's mission by asking 'What are we trying to achieve?'",
+    "Write a vision statement describing what the world looks like when you've achieved your mission",
+    "Distill your strategy to 3-5 concrete investments that will move you toward winning",
+    "Set measurable goals that track progress toward your vision",
+    "Use ROI (effort vs. impact against goals) to prioritize roadmap items",
+    "Break roadmap items into specific tasks that team members can execute",
+    "Use Teresa Torres's opportunity solution tree to communicate your strategy",
+    "Reference the provided templates for strategy and roadmap planning"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Getting better at product strategy (Lenny's Newsletter)",
+      "context": "Referenced as foundational reading for developing better product strategy"
+    },
+    {
+      "title": "Teresa Torres's Opportunity Solution Tree framework",
+      "context": "Recommended as a great way to think through and communicate strategy"
+    },
+    {
+      "title": "Strategy templates",
+      "context": "Provided templates to help frame strategic thinking"
+    },
+    {
+      "title": "Roadmap template (Google Sheets)",
+      "context": "Practical template for building roadmaps"
+    },
+    {
+      "title": "Setting goals advice (Lenny's Newsletter)",
+      "context": "Referenced for detailed guidance on goal setting"
+    },
+    {
+      "title": "North Star metrics guide",
+      "context": "Recommended for choosing the right metrics to track"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__mission--vision--strategy--goals--roadmap--task",
+    "input_tokens": 3554,
+    "output_tokens": 2042,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

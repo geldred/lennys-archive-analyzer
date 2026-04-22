@@ -1,0 +1,189 @@
+{
+  "episode_title": "Land your dream job in today's market: negotiation tactics, job search councils, and more | Phyl Terry (Author, \"Never Search Alone\")",
+  "episode_date": "2024-09-12",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Phyl Terry",
+    "role": "Author of \"Never Search Alone\" and founder of Job Search Councils",
+    "expertise_areas": [
+      "job search methodology",
+      "career coaching",
+      "product strategy",
+      "asking for help",
+      "negotiation",
+      "leadership development"
+    ],
+    "background": "Former founding team member of Amazon's first acquisition, former CEO of Creative Good (product consulting firm), worked with Apple, Facebook, Microsoft. Created Job Search Councils helping thousands find jobs through community-based approach."
+  },
+  "core_topics": [
+    "Job Search Councils and community-based job searching",
+    "Candidate market fit framework",
+    "Negotiation tactics and playing to win",
+    "The art of asking for help",
+    "Job mission with OKRs approach",
+    "Emotional balance during job search",
+    "Creative destruction and job market dynamics"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Candidate Market Fit",
+      "description": "A narrow, focused statement defining the specific type of role you're seeking based on market research and listening tours",
+      "application": "Create a 3-4 attribute statement (stage, industry, level/function, culture) after conducting listening tours with your network",
+      "evidence": "When you're looking for a job, you need a spear and not a net. With a net, everything slips through.",
+      "source_attribution": "Phyl Terry"
+    },
+    {
+      "name": "Mnookin Two-Pager",
+      "description": "A document outlining what you want and what you don't want in your next role before starting your job search",
+      "application": "Write down your preferences and share with your job search council for feedback and refinement",
+      "evidence": "Most people don't do that. When they get laid off, they spray and pray.",
+      "source_attribution": "Named after Allison Mnookin (Harvard Business School professor)"
+    },
+    {
+      "name": "Job Mission with OKRs",
+      "description": "Creating your own version of a job description with specific objectives and key results before interviewing",
+      "application": "Draft privately, then share with hiring manager during interview process to demonstrate strategic thinking",
+      "evidence": "If someone did this, it would blow my mind. I would hire them on the spot.",
+      "source_attribution": "Phyl Terry"
+    },
+    {
+      "name": "The Golden Question",
+      "description": "Asking 'If you were in my shoes, how would you approach this?' during listening tours",
+      "application": "Use during networking conversations to get specific, actionable advice while making the helper feel valued",
+      "evidence": "It's such a creative question. It really opens the conversation.",
+      "source_attribution": "Phyl Terry"
+    },
+    {
+      "name": "Four Counterintuitive Rules of Asking for Help",
+      "description": "1) It's a sign of confidence, not weakness 2) It's giving, not taking 3) Makes you more independent 4) Improves your reputation",
+      "application": "Ask thoughtfully after doing homework, be vulnerable and specific about what you need",
+      "evidence": "85% of people in senior roles credit asking for help to get them there. 85% of people in junior roles say they're afraid to ask for help because they think it's a sign of weakness.",
+      "source_attribution": "Phyl Terry"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Job searching should follow product development principles - start narrow and focused rather than broad",
+      "reasoning": "Just like product-market fit requires a specific target audience, candidate-market fit requires specificity to be memorable and actionable for your network",
+      "context": "In competitive job markets where supply exceeds demand",
+      "evidence": "What happens when we're building a product? Same thing, right? We want this product to be for everyone, but we've learned with product market fit that doesn't work. We need a narrow, clear focus.",
+      "applicability": "Any job seeker, especially in competitive markets like tech"
+    },
+    {
+      "insight": "Creative destruction in capitalism creates more jobs than it destroys, but you must stay close to the technology frontier",
+      "reasoning": "New technologies and business models displace old ones, creating net job growth, but opportunities concentrate where innovation happens",
+      "context": "Understanding broader economic forces affecting career trajectory",
+      "evidence": "The closer you are to the technology frontier, the more new jobs and opportunities there are. The further you are from the technology frontier, the worse you're going to be over the long run.",
+      "applicability": "Product professionals and anyone in technology-adjacent roles"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Job Search Council effectiveness metrics",
+      "details": "Average job search duration is 3 months for council participants vs 3-6 months national average",
+      "evidence": "What our data shows is that the average job search in the Job Search Council from beginning to end is three months.",
+      "metrics_mentioned": [
+        "3 months average search time",
+        "3-6 months national average",
+        "2,000+ councils launched",
+        "20,000 volunteer hours"
+      ]
+    },
+    {
+      "topic": "Salary negotiation success rate",
+      "details": "87% of people who ask for more money receive some increase",
+      "evidence": "87% of the time, Lenny, when you ask for more money, you get it. Now, that's a longitudinal statistic, meaning over many years.",
+      "metrics_mentioned": [
+        "87% success rate for salary negotiation"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Everyone feels anxious and insecure during job search, regardless of seniority level",
+      "context": "Working with senior executives including CEOs and CPOs who still experience job search anxiety",
+      "evidence": "Everyone, no matter who they are, Lenny, feels insecure and anxious in the job search.",
+      "level": "general"
+    },
+    {
+      "lesson": "Most senior professionals lack mentors - you can create mentors from distant or deceased leaders",
+      "context": "95% of senior product leaders in Phyl's community don't have mentors",
+      "evidence": "Warren Buffett is my mentor, he just doesn't know it, which is great. I don't have to listen to everything he says and he doesn't have to take my calls.",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "Emotional balance is the most critical thing to manage during job search",
+      "context": "Many job seekers focus on tactical elements while neglecting psychological aspects",
+      "evidence": "Most people think, 'What's the most important thing to manage during your job search?' They think, well, maybe it's their resume or LinkedIn profile or their ability to network or candidate market fit... but the most important thing to manage is your emotional balance.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Senior hire integration failure pattern",
+      "description": "Companies frequently fail when bringing in senior-level people due to unclear expectations and inadequate setup",
+      "evidence": "Tell me about a time that you, the company, brought in a senior level person and it failed, and why? Because they often fail bringing senior level people into companies.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Tech debt negotiation during hiring",
+      "description": "Successful senior hires negotiate resources needed for success (like tech debt remediation) during offer stage",
+      "evidence": "One talked about it in the negotiation, and the company was like, 'Oh, that's great.' They wrote a check on day one. Six months later, the tech debt was relieved... A year later, they got promoted to a GM role.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Study non-digital products for design inspiration",
+      "description": "Look beyond digital interfaces to books, physical products, and other mediums for usability insights",
+      "evidence": "I want product people, Lenny, to get out, who are doing digital work to get out of the digital world and look at products outside the digital world for inspiration and thinking, because I don't want you all looking at the same stuff."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Negotiating for resources and budget during job interviews actually increases your salary offer rather than hurting it",
+    "Asking for help is a giving activity rather than a taking activity when done properly",
+    "Being narrow and specific in your job search (candidate market fit) gets better results than casting a wide net",
+    "Job search councils work better in tough job markets than good ones because community support becomes more valuable",
+    "Taking a step backward in title/role can be strategically smart to get closer to the technology frontier"
+  ],
+  "actionable_takeaways": [
+    "Join a Job Search Council at phyl.org for free community support and accountability",
+    "Write a Mnookin two-pager listing what you want and don't want in your next role",
+    "Conduct listening tours with 10-15 people in your network using the golden question",
+    "Create a narrow candidate market fit statement with 3-4 specific attributes",
+    "Develop a job mission with OKRs for roles you're interviewing for",
+    "Send monthly update emails to your entire network during job search",
+    "Practice asking for help by doing reverse exit interviews with former colleagues",
+    "Negotiate for resources needed for success before discussing salary",
+    "Do gratitude house exercise before interviews to build confidence",
+    "Debrief immediately after every interview with your council or trusted advisor"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Creative Destruction (by French economists)",
+      "context": "Recommended by Phyl to understand economic forces creating job displacement and creation"
+    },
+    {
+      "title": "Inspired and Empowered by Marty Cagan",
+      "context": "Recommended as essential reading for product people, with emphasis on rereading as if Marty is your mentor"
+    },
+    {
+      "title": "The Manual (introduction to Stoicism)",
+      "context": "Recommended for understanding how to incorporate emotions into decision-making without being ruled by them"
+    },
+    {
+      "title": "Landmark Series history books by Robert Strassler",
+      "context": "Recommended as masterclass in product design and user experience outside digital realm"
+    },
+    {
+      "title": "Never Search Alone workbook (100 pages of templates)",
+      "context": "Free resource provided to Job Search Council members with all frameworks and exercises"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__phyl-terry",
+    "input_tokens": 32155,
+    "output_tokens": 2667,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

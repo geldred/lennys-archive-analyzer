@@ -1,0 +1,148 @@
+{
+  "episode_title": "How much product managers make in the U.S., Europe, and Canada",
+  "episode_date": "2025-02-18",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "compensation benchmarking",
+      "career development",
+      "data analysis"
+    ],
+    "background": "Product leader and newsletter author who specializes in synthesizing exclusive data and insights for the product management community, with access to compensation data from over 7,500 companies"
+  },
+  "core_topics": [
+    "Product manager compensation benchmarks",
+    "Salary and equity data analysis",
+    "Geographic compensation differences",
+    "Career level progression and pay jumps",
+    "Public vs private company compensation",
+    "International PM salary comparisons"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Product Management Level System",
+      "description": "A standardized 12-level system for categorizing PM roles from entry to executive: P1 (Entry), P2-P3 (Mid), P4-P6 (Senior), M3-M4 (Manager), M5-M6 (Director), E8 (VP), E9 (CPO)",
+      "application": "Used to benchmark compensation across companies and create consistent career progression frameworks",
+      "evidence": "P1 → Entry, P2-P3 → Mid, P4-P6→ Senior, M3-M4 → Manager, M5-M6 → Director, E8 → VP, E9 → CPO",
+      "source_attribution": "Pave compensation benchmarking system"
+    },
+    {
+      "name": "Geographic Compensation Tier System",
+      "description": "A tiered system for categorizing cities/regions by their compensation levels, with Tier 1 U.S. cities providing highest compensation, followed by Tier 2 and 3 U.S. cities, then international markets",
+      "application": "Used to make location-based career and compensation decisions",
+      "evidence": "Moving from a Tier 3 U.S. city to a Tier 1 city can increase your salary by 20%",
+      "source_attribution": "Pave geographic compensation analysis"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Management track initially pays less than senior IC track, requiring progression to M5+ to exceed senior IC compensation",
+      "reasoning": "Data shows new managers make $265,000 vs senior ICs making $425,000 in total comp, indicating the management premium only kicks in at higher levels",
+      "context": "Career track decisions for senior individual contributors considering management transitions",
+      "evidence": "New managers make less than senior ICs. The median new manager makes $265,000 in total comp per year—equivalent to an L4 IC PM. You have to hit M5 to make more than the most senior median IC PM.",
+      "applicability": "All product managers considering IC vs management career paths"
+    },
+    {
+      "insight": "Private companies compensate for lower base salaries with significantly higher equity upside, especially at senior levels",
+      "reasoning": "90th-percentile IC PMs at private companies earn nearly $600,000 in equity/year vs $250,000 at public companies, showing private companies use equity as primary compensation lever",
+      "context": "Company stage and type selection for maximizing different types of compensation",
+      "evidence": "90th-percentile IC PMs at private companies earn nearly $600,000 in equity/year (vs. $250,000 at public companies)",
+      "applicability": "PMs choosing between public and private companies, especially those comfortable with equity risk"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Product Manager Compensation Benchmarks",
+      "details": "Comprehensive salary data based on 23,000+ PMs globally from 7,500+ companies via HRIS integration",
+      "evidence": "This data is courtesy of Pave, which gets its data by integrating with human resources information system (HRIS) software and equity management systems at over 7,500 top companies to build real-time compensation benchmarks. The data below is based on actual comp from over 23,000 product managers globally",
+      "metrics_mentioned": [
+        "$112,000 median starting base salary public",
+        "$96,000 median starting base salary private",
+        "$139,000 median starting total comp",
+        "$350,000 90th percentile IC base salary",
+        "$1,000,000 90th percentile IC total comp",
+        "$1,425,000 median CPO total comp",
+        "$5,000,000 90th percentile CPO total comp"
+      ]
+    },
+    {
+      "topic": "Geographic Compensation Differentials",
+      "details": "Quantified salary differences across geographic regions showing significant U.S. premium",
+      "evidence": "U.K. PMs make 65% of what the average U.S. PM makes, Canadian PMs make 60%, and the average European PM makes less than 50%",
+      "metrics_mentioned": [
+        "20% salary increase from Tier 3 to Tier 1 U.S. cities",
+        "65% U.K. vs U.S. compensation",
+        "60% Canada vs U.S. compensation",
+        "50% Europe vs U.S. compensation",
+        "40% equity differential for Tier 1 U.S. cities"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Biggest salary jumps occur at specific level transitions, particularly L4 to L5 and M3 to M4",
+      "context": "Career progression planning and level advancement strategy",
+      "evidence": "The biggest salary jump happens going from L4 to L5 and M3 to M4. And then from VP to CPO.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Geographic arbitrage can provide 20% salary increases without changing companies",
+      "context": "Location-based career optimization",
+      "evidence": "Moving from a Tier 3 U.S. city to a Tier 1 city can increase your salary by 20%",
+      "level": "general"
+    },
+    {
+      "lesson": "Company stage selection should align with risk tolerance and compensation preferences",
+      "context": "Strategic career decisions about company type",
+      "evidence": "If you want to maximize your base salary (i.e. stability), join a public company in a Tier 1 U.S. city. If you want to maximize your upside, get into a senior IC or manager role at a private company in the U.S.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Private Company Equity Leverage",
+      "description": "Private companies systematically offer lower base salaries but significantly higher equity packages, with equity value growing exponentially at senior levels",
+      "evidence": "PM base salaries are 15% to 20% lower at private companies vs. public companies. They are over 25% lower for product execs (E7-E9). Unsurprisingly, lower base salaries at private companies are made up for by more equity",
+      "stage": "general"
+    },
+    {
+      "pattern": "Executive Compensation Scaling",
+      "description": "Executive compensation grows dramatically with equity representing the primary value driver, especially at private companies where M6 level can earn $1M+ in annual equity",
+      "evidence": "The amount of equity 90th-percentile PMs can earn grows very quickly as they rise in the ranks. For example, at a private company, a 90th-percentile M3 earns just over $200,000 in equity, an M4 earns $500,000, an M5 earns $800,000, and an M6 earns $1,000,000",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "New managers make less than senior individual contributors in total compensation",
+    "The average PM in a Tier 3 U.S. city makes more than the average PM in Europe or Canada",
+    "Private company executives (E7-E9) have base salaries over 25% lower than public company equivalents"
+  ],
+  "actionable_takeaways": [
+    "Use the 12-level PM system to benchmark your current level and target progression",
+    "Consider geographic relocation from Tier 3 to Tier 1 U.S. cities for 20% salary increases",
+    "Evaluate company stage based on risk tolerance: public companies for base salary stability, private companies for equity upside",
+    "Focus on reaching L5 and M4+ levels where the biggest compensation jumps occur",
+    "If in Europe, prioritize U.K. or Ireland roles for higher PM compensation",
+    "Use specific compensation data points to negotiate salary based on level, geography, and company type"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Pave compensation benchmarking platform",
+      "context": "Recommended as source for real-time compensation data integrated from 7,500+ companies' HRIS systems"
+    },
+    {
+      "title": "Levels.fyi",
+      "context": "Referenced for specific company compensation data at Meta, Tesla, Microsoft, Nvidia, Apple, Google, and Netflix"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-much-product-managers-make-in-the-us-eu_488bdfdf",
+    "input_tokens": 4086,
+    "output_tokens": 2297,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

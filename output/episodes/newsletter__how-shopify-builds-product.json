@@ -1,0 +1,169 @@
+{
+  "episode_title": "How Shopify builds product",
+  "episode_date": "2023-07-25",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Glen Coates",
+    "role": "VP of Product at Shopify, responsible for the core Shopify product",
+    "expertise_areas": [
+      "Product management",
+      "Product organization scaling",
+      "E-commerce platforms",
+      "Team structure and operations"
+    ],
+    "background": "VP of Product at Shopify responsible for the largest product team within the company. Previously founded Handshake, a 50-person startup that was acquired by Shopify. Has experience scaling product organizations and managing the core platform that powers over 10% of all U.S. e-commerce."
+  },
+  "core_topics": [
+    "Product planning and roadmap cycles",
+    "Organizational structure and team design",
+    "Product review processes and tooling",
+    "Jobs-to-be-done team structure",
+    "Leadership frameworks and hiring practices",
+    "Quality culture and merchant obsession",
+    "Anti-OKR philosophy and metrics approach"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "AAA Framework",
+      "description": "A three-part leadership framework that separates different aspects of project leadership: Aiming (strategy and direction), Assembling (operational coordination), and Achieving (day-to-day execution)",
+      "application": "Used to identify people's natural leadership strengths and assign roles accordingly. The aimer may not be the most senior person but could be a staff designer or engineer responsible for strategy",
+      "evidence": "I was honestly very skeptical of it, but I've found them to be very useful... It's been useful to identify people who are actually passionate about one more than the other. You don't want to take on a leadership job and suddenly be responsible for aiming when you're really passionate about assembly, or the other way around.",
+      "source_attribution": "Shopify (internal framework)"
+    },
+    {
+      "name": "GSD (Get Shit Done) System",
+      "description": "Shopify's homegrown project stakeholder reviewing tool with five phases: Proposal, Prototype, Build, Release, Results. Functions as both task tracking and review system with OK1 and OK2 approval levels",
+      "application": "Every project goes through GSD with director-level (OK1) and senior leadership (OK2) reviews. PMs create short videos explaining projects for async review",
+      "evidence": "Shopify has an internal system called GSD, which is a bit like Jira or a task management app, except it's not really a task management app. It's a project stakeholder reviewing tool. It stands for 'Get Shit Done.'",
+      "source_attribution": "Shopify (internal system)"
+    },
+    {
+      "name": "Jobs-to-be-Done Team Structure",
+      "description": "Teams are organized around merchant jobs rather than user types or features, with each team responsible for the full spectrum from small businesses to enterprise",
+      "application": "11 teams within Core focused on main merchant jobs like Merchandising, Engage, Build, etc. Each team thinks 'hello world through to IPO' to ensure smooth scaling without rough edges",
+      "evidence": "We're structured essentially around jobs to be done... We want teams to think about the whole spectrum. Everyone from my mom, if she wants to get started selling pottery tomorrow, all the way up to big brands like Supreme.",
+      "source_attribution": "Glen Coates/Shopify"
+    },
+    {
+      "name": "Shopify's Priority Mantra",
+      "description": "A recursive three-part priority system that establishes product quality as the primary focus, with revenue as secondary, and includes a safeguard against reversing these priorities",
+      "application": "Used as internal cultural guidance for decision-making, ensuring merchant value always comes before short-term revenue optimization",
+      "evidence": "The number-one priority is to make the best product in the world for our merchants. Our second priority is to make some money so we can do more of number one. The third priority is never to reverse priorities one and two.",
+      "source_attribution": "Shopify internal culture"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Long-term detailed planning is mostly ineffective in fast-changing environments",
+      "reasoning": "Traditional annual planning processes become irrelevant within months due to rapid market changes. Instead, focus on themes that provide direction while maintaining flexibility to adapt.",
+      "context": "Shopify moved away from detailed annual planning after repeatedly having to abandon plans by March",
+      "evidence": "We'd write these long docs, but unsurprisingly, they'd usually get torn up by about March. So planning became this charade of we're going to do this insane planning thing, but we know it's all just going sideways in three months.",
+      "applicability": "Companies operating in rapidly changing markets, especially during periods of economic or technological disruption"
+    },
+    {
+      "insight": "Metrics-driven optimization can create incoherent products when teams optimize for conflicting local maxima",
+      "reasoning": "When different teams optimize for different metrics, the overall product experience becomes fragmented and confusing for users, even if individual metrics improve",
+      "context": "Shopify's aversion to OKRs stems from seeing how metric-focused companies create products that feel disjointed",
+      "evidence": "you end up with a lot of micro-optimizations of local maxima that may say you drove that number up, but the product just doesn't feel good anymore. The product doesn't fit well together, and it feels like one part is pushing me in one direction and the other part in another.",
+      "applicability": "Companies with multiple product teams that could optimize for conflicting metrics, particularly platform or ecosystem products"
+    },
+    {
+      "insight": "Organizational structure should match product architecture to maintain coherence",
+      "reasoning": "Conway's law suggests that organizational boundaries will be reflected in the product. Aligning org structure with desired product architecture prevents fragmentation",
+      "context": "Shopify moved from 10 business units to 2 to better reflect their integrated product approach",
+      "evidence": "The best companies figure out how to make sure you can't see the org chart through the product... the org chart and the actual product are very close to the same thing (e.g. we are respecting Conway's law)",
+      "applicability": "Large companies with complex products where integration and coherence are competitive advantages"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Shopify's scale and market position metrics",
+      "details": "Shopify powers over 10% of all U.S. e-commerce, has processed over half a trillion dollars of GMV, generates nearly $6B of revenue per year, and has almost 10,000 employees",
+      "evidence": "Shopify now powers over 10% of all U.S. e-commerce, hosts a large swath of the world's biggest e-commerce businesses... has processed over half a trillion dollars of GMV, and generates nearly $6B (!) of revenue per year",
+      "metrics_mentioned": [
+        "10% of U.S. e-commerce",
+        "Over $500B GMV processed",
+        "Nearly $6B annual revenue",
+        "Almost 10,000 employees",
+        "17 years old"
+      ]
+    },
+    {
+      "topic": "Selective metrics focus on direct merchant value",
+      "details": "Shopify focuses intensely on metrics that directly correlate to merchant success, like checkout conversion rate, while avoiding metrics that could lead to local optimization",
+      "evidence": "A good example would be the Checkout team, who cares a lot about checkout conversion rate because there's a one-to-one relationship between that and the money that our merchants make",
+      "metrics_mentioned": [
+        "Checkout conversion rate"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Simple interview process focusing on storytelling reveals more than complex frameworks",
+      "context": "Glen's four-question interview approach focusing on successes, failures, and team experiences",
+      "evidence": "I only ask four questions... I'm looking for sheer horsepower and grit. I don't care that much about people who are super-frameworky, people who are super-processy. I just want people who are tenacious builders who are really smart and have done the work to be reflective",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "Leadership effectiveness comes from matching people's natural strengths to the right type of leadership role",
+      "context": "Using the AAA framework to identify whether someone is naturally oriented toward strategy, operations, or execution",
+      "evidence": "It's been useful to identify people who are actually passionate about one more than the other. You don't want to take on a leadership job and suddenly be responsible for aiming when you're really passionate about assembly, or the other way around",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Founder-led product culture maintaining quality focus",
+      "description": "Having a founder who deeply cares about the product and can establish merchant-obsessed values that permeate the organization through osmosis",
+      "evidence": "I don't think anyone can or will ever care as much about Shopify the product and its merchants as much as Tobi does... There's such an insane culture here of doing the right thing for merchants, even at the expense of revenue",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Theme-based annual planning with tactical flexibility",
+      "description": "CEO sets high-level themes annually that teams interpret into six-month roadmaps, allowing strategic direction while maintaining tactical agility",
+      "evidence": "once a year, Tobi sets themes for the year... We want to have very high confidence in what's going to be shipping in the next Edition, and some idea of what will go in the one after that, but we don't try to think too much further than that",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Iconic product quality as a non-negotiable standard",
+      "description": "Maintaining extremely high quality bars comparable to Apple, Porsche, or Rolex, even when it's not directly tied to metrics",
+      "evidence": "I often think of it as, is this iconic in the way that Apple products are iconic? Is it iconic in the way that Porsche is iconic? Is it iconic in the way that Rolex is iconic?... There's zero metrics attached to it. The only thing that matters is that we come out the other side, look at it, and think: That's rad. I'm psyched. Merchants are psyched.",
+      "level": "general"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Formal OKRs can be counterproductive and create fragmented product experiences",
+    "Detailed annual planning is largely a charade in fast-moving markets",
+    "Most product decisions should prioritize craft and intuition over metrics",
+    "Canceling all recurring meetings can improve organizational efficiency",
+    "Conway's law should be embraced rather than fought - align org structure with desired product architecture"
+  ],
+  "actionable_takeaways": [
+    "Replace detailed annual planning with CEO/leadership themes that teams interpret into 6-month roadmaps",
+    "Implement a project review system with clear phases (Proposal, Prototype, Build, Release, Results)",
+    "Structure teams around jobs-to-be-done rather than user types or features",
+    "Use the AAA framework to match people's strengths to appropriate leadership roles (Aiming, Assembling, Achieving)",
+    "Create a simple 4-question interview process focused on storytelling about successes and failures",
+    "Establish a clear priority hierarchy that puts product quality first, revenue second, with explicit protection against reversal",
+    "Use async video reviews for product decisions to improve PM storytelling skills",
+    "Organize into functional reporting lines rather than GM structures for better product coherence"
+  ],
+  "recommended_resources": [
+    {
+      "title": "GSD (Get Shit Done) system",
+      "context": "Shopify's homegrown project management and review system that Glen recommends over traditional tools like Jira"
+    },
+    {
+      "title": "Conway's law",
+      "context": "Referenced by Glen as a principle Shopify respects when designing organizational structure to match product architecture"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-shopify-builds-product",
+    "input_tokens": 7615,
+    "output_tokens": 2972,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

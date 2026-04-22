@@ -1,0 +1,203 @@
+{
+  "episode_title": "Building eval systems that improve your AI product",
+  "episode_date": "2025-09-09",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Hamel Husain (ML engineer/educator) and Shreya Shankar (ML researcher/educator)",
+    "expertise_areas": [
+      "AI/ML evaluation systems",
+      "Product engineering",
+      "AI product development",
+      "Machine learning operations"
+    ],
+    "background": "Hamel and Shreya teach the #1 highest-grossing course on Maven for AI Evals, have trained 2,000+ PMs and engineers at 500+ companies, and work with major AI labs like OpenAI and Anthropic"
+  },
+  "core_topics": [
+    "AI product evaluation systems",
+    "Error analysis methodology",
+    "LLM-as-a-judge validation",
+    "Production monitoring for AI systems",
+    "Continuous improvement workflows",
+    "RAG and agentic system evaluation",
+    "Binary vs. multi-scale evaluation approaches"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three-Phase Evaluation Framework",
+      "description": "A systematic approach to building AI evaluation systems consisting of: 1) Error analysis to discover what to measure, 2) Building reliable evaluation suite with appropriate tools, 3) Operationalizing for continuous improvement",
+      "application": "Used to create evaluation systems that actually improve AI products rather than just generating vanity dashboards",
+      "evidence": "This guide provides a process to bridge that trust gap. We will cover three phases: discovering what to measure through rigorous error analysis, building a reliable evaluation suite, and operationalizing that suite to create a flywheel of continuous improvement.",
+      "source_attribution": "Hamel Husain and Shreya Shankar"
+    },
+    {
+      "name": "Principal Domain Expert (Benevolent Dictator) Model",
+      "description": "Appointing a single expert as the definitive arbiter of quality for AI systems, eliminating annotation conflicts and providing consistent judgment",
+      "application": "Designate one domain expert (psychologist for mental health chatbot, lawyer for legal analysis) to provide consistent quality judgments rather than using multiple annotators",
+      "evidence": "For most small to medium-size companies, the most effective approach is to designate a single principal domain expert as the arbiter of quality. This person—a psychologist for a mental health chatbot, a lawyer for legal document analysis—becomes the definitive voice on quality. Appointing a single expert, sometimes called a 'benevolent dictator,' provides a consistent and deeply informed signal",
+      "source_attribution": "Hamel Husain and Shreya Shankar"
+    },
+    {
+      "name": "Open and Axial Coding for Error Discovery",
+      "description": "A two-step process: open coding (free-form critique writing) followed by axial coding (pattern finding and grouping) to systematically discover AI system failure modes",
+      "application": "Domain expert reviews ~100 user interactions, writes detailed critiques, then groups similar failures into manageable categories (under 10 primary failure modes)",
+      "evidence": "This lightly constrained process is crucial for discovering problems you didn't know you had. It's also where teams often discover what they truly want from their AI system... After collecting notes on dozens of traces, the next step is axial coding, or pattern-finding.",
+      "source_attribution": "Hamel Husain and Shreya Shankar"
+    },
+    {
+      "name": "TPR/TNR over Accuracy for Judge Validation",
+      "description": "Using True Positive Rate and True Negative Rate together instead of simple accuracy to measure LLM judge performance, especially critical for imbalanced datasets",
+      "application": "Measure what percentage of actual passes/fails your judge correctly identifies, rather than overall accuracy which can be misleading when one outcome is much more frequent",
+      "evidence": "Instead of accuracy, the true positive rate (TPR) and true negative rate (TNR) measured together will tell you precisely how your judge is likely to make mistakes... A judge that always predicts 'pass' will be 99% accurate, but it will never catch a single failure.",
+      "source_attribution": "Hamel Husain and Shreya Shankar"
+    },
+    {
+      "name": "Transition Failure Matrix for Agentic Systems",
+      "description": "A diagnostic tool that maps where multi-step AI agents fail by tracking transitions between workflow states, showing exactly which step in the reasoning chain breaks most often",
+      "application": "Create a matrix with rows representing last successful step and columns representing failure points to identify hotspots in agent workflows",
+      "evidence": "A transition failure matrix is a chart that shows you exactly where the assembly line breaks down most often... This transforms the overwhelming task of debugging a complex agent into a focused, data-driven investigation.",
+      "source_attribution": "Hamel Husain and Shreya Shankar"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Generic evaluation metrics like 'hallucination' and 'toxicity' are disconnected from real user problems and lead to ignored dashboards",
+      "reasoning": "Teams that start with ready-made metrics create tracking systems that don't correlate with actual user issues → dashboards get ignored → no product improvement occurs. Real improvement requires understanding specific failure modes through systematic error analysis first.",
+      "context": "Many teams build eval dashboards that look useful but don't drive product improvements",
+      "evidence": "The most common mistake is to start by measuring ready-made, fashionable metrics like 'hallucination' or 'toxicity.' This approach often leads to tracking scores that don't correlate with the actual problems your users face with your product.",
+      "applicability": "All AI products, especially those in early stages of evaluation system development"
+    },
+    {
+      "insight": "Binary pass/fail judgments are more reliable than multi-point scales for AI evaluation",
+      "reasoning": "Multi-point scales (1-5 ratings) introduce subjective inconsistency between different rating levels → unreliable signal. Binary decisions force clarity about quality bar → consistent judgment. Nuance is preserved in accompanying critiques, not in the scale.",
+      "context": "Building ground truth datasets for LLM judge validation",
+      "evidence": "Many teams are tempted to use a 1-to-5 Likert scale, believing it captures more nuance. This is a trap. The distinction between a '3' and a '4' is subjective and inconsistent. Binary decisions force clarity. An output either meets the quality bar or it does not.",
+      "applicability": "AI systems requiring human judgment validation, especially those with single domain experts"
+    },
+    {
+      "insight": "AI system failures should be diagnosed by isolating single-turn vs. multi-turn issues before assuming conversational complexity",
+      "reasoning": "Multi-turn conversation failures often appear complex but may actually be simple knowledge/retrieval issues → wasted effort on wrong solutions. Testing the same query in single-turn first isolates whether the issue is conversational memory or basic system capability.",
+      "context": "Debugging conversational AI systems that fail during multi-turn interactions",
+      "evidence": "A common mistake is to assume the failure is due to the complexities of dialogue. Before you dive into multi-turn analysis, try to reproduce the failure in a single turn... This diagnostic step saves significant time by distinguishing simple knowledge gaps from true conversational memory failures.",
+      "applicability": "Conversational AI products, chatbots, and multi-turn dialogue systems"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Error frequency analysis for prioritization",
+      "details": "Count categorized failure modes from error analysis to determine where to invest improvement efforts, using simple pivot tables to quantify most common issues",
+      "evidence": "Here is how this count looks for the apartment leasing assistant, which I calculated with a pivot table in a spreadsheet: As you can see, the most frequently occurring errors were conversation flow, handoff (to a human), and rescheduling appointments.",
+      "metrics_mentioned": [
+        "Error frequency counts",
+        "Failure mode distribution percentages"
+      ]
+    },
+    {
+      "topic": "Recall@k as the critical RAG retrieval metric",
+      "details": "For RAG systems, recall@k (percentage of relevant documents captured in top k results) is more important than precision because LLMs can ignore irrelevant context but cannot invent missing information",
+      "evidence": "The most critical metric for RAG is often recall@k. This measures what percentage of all the truly relevant documents are captured within the top k results your system retrieves. Recall is paramount because if the correct information is not retrieved, the generator has no chance of producing a correct answer.",
+      "metrics_mentioned": [
+        "Recall@k",
+        "Precision@k",
+        "k values of 3-5 for simple queries",
+        "k values of 10-20 for complex queries"
+      ]
+    },
+    {
+      "topic": "Statistical correction for LLM judge accuracy",
+      "details": "Use known TPR/TNR rates to mathematically correct raw judge scores and get more accurate estimates of true system performance in production",
+      "evidence": "Once you know your judge's TPR and TNR, you can even statistically correct its raw scores to get a more accurate estimate of your system's true failure rate. For example, if your judge reports a 95% pass rate on 1,000 new examples but you know it has a 10% chance of mislabeling a failure as a pass, you can adjust that 95% score to reflect the judge's known error rate.",
+      "metrics_mentioned": [
+        "True Positive Rate",
+        "True Negative Rate",
+        "Corrected failure rates",
+        "95% raw pass rate example"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Domain expertise is more valuable than consensus when establishing AI quality standards",
+      "context": "Choosing between single expert vs. multiple annotator approaches for AI evaluation",
+      "evidence": "For most small to medium-size companies, the most effective approach is to designate a single principal domain expert as the arbiter of quality... Appointing a single expert, sometimes called a 'benevolent dictator,' provides a consistent and deeply informed signal, which eliminates annotation conflicts and prevents the paralysis that can come from having too many cooks in the kitchen.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Process discipline beats tool sophistication in AI product development",
+      "context": "Building sustainable AI evaluation systems versus focusing on advanced tooling",
+      "evidence": "Effective evaluation systems are a process, not a dashboard... Building an evaluation system that actually improves your AI product requires a shift in mindset: away from a focus on tools and generic scores, and toward a rigorous, human-centered process",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "CI/CD Safety Net for AI Systems",
+      "description": "Integrate fast, deterministic evaluators into continuous integration pipelines using a curated golden dataset to prevent regression of known failures",
+      "evidence": "On every code or prompt change, your CI pipeline runs the system against this golden dataset and checks the outputs with your fast, deterministic, code-based evaluators. If any check fails, the build breaks, and the regressive change is blocked from going to production.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Asynchronous Production Monitoring Discovery Engine",
+      "description": "Run expensive LLM judges asynchronously on production traces to discover new failure modes while maintaining system performance",
+      "evidence": "Since many of your most important evaluators—especially the LLM judges—may be too slow or expensive to run in real time, this is typically done asynchronously. The results feed into a monitoring dashboard, where you track your key quality metrics over time.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Improvement Flywheel Through Failure Learning",
+      "description": "Create a continuous loop where production monitoring identifies new failures, triggers error analysis, improves both product and evaluation artifacts, preventing future regressions",
+      "evidence": "This flywheel—monitor, analyze, improve, deploy—is the engine of AI product quality. It ensures that every failure, once discovered, makes your system permanently smarter and more robust.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Objective vs. Subjective Evaluation Tool Selection",
+      "description": "Choose code-based evaluators for objective, rule-based failures (like format validation) and LLM-as-a-judge for subjective judgment calls (like tone appropriateness)",
+      "evidence": "Your choice of tools comes down to one question for each prioritized failure mode on your list: Is this failure objective and rule-based (for example: 'Does the output contain a user ID?'), or is it subjective and requiring judgment (example: 'Was the tone appropriate for the persona?')?"
+    },
+    {
+      "principle": "Golden Dataset Curation Strategy",
+      "description": "Build CI datasets that are purpose-built stress tests covering core features, edge cases, and regression tests for every significant bug fixed, not random production samples",
+      "evidence": "This is not a random sample of production data; it is a purpose-built stress test. It should include examples covering your core features, challenging edge cases you discovered during error analysis, and, most importantly, a regression test for every significant bug you have fixed."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Single domain experts ('benevolent dictators') are more effective than multiple annotators for most AI evaluation tasks",
+    "Binary pass/fail judgments are superior to multi-point rating scales for AI system evaluation",
+    "Off-the-shelf metrics like hallucination and toxicity should not be used directly in dashboards but only for sorting examples to discover patterns",
+    "Accuracy is a misleading metric for AI judges - TPR/TNR together provide better insight into judge performance",
+    "Multi-turn conversation failures should first be tested as single-turn to avoid overcomplicating simple issues"
+  ],
+  "actionable_takeaways": [
+    "Start error analysis with ~100 randomly sampled user interactions and a single domain expert doing open coding",
+    "Use axial coding to group failure critiques into fewer than 10 manageable categories, then count frequencies",
+    "Split ground truth data into train (10-20%), dev (40-45%), and test (40-45%) sets when building LLM judges",
+    "Measure LLM judge performance using TPR and TNR separately, not just accuracy",
+    "For RAG systems, fix retrieval (focus on recall@k) before optimizing generation quality",
+    "Implement fast code-based evaluators in CI pipelines with curated golden datasets",
+    "Run expensive LLM judges asynchronously on production traces for continuous monitoring",
+    "Create transition failure matrices for debugging multi-step agentic workflows",
+    "Use guardrails only for critical failures with very low false positive rates",
+    "Build regression tests for every significant bug you fix into your golden dataset"
+  ],
+  "recommended_resources": [
+    {
+      "title": "AI Evals for Engineers & PMs course by Hamel Husain and Shreya Shankar",
+      "context": "The #1 highest-grossing course on Maven, taught at major AI labs, with 35% discount offered in the newsletter"
+    },
+    {
+      "title": "Evals FAQ documentation by Hamel Husain",
+      "context": "Comprehensive FAQ addressing frequent questions about AI evaluation systems, available in web and PDF format"
+    },
+    {
+      "title": "Advanced RAG topics series by Hamel Husain",
+      "context": "Exploration of advanced RAG evaluation and optimization techniques for more sophisticated retrieval systems"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__building-eval-systems-that-improve-your-ai-product",
+    "input_tokens": 7707,
+    "output_tokens": 3777,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

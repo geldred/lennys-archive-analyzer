@@ -1,0 +1,145 @@
+{
+  "episode_title": "Choosing a take rate",
+  "episode_date": "2021-04-06",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "marketplace strategy",
+      "growth",
+      "monetization"
+    ],
+    "background": "Former Airbnb growth PM turned product advisor and newsletter author, specializing in marketplace strategy and product monetization frameworks"
+  },
+  "core_topics": [
+    "Take rate strategy for marketplaces and platforms",
+    "Revenue model selection",
+    "Competitive pricing analysis",
+    "Platform vs marketplace distinction",
+    "Take rate optimization tactics"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "The Take Rate Formula",
+      "description": "A formula for determining appropriate take rates based on three key variables",
+      "application": "Take rate = Convenience + Demand - Competition. Used to calculate initial pricing for transaction-based businesses",
+      "evidence": "Take rate = Convenience + Demand - Competition",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Platform vs Marketplace Classification",
+      "description": "Distinction between platforms that provide tools and marketplaces that drive demand",
+      "application": "Platforms generally charge 5-15% and Marketplaces generally charge 10-50%. Use this to set initial pricing bracket",
+      "evidence": "There is a relatively clear distinction between 'platform' businesses (which make it easier for you to run your business, like Patreon and Substack), and Marketplaces (which also bring you new business, like Doordash and Cameo)",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Three-Step Take Rate Calculation",
+      "description": "Systematic approach to determining initial take rate through platform type, convenience level, and competition assessment",
+      "application": "Step 1: Choose 20% (marketplace) or 10% (platform). Step 2: Add based on convenience level. Step 3: Subtract based on competition",
+      "evidence": "Marketplace (i.e. will drive demand): Start with 20% Platform (i.e. won't drive demand): Start with 10%",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Higher take rates don't always mean more revenue - they can create competitive vulnerability",
+      "reasoning": "In winner-take-all markets, higher fees create friction and opportunities for competitors. Lower fees can provide both short-term and lasting competitive advantages",
+      "context": "Platform pricing strategy in competitive markets",
+      "evidence": "The most dangerous strategy for any platform company is to price too high – to charge a greedy and overzealous rake that could serve to undermine the whole point of having a platform in the first place",
+      "applicability": "Winner-take-all marketplace and platform businesses"
+    },
+    {
+      "insight": "Take rates are primarily driven by demand generation capability, convenience provided, and competitive landscape",
+      "reasoning": "Analysis of 35+ companies shows consistent patterns where businesses that drive new demand and provide high convenience can charge more, while competitive pressure reduces rates",
+      "context": "Pricing strategy for transaction-based businesses",
+      "evidence": "differences in take rates are primarily driven by three factors: (1) whether you can drive new demand, (2) how much convenience you provide the seller, and (3) the level of competition in the market",
+      "applicability": "All marketplace and platform businesses with transaction-based revenue models"
+    },
+    {
+      "insight": "Solving major pain points can justify higher take rates even without demand generation",
+      "reasoning": "OnlyFans charges 20% despite being a platform (not marketplace) because they solve critical payment processing challenges in a niche market with little competition",
+      "context": "Specialized platforms serving underserved markets",
+      "evidence": "OnlyFans (a platform that doesn't bring any demand) is able to charge 20% (a rate normally reserved for marketplaces). This is probably because they solve a major pain point for their creators (e.g. accepting payment for sex work), and there isn't much competition out there",
+      "applicability": "Platforms serving niche markets with significant pain points"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Take rate benchmarks across business models",
+      "details": "Comprehensive analysis of take rates across 35+ companies showing clear patterns by business type",
+      "evidence": "Platforms generally charge 5 - 15% and Marketplaces generally charge 10 - 50%",
+      "metrics_mentioned": [
+        "5-15% for platforms",
+        "10-50% for marketplaces",
+        "8.5% Gumroad",
+        "11% StockX",
+        "13% Substack",
+        "15% Airbnb",
+        "20% OnlyFans",
+        "25% Cameo",
+        "50% Twitch",
+        "85% Shutterstock"
+      ]
+    },
+    {
+      "topic": "Volume-based take rate scaling",
+      "details": "Several companies use tiered pricing that decreases take rates as volume increases",
+      "evidence": "Give discounts for higher volume (e.g. Upwork scales from 20% to 5%, StockX cuts fees as you sell more)",
+      "metrics_mentioned": [
+        "Upwork: 20% to 5%"
+      ]
+    }
+  ],
+  "career_and_leadership": [],
+  "company_building_patterns": [
+    {
+      "pattern": "Revenue model selection hierarchy",
+      "description": "Four primary revenue models: subscription, advertising, one-time purchase, and transaction-based (take rate)",
+      "evidence": "There are essentially four revenue models to pick from when building a business: Subscription, Advertising, One-time purchase, Taking a cut of each transaction",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Hybrid monetization strategies",
+      "description": "Companies can combine multiple revenue models to optimize for different customer segments and reduce take rates",
+      "evidence": "You can combine these models (e.g. Shopify charges a subscription fee + a transaction fee, NY Times has subscriptions + ads)",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Lowering take rates can be more profitable than raising them in competitive markets",
+    "Platforms can charge marketplace-level rates if they solve critical pain points",
+    "Competition should be subtracted from take rate calculations, not just considered"
+  ],
+  "actionable_takeaways": [
+    "Use the three-step process: Start with 10% (platform) or 20% (marketplace), adjust for convenience level, subtract for competition",
+    "Research competitors' take rates using Lenny's spreadsheet as a benchmark",
+    "Consider hybrid models (subscription + transaction fee) to justify lower take rates",
+    "Increase convenience through additional features, services, or doing more heavy lifting for customers",
+    "Implement volume-based pricing tiers that reward high-volume users with lower rates",
+    "Focus on driving better demand quality rather than just more demand to justify higher rates"
+  ],
+  "recommended_resources": [
+    {
+      "title": "A Rake Too Far by Bill Gurley",
+      "context": "Seminal piece on platform pricing strategy arguing against overly high take rates"
+    },
+    {
+      "title": "How to set pricing in your marketplace by Juho Makkonen",
+      "context": "Additional resource on marketplace pricing strategy"
+    },
+    {
+      "title": "Lenny's take rate spreadsheet",
+      "context": "Running collection of take rates across 35+ companies for benchmarking"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__choosing-a-take-rate",
+    "input_tokens": 6052,
+    "output_tokens": 1926,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

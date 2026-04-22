@@ -1,0 +1,163 @@
+{
+  "episode_title": "How to find and win your first 10 B2B customers",
+  "episode_date": "2023-09-05",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Various B2B startup founders and executives",
+    "expertise_areas": [
+      "B2B startup growth",
+      "customer acquisition",
+      "product-market fit",
+      "early-stage sales"
+    ],
+    "background": "Collection of insights from 25+ successful B2B startup founders including CEOs of Notion, Databricks, Hex, Census, Segment, Canva, Figma, Gong, Coda, Retool, Ramp, Vanta, and others who have successfully built and scaled B2B companies"
+  },
+  "core_topics": [
+    "Early customer acquisition strategies",
+    "Cold outbound tactics",
+    "Leveraging personal networks",
+    "Building trust with early customers",
+    "Community-based customer acquisition",
+    "Content marketing for B2B startups",
+    "Investor network utilization"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Concentric Circles of Trust Framework",
+      "description": "A customer acquisition approach that starts with the highest-trust relationships (friends, former colleagues) and works outward to lower-trust channels (cold outbound, press)",
+      "application": "Begin with personal network, then expand to investor networks, then communities, then cold outbound, then content/PR",
+      "evidence": "Start with the channels that have the most innate levels of trust, and work your way outward",
+      "source_attribution": "Lenny Rachitsky synthesis from multiple founder interviews"
+    },
+    {
+      "name": "7-Step Customer Acquisition Sequence",
+      "description": "Prioritized list of customer acquisition channels for B2B startups: 1) Network outreach, 2) Strategic cold outbound, 3) Investor networks, 4) Community participation, 5) Content/following building, 6) Press, 7) Launch and wait",
+      "application": "Work through channels in order, focusing on non-scalable approaches first",
+      "evidence": "Here's my recommended sequence to find your early customers: 1. Start by reaching out to your network... 2. Go cold outbound, but be strategic about it...",
+      "source_attribution": "Lenny Rachitsky synthesis"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Hand-to-hand combat is essential for early B2B customer acquisition - none of the initial strategies scale",
+      "reasoning": "Early B2B sales require high-touch, personal relationships and trust-building that can't be automated or scaled initially",
+      "context": "Finding the first 10 customers for B2B startups",
+      "evidence": "None of these seven strategies scale. That's why they work. In B2B, it always starts with hand-to-hand combat",
+      "applicability": "All early-stage B2B startups pre-product-market fit"
+    },
+    {
+      "insight": "Trust is the ultimate competitive advantage for early-stage B2B startups",
+      "reasoning": "Early customers need to take significant risk on unproven products, so personal relationships and trust reduce perceived risk",
+      "context": "Converting prospects when you have a minimal viable product",
+      "evidence": "It's all a matter of trust. Somebody I trust is going to say, you should use this tool. I'm going to trust it way more than if a marketing team says that you should use this tool",
+      "applicability": "Early-stage B2B startups with unproven products"
+    },
+    {
+      "insight": "Selling to friends in the early stage is actually beneficial, not harmful",
+      "reasoning": "Friends provide honest feedback and won't continue using a product they don't find valuable, regardless of personal relationships",
+      "context": "Debate over whether early customers should be personal connections",
+      "evidence": "I think that certainly for a product like Coda, you can't force anybody to use it. If they don't like it, they will stop using it, regardless of how close they are to you",
+      "applicability": "B2B startups in the first 10 customers phase"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Cold outbound conversion through strategic targeting",
+      "details": "Using Crunchbase to filter companies by funding stage and vertical, then targeting both technical and operational pain points",
+      "evidence": "We filtered Crunchbase by data points like when was the last time the company fundraised and what verticals they're in. We didn't want SaaS, because SaaS companies actually don't build that many internal tools",
+      "metrics_mentioned": [
+        "10 customers",
+        "first handful of customers"
+      ]
+    },
+    {
+      "topic": "Content-driven wait list building",
+      "details": "Building audience through content marketing before product launch to create demand pipeline",
+      "evidence": "We started putting out a lot of content early on, writing about the problem we were solving and building an audience. That helped us build a wait list",
+      "metrics_mentioned": [
+        "3,000 beta signups",
+        "10,000 person wait list"
+      ]
+    },
+    {
+      "topic": "Community-driven customer acquisition",
+      "details": "Participating in existing communities or creating events to reach target customers where they naturally gather",
+      "evidence": "In the early Berkeley days, we would put on these events where we would say, 'Come and do a hackathon with us and use our open source software'",
+      "metrics_mentioned": [
+        "70 people",
+        "thousands of users"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Hustle and persistence are required in early customer acquisition",
+      "context": "Finding first customers requires founders to personally do unglamorous outreach work",
+      "evidence": "We had a swimming instructor's company who heard about us from her brother, who was in a startup that we knew. Also, a flower shop that Eddie went to buy at and asked her, 'Hey, what are you using for payroll?' Basically, we hustled all the way",
+      "level": "founder"
+    },
+    {
+      "lesson": "Leverage existing domain expertise and network when starting a company",
+      "context": "Founders should build in areas where they already have connections and credibility",
+      "evidence": "It's one of the many reasons why I am always so confused by founders who start something that's far outside their wheelhouse, especially in B2B, because you just have a built-in network if it's something you know well",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Network-driven customer acquisition",
+      "description": "Early customers primarily come from founder and early employee personal networks, including former colleagues and their connections",
+      "evidence": "All of the first dozen customers were some sort of personal connection, either through [CEO Amit Bendov] or myself or other people we later brought on",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Strategic investor network utilization",
+      "description": "Using investor networks not for warm introductions, but for cold outbound targeting of portfolio companies and network contacts",
+      "evidence": "We got our first 10 customers through YC. But not people in the actual batch, because companies in the batch were so early-stage... I went through the list of old YC companies, worked with our partner to prioritize them",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Bottom-up adoption for creative tools",
+      "description": "For design and creative software, you must appeal to individual practitioners rather than top-down decision makers",
+      "evidence": "We recognized for design software, there's no choice but to go bottom-up. You cannot go top-down with designers. Designers are the ultimate arbiters of what makes a good design tool"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Selling to friends and personal connections in the early stage is actually beneficial, not harmful to product development",
+    "Press rarely works as an effective customer acquisition channel for early B2B startups",
+    "Y Combinator's value isn't in batch-mate connections but in access to older, more established YC companies",
+    "Cold outbound can be highly effective if done strategically and creatively, contrary to common belief that it doesn't work"
+  ],
+  "actionable_takeaways": [
+    "Start customer acquisition by listing all former colleagues (yours and your team's) who match your ICP",
+    "Use Crunchbase to filter companies by funding stage and vertical, then email both technical and operational stakeholders",
+    "Build a custom script or process to identify influential people in your target market on social platforms",
+    "Join 2-3 communities where your ICP hangs out and focus on adding value before pitching",
+    "Create content addressing the problem you're solving to build a wait list before launching",
+    "Leverage investor networks by researching their portfolios and going cold to relevant companies",
+    "When cold emailing, lead with asking for advice rather than trying to sell immediately"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Crunchbase Pro",
+      "context": "Recommended by David Hsu (Retool) for filtering and finding target companies for cold outbound"
+    },
+    {
+      "title": "First Round Capital's SDR/Customer Discovery Program",
+      "context": "Praised by Ryan Glasgow (Sprig) as highly effective for getting customer meetings in early stages"
+    },
+    {
+      "title": "YC Bookface Forum",
+      "context": "Used by Christina Cacioppo (Vanta) to find companies that had mentioned compliance needs"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-find-and-win-your-first-10-b2b-customers",
+    "input_tokens": 11773,
+    "output_tokens": 2386,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

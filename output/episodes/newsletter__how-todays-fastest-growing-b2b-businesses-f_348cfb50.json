@@ -1,0 +1,176 @@
+{
+  "episode_title": "How today's fastest growing B2B businesses found their first ten customers",
+  "episode_date": "2020-07-07",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "B2B growth",
+      "early customer acquisition",
+      "startup strategy",
+      "product management"
+    ],
+    "background": "Former Airbnb growth PM who spent 40+ hours researching early B2B customer acquisition stories from hyper-growth companies, interviewing founders and analyzing historical data"
+  },
+  "core_topics": [
+    "Early B2B customer acquisition",
+    "Personal network leveraging",
+    "Community-based customer discovery",
+    "Press and launch strategies",
+    "Doing things that don't scale",
+    "Startup go-to-market strategies",
+    "Network effects in B2B sales"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three B2B Customer Acquisition Strategies",
+      "description": "Only three sourcing strategies account for every B2B company's very early growth: (1) Tapping personal network, (2) Seeking customers where they are, (3) Getting press",
+      "application": "B2B founders should focus on these three strategies, with most companies using both personal network and community outreach simultaneously",
+      "evidence": "Only three sourcing strategies account for every B2B company's very early growth (unlike the seven strategies for consumer apps). Thus, your choices are easy, yet limited.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Collison Installation",
+      "description": "Instead of asking 'Will you try our beta?' and sending a link later, immediately set up the product on the prospect's laptop when they agree to try it",
+      "application": "When anyone shows interest in trying your product, don't wait - set them up on the spot with their own device",
+      "evidence": "At YC we use the term Collison installation for the technique they invented. More diffident founders ask Will you try our beta? and if the answer is yes, they say Great, we'll send you a link. But the Collison brothers weren't going to wait. When anyone agreed to try Stripe they'd say 'Right then, give me your laptop' and set them up on the spot.",
+      "source_attribution": "Paul Graham, describing Stripe's Patrick and John Collison"
+    },
+    {
+      "name": "Progressive Group Amplification",
+      "description": "Start with small groups of customers, amplify feedback at each stage, then expand to progressively larger groups",
+      "application": "Begin with 6-10 companies, gather extensive feedback, improve the product, then expand to larger customer sets",
+      "evidence": "We had maybe six to ten companies to start with that we found this way. The pattern was to share Slack with progressively larger groups. We amplified the feedback we got at each stage by adding more teams.",
+      "source_attribution": "Stewart Butterfield, Slack CEO"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Personal networks are more critical for B2B than consumer products, especially for products that require selling rather than bottom-up adoption",
+      "reasoning": "B2B customers need trust to take risks on early-stage products. Personal relationships provide that trust foundation, particularly when the product requires organizational buy-in rather than individual adoption.",
+      "context": "Early B2B customer acquisition when the product is unproven and customers are risk-averse",
+      "evidence": "It's a huge advantage to have a strong personal network in B2B, which you can also build by bringing on a connector investor or joining an incubator such as YC. Tapping your personal network is even more important if you need to 'sell' your product (i.e. not going bottom-up), likely because early customers need to have a reason to trust you.",
+      "applicability": "Particularly important for B2B products requiring top-down sales rather than bottom-up viral adoption"
+    },
+    {
+      "insight": "The first customer is the hardest to get because nobody wants to be first to take a giant risk",
+      "reasoning": "Early adopters need to see themselves as pioneers participating in something new and exciting, not as guinea pigs for an unproven solution. The first customer creates social proof for subsequent customers.",
+      "context": "Early B2B sales when the product has no established customer base or case studies",
+      "evidence": "It was challenging to convince prospects to try our service, and it was especially challenging to convince the first one. Most people don't want to be the first to take a giant risk. Realizing that truism was pivotal. We finessed our strategy to target pioneers who saw an opportunity to participate in something new and exciting.",
+      "applicability": "All early-stage B2B companies, particularly those selling enterprise or high-risk solutions"
+    },
+    {
+      "insight": "Customer churn can provide the most valuable feedback for product development",
+      "reasoning": "Customers who leave are often the most honest about what's missing or broken, providing a clear roadmap for improvement that retained customers might not articulate as clearly.",
+      "context": "Early product development when customer feedback is critical for product-market fit",
+      "evidence": "Our first alpha trial was with a small startup run by a past colleague of mine from YouTube. The whole company used the product productively for a couple months, but then they all churned in one day. It was a low point for us — losing 100% of your user base in one day is tough! Thankfully, the startup CEO was very supportive and gave us great feedback — the team was aligned with the vision of what we were building, but required a list (a long list!) of specific action items to complete before they would try Coda again. That feedback motivated us and led to a much better product.",
+      "applicability": "Early-stage B2B products in the alpha/beta phase seeking product-market fit"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Community-driven organic growth",
+      "details": "Multiple companies found their early customers through targeted online communities where their ideal users congregated, particularly developer and designer communities",
+      "evidence": "New Relic started in late 2007, focused squarely on the relatively small but rapidly growing Ruby on Rails market... Rails developers are known for adopting the latest technologies, and passionately supporting products that rock, while brutally and vocally criticizing products don't meet their high standards.",
+      "metrics_mentioned": [
+        "8,000 people requested Slack invitations on first day",
+        "15,000 within two weeks",
+        "50,000 people on Canva's waiting list"
+      ]
+    },
+    {
+      "topic": "Network amplification through customer success",
+      "details": "Making early customers extremely successful creates network effects as they evangelize to their own networks",
+      "evidence": "Networks are one of the most important but often overlooked opportunities in the B2B space. Looker was fortunate enough to acquire its first 10+ customers via networks... To get the most out of these networks we simply did two things: 1. Spent endless energy on making our early customers as successful and happy as we possibly could. 2. Asked our customers to share their success with others by putting a few simple programs in place to allow them to evangelize.",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Hand-to-hand combat approach",
+      "details": "Successful early B2B growth requires personal, manual outreach and relationship building rather than scalable marketing tactics",
+      "evidence": "So all day every day I'd email people to tell them about Intercom, show them what Intercom might look like for them, and hear their feedback. I did this 100% by hand and if I was to do it all again today I'd still do it by hand. Honestly.",
+      "metrics_mentioned": [
+        "15-18 net new IT folks / different companies to talk to every month"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Everyone on the founding team should be involved in early customer acquisition, not just sales people",
+      "context": "Early startup phase when formal sales organization doesn't exist yet",
+      "evidence": "We did not have a formal sales organization at this time so in our quest for early customers, everyone on the salesforce.com team was encouraged to contact anyone he or she knew in any industry, or at any start-up. Diane Mark, our product manager, won our second client while she was standing in line at the local market, Mollie Stone's.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Be aggressive about networking and use systematic approaches to expand your network",
+      "context": "Early B2B startup customer acquisition when personal network is limited",
+      "evidence": "We networked aggressively on LinkedIn with our alma mater networks etc. We asked our angel investors and combed their LinkedIn networks. I had a target of 15-18 net new IT folks / different companies to talk to every month for the first 6 months and probably hit 85% + of my quota.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Incubator network leveraging",
+      "description": "Companies in accelerators like Y Combinator systematically leverage their cohort peers as early customers and sources of referrals",
+      "evidence": "Gusto's first 10 customers came from friends we knew who were just starting their businesses in CA. Mostly new tech startups from our YC batch, but also non-tech small businesses (like a children's swimming camp) that we happened to know through family and friends.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Investor network activation",
+      "description": "Startups activate their investors' portfolios and networks as early customer sources, creating mutual value",
+      "evidence": "Our very early customers came from two places: 1. The angel investors in our company: Andy Palmer from Tamr was an investor in eShares, and brought it into his company early on. 2. Sister portfolio founders: We had this personal connection to them through our investors.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Local proximity for rapid iteration",
+      "description": "Targeting customers you can physically visit enables rapid feedback cycles and product refinement",
+      "evidence": "Cheri Mims of Lillybelle Flowers and Sightglass Coffee were actual merchants we could walk to and speak with. They were our first real every-day-use customers. We could visit them multiple times per week to see what worked and what didn't, allowing us to refine the product.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Build relationships before you need them",
+      "description": "Cultivate relationships with potential customers during product development, not just at launch",
+      "evidence": "In the early days of Figma, we talked with practically every designer we knew... Then I cold emailed / found introductions to many of these people and showed them Figma. At the time, Figma was early, but this resulted in all sorts of incredible feedback. As we evolved the product, we kept these designers in the loop about what was changing. By the time we launched, we had built a relationship with these customers and many amplified our message."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Getting press is rarely an effective way to get your first ten B2B customers (only 3 out of 21 companies used this strategy)",
+    "Almost every B2B business uses both personal network AND community outreach simultaneously rather than choosing one strategy",
+    "Celebrity or high-profile early users don't necessarily translate to real, lasting customers in B2B",
+    "Losing 100% of your user base in one day can actually be a positive turning point if handled correctly"
+  ],
+  "actionable_takeaways": [
+    "Map out everyone in your personal network who could be a potential customer or connector",
+    "Join an incubator or bring on connector investors to expand your network",
+    "Set a monthly quota for new potential customers to speak with (15-18 per month suggested)",
+    "When someone agrees to try your product, set them up immediately rather than sending a link later",
+    "Visit local businesses that could be customers rather than just reaching out digitally",
+    "Research where your target customers spend time online and engage in those communities",
+    "Create a simple demo video and share it in relevant online communities",
+    "Ask early customers to evangelize for you by implementing formal referral programs",
+    "Focus intensively on making your first few customers extremely successful",
+    "Use Twitter or LinkedIn to identify and cold email influential people in your target market"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Do Things That Don't Scale by Paul Graham",
+      "context": "Referenced as foundational reading for understanding early customer acquisition approaches"
+    },
+    {
+      "title": "Y Combinator",
+      "context": "Mentioned as valuable for network building and early customer access through cohort peers"
+    },
+    {
+      "title": "Hacker News",
+      "context": "Cited as effective launch platform for developer-focused B2B products (Segment, Airtable, Dropbox)"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-todays-fastest-growing-b2b-businesses-f_348cfb50",
+    "input_tokens": 10168,
+    "output_tokens": 3205,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

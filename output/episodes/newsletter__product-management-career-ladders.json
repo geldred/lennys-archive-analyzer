@@ -1,0 +1,126 @@
+{
+  "episode_title": "Product management career ladders",
+  "episode_date": "2022-05-24",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "career development",
+      "organizational design",
+      "growth"
+    ],
+    "background": "Former growth PM at Airbnb, now runs popular product management newsletter and advises companies on product strategy and organizational design"
+  },
+  "core_topics": [
+    "Product management career ladders",
+    "PM role leveling frameworks",
+    "Individual contributor vs manager tracks",
+    "PM competencies and skills evaluation",
+    "Title progression patterns",
+    "Industry benchmarking"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Dual-Track Career Progression",
+      "description": "A framework where companies offer both individual contributor (IC) and management tracks for product managers, allowing career advancement without requiring management responsibilities",
+      "application": "Two-thirds of companies implement this, with the switch point typically at L6 (Senior Product Manager level)",
+      "evidence": "Two-thirds of companies have both an IC track and a manager track. When there's a manager track, you can switch at L6 (i.e. Sr. Product Manager)",
+      "source_attribution": "Industry pattern observed across 20+ large companies"
+    },
+    {
+      "name": "PM Competency Hierarchy",
+      "description": "A ranking system of the most important attributes companies evaluate for product management roles",
+      "application": "Used to structure performance reviews, hiring criteria, and career development conversations",
+      "evidence": "Most common attributes/competencies/skills (in order): Leadership, Impact, Scope, Execution, Communication, Vision, Strategy, Collaboration, Planning, Technical skills",
+      "source_attribution": "Synthesized from 20+ company career ladders"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Career ladder transparency should be a competitive advantage, not a secret",
+      "reasoning": "Secretive career ladders create unnecessary friction and force every company to reinvent frameworks from scratch, which is especially problematic for product management roles that are already inconsistently defined",
+      "context": "The widespread practice of keeping career ladders confidential across the industry",
+      "evidence": "I don't see how sharing these publicly gives anyone a competitive advantage, and every new company ends up scratching their heads and coming up with something new. Why do we do this to ourselves? It's especially painful for product management—a role that is already so inconsistently defined and evaluated.",
+      "applicability": "All companies building PM organizations, especially startups and scale-ups"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Industry benchmarks for PM career ladder structure",
+      "details": "Statistical analysis of career ladder patterns across major companies",
+      "evidence": "Two-thirds of companies have both an IC track and a manager track... Two-thirds of companies have an APM role... Two-thirds have a 'Principal PM' role... Over 80% have a 'Senior PM' role... Only 25% have a Lead PM, or Product Lead, role",
+      "metrics_mentioned": [
+        "66% have IC and manager tracks",
+        "66% have APM roles",
+        "66% have Principal PM roles",
+        "80% have Senior PM roles",
+        "25% have Lead PM roles"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Title inflation avoidance can be a strategic choice for talent retention",
+      "context": "Some leading companies deliberately avoid title inflation to maintain standards",
+      "evidence": "Four companies (Stripe, Airbnb, Lyft, and Facebook) try to avoid title inflation and stick to 'Product Manager' for the majority of IC levels. Stripe officially sticks to the 'Product Manager' title at every level.",
+      "level": "general"
+    },
+    {
+      "lesson": "Career progression patterns follow predictable sequences across the industry",
+      "context": "Analysis of title progressions across multiple companies reveals common patterns",
+      "evidence": "The most common title sequences: IC: Associate Product Manager (L3) → Product Manager (L4-L5) → Sr. Product Manager (L6) → Principal Product Manager (L7)",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Standardized PM Leveling Framework",
+      "description": "Companies structure PM roles using consistent level numbering (L3-L10) with defined competencies at each level",
+      "evidence": "I've collected dozens of career ladders from all of the big companies... Titles at each level, Attributes/competencies/skills they evaluate for, Where the IC and manager tracks split",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Career ladders should be public and transparent rather than secretive",
+    "Some top companies (Stripe, Airbnb, Lyft, Facebook) deliberately avoid title inflation",
+    "Only 25% of companies have Lead PM roles, despite it being a common career aspiration"
+  ],
+  "actionable_takeaways": [
+    "Use the provided spreadsheet template to benchmark your company's PM career ladder against 20+ major companies",
+    "Consider implementing both IC and manager tracks with a switch point at L6 (Senior PM level)",
+    "Structure your PM competency framework around the top 10 most common attributes: Leadership, Impact, Scope, Execution, Communication, Vision, Strategy, Collaboration, Planning, Technical skills",
+    "Review whether your title progression follows industry standard patterns to ensure competitive positioning",
+    "Make your career ladder public to help with recruitment and transparency"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Career ladder comparison spreadsheet",
+      "context": "Lenny's compiled data from 20+ companies for benchmarking"
+    },
+    {
+      "title": "Career ladder templates",
+      "context": "Google Sheets templates to help build your own PM career ladder"
+    },
+    {
+      "title": "Levels.fyi",
+      "context": "For salary benchmarking across levels and companies"
+    },
+    {
+      "title": "Progression.fyi",
+      "context": "For product management career progression frameworks"
+    },
+    {
+      "title": "Talent: How to Identify Energizers, Creatives, and Winners Around the World",
+      "context": "Book recommendation by Tyler Cowen and Daniel Gross for talent evaluation"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__product-management-career-ladders",
+    "input_tokens": 3188,
+    "output_tokens": 1621,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

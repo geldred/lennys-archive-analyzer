@@ -1,0 +1,233 @@
+{
+  "episode_title": "The ultimate guide to Martech | Austin Hay (Reforge, Ramp, Runway)",
+  "episode_date": "2023-08-13",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Austin Hay",
+    "role": "Head of Marketing Technology at Ramp",
+    "expertise_areas": [
+      "Marketing Technology",
+      "Growth Operations",
+      "Data Architecture",
+      "Attribution",
+      "B2B/B2C Marketing Systems"
+    ],
+    "background": "VP of Business Operations at Runway, VP of Growth at mParticle, 4th employee at Branch Metrics. Advisor to companies like Notion, Airbnb, Walmart, Postmates, Robinhood. Teacher at Reforge on MarTech."
+  },
+  "core_topics": [
+    "Marketing Technology (MarTech) definition and scope",
+    "When and how to hire MarTech professionals",
+    "B2C vs B2B MarTech stack architecture",
+    "Attribution challenges post-iOS 14.5 and cookie deprecation",
+    "Tool selection frameworks and build vs buy decisions",
+    "Data warehousing and reverse ETL strategies",
+    "Interview strategies for MarTech roles"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Tools Are Meant to Solve Problems",
+      "description": "A foundational principle that tools and technology should be selected and implemented based on the specific problems they solve, not because of familiarity or vendor preferences",
+      "application": "Before implementing any tool, first identify the specific problem, then evaluate which tool best addresses that problem rather than defaulting to known solutions",
+      "evidence": "Tools are just meant to solve problems. And the problem set for marketing technologists and business technologists is you focus on the tools.",
+      "source_attribution": "Austin Hay"
+    },
+    {
+      "name": "PPS Framework (Problem, People, System)",
+      "description": "A decision-making framework that requires understanding the problem first, then identifying the people involved, before designing the system solution",
+      "application": "When facing any MarTech challenge, systematically work through: What's the problem? Who are the people involved? What system does it impact? Only then design the solution.",
+      "evidence": "So whenever there's a challenge that comes up like at Ramp or in a consulting gig, I like to first say what's the problem? Who are the people involved and what system does it impact?",
+      "source_attribution": "Austin Hay"
+    },
+    {
+      "name": "Build AND Buy (vs Build vs Buy)",
+      "description": "A procurement philosophy that considers combining third-party tools with custom development rather than viewing it as an either/or decision",
+      "application": "Evaluate what percentage of the solution can be achieved with third-party tools (often 90%) and build custom functionality on top for the remaining 10%",
+      "evidence": "It's build and buy now. So, you buy the tool to get 90% of the way there and then you build the cool thing on top with the other 10%.",
+      "source_attribution": "Austin Hay"
+    },
+    {
+      "name": "Thinking Gray",
+      "description": "A leadership principle of delaying decisions as long as possible to gather more information and avoid premature black-and-white thinking",
+      "application": "When faced with system or people decisions, resist the urge to decide immediately. Allow uncertainty to exist until you must make a decision.",
+      "evidence": "The concept of thinking gray is so often in life and in our jobs, we are forced to make decisions very quickly... actually to not decide for as long as you possibly can before you have to decide.",
+      "source_attribution": "Steven B. Sample (The Contrarian's Guide to Leadership)"
+    },
+    {
+      "name": "First and Last Touch Attribution Setup",
+      "description": "A data collection methodology that captures both the first and last marketing touchpoints for each user to enable future attribution analysis",
+      "application": "Collect UTM parameters and store them as both 'UTM_first_campaign' and 'UTM_last_campaign' on user profiles, updating last values with each new session",
+      "evidence": "What you're got to do is you've got to store those parameters locally on the device... You got to store it as UTM first campaign, UTM last campaign.",
+      "source_attribution": "Austin Hay"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "MarTech becomes necessary at 100-150 people when village-approach to tools doesn't scale",
+      "reasoning": "Small teams can collectively manage tools, but as companies grow, someone must own data flows, schemas, contracts, and liability. Without centralized ownership, businesses face security and operational risks.",
+      "context": "Growing companies transitioning from startup to scale-up phase",
+      "evidence": "As you cross a hundred to 200 people, somebody has to be responsible for knowing how data flows through tools, how it's worked, what's the schema. And that's not even considering procurement and legal stuff.",
+      "applicability": "Companies with 100+ employees using multiple marketing and data tools"
+    },
+    {
+      "insight": "B2B2C companies face the most complex MarTech challenges by combining user acquisition complexity with CRM requirements",
+      "reasoning": "These companies need both B2C-style user/event tracking and B2B-style company/opportunity tracking, creating data architecture challenges that neither pure B2C nor B2B tools handle well.",
+      "context": "Companies like Notion and Ramp that acquire individual users but sell to businesses",
+      "evidence": "B2B2C is fascinating because you have all the complexity at the top, but then how and when do you tie a user to a company or some type of entity object",
+      "applicability": "Companies with both individual user acquisition and business sales motions"
+    },
+    {
+      "insight": "Post-iOS 14.5 world requires probabilistic attribution thinking rather than deterministic matching",
+      "reasoning": "With IDFA opt-ins low and deterministic matching no longer possible, marketers must build models from partial data (30%) and extrapolate to full population (100%).",
+      "context": "Mobile app marketing after Apple's App Tracking Transparency implementation",
+      "evidence": "From 2010 to 2020, we had the golden years of deterministic matching where it was very easy to run an ad and understand with precision who installed the app. You can't do that anymore.",
+      "applicability": "Any company with mobile apps running paid acquisition campaigns"
+    },
+    {
+      "insight": "Design MarTech systems for the company's future state, not just current needs",
+      "reasoning": "Companies outlast individual employees, and decisions made early for convenience create technical debt and cost problems later. Small upfront investments prevent future catastrophic situations.",
+      "context": "Early-stage companies setting up foundational marketing tools and processes",
+      "evidence": "The company will outlast you, hopefully... when you set up tools and you pick tools and you implement them, you should be thinking, what's going to happen a year from now if I don't change anything?",
+      "applicability": "Startups and early-stage companies establishing their initial MarTech stack"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Marketing Technology ROI measurement",
+      "details": "MarTech professionals should track cost per user/seat over time, aiming to decrease total tooling costs per person as the business grows while maintaining or improving capabilities",
+      "evidence": "The ideal world is that you actually are growing as a business making more money, hiring more people, acquiring more users, and your total cost of tooling per person goes down.",
+      "metrics_mentioned": [
+        "cost per user",
+        "cost per seat",
+        "total tooling costs"
+      ]
+    },
+    {
+      "topic": "Attribution data collection for future MTA implementation",
+      "details": "Collect first and last touch attribution data from day one by storing UTM parameters and ad network IDs in both user properties and events, enabling multi-touch attribution analysis later without waiting for new data",
+      "evidence": "Most of the time businesses are not ready for MMM. They actually just be an MTA and they need better probabilistic modeling.",
+      "metrics_mentioned": [
+        "first touch attribution",
+        "last touch attribution",
+        "multi-touch attribution"
+      ]
+    },
+    {
+      "topic": "Conversion optimization through deep funnel data",
+      "details": "Send opportunity and revenue data back to ad networks rather than just top-of-funnel events, allowing campaign optimization based on actual business outcomes rather than just clicks or form submissions",
+      "evidence": "We were optimizing... trying to get top of funnel data all the way down to the bottom of the funnel and tie it with opportunity data so we could send that back to the ad network",
+      "metrics_mentioned": [
+        "CAC",
+        "opportunity value",
+        "conversion events"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "MarTech professionals must be both IC contributors and cross-functional coordinators",
+      "context": "The nature of MarTech requiring deep technical knowledge while depending on other teams for implementation",
+      "evidence": "I think all marketing technologists at some level are ICs... You have to be an IC in that, you are the most senior technical expert on all first party and third party systems.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Cross-functional influence skills matter more than direct reports for MarTech success",
+      "context": "MarTech teams are typically small but need to coordinate across product, engineering, marketing, and data teams",
+      "evidence": "What I would say is more important to look for than how many people has this person managed is how well can they manage upward, laterally and downward",
+      "level": "manager"
+    },
+    {
+      "lesson": "Intellectual curiosity is the most important trait for MarTech professionals",
+      "context": "The rapidly evolving landscape of marketing tools requires constant learning",
+      "evidence": "The first thing that I always gravitate towards is just intellectual curiosity... there are way too many tools in technology to ever be an expert. So, you have to be both very interested in learning and very willing to quickly learn",
+      "level": "IC"
+    },
+    {
+      "lesson": "Technical skills can be learned in 6 months, focus on hiring for curiosity and problem-solving",
+      "context": "Advice for people wanting to transition into MarTech roles",
+      "evidence": "You don't have to go get a software engineering degree. You can teach yourself... it's not more than a six-month investment for anybody to really get the skillset that's needed.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Village to Centralized Tool Management Transition",
+      "description": "Early-stage companies can have everyone contribute to tool management, but this must transition to centralized ownership as complexity and risk increase",
+      "evidence": "That doesn't scale though. As you cross a hundred to 200 people, somebody has to be responsible for knowing how data flows through tools",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "MarTech Organizational Placement Varies by Business Model",
+      "description": "B2C companies typically place MarTech in growth/marketing, while B2B companies may place it in RevOps, and placement can shift based on resource allocation and priorities",
+      "evidence": "At Ramp we've gone back and forth between the two models. We started centralized with the Rev ops group, we decentralized it and put marketing technology into the CMO org and now we're rolling it back",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Contract and Cost Management Becomes Critical at Scale",
+      "description": "As companies grow and generate revenue, MarTech professionals must focus on contract optimization and cost management to prevent vendor lock-in and cost escalation",
+      "evidence": "At some point as you scale and you're starting to make money, now you start to care more about not just how much money you're making but how much money you're losing usually from contrasting SaaS tools",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design data architecture for future attribution needs from day one",
+      "description": "Implement comprehensive UTM and attribution parameter collection early, even if only using first or last touch attribution initially",
+      "evidence": "The best practice that everybody should stand up from day one is to basically design the system for MTA and then use whatever makes sense as you grow"
+    },
+    {
+      "principle": "Elegance in system design comes from understanding both current and future constraints",
+      "description": "MarTech solutions should solve immediate problems while preserving options for future growth without over-engineering",
+      "evidence": "A lot of my job, and I think the job of marketing technologists is trying to preserve that future state in the most minimally invasive engineering and resource way possible"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Most businesses aren't ready for Mixed Media Modeling (MMM) and should focus on better multi-touch attribution instead",
+    "Having two CDPs or attribution tools is often better than forcing consolidation too early",
+    "Twitter ruins careers and professionals should avoid it entirely",
+    "Job resume gaps are false flags that shouldn't influence hiring decisions",
+    "School prestige is a poor indicator of MarTech capability",
+    "Build vs Buy is a false choice - Build AND Buy is usually the optimal strategy"
+  ],
+  "actionable_takeaways": [
+    "Start collecting first and last touch UTM parameters from day one, even if you're only using one attribution model initially",
+    "Implement SSO for all tools early ($2,000 investment vs future security risks)",
+    "Create a methodology for when to move data from CDP vs warehouse to avoid haphazard data flows",
+    "Store marketing parameters (UTM, FBCLID, GCLID) in both user properties and events for complete attribution tracking",
+    "Design MarTech hiring around intellectual curiosity and cross-functional skills rather than direct management experience",
+    "Ask candidates 'How did you prepare for this interview?' to understand their systematic thinking",
+    "Evaluate problems using PPS framework: Problem → People → System before jumping to tool solutions",
+    "Set up data warehouse architecture even if starting with simple CDP to preserve future optionality"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Contrarian's Guide to Leadership by Steven B. Sample",
+      "context": "Austin's top book recommendation for leadership philosophy, particularly the concept of 'thinking gray'"
+    },
+    {
+      "title": "The Art and Adventure of Leadership by Warren Bennis",
+      "context": "Recommended as a philosophical leadership book focused on principles rather than technical business tactics"
+    },
+    {
+      "title": "Cal.com",
+      "context": "Austin's recent product discovery - a Calendly alternative with better multi-calendar sync and more modern interface"
+    },
+    {
+      "title": "Reforge MarTech Course",
+      "context": "Austin's upcoming fall course covering MarTech organizational structure, tool selection, and implementation strategies"
+    },
+    {
+      "title": "Austin's Golden B2C Stack",
+      "context": "Amplitude (CDP), Customer.io (email), Snowflake (warehouse), Hightouch (reverse ETL), AppsFlyer (attribution)"
+    },
+    {
+      "title": "Austin's Golden B2B Stack",
+      "context": "Branch (attribution), Amplitude (CDP), Salesforce (CRM), Customer.io/Braze (email), Hightouch (reverse ETL)"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__austin-hay",
+    "input_tokens": 23451,
+    "output_tokens": 3755,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

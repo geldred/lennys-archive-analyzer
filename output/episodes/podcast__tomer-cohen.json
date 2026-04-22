@@ -1,0 +1,209 @@
+{
+  "episode_title": "Why LinkedIn is turning PMs into AI-powered \"full stack builders\" | Tomer Cohen (LinkedIn CPO)",
+  "episode_date": "2025-12-04",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Tomer Cohen",
+    "role": "Chief Product Officer at LinkedIn",
+    "expertise_areas": [
+      "AI-first product strategy",
+      "Feed algorithms and social products",
+      "Mobile product development",
+      "Product leadership and scaling",
+      "Marketplace design"
+    ],
+    "background": "CPO at LinkedIn overseeing all product development, design, and customer operations. Previously led LinkedIn's mobile transformation, feed revamp, and AI-first transformation. Started as an engineer, founded a startup, then joined LinkedIn where he rose from senior PM to CPO."
+  },
+  "core_topics": [
+    "AI-first product development and strategy",
+    "LinkedIn feed transformation from promotional to engaging",
+    "Product leadership philosophy and career advancement",
+    "Organizational transformation and change management",
+    "Marketplace design and algorithmic products",
+    "\"We might be wrong but we're not confused\" leadership principle"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "We Might Be Wrong But We're Not Confused",
+      "description": "A leadership philosophy emphasizing clarity of thought and execution over being right. Focuses on getting everyone aligned on the same direction rather than hedging or being indecisive.",
+      "application": "Used to drive organizational alignment by demanding clear problem statements, strong opinions with trade-offs, and ensuring decisions translate into actual resource allocation and execution.",
+      "evidence": "I get attached to clarity and focus. I think that's much more important. That's why I think when I say I don't mind being wrong, it really comes from a humble place. I would rather go forward with everybody in the same direction than necessarily try to hedge all the time.",
+      "source_attribution": "Tomer Cohen, inspired by a startup founder story"
+    },
+    {
+      "name": "AI-First Product Development",
+      "description": "A mindset shift where AI becomes the core engine of product strategy, not an add-on feature. Product leaders control the 'ingredients' and guidelines rather than dictating exact experiences.",
+      "application": "Product leaders must understand AI objectives, algorithm features, data collection strategy, and fine-tuning - not delegate these to engineering. Requires thinking about infrastructure and treating AI as the ultimate matchmaker.",
+      "evidence": "You don't control the experience anymore, you control the ingredients. It's almost like being a chef at the restaurant and you're used to deciding every part of the dish... and then this new technology comes in and say, just give me the ingredients, give me the guidelines of how you cook and now I'll take care of it.",
+      "source_attribution": "Tomer Cohen"
+    },
+    {
+      "name": "Backwards Mountain Visualization",
+      "description": "Setting ambitious goals by starting from the peak vision of what could be possible, then working backwards to identify the path and basecamp, even if the middle is unclear.",
+      "application": "Don't start building from current numbers or constraints. Visualize the ultimate potential, set ambitious goals that inspire the team, then work backwards to find the starting point and path forward.",
+      "evidence": "I start backwards. It's like what is the potential here? If you start from the premise that LinkedIn ultimately is a platform for economic opportunity that sits on top of a very strong social graph. Almost every aspect of economic transaction is possible.",
+      "source_attribution": "Tomer Cohen"
+    },
+    {
+      "name": "Minus One to One Product Transformation",
+      "description": "A framework for turning around failing or underperforming products, which requires changing internal processes and metrics, not just external features.",
+      "application": "Requires carving out a subset of users to experiment with, changing internal team objectives and algorithms, and dealing with entrenched organizational resistance. Harder than zero-to-one because of existing infrastructure.",
+      "evidence": "There's so much conversation about zero to one products or scaling products, but you don't have much conversations about minus one to one products, like turnaround products... it's actually, most of the time it's internally harder to do because there's so much entrenched flows and processes and metrics.",
+      "source_attribution": "Tomer Cohen"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI is most powerful as a matchmaker in marketplace products, not as a standalone feature",
+      "reasoning": "In marketplace products, success comes from matching supply and demand effectively. AI excels at understanding context and preferences to make these matches at scale, creating value for both sides.",
+      "context": "LinkedIn's transformation from promotional feed to engaging knowledge exchange platform",
+      "evidence": "AI is the ultimate matchmaker. It's underutilized, it's misunderstood... in a marketplace, if I'm able to satisfy your need on the other side, then it's magic.",
+      "applicability": "Any marketplace or two-sided platform products"
+    },
+    {
+      "insight": "Product transformation requires carving out a subset of users to prove the concept before rolling out broadly",
+      "reasoning": "Large-scale experiments on core products create organizational chaos as teams see their metrics fluctuate. A controlled subset allows you to prove the concept works without destabilizing the business.",
+      "context": "LinkedIn feed transformation where Tomer carved out 2 million users",
+      "evidence": "What I did was I carved out two million members and I said, 'Those are my members. I'm going to focus on building that mountain peak. I'm going to build for them.' Full liberty and doing whatever, it doesn't hurt numbers, giving the scale and really focus on building a great experience for them.",
+      "applicability": "Large established products undergoing major transformations"
+    },
+    {
+      "insight": "Strong product opinions require willingness to make specific trade-offs, not generic statements",
+      "reasoning": "Anyone can say they want to build a 'simple' product. Real conviction comes from articulating what you're willing to sacrifice to achieve your vision.",
+      "context": "Evaluating product strategy and team conviction",
+      "evidence": "Saying that we should build a simple product for me is useless. Who doesn't want to build a simple product? But saying that I'm willing to sacrifice or trade off this, that's where I get excited... Why were you willing to trade off those type of vectors to make it happen?",
+      "applicability": "All product strategy discussions and team alignment"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Focus on downstream engagement over surface-level metrics",
+      "details": "Instead of measuring basic feed engagement, LinkedIn focuses on active, engaged, and high-value engagement to ensure they're not just counting bypassers",
+      "evidence": "We actually started to look at the more, we go a lot into active, engaged and high value engagement. So we go downstream, we kind of put the onus on looking at more downstream engagement there and we build that as the feed engagement.",
+      "metrics_mentioned": [
+        "active engagement",
+        "engaged engagement",
+        "high-value engagement",
+        "downstream conversations"
+      ]
+    },
+    {
+      "topic": "LinkedIn hiring velocity as a platform metric",
+      "details": "LinkedIn facilitates 7 hires per minute, demonstrating the scale of their economic opportunity platform",
+      "evidence": "We were always very strong at helping people get a job. We have seven hires per minute.",
+      "metrics_mentioned": [
+        "7 hires per minute"
+      ]
+    },
+    {
+      "topic": "Learning engagement across LinkedIn",
+      "details": "LinkedIn measures learning activity across both feed content and LinkedIn Learning platform",
+      "evidence": "Today we had 140 hours of learning every minute on LinkedIn happening across the feed and LinkedIn Learning.",
+      "metrics_mentioned": [
+        "140 hours of learning per minute"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Shift from external validation to internal conviction when making career decisions",
+      "context": "Tomer's transition from making career choices based on what's most challenging or in-demand to focusing on what he cares about and can make an impact on",
+      "evidence": "It was less about what was out there and exciting and in demand and challenging and it was more about where did I have strong conviction on, what was I passionate about and where did I feel I could make a dent and learn?",
+      "level": "general"
+    },
+    {
+      "lesson": "Product people get evaluated based on the products they built and impact created, not titles or company logos",
+      "context": "Advice on how to think about product career advancement",
+      "evidence": "If I think about somebody's resume, I think if it was a product resume, it would be the products you built and the impact you had with it. I don't care about the companies you worked at, I don't care about the logos, I don't care about the titles.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Challenge people to clarify whether they're disagreeing or misunderstanding to avoid wasted time",
+      "context": "Learning to navigate cultural differences in communication styles between Israel and US",
+      "evidence": "Just push back. Are you disagreeing or misunderstanding? If you're misunderstanding, let's spend the night... but if we're disagreeing, let's stop. Why are we spending? Why wasting time just arguing it through?",
+      "level": "manager"
+    },
+    {
+      "lesson": "Focus on learning from great people, even informal mentors who don't know they're mentoring you",
+      "context": "Tomer's approach to career development and skill building",
+      "evidence": "When people are starting off, I usually really focus on learning from great people. People you talk to or have amazing mentors and managers. Some of them don't even know there were every mentors. It's not like a mentor officially.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Diverge then Converge for AI Transformation",
+      "description": "Allow teams to freely explore AI applications across all their work for several weeks, then top-down select the best bets to focus resources on",
+      "evidence": "We basically allowed teams to run to really inspire creativity... And then after that period of just everybody getting excited and building, we basically brought it down and we did top-down got it.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "AI Academy for Organization-wide Transformation",
+      "description": "Mandate that all product managers go through AI training, similar to how companies did mobile-first transformations",
+      "evidence": "We basically established an AI academy. Every PM had to go through training just like we did mobile in 2014, we moved the whole organization to be mobile first.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Resource Allocation Must Match Stated Priorities",
+      "description": "Ensure that what leadership calls the top priority actually gets the best talent and most resources, not just lip service",
+      "evidence": "Somebody will say, 'Hey, my top priority for my business is this initiative.' And then I'll say, 'But most of your engineers are working on this migration.' And they'll say, 'Yeah, we have to finish that.' I'm like, 'So why don't you say the migration is my number one priority?'",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Build products in layers for different audience sophistication levels",
+      "description": "Create experiences that work for multiple audience types simultaneously by building in layers of complexity and nuance, like Bluey works for kids and adults",
+      "evidence": "When I think about a product, the way Bluey is built, it's built for the whole family, but it's built as layers. There's layers of dialogue and points that they're trying to get across, and it's all packaged together into one experience."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Product leaders should understand AI infrastructure and algorithm objectives, not delegate them to engineering teams",
+    "It's better to be wrong with everyone aligned than to hedge and be confused",
+    "Minus-one-to-one product transformation is harder than zero-to-one because of entrenched internal processes",
+    "LinkedIn can become a daily-use product for professionals, not just a job-searching tool",
+    "Career decisions should be based on conviction and passion rather than external validation or challenge level"
+  ],
+  "actionable_takeaways": [
+    "In meetings, explicitly ask people whether they're disagreeing or misunderstanding to avoid wasted time",
+    "When setting product priorities, audit whether your resource allocation actually matches your stated priorities",
+    "For AI transformation, give teams time to explore freely, then converge top-down on the best opportunities",
+    "Ask product leaders to write down their algorithm's objective and features on a whiteboard",
+    "When doing product transformation, carve out a subset of users to prove the concept before rolling out broadly",
+    "Push for specific trade-offs in product opinions rather than accepting generic statements",
+    "Start product vision from the peak potential, then work backwards to find the path",
+    "Focus career decisions on impact potential and personal conviction rather than external prestige"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Mindset by Carol Dweck",
+      "context": "Recommended by Tomer as a fundamental book about growth mindset - the idea that skills and abilities are malleable and can be developed"
+    },
+    {
+      "title": "Thinking, Fast and Slow by Daniel Kahneman",
+      "context": "Recommended as the 'bible for behavior' when building front-end products or understanding how to rally organizations"
+    },
+    {
+      "title": "High Output Management by Andy Grove",
+      "context": "Recommended as fundamental for management skills - 'after you read this book, your managerial skills should start from a B'"
+    },
+    {
+      "title": "BuildingOne Podcast",
+      "context": "Tomer's podcast featuring conversations with builders from different disciplines (Pixar co-founder, CPOs, chefs) about their unique approaches to craft"
+    },
+    {
+      "title": "Tomer's AI-First Courses",
+      "context": "Free courses by Tomer for going deep on AI-first product development, especially for product managers"
+    },
+    {
+      "title": "Bluey (TV Show)",
+      "context": "Australian animation that exemplifies building products in layers for different audience sophistication levels"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__tomer-cohen",
+    "input_tokens": 19061,
+    "output_tokens": 3471,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

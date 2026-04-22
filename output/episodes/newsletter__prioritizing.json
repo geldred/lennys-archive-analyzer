@@ -1,0 +1,167 @@
+{
+  "episode_title": "Prioritizing",
+  "episode_date": "2021-07-27",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "prioritization",
+      "product strategy",
+      "roadmapping"
+    ],
+    "background": "Former Airbnb growth PM who now writes influential newsletter for product managers, sharing frameworks and insights from extensive PM network"
+  },
+  "core_topics": [
+    "Product roadmap prioritization",
+    "Prioritization frameworks comparison",
+    "Impact vs cost estimation",
+    "Strategic alignment in roadmapping",
+    "Small bets vs big bets allocation",
+    "Generating roadmap ideas",
+    "Early-stage startup prioritization"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Simple Impact-to-Cost Prioritization",
+      "description": "A three-step framework: 1) Make a single list of all team ideas, 2) T-shirt-size each idea on impact and cost dimensions (XS, S, M, L, XL), 3) Sort by highest impact-to-cost ratio",
+      "application": "Use as starting point for team conversations, expect to adjust 10-20% based on dependencies and strategic priorities",
+      "evidence": "Make a single list of all your team's ideas. T-shirt-size (XS, S, M, L, XL) each idea on two dimensions: estimated impact and estimated cost. Sort the list based on the highest ratio of impact-to-cost",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "80/20 Small vs Big Bets Rule",
+      "description": "Allocate roughly 80% of resources to incremental low-risk projects and 20% to longer-term higher-risk bets within each strategic pillar",
+      "application": "Use incremental bets as 'cover-fire' to move KPIs while making progress on ambitious long-term bets behind the scenes",
+      "evidence": "I like to follow the 80/20 rule: Roughly 80% of resources go to incremental low-risk projects, and 20% go to longer-term higher-risk bets",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Strategy-First Hierarchy",
+      "description": "Six-level hierarchy: Mission → Vision → Strategy → Goals → Roadmap → Tasks, where roadmap prioritization must be driven by strategy",
+      "application": "Never prioritize roadmap without first establishing strategy; roadmap decisions should flow from goals which come from strategy",
+      "evidence": "Your prioritization needs to be driven by your Goals/KPIs, which come from your Strategy, which are rooted in your Mission/Vision",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Most prioritization frameworks are unnecessarily complex; simplicity with human input works better than mathematical formulas",
+      "reasoning": "Despite trying many frameworks hoping to make prioritization less subjective, there's no way to avoid the messiness of people, opinions, and unknowns",
+      "context": "Product managers often seek complex frameworks to make prioritization more objective and scientific",
+      "evidence": "I've tried so many frameworks over the years, constantly hoping to make the process less subjective. But again and again, I've found that there's no way to avoid the messiness of people, opinions, and unknowns",
+      "applicability": "Most product teams, especially those getting overwhelmed by complex prioritization systems"
+    },
+    {
+      "insight": "T-shirt sizing is preferred over numeric scoring because it forces manual sorting and prevents over-reliance on mathematical formulas",
+      "reasoning": "Manual sorting keeps the process people-focused and prevents the illusion that a formula can provide definitive answers",
+      "context": "Choosing between different scoring methods for prioritization",
+      "evidence": "I prefer using T-shirt sizes instead of a 1-5 rating (which many people prefer) because it forces me to manually sort the list, and thus keeps me from expecting a magical math formula to give me the answers",
+      "applicability": "Teams that want to maintain human judgment in prioritization while having a structured approach"
+    },
+    {
+      "insight": "Team buy-in is essential for successful prioritization; exclude team input at your own peril",
+      "reasoning": "You likely missed something during individual prioritization, and team won't feel bought-in without opportunity to share their perspective",
+      "context": "Finalizing roadmap priorities after initial analysis",
+      "evidence": "You most likely missed something along the way, and your team won't feel bought-in if they don't have a chance to share their perspective",
+      "applicability": "All product teams finalizing roadmaps and priorities"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Strategic resource allocation by pillar",
+      "details": "Leaders should decide what percentage of available resources go to each strategic bet/pillar (e.g., 50% mobile-first, 30% Japan expansion, 20% onboarding)",
+      "evidence": "Next, your leaders should have decided roughly what percent of available resources they want to put into each of these pillars/bets/swimlanes",
+      "metrics_mentioned": [
+        "50%",
+        "30%",
+        "20%",
+        "80%",
+        "20%"
+      ]
+    },
+    {
+      "topic": "Impact estimation factors",
+      "details": "Consider how similar projects performed historically, how many users per day will see the feature, and how much impact this will have on a user",
+      "evidence": "For Impact, look at: How similar projects performed in the past, How many users per day will see the feature ← Often overlooked, How much of an impact this will likely have on a user",
+      "metrics_mentioned": [
+        "users per day"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Prioritization is about sequencing, not permanent exclusion",
+      "context": "Managing team expectations about deprioritized items",
+      "evidence": "Remember, prioritization is just another name for sequencing—just because it's not currently prioritized doesn't mean it won't ever happen",
+      "level": "manager"
+    },
+    {
+      "lesson": "Always involve builders in cost estimation, but PM can take first stab",
+      "context": "Getting accurate effort estimates for prioritization",
+      "evidence": "As a PM, you can take the first stab, but always review it with the builders. Make sure to factor in all of the work involved, including research, design, engineering, and launch",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Strategic Pillars with Resource Allocation",
+      "description": "Identify 2-5 strategic bets/pillars for focus period, then allocate specific percentage of resources to each pillar before diving into individual feature prioritization",
+      "evidence": "If you did your product strategy correctly, you will have identified 2-5 strategic bets your company/team plans to focus on for the next month/quarter/year",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Cover-fire Strategy for Big Bets",
+      "description": "Use low-risk incremental improvements to move KPIs and show success while simultaneously making progress on ambitious long-term bets",
+      "evidence": "I like to think of low-risk incremental bets as creating cover-fire for your big long-term bets, by moving your KPIs and showing success while you continue to make forward progress on your big ambitious bets behind the scenes",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Most prioritization frameworks are unnecessarily complex; a simple impact-to-cost ratio works better than elaborate scoring systems",
+    "T-shirt sizing is better than numeric scoring because it prevents over-reliance on mathematical formulas",
+    "Large brainstorms are bad sources for big new ideas, despite their popularity",
+    "Don't assume competitors know what they're doing when copying their features",
+    "RICE framework adds unnecessary complexity with Confidence and Reach as independent variables"
+  ],
+  "actionable_takeaways": [
+    "Create a single list of all team ideas and T-shirt size them on impact and cost",
+    "Sort ideas by impact-to-cost ratio as your starting prioritization",
+    "Always get team input on prioritized roadmap before finalizing",
+    "Allocate 80% of resources to incremental bets, 20% to big bets within each strategic pillar",
+    "Factor in research, design, engineering, and launch work when estimating cost",
+    "Look at how many users per day will see a feature when estimating impact",
+    "Have builders review your cost estimates rather than doing them solo",
+    "Establish strategy before attempting to prioritize roadmap items"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Ruthless Prioritization by Brandon Chu",
+      "context": "Further reading on prioritization approaches"
+    },
+    {
+      "title": "Opportunity Mapping by Teresa Torres",
+      "context": "Helpful framework for breaking down opportunities, recommended for strategy development"
+    },
+    {
+      "title": "Product at hypergrowth: prioritization for fast-scaling startups by Ketki Duvvuru",
+      "context": "Further study on prioritization in scaling environments"
+    },
+    {
+      "title": "Simple prioritization framework template (Google Sheets)",
+      "context": "Practical template to implement the basic impact-cost framework"
+    },
+    {
+      "title": "Getting better at product strategy (Lenny's Newsletter)",
+      "context": "Starting point for building strategy muscle, prerequisite to good prioritization"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__prioritizing",
+    "input_tokens": 5920,
+    "output_tokens": 2425,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

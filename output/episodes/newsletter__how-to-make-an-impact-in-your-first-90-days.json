@@ -1,0 +1,198 @@
+{
+  "episode_title": "How to make an impact in your first 90 days",
+  "episode_date": "2024-04-23",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Kyle Poyar",
+    "role": "VC operating partner at OpenView, former consultant at Simon-Kucher",
+    "expertise_areas": [
+      "growth strategy",
+      "pricing",
+      "product-led growth",
+      "go-to-market"
+    ],
+    "background": "14 years working with and advising top startups, transitioned from consultant at Simon-Kucher to VC operating partner at OpenView, shares tactical insights in Growth Unhinged newsletter"
+  },
+  "core_topics": [
+    "first 90 days quick wins",
+    "funnel optimization and conversion",
+    "pricing and packaging strategies",
+    "process improvement and team operations",
+    "data analysis and customer insights",
+    "customer research and feedback",
+    "early impact strategies for new roles"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Quick Wins Framework",
+      "description": "Low-effort, high-impact changes that create immediate positive impressions and establish trust within the first 90 days",
+      "application": "Focus on changes that are hiding in plain sight, use beginner's mind to spot overlooked opportunities, prioritize actions that demonstrate immediate value",
+      "evidence": "Your first 90 days at a new job have an outsize impact on your next one to two years at that company. It's your chance to establish trust, influence, and build a reputation within the org. To do this well, you want to show quick wins: low-effort, high-impact changes that create a sense of 'Holy shit, this person is amazing.'",
+      "source_attribution": "Kyle Poyar synthesis from multiple operators"
+    },
+    {
+      "name": "20/80 Signup Quality Rule",
+      "description": "Only 20-30% of signups actually matter for revenue in most products, focus on growing quality cohorts even at expense of total volume",
+      "application": "Identify which segment of signups drives revenue and hyperfocus on growing that cohort, even if overall signup volume decreases",
+      "evidence": "All signups are not created equal. Yes, it's good that your CEO cares about marketing, but it's our job to drive non-linear growth in the business metrics. Only 20% to 30% of the signups actually matter in most products. Find out which segment of signups is driving or may drive revenue, and hyperfocus on growing that cohort, even at the expense of overall signup volume going down.",
+      "source_attribution": "Rajan Sheth"
+    },
+    {
+      "name": "Trust Through Feedback Loop",
+      "description": "Build trust rapidly by both actively seeking feedback and courageously giving honest feedback in the first 30 days",
+      "application": "Ask for feedback to establish you want input from others, and give thoughtful feedback even in first week to demonstrate transparency and investment in others' success",
+      "evidence": "Building trust is critical in the first 30 days. Without it, you can't be effective. With it, you have the power to unlock the largest opportunities. The fastest way to build trust is through feedback.",
+      "source_attribution": "Melissa Tan"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Feature gating can prevent users from experiencing core value",
+      "reasoning": "If features are completely gated behind paywall but don't drive meaningful monetization and aren't heavily used by paying customers, they might be blocking value realization",
+      "context": "Pricing and packaging audit for new team members looking for quick wins",
+      "evidence": "Are you gating features users need to experience to unlock your product's core value? Feature packaging can be a pain, but if there are features that are completely gated behind a paywall, aren't driving meaningful monetization, and aren't heavily used by paying customers, then it might make sense to consider making them free, especially if they help users unlock core value.",
+      "applicability": "Freemium and product-led growth companies with complex feature tiers"
+    },
+    {
+      "insight": "Mobile and web onboarding performance discrepancies reveal major opportunities",
+      "reasoning": "Different platforms may have significantly different activation rates, indicating platform-specific friction that's being overlooked",
+      "context": "User onboarding optimization across different devices and platforms",
+      "evidence": "I realized that user onboarding on mobile performed worse than on web, resulting in hundreds of thousands of people who were signing up without experiencing Slack's magical value of seamless team communication.",
+      "applicability": "Multi-platform products with significant mobile and web usage"
+    },
+    {
+      "insight": "Power user profiles compound growth strategy effectiveness",
+      "reasoning": "Focusing acquisition and optimization on users who naturally fit the product best creates compounding results across conversion, monetization, and retention",
+      "context": "Product-led growth strategy optimization",
+      "evidence": "the fastest path to better conversion, higher monetization, and stronger retention is focusing acquisition and product optimization efforts on the segment of your users that naturally fit your product best; as you run experiments to further activate and engage this group, the results will compound",
+      "applicability": "Product-led growth companies seeking to improve unit economics"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Form-over-UI conversion optimization",
+      "details": "Place signup forms over blurred or dimmed product UI with fake data to create 'peek behind curtain' effect and tap into curiosity bias",
+      "evidence": "Instead of the usual white background, place your signup form over a blurred or dimmed version of your product. Populate the UI with fake data—it's unclear anyway. Make it feel like the final step. It creates a 'peek behind the curtain' effect, making users want to see what lies beneath.",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "CTA optimization for logo placement",
+      "details": "Convert passive branding elements into active calls-to-action for signup conversion",
+      "evidence": "A small tweak like turning the Linktree logo at the bottom of a Linktree to a 'Create a Linktree' CTA has almost doubled signups.",
+      "metrics_mentioned": [
+        "almost doubled signups"
+      ]
+    },
+    {
+      "topic": "Activated user churn analysis",
+      "details": "Focus on the 40% of activated users who churn within 7 days rather than non-activated users",
+      "evidence": "As a general rule of thumb, 50% of signups will not activate (meaningfully use your product even once), and 40% of users who activate for the first time will drop within seven days. Focus on that 40% churn first.",
+      "metrics_mentioned": [
+        "50% of signups will not activate",
+        "40% of users who activate for the first time will drop within seven days"
+      ]
+    },
+    {
+      "topic": "Annual plan pricing display",
+      "details": "Lead with monthly price on annual deals to improve conversion and reduce churn",
+      "evidence": "When you publish pricing, lead with the monthly price point on an annual deal. It's an easy hack—but I still see companies not doing it. Emphasizing the monthly price on an annual deal not only improves conversion, but is also one of the easiest and most impactful growth hacks to improve retention and LTV.",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "GIPHY brand visibility hack",
+      "details": "Upload branded GIFs to GIPHY with strategic keyword tagging for massive free brand exposure",
+      "evidence": "We did it at Wiz, and the Happy Birthday, Happy Holidays, and 1 Year Anniversary GIFs with our logos have around 1M views each. Not bad for 20 minutes of work!",
+      "metrics_mentioned": [
+        "1M views each",
+        "20 minutes of work"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Take time to just be new rather than rushing to deliver results",
+      "context": "Onboarding advice for new employees at fast-growing companies",
+      "evidence": "One of the biggest pieces of advice we give folks starting at Canva is to take the time to just be new. Soak it all in, ask questions, build relationships, but don't try and 'do' too much early on. People often feel like they need to immediately deliver results, but the first few months are a period of transition you only get once.",
+      "level": "general"
+    },
+    {
+      "lesson": "Use beginner's mind as a competitive advantage",
+      "context": "Starting new roles and identifying overlooked opportunities",
+      "evidence": "Remember that your beginner's mind has its advantages. You can revisit areas like the website or the product experience and catch issues that others have become blind to. You can ask the questions that others might have been afraid of, and then use the answers to try a different approach.",
+      "level": "general"
+    },
+    {
+      "lesson": "Build trust through courageous feedback in the first week",
+      "context": "Establishing strong working relationships quickly in new roles",
+      "evidence": "At Dropbox and Webflow, some of the strongest rapports I built happened when I shared feedback in the first week of working together. It established from the outset that I was transparent, invested in their success, and wanted us to win together.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Meeting reduction and ritual consolidation",
+      "description": "Eliminate hated meetings and replace with fewer, more meaningful rituals that solve specific problems",
+      "evidence": "Figure out the meetings that are happening that people hate. Get rid of them or change them around to be meaningful. At Linktree, I axed 50% of meetings to create more maker time and consolidated around just a few key rituals.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Weekly leadership update scaling",
+      "description": "Use regular written updates to scale leadership visibility and build trust asynchronously",
+      "evidence": "I immediately start sending a regular (weekly) written update on observations, personal areas of focus, and kudos that allows you to scale leadership visibility in an async way. This is a great way for new leaders to quickly get visibility and build trust (which is much harder to do in a remote world).",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Business documentation for alignment",
+      "description": "Create mind maps of business inputs/outputs and priority documents to align teams and capture institutional knowledge",
+      "evidence": "A mind map of the domain: Inputs and outputs of the business equation. This helps the individual learn the space by dissecting it, but also gives a win to the team in terms of documentation. You can then easily pin existing projects to this map and plan for the future.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Reduce cognitive load in pricing decisions",
+      "description": "Use psychological price points and avoid complex numbers that make people overthink",
+      "evidence": "Stop using price points that make people overthink. Instead, move prices to just below 'psychological thresholds' that correspond with budgets like $75, $100, or $300. If the price is $273.43, it makes people stop and think before buying. If you push the price up to $299, most people see that as only $25 per month and it feels reasonable."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Focus on slowing signups to improve quality rather than maximizing volume",
+    "Give existing users paid trials, not just new signups",
+    "Profile referrals can be bigger opportunity than paid marketing channels despite being lower intent",
+    "Safe marketing and positioning kills companies - companies need to grow a backbone",
+    "40% of activated users churn within 7 days - focus there rather than non-activated users"
+  ],
+  "actionable_takeaways": [
+    "Audit your funnel for low-hanging fruit, especially signup and onboarding friction",
+    "Test placing signup forms over blurred product UI instead of white backgrounds",
+    "Change passive logos to active CTAs (like 'Create a Linktree' instead of just logo)",
+    "Upload branded GIFs to GIPHY with strategic keyword tagging",
+    "Lead with monthly pricing on annual deals in all pricing displays",
+    "Audit which features are gated that prevent core value realization",
+    "Run correlation analysis on customers who upgraded to identify driving features",
+    "Eliminate 50% of hated meetings and replace with focused rituals",
+    "Start weekly written updates for leadership visibility and trust building",
+    "Create mind map of business domain and priority alignment document",
+    "Interview 3-5 customers asking 'What would you change with a magic wand?'",
+    "Analyze power users to create demographic and behavioral profiles",
+    "Check mobile vs web performance discrepancies in onboarding",
+    "Test psychological price points ($299 instead of $273.43)",
+    "Add survey to checkout asking about preferred payment providers"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Growth Unhinged newsletter",
+      "context": "Kyle Poyar's newsletter for tactical growth insights, recommended for ongoing learning"
+    },
+    {
+      "title": "Marketing Ideas newsletter",
+      "context": "Tom Orbach's newsletter, mentioned as resource for creative marketing tactics"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-make-an-impact-in-your-first-90-days",
+    "input_tokens": 8068,
+    "output_tokens": 3239,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

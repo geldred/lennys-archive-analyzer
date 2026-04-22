@@ -1,0 +1,127 @@
+{
+  "episode_title": "How to increase your retention",
+  "episode_date": "2020-08-25",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "retention",
+      "metrics"
+    ],
+    "background": "Former Airbnb growth PM who now writes influential product management newsletter and advises companies on growth and product strategy"
+  },
+  "core_topics": [
+    "retention measurement and analysis",
+    "cohort retention vs simple retention",
+    "product improvement strategies",
+    "onboarding optimization",
+    "early-stage growth metrics"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Cohort Retention Analysis",
+      "description": "A method to measure what percentage of new users are still active X months/weeks/days later, rather than looking at overall churn rates that blend old and new users",
+      "application": "Create retention charts showing cohorts over time to identify: whether retention is improving, if something went wrong/right for a cohort, and most importantly if retention flattens (indicating product-market fit)",
+      "evidence": "What percentage of new users are still active X months/weeks/days later? e.g. '30% of users are still active after 3 months.' This allows you to look at the long-term stickiness of your users, vs. just a snapshot of all users in time.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Seven-Strategy Retention Improvement Framework",
+      "description": "A prioritized framework for improving retention: (1) Improve product, (2) Improve onboarding, (3) Make it stickier, (4) Catch users before they leave, (5) Remind users of value, (6) Bring back users, (7) Change your users",
+      "application": "Work through strategies in order of expected impact, focusing first on product improvement and onboarding optimization",
+      "evidence": "Here are the seven ways increase the rate of new users finding value in your product, and thus increase retention, ranked roughly in order of expected impact",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Retention is the single most important growth metric for early-stage companies, but significantly increasing it is inherently difficult",
+      "reasoning": "People's time is already fully allocated (Marc Andreessen), and if you have poor retention, nothing else matters (Brian Balfour). Most startups fail because they don't create something enough people want badly enough, and making people want something significantly more is challenging.",
+      "context": "Early-stage companies struggling with user retention and growth",
+      "evidence": "As Marc Andreessen once said, 'people's time is already fully allocated.' This is why most startups fail – they simply don't end up creating something enough people want badly enough... For early-stage companies, it's the single most important growth metric to get right.",
+      "applicability": "Early-stage companies and startups"
+    },
+    {
+      "insight": "Focus retention improvements on new user experience rather than existing retained users",
+      "reasoning": "It's very hard to invent sustainable new customer value, but easier to get more people to experience the value you've already created. Most product teams mistakenly spend time adding features for already-retained users.",
+      "context": "Product teams deciding where to invest retention improvement efforts",
+      "evidence": "The standard advice of listening to long-term customers who are already retained, and adding features for them— that doesn't work. But that's where most product teams spend their time. In my experience, the real levers to improve retention dramatically are in the experience for new users.",
+      "applicability": "All product teams working on retention"
+    },
+    {
+      "insight": "Retention curve flattening is the best measure of product-market fit",
+      "reasoning": "When retention stops decreasing over time and flattens, it indicates there's a group of users who continue to find ongoing value in your product, which is the core definition of product-market fit.",
+      "context": "Evaluating whether a product has achieved product-market fit",
+      "evidence": "Most importantly, whether your retention rate flattens — if it flattens, or stops decreasing over time, that means there is a group of users who continue to find value in your product. This is important because it happens to be the best measure of product-market fit.",
+      "applicability": "Early-stage companies seeking product-market fit"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Cohort retention measurement methodology",
+      "details": "Use cohort retention charts to track percentage of new users still active over time periods, rather than simple monthly churn rates. Look for three key signals: retention trending up/down over time, anomalies in specific cohorts, and most importantly whether curves flatten.",
+      "evidence": "The best way to understand cohort retention is to make a chart... With his one chart, you can quickly tell three important things about your business: Whether your retention is increasing or decreasing over time, Whether something went very wrong, or very right, for a cohort, Most importantly, whether your retention rate flattens",
+      "metrics_mentioned": [
+        "cohort retention percentage",
+        "weekly/monthly retention rates",
+        "retention curve flattening point"
+      ]
+    }
+  ],
+  "career_and_leadership": [],
+  "company_building_patterns": [
+    {
+      "pattern": "Manual onboarding for early-stage products",
+      "description": "Start with hands-on, person-to-person onboarding rather than automated flows, as it's easier to communicate value directly and understand user needs",
+      "evidence": "Superhuman is famous for their 1:1 onboarding strategy, but in reality, many companies (particularly B2B) start with a hands-on onboarding. Why? Because it's a lot easier to get your message across person-to-person vs. through the product.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Get users to core product value as fast as possible, but not faster",
+      "description": "Balance speed to value with ensuring users don't skip important setup or context that would harm their experience",
+      "evidence": "The first principle we learned at Pinterest is that we should get people to the core product as fast as possible — but not faster."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Focus retention improvements on new users rather than existing retained customers",
+    "Manual onboarding often beats automated flows for early-stage products",
+    "Simple monthly churn rates hide more than they reveal about business health"
+  ],
+  "actionable_takeaways": [
+    "Set up cohort retention analysis using built-in tools like Amplitude, Mixpanel, or Google Analytics",
+    "Create retention charts with cohorts over time to identify trends and flattening points",
+    "Focus retention improvement efforts on new user onboarding rather than adding features for existing users",
+    "Implement manual onboarding for new users to better communicate product value",
+    "Analyze how long it takes new users to experience core value and work to reduce that time",
+    "Look for retention curve flattening as a key indicator of product-market fit"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Amplitude retention analysis",
+      "context": "Built-in analytics tool for cohort retention analysis recommended by Lenny"
+    },
+    {
+      "title": "Mixpanel retention reports",
+      "context": "Built-in analytics tool for cohort retention analysis recommended by Lenny"
+    },
+    {
+      "title": "Google Analytics cohort reports",
+      "context": "Built-in analytics tool for cohort retention analysis recommended by Lenny"
+    },
+    {
+      "title": "Mode cohort analysis",
+      "context": "Analytics tool for cohort retention analysis recommended by Lenny"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-increase-your-retention",
+    "input_tokens": 3776,
+    "output_tokens": 1952,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

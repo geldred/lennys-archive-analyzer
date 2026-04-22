@@ -1,0 +1,152 @@
+{
+  "episode_title": "The most important marketplace metrics to track",
+  "episode_date": "2022-03-29",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "marketplace strategy",
+      "product metrics",
+      "growth",
+      "product management"
+    ],
+    "background": "Former Airbnb growth PM who spent years optimizing both sides of the marketplace, conducted extensive research on marketplace scaling, and regularly advises marketplace founders"
+  },
+  "core_topics": [
+    "marketplace metrics and KPIs",
+    "fill rate optimization",
+    "supply and demand dynamics",
+    "GMV and bookings tracking",
+    "marketplace liquidity definition",
+    "north-star metrics for marketplaces",
+    "marketplace health measurement"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Four Essential Marketplace Metrics Framework",
+      "description": "A prioritized framework focusing on four key metrics: Fill rate (conversion of intentful sessions), Bookings growth (completed transactions), Supply growth (new active supply), and GMV growth (dollars through system)",
+      "application": "Track these four metrics as the foundation for any marketplace, in addition to standard business metrics like retention and user growth",
+      "evidence": "below are my recommendations for the four most important metrics to track and optimize in any burgeoning marketplace: 1. Fill rate: Percentage of intentful sessions that end up converting 2. Bookings growth: Number of completed transactions per week/month 3. Supply growth: New active supply per week/month 4. GMV growth: Dollars going through your system per week/month",
+      "source_attribution": "Lenny Rachitsky, synthesized from marketplace research and expert interviews"
+    },
+    {
+      "name": "Intentful Sessions Definition",
+      "description": "Identifying the point in the user journey that signals genuine intent to transact, which becomes the denominator for fill rate calculation",
+      "application": "Define what constitutes an 'intentful session' for your specific marketplace - at Airbnb it was searching with dates, at Uber it's entering a destination",
+      "evidence": "To operationalize this metric, you'll need to identify what point along the user journey signals that the user is 'intentful.' At Airbnb, this was a guest searching with specific dates. At Lyft/Uber, I suspect it's somebody entering a destination, or even just opening up the app.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Liquidity Hack Concept",
+      "description": "The founding insight for great marketplaces is principally a novel way to generate liquidity where none existed before",
+      "application": "Evaluate early-stage marketplaces by examining their liquidity hack and measuring the probability that an initiated transaction will be successful",
+      "evidence": "The prime directive of a marketplace is to generate liquidity where none existed before. The founding insight for most great marketplace businesses is principally a 'liquidity hack.' Uber hacked liquidity by paying drivers to circle key neighborhoods even with no passengers. Airbnb hacked liquidity by paying for professional pictures of homes",
+      "source_attribution": "Alex Taussig (Lightspeed)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Fill rate is the ultimate measure of marketplace health because it captures the essence of what a marketplace should be",
+      "reasoning": "A marketplace's core value proposition is being a place people can consistently come to find what they want. Fill rate measures this directly and incorporates multiple input metrics like supply quality, availability, and conversion optimization.",
+      "context": "Measuring overall marketplace performance and health",
+      "evidence": "This metric is the ultimate measure of marketplace health, because it's the essence of what a marketplace is—a place people can consistently come to find what they want. It also bakes in important input metrics like supply quality, availability, and booking conversion",
+      "applicability": "All types of marketplaces, from e-commerce to services to transportation"
+    },
+    {
+      "insight": "Track activated supply rather than raw supply to avoid wrong incentives",
+      "reasoning": "Raw supply numbers can be gamed and don't reflect actual marketplace value. Activated supply (supply that has reached meaningful milestones) better represents supply that will actually serve demand.",
+      "context": "Managing supply growth in marketplaces",
+      "evidence": "My advice is to track not just raw new supply but 'activated supply'—supply that has reached some milestone that tells you it's valuable. For example, a Lyft driver with at least one completed ride, a Patreon creator with over $x in earnings, or an Airbnb home with at least one booking. This additional constraint protects you from creating the wrong incentives",
+      "applicability": "All marketplace types, especially important for supply-constrained marketplaces"
+    },
+    {
+      "insight": "80% of marketplaces start supply-constrained and about half stay that way",
+      "reasoning": "Based on Lenny's research across multiple marketplaces, supply constraint is the most common initial challenge and remains a persistent issue for many marketplaces even as they scale.",
+      "context": "Understanding marketplace dynamics and resource allocation",
+      "evidence": "My research showed that 80% of marketplaces start out supply-constrained, and about half stay that way. Thus, supply growth is likely to be a major priority for your marketplace.",
+      "applicability": "Early-stage marketplaces and those planning resource allocation between supply and demand initiatives"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Fill rate benchmarking and optimization",
+      "details": "Fill rates can vary dramatically by marketplace type, ranging from under 5% for e-commerce marketplaces to over 80% for bottom-funnel conversions. The key is optimizing rather than hitting specific benchmarks.",
+      "evidence": "Benchmarking what is good here is difficult, because it can range from under 5% for an e-commerce marketplace to over 80% when you narrow in on bottom-of-the-funnel conversion. The most important thing here isn't hitting a specific number, but a laser focus on optimizing it.",
+      "metrics_mentioned": [
+        "5%",
+        "80%"
+      ]
+    },
+    {
+      "topic": "Bookings as growth measurement",
+      "details": "Bookings growth removes confounding variables like pricing changes and average order value fluctuations, providing a cleaner view of actual marketplace usage growth compared to GMV alone.",
+      "evidence": "Unlike GMV (which is also incredibly important, as you'll see below), bookings removes confounding variables like average order values, pricing changes, and outlier purchases. It directly tells you whether your marketplace usage is growing or shrinking.",
+      "metrics_mentioned": [
+        "bookings per week/month"
+      ]
+    },
+    {
+      "topic": "Time to activation as supply quality indicator",
+      "details": "Tracking how quickly supply reaches activation milestones helps ensure supply engagement and creates virtuous cycles for marketplace health.",
+      "evidence": "In addition to activated supply, you also want to look at 'time to activation' to ensure you can gain and keep supply engaged early on. Proving the value of your platform to your suppliers when their interest is highest will create a virtuous cycle that benefits overall marketplace health.",
+      "metrics_mentioned": [
+        "time to activation"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Clear metric definitions prevent confusion and misalignment in teams",
+      "context": "The confusion around 'liquidity' definitions in marketplace teams",
+      "evidence": "Since there's so much confusion around this term, I prefer to avoid using it altogether when we're describing operational metrics, and instead get specific about what I mean (e.g. fill rate, supply quantity, supply success, etc.). If you do use it, explain what you actually mean.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "North-star metric selection for marketplace alignment",
+      "description": "Most successful marketplaces choose either bookings or GMV as their north-star metric, with bookings being more common for tracking pure growth and GMV for revenue-focused growth",
+      "evidence": "At Airbnb, this was was our north-star metric, as it continues to be for the majority of marketplaces in one form or another... GMV growth is the second-most-common north-star metric (behind bookings), prioritized by companies such as Snackpass, Whatnot, Shopify, and, in part, Cameo.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Avoid using the term 'liquidity' in operational discussions due to widespread definitional confusion",
+    "Focus on optimizing fill rate percentage rather than hitting specific benchmark numbers",
+    "Track 'activated supply' instead of raw supply numbers to avoid gaming metrics"
+  ],
+  "actionable_takeaways": [
+    "Define what constitutes an 'intentful session' for your specific marketplace to calculate fill rate",
+    "Track activated supply with specific milestones rather than raw signup numbers",
+    "Calculate GMV by multiplying number of transactions by average order value if not automated",
+    "Measure time to activation for new supply to optimize onboarding",
+    "Choose 3-5 secondary metrics from the additional list based on current growth strategy",
+    "Stop using 'liquidity' as a metric term without clear definition - be specific about what you mean"
+  ],
+  "recommended_resources": [
+    {
+      "title": "13 Metrics for Marketplace Companies by a16z",
+      "context": "Further reading on marketplace metrics"
+    },
+    {
+      "title": "Marketplace KPI Spreadsheet by Version One Ventures",
+      "context": "Practical tool for tracking marketplace metrics"
+    },
+    {
+      "title": "The Marketplace Checklist: 16 Questions by Mike Ghaffary",
+      "context": "Comprehensive marketplace evaluation framework"
+    },
+    {
+      "title": "How to Kickstart and Scale a Marketplace Business by Lenny Rachitsky",
+      "context": "Lenny's comprehensive series on marketplace strategy"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__the-most-important-marketplace-metrics-to-track",
+    "input_tokens": 5685,
+    "output_tokens": 2481,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

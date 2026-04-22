@@ -1,0 +1,128 @@
+{
+  "episode_title": "I built a Lenny chatbot using GPT-3. Here's how to build your own.",
+  "episode_date": "2023-02-07",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Dan Shipper",
+    "role": "Co-founder and CEO of Every",
+    "expertise_areas": [
+      "AI/GPT-3 applications",
+      "chatbot development",
+      "product building",
+      "technical writing"
+    ],
+    "background": "Co-founder and CEO of Every newsletter platform, experimenting extensively with GPT-3 applications and writing weekly about AI experiments. Built the Lenny chatbot and teaches others to build similar tools."
+  },
+  "core_topics": [
+    "GPT-3 and AI chatbot development",
+    "Technical implementation using OpenAI API",
+    "Content indexing and embeddings",
+    "Knowledge management applications",
+    "Future of AI in content creation and enterprise"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Context Stuffing Pattern",
+      "description": "Adding relevant context information directly into the GPT-3 prompt to improve accuracy and reduce hallucination, similar to bringing a notecard to an open-book test",
+      "application": "Include relevant chunks of source material in the prompt along with the question to guide GPT-3 toward accurate answers based on specific knowledge",
+      "evidence": "You can work with GPT-3 in a similar way. If, in your prompt, you include the equivalent of a notecard with context to help it answer the question, it will often get it right.",
+      "source_attribution": "Dan Shipper"
+    },
+    {
+      "name": "Embedding-Based Retrieval Pattern",
+      "description": "Convert text into mathematical representations (embeddings) that allow similarity comparison, then retrieve the most relevant chunks to answer specific questions",
+      "application": "Create embeddings for all content, then when users ask questions, find similar chunks and include them in the GPT-3 prompt",
+      "evidence": "Just like latitude and longitude can help you tell how close two cities are on a map, embeddings do the same kind of thing for text chunks.",
+      "source_attribution": "Dan Shipper via GPT Index library"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI chatbots represent a new content format that can unlock new monetization opportunities for creators",
+      "reasoning": "Content creators have built evergreen reference content but users struggle to search through archives → chatbots make this content instantly searchable → this creates new monetization paths and reduces repetitive questions",
+      "context": "The challenge of making large archives of content easily accessible and searchable for audiences",
+      "evidence": "This is great for audiences because it means that any time you want to know what Lenny (or any other creator) says about a topic, you're not going to have to sort through an archive of articles or podcast episodes in order to get their answer to your question.",
+      "applicability": "Content creators with substantial archives of evergreen reference material"
+    },
+    {
+      "insight": "GPT-3's hallucination problem requires architectural solutions rather than just better prompting",
+      "reasoning": "GPT-3 tends to confidently provide incorrect answers when it lacks relevant context → simply asking it questions isn't reliable → need to provide it with relevant source material in the prompt to ground responses",
+      "context": "Building reliable AI applications that provide accurate information rather than plausible-sounding but incorrect responses",
+      "evidence": "GPT-3 tends to 'hallucinate.' Hallucination is a technical term that refers to the model's propensity to return nonsensical or false completions depending on what's asked of it.",
+      "applicability": "Any product using GPT-3 or similar language models where accuracy is important"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Embedding costs for large document processing",
+      "details": "Cost consideration when creating embeddings for large amounts of content",
+      "evidence": "(Be careful if you do this with big documents, as embeddings cost $0.0004 for every 1,000 tokens.)",
+      "metrics_mentioned": [
+        "$0.0004 per 1,000 tokens for embeddings"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "The best way to prepare for AI-driven future is hands-on experimentation rather than passive learning",
+      "context": "The rapid advancement of AI technologies and their potential impact on tech careers",
+      "evidence": "The best way to prepare for a fast-approaching future is to dive in and get your hands dirty.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI-Enhanced Knowledge Management",
+      "description": "Using chatbots as automated librarians that can answer questions by sourcing from company documents and interviewing key people",
+      "evidence": "They'd be responsible for answering questions by sourcing information from the right person or document. They could also be used to proactively record tacit knowledge into living documents by periodically interviewing key people about their progress on company initiatives.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Progressive disclosure in technical education",
+      "description": "Start with simple, accessible interfaces (like OpenAI Playground) before moving to more complex implementations with code",
+      "evidence": "We'll do it in two ways: using OpenAI's Playground to start, and with a little bit of code after that. The Playground is a web app that lets you prompt GPT-3 directly and get responses back, making it a great place for us to experiment."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "You don't need programming background to start working with AI/GPT-3 - can begin with no-code tools",
+    "Organizing notes and knowledge management systems will become obsolete with AI chatbots",
+    "GPT-3 is better than ChatGPT for building custom applications because it offers direct API access"
+  ],
+  "actionable_takeaways": [
+    "Start experimenting with OpenAI Playground to understand GPT-3 basics without coding",
+    "Use the provided Google Colab notebook to build your own chatbot with existing content",
+    "Apply the context stuffing pattern: include relevant source material in prompts to reduce hallucination",
+    "Consider building chatbots for your own content archives using GPT Index library",
+    "Experiment with embeddings to make your personal notes and documents searchable via chatbot"
+  ],
+  "recommended_resources": [
+    {
+      "title": "GPT Index library by Jerry Liu",
+      "context": "Open-source library recommended by Dan for easily building chatbots that can search through document archives"
+    },
+    {
+      "title": "Google Colab notebook with full implementation",
+      "context": "Provided by Dan to let readers run and experiment with the chatbot code directly in browser"
+    },
+    {
+      "title": "Andrej Karpathy's videos",
+      "context": "Recommended by Dan for understanding the technical details of how GPT-3 works"
+    },
+    {
+      "title": "Every newsletter",
+      "context": "Dan's publication where he writes weekly about AI experiments and explorations"
+    },
+    {
+      "title": "Dan's cohort-based chatbot course",
+      "context": "For readers who want to get deeper into building their own chatbots"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__i-built-a-lenny-chatbot-using-gpt-3-heres-h_2bfc6a40",
+    "input_tokens": 7843,
+    "output_tokens": 1827,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

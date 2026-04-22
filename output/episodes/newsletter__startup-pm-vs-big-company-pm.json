@@ -1,0 +1,149 @@
+{
+  "episode_title": "Startup PM vs. big company PM",
+  "episode_date": "2020-11-10",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "startup scaling",
+      "company building"
+    ],
+    "background": "Former growth PM at Airbnb who witnessed the company scale from a few PMs to nearly 200, now writes newsletter and advises product leaders"
+  },
+  "core_topics": [
+    "Transitioning from startup PM to big company PM",
+    "Communication skills for PMs",
+    "Influence without authority",
+    "Data-driven decision making",
+    "Cross-functional team leadership"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "McKinsey SCR Framework for Storytelling",
+      "description": "Situation-Complication-Resolution framework for structuring business stories and pitches",
+      "application": "Use to lay out pitches and presentations with clear narrative structure",
+      "evidence": "This framework is an excellent tool for laying out your pitch",
+      "source_attribution": "McKinsey"
+    },
+    {
+      "name": "Type-1 and Type-2 Decisions",
+      "description": "Framework for categorizing decisions based on reversibility and impact",
+      "application": "Help PMs make decisions more quickly by understanding which decisions are reversible vs. irreversible",
+      "evidence": "Read about Type-1 and Type-2 decisions",
+      "source_attribution": "Jeff Bezos/Amazon"
+    },
+    {
+      "name": "Communication is the Job",
+      "description": "Everything a product manager does is accomplished through writing, speaking, and meetings",
+      "application": "Focus heavily on developing communication skills as they underpin all PM activities",
+      "evidence": "Everything you do as a product manager is done through writing, speaking, and meetings. As Boz puts it, 'communication is the job.'",
+      "source_attribution": "Boz (Facebook/Meta)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The PM role fundamentally changes when moving from small to large companies, but core responsibilities remain similar",
+      "reasoning": "While the context and complexity increases dramatically at big companies, PMs still build products with cross-functional teams, need buy-in, keep people aligned, and solve customer problems",
+      "context": "Transitioning from being the only PM at a startup to one of many at a large company",
+      "evidence": "You're still be building a product with a team of cross-functional resources. You still need to get buy-in. You still need to keep people aligned and excited. You're still focused on solving customers/users' problems.",
+      "applicability": "Any PM transitioning between company sizes"
+    },
+    {
+      "insight": "PMs must become de-facto leaders without formal authority",
+      "reasoning": "The best PMs lead through influence and helping team members do their best work, not through hierarchical power",
+      "context": "Leading cross-functional teams as a PM",
+      "evidence": "The best PMs quickly become the de-facto leaders of their cross-functional teams, not because of any actual authority, but because they help everyone on the team do the best work of their lives.",
+      "applicability": "All PMs, especially those at larger companies with complex team structures"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Data-driven decision making",
+      "details": "Use clear principles and hard data to make the dozens of daily decisions required as a PM, reducing reliance on opinions",
+      "evidence": "You'll be making dozens of decisions daily on behalf of the team. Your best friend in making decisions at large companies is a clear set of principles and hard data. The fewer opinions you have to rely on, and the more facts you can lean on, the easier your life will be.",
+      "metrics_mentioned": [
+        "dozens of decisions daily"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Communication, influence, and data skills are the three critical PM competencies to develop when transitioning to larger companies",
+      "context": "Moving from startup PM to big company PM role",
+      "evidence": "To help you in this transition, I'd suggest doubling-down on these three PM skills: Communication, Influence, Data",
+      "level": "general"
+    },
+    {
+      "lesson": "Always review emails before sending and focus on clarity and brevity",
+      "context": "Improving communication skills as a PM",
+      "evidence": "Force yourself to look at every email at least once before you send it. There's always something you can cut or clarify.",
+      "level": "general"
+    },
+    {
+      "lesson": "Establish team culture through rituals and identity to build influence",
+      "context": "Leading cross-functional teams without formal authority",
+      "evidence": "Foster a strong team culture. Establish fun rituals, plan outings, and create a lasting identity for your team.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "PM organization scaling",
+      "description": "Companies can grow from having one PM to hundreds, requiring different skills and approaches at different scales",
+      "evidence": "I joined Airbnb as one of the first few product managers, and by the time I left there were nearly 200 PMs. Life during those two periods was very different",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Meeting efficiency and purpose",
+      "description": "Include meeting goals in invites, invite minimal people, leave with clear action items, and follow up",
+      "evidence": "Include the goal of the meeting in your invite, ideally along with an agenda. If you attend a meeting that doesn't feel productive, call it out. Invite as few people as possible. Leave with clear action items."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "You won't be starting from scratch when transitioning - startup energy is valuable at big companies",
+    "It's very difficult to over-communicate as a PM",
+    "Always question if you need a presentation versus just an email"
+  ],
+  "actionable_takeaways": [
+    "Review every email at least once before sending to cut and clarify",
+    "Ask for feedback from at least one person before sharing docs widely",
+    "Include meeting goals and agendas in calendar invites",
+    "Study how successful PMs at your new company get things done without authority",
+    "Launch one or two experiments to practice data-driven decision making",
+    "Watch successful leaders make decisions - note their speed and reasoning process",
+    "Always have your own perspective on decisions but be ready to change your mind"
+  ],
+  "recommended_resources": [
+    {
+      "title": "How to Run a Quarterly Product Strategy Meeting by Gibson Biddle",
+      "context": "Recommended for improving meeting effectiveness"
+    },
+    {
+      "title": "10 Traits of Great PMs by Noah Weiss",
+      "context": "Recommended for developing influence skills"
+    },
+    {
+      "title": "What distinguishes the Top 1% of product managers from the Top 10%? by Ian McAllister",
+      "context": "Recommended for developing influence skills"
+    },
+    {
+      "title": "The Agony and Ecstasy of Building with Data by Julie Zhuo",
+      "context": "Recommended for developing data skills"
+    },
+    {
+      "title": "Product strategy means saying no by Des Traynor",
+      "context": "Recommended for decision-making skills"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__startup-pm-vs-big-company-pm",
+    "input_tokens": 5039,
+    "output_tokens": 1893,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

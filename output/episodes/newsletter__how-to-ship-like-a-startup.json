@@ -1,0 +1,195 @@
+{
+  "episode_title": "How to ship like a startup",
+  "episode_date": "2025-03-25",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Mihika Kapoor",
+    "role": "Former product lead at Figma, launched FigJam and Figma Slides",
+    "expertise_areas": [
+      "0-1 product development",
+      "product storytelling",
+      "startup culture in BigCo",
+      "prototype-driven development",
+      "team building"
+    ],
+    "background": "Led early development of FigJam at Figma, then pitched and launched Figma Slides which became one of the most popular presentation tools within a year of launch. Known for maintaining startup agility within larger organizations and building passionate, high-performing product teams."
+  },
+  "core_topics": [
+    "Maintaining startup mindset in large companies",
+    "Prototype-driven product development",
+    "Building product culture and team dynamics",
+    "Getting buy-in for new product ideas",
+    "User research and customer engagement",
+    "Product launch strategies",
+    "Team building and recruiting"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Prototypes over PRDs Framework",
+      "description": "Replace detailed product requirements documents with working prototypes to drive faster iteration and clearer communication",
+      "application": "Create prototyping culture, align with lo-fi wireframes, use design files as source of truth, and build evergreen visual artifacts",
+      "evidence": "PRDs often fail because: 1️⃣ They block valuable design and eng work. 2️⃣ They are almost never up-to-date, as specs change frequently. 3️⃣ Once a product exists, a PRD is just a watered-down version of the actual product being built.",
+      "source_attribution": "Mihika Kapoor"
+    },
+    {
+      "name": "BigCo Status Quo vs Startup Mindset",
+      "description": "A systematic comparison framework that contrasts typical large company behaviors with startup-like approaches across seven key areas",
+      "application": "For each product development practice, identify the BigCo default and consciously choose the startup alternative",
+      "evidence": "Below are seven strategies for replacing the **BigCo status quo** with a **startup mindset**. Regardless of whether you are pushing your own idea within a larger company, fleshing out a new product space, or expanding existing initiatives, these tips will accelerate you, your team, and your company.",
+      "source_attribution": "Mihika Kapoor"
+    },
+    {
+      "name": "Meat and Potatoes Before Soufflé",
+      "description": "Build trust by executing well on assigned work before pitching your own ideas",
+      "application": "First ship things (reps), ship good things (wins), establish communication lines with leadership, and demonstrate excellent communication skills",
+      "evidence": "The way to get leadership to fund your idea (your soufflé) is by first executing on their ideas (the meat and potatoes).",
+      "source_attribution": "Mihika Kapoor"
+    },
+    {
+      "name": "Find Believers Instead of Converting Skeptics",
+      "description": "Focus energy on recruiting team members who are already excited about the project rather than trying to convince reluctant participants",
+      "application": "Look for people with 'run with it' energy, recruit across org boundaries, and empower team members to evangelize",
+      "evidence": "If you need to sell someone really really (like, really really) hard to join you, they are probably not the right fit. The best teammates are the ones begging their managers to work on your project.",
+      "source_attribution": "Mihika Kapoor"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Working in the open builds stakeholder investment and accelerates product development",
+      "reasoning": "Sharing rough, unpolished work early creates buy-in because stakeholders become emotionally invested in the product's success rather than just evaluating final outcomes",
+      "context": "Large companies often discourage sharing work-in-progress due to fear of scrutiny, but this prevents building the momentum needed for breakthrough products",
+      "evidence": "Think of your product as a small flame. Your job? Grow it into an unstoppable wildfire inside your company. Do that by sharing progress early and often.",
+      "applicability": "Any product team working within a larger organization, especially on innovative or risky projects"
+    },
+    {
+      "insight": "Extreme collaboration where everyone acts as part-time PM creates better products",
+      "reasoning": "When engineers are involved in product decisions and designers pair with engineers, the solution space expands and implementation quality improves because context isn't lost in handoffs",
+      "context": "Traditional siloed approach where roles stay in their lanes leads to suboptimal solutions and missed opportunities",
+      "evidence": "Engineers shouldn't be kept in the dark until handoff. Involving them early gives them better context, improves decision-making, and allows them to shape product behavior.",
+      "applicability": "Product teams at any stage, particularly effective for complex technical products"
+    },
+    {
+      "insight": "Direct user exposure for all team members drives stronger product decisions than secondhand research",
+      "reasoning": "First-hand user pain points create emotional investment and urgency that research summaries cannot match, leading to more decisive action",
+      "context": "Traditional approach limits user interaction to researchers only, diluting the impact of user feedback",
+      "evidence": "One of the most fascinating phenomena I've witnessed is that if an employee hears a user directly express and elaborate on a pain point, they will be a bajillion times more likely to act on it than if they hear a secondhand summary.",
+      "applicability": "All product teams, especially those building user-facing features"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Figma Slides adoption metrics",
+      "details": "Figma Slides achieved remarkable adoption, becoming tied with Canva and ahead of Apple Keynote in user preference surveys within less than a year of launch",
+      "evidence": "Figma Slides, which in my recent survey of readers is already ahead of Apple Keynote and tied with Canva as your most used presentation software. For something that launched less than a year ago (and just went GA last week), that is astounding.",
+      "metrics_mentioned": [
+        "millions of Figma Slides decks created",
+        "ahead of Apple Keynote in user preference",
+        "tied with Canva in usage"
+      ]
+    },
+    {
+      "topic": "Hackathon prototype impact",
+      "details": "A three-day hackathon prototype created massive internal momentum and secured resources for full development",
+      "evidence": "The demo at our internal showcase took off because: 1. **It was big.** Everyone expected small feature demos, not an entirely new product built in three days. One engineer even asked if we had 40 people working on it (in reality it was only eight).",
+      "metrics_mentioned": [
+        "3 days to build prototype",
+        "8 people on team",
+        "appeared to be 40-person effort"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Trust is earned through consistent execution before you can pursue passion projects",
+      "context": "Need to prove reliability with assigned work before leadership will fund your own ideas",
+      "evidence": "You need reps. → Ship things. ✅ You need wins. → Ship *good* things. ✅ You need a line of communication. → Leaders need to *know* you. ✅ You need excellent communication. → Leaders need to *respect* you.",
+      "level": "IC"
+    },
+    {
+      "lesson": "The best team members are those who actively want to join your project, not those you have to convince",
+      "context": "Building high-performing teams in large organizations",
+      "evidence": "If you need to sell someone really really (like, really really) hard to join you, they are probably not the right fit. The best teammates are the ones begging their managers to work on your project.",
+      "level": "manager"
+    },
+    {
+      "lesson": "PMs should prototype and design alongside traditional documentation",
+      "context": "Evolving beyond traditional PM role expectations in fast-moving environments",
+      "evidence": "At Figma, everyone is encouraged to design and prototype—PMs included. Additionally, with the rise of AI-assisted features to quickly get to a first draft, the barrier to getting started is plummeting even further, and PMs are much better off spending their time prototyping than writing docs.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Hackathon to Product Pipeline",
+      "description": "Use company hackathons as launchpads for major product initiatives by building working prototypes that generate excitement",
+      "evidence": "At Figma, previous attempts to get buy-in for Figma Slides through traditional pitches went nowhere. But when we built a working prototype at Maker Week, Figma's company-wide hackathon, everything changed.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Culture as Competitive Advantage",
+      "description": "Build strong team culture through shared quirks, inside jokes, and celebrations to drive performance and retention",
+      "evidence": "Culture isn't just a nice-to-have—it's a cheat code for momentum, creativity, and execution.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Cross-functional Product Ownership",
+      "description": "Break down role silos by making everyone a part-time PM and involving all disciplines in product decisions",
+      "evidence": "The best teams blur the boundaries. Everyone is a part-time PM.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design files as living documentation",
+      "description": "Use annotated design files rather than separate PRDs to maintain accuracy and usefulness",
+      "evidence": "Once you align on a direction, don't create a standalone PRD—annotate specs *inside* your designer's mocks. A design file with notes is infinitely more useful (and accurate) than a text doc.",
+      "application": "Replace traditional requirement documents with annotated design files that serve as single source of truth"
+    },
+    {
+      "principle": "Lo-fi alignment before hi-fi execution",
+      "description": "Use quick wireframes and FigJam sessions to explore solutions rapidly before investing in detailed designs",
+      "evidence": "Use FigJam and quick wireframes to jam on ideas and explore solutions. Speed-run option spaces instead of spending weeks writing specs.",
+      "application": "Start product exploration with collaborative sketching sessions rather than detailed documentation"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "PRDs are often counterproductive and should be replaced with prototypes",
+    "Sharing rough, unpolished work builds more trust than waiting for polished releases",
+    "The best team members are recruited by letting them discover your project rather than traditional assignment",
+    "Engineers should be involved in product decisions from the beginning, not just implementation",
+    "Everyone on the team should talk to users, not just researchers",
+    "Weird inside jokes and culture quirks are essential for high-performing teams"
+  ],
+  "actionable_takeaways": [
+    "Replace your next PRD with a working prototype",
+    "Share one piece of work-in-progress with stakeholders this week",
+    "Create a team Slack emoji or inside joke to build culture",
+    "Invite engineers to your next design review session",
+    "Require all team members to attend at least 50% of user research sessions",
+    "Start prototyping culture by encouraging engineers to code their 'what-ifs'",
+    "Build a single vision artifact instead of feature-by-feature documentation",
+    "Identify and recruit believers for your project rather than trying to convince skeptics",
+    "Share progress videos in Slack channels to build excitement",
+    "Plan a celebration or award ceremony for your next product launch"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Product Storytelling: Pitch & Build 0-1 Products at Your Company (Maven course)",
+      "context": "Mihika's cohort-based course that goes deeper into these topics, mentioned as starting March 31st"
+    },
+    {
+      "title": "FigJam",
+      "context": "Recommended for quick wireframing and collaborative ideation sessions"
+    },
+    {
+      "title": "Figma AI-assisted features",
+      "context": "Mentioned as lowering barriers to prototyping and getting to first drafts quickly"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-ship-like-a-startup",
+    "input_tokens": 5511,
+    "output_tokens": 3049,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

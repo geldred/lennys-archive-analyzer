@@ -1,0 +1,135 @@
+{
+  "episode_title": "Which companies produce the best product managers",
+  "episode_date": "2025-03-18",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "career development",
+      "startup analysis",
+      "PM recruitment"
+    ],
+    "background": "Product advisor and newsletter author who analyzes product management careers and company performance, with data partnership from Live Data Technologies"
+  },
+  "core_topics": [
+    "Product manager career development",
+    "Company analysis for PM growth",
+    "Founder success rates by company",
+    "PM career acceleration metrics",
+    "Product leadership development",
+    "Company comparison methodology"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Multi-dimensional Company Evaluation Framework",
+      "description": "A framework that triangulates multiple data points to evaluate which companies produce the best PMs, including founder creation rates, career advancement metrics, and leadership development",
+      "application": "Used to assess companies across four key dimensions: rate of internal promotions, rate of external promotions, time to promotion, and time to reach leadership positions",
+      "evidence": "Building on our analysis in the previous edition and adding four new data points, below we've triangulated which companies' alumni PMs create the biggest inflection in the career of their PMs by looking at: 1. Rate of PMs getting promoted within the company 2. Rate of alumni PMs getting promoted after leaving 3. The average time to promotion after leaving 4. The average time to reach a leadership position",
+      "source_attribution": "Lenny Rachitsky and Live Data Technologies"
+    },
+    {
+      "name": "Founder Success Proxy Model",
+      "description": "A framework that uses Series A fundraising as a proxy for measuring successful entrepreneurship, distinguishing between starting a company and building a successful venture-scale business",
+      "application": "Applied to measure which companies produce not just founders, but successful founders who can build venture-scale companies",
+      "evidence": "Based on the data we have available to us, the best proxy we found for measuring 'successful' was to look at which companies have gone on to raise a Series A. Yes, some founders choose to stay bootstrapped and never raise money, and raising a Series A doesn't mean you're successful, but it's a simple way to zero in on founders aiming to build large venture-scale companies.",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Stripe PMs optimize for joining high-impact companies rather than traditional career advancement",
+      "reasoning": "Despite Stripe's reputation for excellent PMs, they don't rank highly in traditional career metrics because their alumni choose to join rocketship companies as star PMs rather than climbing corporate ladders or starting companies",
+      "context": "Analysis of why Stripe PMs didn't score higher in the rankings despite their strong reputation",
+      "evidence": "It turns out Stripe's PMs get hired to be star PMs at rocketship companies. Instead of starting their own companies or climbing the ladder, they go on to become key PMs at top companies like OpenAI, Anthropic, Mercury, Adyen, Scale, etc.",
+      "applicability": "Companies looking to hire experienced PMs and understanding different career optimization strategies"
+    },
+    {
+      "insight": "Fintech companies excel at developing entrepreneurial PMs",
+      "reasoning": "Multiple fintech companies (Chime, Palantir, Revolut, N26, Coinbase) appear consistently in top rankings for both founder creation and career acceleration",
+      "context": "Pattern recognition across the data showing fintech's strength in PM development",
+      "evidence": "Revolut and Nubank are tied for second place, both ranking in the top 10 in three different categories. Fintech? More like Win-tech.",
+      "applicability": "PMs considering fintech as a career accelerator and companies wanting to understand industry patterns"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Founder creation rates by company",
+      "details": "Palantir leads with over 33% of PM alumni starting companies, followed by Intercom at 18%, with specific benchmarks for each company",
+      "evidence": "Over a third of their PMs have started a company. Intercom comes in second, at over 18% (almost one in every five alumni PMs!)",
+      "metrics_mentioned": [
+        "33% of Palantir PMs start companies",
+        "18% of Intercom PMs start companies",
+        "20% of Chime PM alumni raise Series A",
+        "10% of Ramp, Airbnb, and Notion PMs start companies"
+      ]
+    },
+    {
+      "topic": "Series A success rates for PM founders",
+      "details": "Chime leads with 20% of PM alumni raising Series A, followed by Scale, Palantir, and Faire at around 15%",
+      "evidence": "Over 20% (one in five) of Chime's PM alumni go on to not just start a company but also raise a Series A. Scale, Palantir, and Faire aren't too far behind, at around 15%.",
+      "metrics_mentioned": [
+        "20% of Chime PM alumni raise Series A",
+        "15% for Scale, Palantir, and Faire"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Intercom provides the most well-rounded PM development across all career dimensions",
+      "context": "Analysis of which companies accelerate PM careers most effectively",
+      "evidence": "Intercom dominates. It's the only company to rank in the top 10 on all four dimensions (1st in promotions internally, 5th in promotions externally, 7th in fastest to promotion, and 9th in fastest rise to leadership).",
+      "level": "general"
+    },
+    {
+      "lesson": "Different companies optimize for different career outcomes - some for entrepreneurship, others for traditional advancement",
+      "context": "Understanding why certain reputable companies don't rank highly in traditional metrics",
+      "evidence": "It's interesting how many Stripe PM alumni go to earlier-stage companies and not to big tech companies (e.g. Google, Microsoft, Amazon, Meta). That may also explain why they see less career advancement on paper.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Fintech PM Development Excellence",
+      "description": "Fintech companies consistently appear in top rankings across multiple PM development metrics, suggesting industry-specific factors that accelerate PM growth",
+      "evidence": "Revolut and Nubank are tied for second place, both ranking in the top 10 in three different categories. Fintech? More like Win-tech.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "High Founder Creation Rate Companies",
+      "description": "Certain companies (Palantir, Intercom, Dropbox, Plaid) create cultures or provide experiences that drive PM alumni toward entrepreneurship at much higher rates than average",
+      "evidence": "Over a third of their PMs have started a company. Intercom comes in second, at over 18% (almost one in every five alumni PMs!)",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Stripe PMs, despite their excellent reputation, don't rank highly in traditional career advancement metrics because they optimize for joining high-impact companies rather than climbing corporate ladders",
+    "Palantir produces the highest rate of PM founders (over 33%) despite not being commonly thought of as an entrepreneurship training ground",
+    "Series A fundraising is used as a proxy for founder success, acknowledging that some successful founders choose to bootstrap"
+  ],
+  "actionable_takeaways": [
+    "Target Palantir, Intercom, Dropbox, Plaid, N26, Revolut, Duolingo, Uber, LinkedIn, or Coinbase if your goal is to start your own company",
+    "Consider Chime, Scale, Palantir, Faire, Dropbox, Robinhood, Stripe, Block/Square, Coinbase, or Salesforce if you want to build a venture-scale company",
+    "Apply to Intercom, Revolut, Nubank, N26, Palantir, Deel, HubSpot, Discord, Block/Square, Faire, Chime, or Cruise for the best PM education and career acceleration",
+    "Look at eBay, Intercom, N26, Palantir, Notion, Revolut, Intuit, PayPal, or Dropbox if you want to become a product leader",
+    "Focus on the past 10 years of company data rather than entire company history when evaluating PM development track records"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Live Data Technologies",
+      "context": "Data partner that provided the PM alumni analysis and career tracking data used throughout the study"
+    },
+    {
+      "title": "Lenny's previous deep dive on PM career acceleration",
+      "context": "Referenced as foundational research that this analysis builds upon with four additional data points"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__which-companies-produce-the-best-product-managers",
+    "input_tokens": 4026,
+    "output_tokens": 2252,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

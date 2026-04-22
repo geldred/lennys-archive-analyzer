@@ -1,0 +1,180 @@
+{
+  "episode_title": "What is good monthly churn",
+  "episode_date": "2022-02-08",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Experts",
+    "role": "Various growth experts and Patrick Campbell (CEO of ProfitWell)",
+    "expertise_areas": [
+      "SaaS metrics",
+      "Growth",
+      "Retention",
+      "Churn analysis",
+      "Product analytics"
+    ],
+    "background": "Collection of insights from leading growth practitioners including experts from Dropbox, Miro, Grammarly, MasterClass, and ProfitWell's dataset of 13,000 SaaS companies"
+  },
+  "core_topics": [
+    "Monthly churn benchmarks",
+    "SaaS retention metrics",
+    "B2B vs B2C churn differences",
+    "Price point impact on churn",
+    "Cohort-based retention",
+    "Net revenue retention",
+    "Growth metrics optimization"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Monthly Churn Benchmarks by Business Type",
+      "description": "Specific churn rate ranges that define GOOD and GREAT performance for different SaaS business models",
+      "application": "For B2C SaaS: 3-5% monthly churn is GOOD, <2% is GREAT. For B2B SMB + Mid-Market: 2.5-5% is GOOD, <1.5% is GREAT. For B2B Enterprise: 1-2% is GOOD, <0.5% is GREAT",
+      "evidence": "For B2C SaaS: Between 3% and 5% monthly churn is GOOD, and less than 2% is GREAT. For B2B SMB + Mid-Market: Between 2.5% and 5% is GOOD, and less than 1.5% is GREAT. For B2B Enterprise: Between 1% and 2% is GOOD, and less than 0.5% is GREAT",
+      "source_attribution": "Synthesized from growth expert surveys and ProfitWell's dataset of 13,000 SaaS companies"
+    },
+    {
+      "name": "Price Point Churn Correlation",
+      "description": "Monthly churn rates decrease as average revenue per customer increases, with specific benchmarks for each price tier",
+      "application": "Use price point to set appropriate churn expectations: higher-priced products should have significantly lower churn rates",
+      "evidence": "The higher the price point, the lower you should expect the target churn. Acceptable churn at the highest B2B price points is very low—below 0.35% at $5K+",
+      "source_attribution": "Adam Grenier and Patrick Campbell analysis"
+    },
+    {
+      "name": "Churn Component Analysis",
+      "description": "Break down churn into intentional vs involuntary, and soft vs hard churn to identify specific improvement areas",
+      "application": "Model churn between (1) intentional and involuntary churn and (2) soft and hard churn to identify where percentage points are being lost",
+      "evidence": "Churn should always be modeled between (1) intentional and involuntary churn and (2) soft and hard churn... Where I see companies losing meaningful percentage points is in overlooking involuntary churn—good data instrumentation can flag these events, like credit card declined, forgot password, connection errors",
+      "source_attribution": "Crystal Widjaja"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Monthly churn tells you how many new users you need to acquire each month to continue growing",
+      "reasoning": "If you're losing X% of users each month, you need to acquire more than X% new users to maintain growth. This creates a clear acquisition target based on retention performance.",
+      "context": "Planning growth strategy and balancing acquisition vs retention investments",
+      "evidence": "it tells you how many new users you need to bring in each month in order to continue to grow. Losing 2% of users each month? Grow by over 2% and you're 📈",
+      "applicability": "All subscription businesses tracking monthly churn"
+    },
+    {
+      "insight": "Early-stage companies should prioritize cohort retention over monthly churn for strategic decisions",
+      "reasoning": "Monthly churn blends new and existing users and hides long-term patterns, while cohort retention reveals true product-market fit and sustainable growth potential",
+      "context": "Choosing which retention metrics to focus on for product development and investment decisions",
+      "evidence": "you should generally spend your time focusing on cohort retention and net revenue retention instead of monthly churn—because monthly churn blends new and existing users and hides what's really going on long-term",
+      "applicability": "Early-stage SaaS companies building toward product-market fit"
+    },
+    {
+      "insight": "Revenue retention matters more than customer retention in SMB/Mid-Market SaaS",
+      "reasoning": "Smaller businesses have inherently higher churn rates due to business failure and switching, but expansion revenue from growing customers can offset logo churn",
+      "context": "SaaS businesses serving small to medium businesses with expansion opportunities",
+      "evidence": "In SMB/Mid-Market SaaS especially, revenue retention is much more important than customer retention... Net revenue retention can look very healthy even with low logo retention in these businesses",
+      "applicability": "B2B SaaS companies with expansion revenue models serving SMB/Mid-Market"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Monthly churn benchmarks by business model",
+      "details": "Specific percentage ranges for different SaaS business types based on 13,000 company dataset",
+      "evidence": "For B2C SaaS: Between 3% and 5% monthly churn is GOOD, and less than 2% is GREAT. For B2B SMB + Mid-Market: Between 2.5% and 5% is GOOD, and less than 1.5% is GREAT. For B2B Enterprise: Between 1% and 2% is GOOD, and less than 0.5% is GREAT",
+      "metrics_mentioned": [
+        "3-5% B2C good",
+        "<2% B2C great",
+        "2.5-5% B2B SMB good",
+        "<1.5% B2B SMB great",
+        "1-2% enterprise good",
+        "<0.5% enterprise great"
+      ]
+    },
+    {
+      "topic": "First month churn patterns",
+      "details": "New user churn in first month is always steepest and varies dramatically by company",
+      "evidence": "New user churn in the first month is always the steepest, normally ranges from 5% to 50%, and happens for a number of reasons",
+      "metrics_mentioned": [
+        "5-50% first month churn range"
+      ]
+    },
+    {
+      "topic": "Annual churn impact calculation",
+      "details": "How monthly churn translates to annual customer base turnover",
+      "evidence": "with an 8% monthly churn, you'll lose almost two-thirds of your users each year. Even with a 4% monthly churn, you're rebuilding a third of your users base year after year",
+      "metrics_mentioned": [
+        "8% monthly = 67% annual churn",
+        "4% monthly = 33% annual churn"
+      ]
+    },
+    {
+      "topic": "Cohort retention benchmarks at 6 months",
+      "details": "User retention percentages by business type at the 6-month mark",
+      "evidence": "Consumer Social: ~25% is GOOD, ~45% is GREAT. Consumer Transactional: ~30% is GOOD, ~50% is GREAT. Consumer SaaS: ~40% is GOOD, ~70% is GREAT. SMB/Mid-Market SaaS: ~60% is GOOD, ~80% is GREAT. Enterprise SaaS: ~70% is GOOD, ~90% is GREAT",
+      "metrics_mentioned": [
+        "25-45% consumer social",
+        "30-50% consumer transactional",
+        "40-70% consumer SaaS",
+        "60-80% SMB SaaS",
+        "70-90% enterprise SaaS"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on the most important metrics for your business model rather than trying to optimize everything",
+      "context": "Choosing between different retention metrics and understanding which ones matter most for strategic decisions",
+      "evidence": "For B2C SaaS, you'll want to focus primarily on cohort-based retention. I would only look at monthly churn to see how much you need to maintain new user acquisition to keep up growth",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Churn improvement over time with business maturity",
+      "description": "Monthly churn rates naturally decrease as businesses age due to longer-tenured customers pulling down the average",
+      "evidence": "Monthly churn on subscriber base decreases with age of the business as long-haul subs pull that number down",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Unit economics tolerance for higher churn",
+      "description": "Companies with low customer acquisition costs can sustain higher churn rates if acquisition channels are efficient",
+      "evidence": "If you can acquire new users cheaply (e.g. through SEO, WOM, or virality), you can afford to lose more users",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Early activation and onboarding quality directly impacts churn",
+      "description": "Poor onboarding in the first 1-3 months can be attributed to activation failure rather than product-market fit issues",
+      "evidence": "You can often attribute month 1-3 churn to be failure of activation/onboarding. This can vary a lot across companies, and even within the same company by channel and funnel"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "High churn can be acceptable if you have low customer acquisition costs and efficient acquisition channels",
+    "Monthly churn is less important than cohort retention for most strategic decisions",
+    "Revenue retention matters more than customer retention in SMB/Mid-Market SaaS",
+    "B2C SaaS has much less variance in achievable churn rates compared to B2B"
+  ],
+  "actionable_takeaways": [
+    "Benchmark your monthly churn against the specific ranges for your business type and price point",
+    "Break down churn into intentional vs involuntary, and soft vs hard components to identify improvement areas",
+    "Use monthly churn to calculate how much new user acquisition you need each month to maintain growth",
+    "Focus on cohort-based retention over monthly churn for long-term strategic decisions",
+    "Implement better data instrumentation to catch involuntary churn events like credit card declines",
+    "For B2C products, aim for sub-2% monthly churn regardless of price point",
+    "For enterprise B2B products charging $5K+ monthly, target below 0.35% monthly churn"
+  ],
+  "recommended_resources": [
+    {
+      "title": "ProfitWell benchmarks tool",
+      "context": "Recommended by Patrick Campbell for getting benchmarks custom-tailored to your own data"
+    },
+    {
+      "title": "How to increase your retention (Lenny's Newsletter)",
+      "context": "Referenced as essential reading for companies with higher than benchmark churn"
+    },
+    {
+      "title": "Thread by Dan Hockenmaier on low retention tolerance",
+      "context": "Explains why low retention for businesses like Shopify and Twitter can be acceptable"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__what-is-good-monthly-churn",
+    "input_tokens": 6332,
+    "output_tokens": 2862,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

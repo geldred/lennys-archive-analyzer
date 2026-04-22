@@ -1,0 +1,170 @@
+{
+  "episode_title": "Taking control of your career | Ethan Evans (Amazon)",
+  "episode_date": "2024-01-14",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Ethan Evans",
+    "role": "Former VP at Amazon, Executive Coach, Course Creator",
+    "expertise_areas": [
+      "career development",
+      "leadership",
+      "executive coaching",
+      "product management",
+      "team building",
+      "innovation"
+    ],
+    "background": "Spent 15 years at Amazon as VP, helped invent and run Prime Video, Amazon Appstore, Prime Gaming, and Twitch Commerce (billion-dollar business). Led global teams of 800+, helped draft Amazon's ownership leadership principle, holds 70+ patents. Now focuses on executive coaching and courses for career advancement."
+  },
+  "core_topics": [
+    "The Magic Loop career framework",
+    "Career progression and getting unstuck",
+    "Handling major failures and crises",
+    "Amazon leadership principles and culture",
+    "Systematic invention and innovation",
+    "Interview strategies and hiring",
+    "Leadership transition from senior manager to executive"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "The Magic Loop",
+      "description": "A 5-step framework for career growth: 1) Do your current job well, 2) Ask your boss how you can help, 3) Do whatever they ask, 4) Align your goals with helping them ('I'd like to learn X skill, is there something you need that would help me learn that?'), 5) Repeat the loop",
+      "application": "Works for career advancement in almost any circumstance, even with difficult managers. Creates partnership between employee and manager based on mutual benefit.",
+      "evidence": "People were writing back in and saying, 'How do I turn this off? I'm in over my head now. My boss has asked me to do all these cool things, and I feel like I can't catch up, and I've already been promoted once'",
+      "source_attribution": "Ethan Evans"
+    },
+    {
+      "name": "Systematic Invention Process",
+      "description": "Innovation framework requiring: 1) Be an expert in your domain, 2) Spend dedicated time thinking (2 hours monthly), 3) Combine two existing things in new ways rather than creating something completely new",
+      "application": "Block dedicated invention time away from devices, focus on specific problems, look for ways to combine existing solutions",
+      "evidence": "People think invention takes all this time, but you only need two hours once a month. The thing is, once you have one good idea, it often takes years to express that",
+      "source_attribution": "Ethan Evans, influenced by Amazon's invention culture"
+    },
+    {
+      "name": "Crisis Management Protocol",
+      "description": "When facing major failure: 1) Own it completely, 2) Prioritize and communicate proactively with regular updates, 3) Work intensively to fix the problem, 4) Take it offline/meet in person when possible",
+      "application": "Used when major systems fail or you've disappointed senior leadership. Focuses on rebuilding trust incrementally.",
+      "evidence": "I'm trying to rebuild trust one hour at a time, and avoid having three or four levels of management all come in and start helping",
+      "source_attribution": "Ethan Evans"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Surprise launches often surprise you with what doesn't work",
+      "reasoning": "Amazon traditionally loved surprise launches to avoid vaporware perception, but this prevents adequate beta testing and feedback loops",
+      "context": "Learning from the Amazon Appstore launch failure",
+      "evidence": "The biggest thing I learned with surprise launches is that you're surprised by what doesn't work",
+      "applicability": "Any product launch, especially complex technical products"
+    },
+    {
+      "insight": "Fear the New York Times headline as a decision-making filter",
+      "reasoning": "At scale, mistakes become public and damage company reputation. Leaders must consider public impact of decisions",
+      "context": "High-stakes product launches at major companies",
+      "evidence": "As a leader, I had to think, is what I'm doing going to generate a New York Times headline? Because if it is, I'd better be really careful",
+      "applicability": "Leaders at companies with significant public visibility"
+    },
+    {
+      "insight": "Innovation is mostly optimization and incremental improvement, not breakthrough ideas",
+      "reasoning": "Base ideas are rare but valuable; most innovation work happens in making ideas real and continuously better",
+      "context": "Amazon's approach to products like Prime and Kindle",
+      "evidence": "Prime is still getting better and still being worked on. It's a 20 some year old idea. The Kindle, a decades old idea now still getting better",
+      "applicability": "Mature products and established companies"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Career growth velocity through The Magic Loop",
+      "details": "One person went from being laid off to $30,000 raise offer to even better job within a year. Another grew from SDE II (L5) to VP managing 800 people over 8 years",
+      "evidence": "He went from a mid-level engineer to an executive with a team of 800 people. Now he was a very hard worker, but over this eight years we just saw all this progress",
+      "metrics_mentioned": [
+        "$30,000 raise",
+        "800 people team size",
+        "8 years growth timeline"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Managers help those who help them - it's basic human nature",
+      "context": "Why The Magic Loop works as a career advancement strategy",
+      "evidence": "The social engineering's here is just the simple, 'You help me, I'll help you.' It doesn't have to be exploitative, it's just we help those people who help us",
+      "level": "general"
+    },
+    {
+      "lesson": "Senior managers get stuck because the skills that got them there won't get them to director level",
+      "context": "Common career plateau at senior manager level",
+      "evidence": "You can get as far as senior manager by being really strong in your function and being really good at getting things done. As a director, and as a VP beyond that, it becomes much more about influence, coordination with others, and letting go of being in all the details yourself",
+      "level": "manager"
+    },
+    {
+      "lesson": "Start practicing next-level skills before you get promoted",
+      "context": "How to break through senior manager plateau",
+      "evidence": "Start working with your leadership on, where can I take on a strategic project? How can I become more of an inventor? How do you make yourself the person who will be chosen out of the eight?",
+      "level": "manager"
+    },
+    {
+      "lesson": "You can dig out of any career hole if you manage it right",
+      "context": "Recovery from major public failure",
+      "evidence": "If I can get away with publicly failing one of the richest and most famous inventors on earth, and then get promoted and finish my career at Amazon very successfully, you can dig out of any hole",
+      "level": "general"
+    },
+    {
+      "lesson": "Appearance and enthusiasm are the top two interview factors",
+      "context": "What matters most in job interviews after 2,500+ interviews conducted",
+      "evidence": "There's a lot of evidence that suggests that the number one and two factors in any interview are appearance and enthusiasm",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Management choke points during economic constraints",
+      "description": "In slower growth periods, fewer new director/VP roles are created, leading to more competition and lateral movement or departures",
+      "evidence": "Her two peers were let go and she was given their teams... her boss had been told, 'You have too many senior managers for the size of your organization'",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Leadership principles as cultural scalers",
+      "description": "Carefully crafted principles that get studied word-by-word become behavioral guides for massive organizations",
+      "evidence": "Because Amazon has one and a half million employees who live by these leadership principles, it's probably the most impactful thing I've ever written",
+      "stage": "mature"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Remote work will triumph over office work long-term because offices have had 300 years to improve while remote work is only a few years old",
+    "Most business should be done on handshakes and trust rather than contracts and NDAs",
+    "Speed matters more than perfection in competitive environments - being quick is necessary, being right is just good"
+  ],
+  "actionable_takeaways": [
+    "Block 2 hours monthly for dedicated invention time - get away from devices and focus on combining existing solutions",
+    "Ask your manager 'What can I do to help you?' - very few people do this and it sets you apart",
+    "When facing crisis, send proactive updates every hour to rebuild trust incrementally",
+    "Practice next-level skills before getting promoted - take on strategic projects and show executive behaviors",
+    "In interviews, focus on impact and business outcomes, not just tasks completed",
+    "Use 'fear the New York Times headline' as a decision filter for high-stakes choices",
+    "Apply bias for action principle - many decisions are reversible, so prioritize speed over perfection"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Decisive by Chip and Dan Heath",
+      "context": "Ethan's #1 book recommendation for better decision-making in career and personal life"
+    },
+    {
+      "title": "Leadership and Self Deception by Arbinger Institute",
+      "context": "About recognizing how you contribute to interpersonal problems while blaming others"
+    },
+    {
+      "title": "The Almanack of Naval Ravikant",
+      "context": "Recipe for success while loving what you do - 'no one can be a better version of you'"
+    },
+    {
+      "title": "What Got You Here Won't Get You There by Marshall Goldsmith",
+      "context": "Classic book on how traits that get you to one level won't get you to the next"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__ethan-evans-20",
+    "input_tokens": 21564,
+    "output_tokens": 2510,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

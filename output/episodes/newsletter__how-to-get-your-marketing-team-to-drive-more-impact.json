@@ -1,0 +1,162 @@
+{
+  "episode_title": "How to get your marketing team to drive more impact",
+  "episode_date": "2022-09-27",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Emily Kramer",
+    "role": "Marketing advisor and founder of MKT1, former marketing leader at Asana, Carta, Ticketfly, and Astro",
+    "expertise_areas": [
+      "B2B marketing",
+      "marketing operations",
+      "cross-functional collaboration",
+      "startup marketing",
+      "growth marketing"
+    ],
+    "background": "Built and led marketing teams at Asana, Carta, Ticketfly, and Astro (acquired by Slack). Created the GACCS framework for marketing alignment. Currently runs MKT1 newsletter, advises startups, and operates an early-stage fund focused on marketing."
+  },
+  "core_topics": [
+    "Marketing team effectiveness",
+    "Cross-functional collaboration between product and marketing",
+    "Marketing brief framework (GACCS)",
+    "Marketing prioritization and alignment",
+    "Areas of responsibility (AORs) system",
+    "Marketing foundation building"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "GACCS Framework",
+      "description": "A 5-part marketing brief framework covering Goals, Audience, Creative, Channels, and Stakeholders to drive alignment and prevent wasted marketing work",
+      "application": "Use before starting any marketing project longer than a tweet - campaigns, blog posts, events, etc. Share with stakeholders early for buy-in and feedback",
+      "evidence": "If OKRs help you define your goals, GACCS helps you hit your goals. GACCS is a simple yet flexible framework for writing a marketing brief. It's a common language to get buy-in and alignment on marketing work.",
+      "source_attribution": "Emily Kramer"
+    },
+    {
+      "name": "Areas of Responsibility (AORs)",
+      "description": "A shared list system that provides extreme clarity on who owns what across teams, especially useful for marketing's many subfunctions",
+      "application": "Create granular ownership lists where only one person owns each area. Update regularly with role changes. Include cross-team collaborators when multiple teams are involved",
+      "evidence": "With AORs, there is extreme clarity on who owns what. I know exactly who to Slack when I need to collaborate, who to invite to the kickoff, and who to ask for help.",
+      "source_attribution": "Emily Kramer, learned at Asana"
+    },
+    {
+      "name": "Marketing Mileage",
+      "description": "Taking one content idea or marketing asset and expanding, repurposing to various formats, or using the same research to create multiple pieces of content",
+      "application": "For time-consuming work, ensure you can get mileage out of ideas rather than creating one-off assets",
+      "evidence": "Mileage is my term for taking one content idea or marketing asset and expanding upon it, repurposing it to various formats, and/or using the same research to create a new piece of content.",
+      "source_attribution": "Emily Kramer"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Marketing work often fails because it lacks clear goals, audience definition, and distribution strategy rather than poor execution",
+      "reasoning": "The six main reasons marketing misses the mark are systemic issues around planning and alignment: no goal, no prioritization, created for no one, doesn't stand out, no distribution, experts excluded",
+      "context": "Cross-functional tension between product and marketing teams due to perceived low-impact marketing work",
+      "evidence": "To break this down more, here's why marketing work often misses the mark: No goal... No prioritization... Created for no one... The work doesn't stand out... No distribution... Experts were excluded",
+      "applicability": "All companies with marketing teams, especially those experiencing product-marketing alignment issues"
+    },
+    {
+      "insight": "Marketing should always add value for the audience - if you can't make something better than what exists, don't make it",
+      "reasoning": "Just like products need differentiation, marketing content needs a unique point of view to justify the investment of time and resources",
+      "context": "Content creation and marketing asset development decisions",
+      "evidence": "My rule of thumb: Marketing should always add value for your audience. If you don't have anything unique to say or can't make a piece of content that is better than what already exists on the topic, don't make it.",
+      "applicability": "All content marketing and campaign development across company stages"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Marketing goal setting and OKR alignment",
+      "details": "Marketing work should ladder up to higher-level OKRs with clear success metrics. Examples include conversion rate improvements, lead generation targets, and brand positioning goals",
+      "evidence": "Support OKR: Increase free-to-paid conversion from x% to y%; Demo product to 100 leads at event and drive 20% to schedule a meeting; Support our overall story that we have the best benchmarks for people teams",
+      "metrics_mentioned": [
+        "free-to-paid conversion rates",
+        "lead generation numbers",
+        "meeting conversion rates"
+      ]
+    },
+    {
+      "topic": "Distribution planning for marketing assets",
+      "details": "Distribution is as important as creation. Need channel/message fit and multiple distribution channels planned before creating content",
+      "evidence": "Distribution is just as important as, if not more important than, what you are creating. If no one is going to see it, all the time you've spent making it is useless. Plus, where work will be distributed impacts what you make—you need to get channel/message fit.",
+      "metrics_mentioned": [
+        "SEO keyword rankings"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "The most valuable framework for marketing leadership isn't deep expertise but systematic alignment processes",
+      "context": "Emily's experience leading marketing teams across multiple companies",
+      "evidence": "My biggest secret to running an effective marketing team isn't my depth of marketing expertise and skills. It's this simple 5-part marketing brief.",
+      "level": "director"
+    },
+    {
+      "lesson": "Spending 10+ minutes on pre-work planning saves hours of back-and-forth later",
+      "context": "Time investment in writing GACCS briefs before starting projects",
+      "evidence": "You might think you are too busy to do the pre-work of writing a GACCS, and at first it does take a bit of time to get into the habit. But pretty soon, it becomes the most valuable 10+ minutes you spend on a project or task—it can save you hours of time on back-and-forth later.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Marketing Foundation Before Execution",
+      "description": "Establish shared understanding of OKRs, ideal customer personas, addressable market, overall story, and primary growth levers before executing marketing tactics",
+      "evidence": "If you are struggling to write a GACCS, it might mean you don't have alignment on your marketing foundation. Your marketing foundation includes having a shared understanding of OKRs or goals, ideal customer personas (ICPs), your addressable market, your overall story, and your primary growth levers.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Cross-functional Stakeholder Inclusion",
+      "description": "Loop in relevant stakeholders early in the process with clear context rather than excluding them or including them too late",
+      "evidence": "The time spent building great relationships with other teams is useless if they feel left out of the loop and alienated from your work—a GACCS is an easy way to loop them in.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Context-driven feedback over subjective criticism",
+      "description": "Frame feedback in terms of the stated goals and audience rather than personal preferences",
+      "evidence": "Feedback becomes less subjective when you are responding to the GACCS. 'Given my recent customer interviews, I don't think this will resonate with the stated audience' is better feedback for 'This content is bad.'"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Much of the work marketers produce is a waste of time, but this stems from lack of alignment rather than bad intentions or lazy marketers",
+    "Complex systems and processes never solve marketing effectiveness problems - simple alignment frameworks do",
+    "Job titles aren't useful for internal collaboration - specific area ownership is more important",
+    "Everyone thinks they're a marketer, which creates overwhelming input that needs systematic prioritization"
+  ],
+  "actionable_takeaways": [
+    "Use the GACCS template before starting any marketing project longer than a tweet",
+    "Share GACCS with stakeholders before beginning work to get early buy-in and feedback",
+    "Create an Areas of Responsibility (AORs) spreadsheet with granular ownership where only one person owns each area",
+    "Establish marketing foundation elements: OKRs, ideal customer personas, brand story, content pillars, and distribution channel inventory",
+    "Put GACCS at the top of every working document and pin to relevant Slack channels",
+    "Ask stakeholders to 'get out of your way' after GACCS buy-in rather than requiring constant check-ins",
+    "Plan for 'mileage' - how to repurpose and expand on marketing assets across multiple formats and channels"
+  ],
+  "recommended_resources": [
+    {
+      "title": "GACCS Template (Google Doc)",
+      "context": "Emily's template with examples for implementing the GACCS framework"
+    },
+    {
+      "title": "Areas of Responsibility Spreadsheet Template",
+      "context": "Template for creating AORs lists with marketing responsibilities examples"
+    },
+    {
+      "title": "MKT1 Newsletter",
+      "context": "Emily's newsletter on building effective B2B marketing functions"
+    },
+    {
+      "title": "'Give Away Your Legos' by Molly Graham",
+      "context": "Further reading on scaling startup operations"
+    },
+    {
+      "title": "RACI model by James Everingham",
+      "context": "Related framework for decision-making clarity"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-get-your-marketing-team-to-drive-more-impact",
+    "input_tokens": 6171,
+    "output_tokens": 2500,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

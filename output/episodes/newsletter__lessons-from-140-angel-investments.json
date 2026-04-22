@@ -1,0 +1,189 @@
+{
+  "episode_title": "Lessons from 140+ angel investments",
+  "episode_date": "2022-01-25",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "angel investing",
+      "product strategy",
+      "growth",
+      "startup evaluation"
+    ],
+    "background": "Former Airbnb growth PM who has made 140+ angel investments over 5 years, with 12 companies growing into unicorns. Top 20 investor on AngelList platform with extensive first-party data on angel investing patterns."
+  },
+  "core_topics": [
+    "Angel investing fundamentals and getting started",
+    "Deal flow and access strategies",
+    "Startup evaluation frameworks",
+    "Power law returns in venture capital",
+    "Building relationships with other investors",
+    "Founder-investor dynamics",
+    "Investment picking vs. access trade-offs"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Investment Confidence Scoring",
+      "description": "Rating investments as OK, Good, or Great at time of investment to track picking accuracy over time",
+      "application": "Record confidence level for each investment to later analyze which ratings correlate with actual returns",
+      "evidence": "Looking back, only a third of my best investments—the companies that are on track to drive the biggest returns—I rated as Great at the time of investing.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Access vs. Picking Framework",
+      "description": "Angel investing success depends more on getting access to good deals than on perfect picking ability",
+      "application": "Focus 70% of effort on building relationships and access to hot deals, 30% on developing picking skills",
+      "evidence": "There are three parts to angel investing: capital, access, and picking. Based on my experience, access is by far the most important part.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Four Paths to Cap Table Desirability",
+      "description": "Framework for becoming someone founders want as an investor: useful knowledge, audience, signal, and reputation",
+      "application": "Choose one primary path (expertise, audience building, status building, or founder relationships) to differentiate yourself",
+      "evidence": "There are four paths to this: 1. Useful knowledge 2. Audience 3. Signal 4. Reputation",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "High-Signal vs. Low-Signal Investment Mix",
+      "description": "Portfolio construction approach balancing investments in top-tier-led rounds with contrarian bets",
+      "application": "Allocate 70% of investments to high-signal deals (top-tier fund led), 30% to low-signal opportunities with unique insight",
+      "evidence": "Most of your investments should probably go into rounds led by top-tier funds. But place maybe 30% of your bets on low-signal startups that you're very excited about",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Pain intensity is the most critical factor in startup evaluation",
+      "reasoning": "Products solving significant pain have higher retention and survival rates during economic downturns or competitive pressure",
+      "context": "When evaluating early-stage startups for investment",
+      "evidence": "Pain: How significant is the pain that this product is solving? Is it a small pain or a 'can't live without this product' pain?",
+      "applicability": "All B2B and B2C products, especially early-stage startups"
+    },
+    {
+      "insight": "Evidence of product-market fit trumps theoretical market size",
+      "reasoning": "Strong organic growth, killer testimonials, and high retention indicate real demand better than TAM calculations",
+      "context": "Distinguishing between real traction and vanity metrics",
+      "evidence": "Evidence of PMF: Is there enough reason to believe this team can solve this big pain? Is there strong organic growth, killer testimonials, or high retention?",
+      "applicability": "Seed to Series A stage companies"
+    },
+    {
+      "insight": "Focus on 18-month milestones rather than 18-year visions",
+      "reasoning": "Near-term execution ability is more predictable than long-term market evolution, and great companies must pass through basecamp first",
+      "context": "Early-stage investment evaluation",
+      "evidence": "When evaluating opportunities, angel investors should focus on the next 18 months—not the next 18 years... no great company has ever made it to the summit without successfully passing through basecamp first.",
+      "applicability": "Pre-Series A startups"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Power law distribution in angel returns",
+      "details": "Single company drove 70% of paper gains, top 4 companies drove 80% of returns across 140+ investments",
+      "evidence": "70% of my paper gains are currently from a single company (which includes three separate investments in subsequent rounds), and 80% are from just four companies.",
+      "metrics_mentioned": [
+        "70% of returns from 1 company",
+        "80% of returns from 4 companies",
+        "140+ total investments"
+      ]
+    },
+    {
+      "topic": "High-signal deal success rate",
+      "details": "Investments with top-tier lead investors show 80%+ success rate compared to broader portfolio",
+      "evidence": "Looking at my own data, over 80% of the investments I've made with high-signal investors (i.e. a top-tier investor leading it) are on track to become big successes.",
+      "metrics_mentioned": [
+        "80% success rate for high-signal deals"
+      ]
+    },
+    {
+      "topic": "Deal flow source distribution",
+      "details": "Majority of current deal flow comes from other investors rather than personal network",
+      "evidence": "Seven of my first 10 deals were in my friends' companies. The other three came from other investors sharing a deal with me. As I've gotten more active, that ratio has reversed.",
+      "metrics_mentioned": [
+        "7 of first 10 deals from friends",
+        "majority now from other investors"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Building specific expertise creates asymmetric opportunities",
+      "context": "Transitioning from operator to investor requires developing unique value proposition",
+      "evidence": "Money is cheap now, so you have to have something other than money to get access. The best thing to have is unique expertise that founders want access to.",
+      "level": "general"
+    },
+    {
+      "lesson": "Founder NPS scores compound over time in unexpected ways",
+      "context": "Long-term relationship building with entrepreneurs",
+      "evidence": "Founder NPS scores matter a lot. You may not see the value of being a service-oriented investor in the short run, but over the long run it compounds and the results show up in the most unexpected ways.",
+      "level": "general"
+    },
+    {
+      "lesson": "Start with small checks to build experience and confidence",
+      "context": "Beginning angel investing career",
+      "evidence": "Don't be afraid to start with little/no money. My first few checks were $3K and $5K, and that's only after I got the courage to even ask. Those investments gave me experience and courage to meet and invest in more founders.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Co-founder chemistry as primary success factor",
+      "description": "Prior working relationships and trust between co-founders matter more than market factors in early stages",
+      "evidence": "Co-founder chemistry, prior working relationship, and trust are more important than anything else (market, TAM, product-market fit, etc.) in the early stages.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Reference network effect for angel investors",
+      "description": "Value-add angels get referred by existing portfolio companies to other founders in their networks",
+      "evidence": "A significant portion of my deal flow comes from existing founders in my portfolio who are referring other founders in their network to me. Many founders reach out to friends asking, 'Who are the angel investors you took money from and have been the most helpful?'",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Angel investors should broadly index into every credible deal rather than trying to pick winners",
+    "Following social proof and hot deals is actually a winning strategy in private markets unlike public markets",
+    "Most B2C big winners are not 'hot' at the seed stage, showing low predictability",
+    "The bar for being value-add as an angel is surprisingly low - helping hire one engineer puts you in top 0.01%",
+    "Access to deals matters more than picking ability for angel investors"
+  ],
+  "actionable_takeaways": [
+    "Record confidence level (OK/Good/Great) for each investment to track picking accuracy over time",
+    "Build relationships with 3-5 active angel investors and share all deal flow with them",
+    "Send weekly emails to angel friends sharing deals you're evaluating with URLs and short descriptions",
+    "Join AngelList syndicates to see deal evaluation processes and start with small amounts",
+    "Cold outreach to founders of products you love asking about investment opportunities",
+    "Make it known to smart friends that you want to back them if they start something",
+    "Focus evaluation on pain intensity first, then evidence of PMF rather than theoretical TAM",
+    "Plan budget to invest in at least 30 companies to have shot at hitting rocket ships",
+    "Allocate 70% to high-signal deals led by top-tier funds, 30% to contrarian bets",
+    "Ask founders if they want more great angels when you decide to invest"
+  ],
+  "recommended_resources": [
+    {
+      "title": "How to Angel Invest, Part 1 by Naval",
+      "context": "Foundational reading on angel investing philosophy"
+    },
+    {
+      "title": "Angel: How to Invest in Technology Startups by Jason Calacanis",
+      "context": "Comprehensive book on angel investing mechanics"
+    },
+    {
+      "title": "First Round Angel Track program",
+      "context": "One of three favorite angel training programs mentioned"
+    },
+    {
+      "title": "AngelList syndicates",
+      "context": "Recommended way to start seeing deals with no upfront money commitment"
+    },
+    {
+      "title": "How to be an angel investor by Paul Graham",
+      "context": "Classic essay on angel investing fundamentals"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__lessons-from-140-angel-investments",
+    "input_tokens": 10750,
+    "output_tokens": 2634,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

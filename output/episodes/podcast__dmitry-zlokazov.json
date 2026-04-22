@@ -1,0 +1,188 @@
+{
+  "episode_title": "How Revolut trains world-class product managers: The \"local CEO\" model, raw intellect over experience, and a cultural obsession with building wow products",
+  "episode_date": "2025-05-15",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Dmitry Zlokazov",
+    "role": "Global Head of Product at Revolut",
+    "expertise_areas": [
+      "product management",
+      "fintech",
+      "team building",
+      "company scaling",
+      "product strategy"
+    ],
+    "background": "Global head of product at Revolut, a $60B fintech super app. Previously moved to UK and switched industries to join Revolut. Has conducted 400-500 product manager interviews and leads product function across the company while also leading retail business unit."
+  },
+  "core_topics": [
+    "Product manager hiring and development",
+    "The \"local CEO\" product owner model",
+    "Building wow products and user experience",
+    "Going deep on technical and customer details",
+    "Raw intellect vs experience in hiring",
+    "New product development frameworks",
+    "Organizational structure and autonomy"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Local CEO Product Owner Model",
+      "description": "Product owners act as mini-CEOs with end-to-end responsibility for their product area, with engineers and designers reporting to them as line managers while having separate functional managers",
+      "application": "Cross-functional teams are staffed with all necessary functions where the product owner is the line manager defining what needs to be done, while functional managers define how things should be built",
+      "evidence": "Product owner is always the line manager for everyone on the team, meaning product owner defines what they need to do, but then functional managers, they define how these things are need to be built",
+      "source_attribution": "Revolut's organizational structure"
+    },
+    {
+      "name": "Deep Dive Management Approach",
+      "description": "Instead of staying high-level across all projects, focus deeply on 7-10 most impactful projects while letting others operate autonomously",
+      "application": "Choose the most business-critical projects and go extremely deep - sitting with engineers, reading code, understanding root causes - while other teams operate knowing they could be scrutinized next",
+      "evidence": "We take maybe 7 or 10 projects which are most impactful for customers right now. And we go super deep into them, really, really deep sitting with engineers like reading code level",
+      "source_attribution": "Dmitry Zlokazov's management philosophy"
+    },
+    {
+      "name": "99% Rule",
+      "description": "If something is 99% done, it's closer to 0% than 100% - emphasizing that execution and launch are critical final steps",
+      "application": "Product owners must ensure complete end-to-end delivery including customer support training, marketing activation, and full rollout, not just feature completion",
+      "evidence": "If something is 99% done, it's closer to 0% rather than 100%",
+      "source_attribution": "Dmitry Zlokazov"
+    },
+    {
+      "name": "New Bets Framework",
+      "description": "Anyone can propose new product ideas by showing market opportunity, business case, competitive advantage, customer problem, and product concept with minimal bureaucracy",
+      "application": "Assemble lean teams to build first versions quickly, iterate extensively, don't scale until product is polished, then leverage 50M+ customer base for instant distribution",
+      "evidence": "Everyone can come up with a new idea. It could be a product owner, but it could be anyone, and they need to show some key important things which you usually can expect from a startup",
+      "source_attribution": "Revolut's new product development process"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Prioritize raw intellect and hunger over experience when hiring product managers",
+      "reasoning": "Experienced professionals from established companies often lack urgency to change status quo and take longer to ramp up due to domain complexity. High-intellect, hungry people without extensive experience attack problems faster and adapt better to new cultures.",
+      "context": "Hiring product managers in a fast-growing, complex fintech environment",
+      "evidence": "Revolut values way more raw intellect and this unquenched hunger to build things rather than experience",
+      "applicability": "High-growth companies, complex technical domains, companies needing rapid adaptation"
+    },
+    {
+      "insight": "Never compromise on product quality and UX even for early versions",
+      "reasoning": "When a scrappy product doesn't get traction, you can't determine if the idea is wrong or the execution is poor. By building high-quality products from the start, you eliminate execution as a variable and can focus on validating the core idea.",
+      "context": "Launching new products and features in competitive markets",
+      "evidence": "By forcing everyone to build a product that people will love, we kind of cut out this part of uncertainty. We can cut down the product in terms of functionality to just most critical features, but we will never compromise on the quality and UX and the aesthetics",
+      "applicability": "New product development, competitive markets, companies with significant user bases"
+    },
+    {
+      "insight": "Going extremely deep on details across technical, customer, and regulatory dimensions is essential for complex products",
+      "reasoning": "In complex domains like fintech, there are no obvious solutions. Understanding technical implementation, customer context, and regulatory requirements at a granular level is necessary to build products that actually work and satisfy all stakeholders.",
+      "context": "Building products in highly regulated, technically complex industries",
+      "evidence": "In our domain there are no obvious things and you need to get to the root cause of the problem really, really deep to understand what will work and what will not work",
+      "applicability": "Fintech, healthcare, enterprise software, regulated industries"
+    },
+    {
+      "insight": "Autonomy paired with deep accountability drives both scale and quality",
+      "reasoning": "Founders reviewing every screen and going deep on select projects creates a culture of high standards while allowing teams to operate independently. The threat of deep scrutiny motivates autonomous excellence.",
+      "context": "Scaling product organizations while maintaining quality and founder involvement",
+      "evidence": "The ideal position for any product owner is to be fully autonomous. And again, it doesn't mean that you will never be challenged, but if when you're challenged, you can show all the logic behind decisions you've made",
+      "applicability": "Scaling startups, founder-led companies, high-growth environments"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Customer base scaling and engagement multiplication",
+      "details": "Revolut grew from 20M to 50M customers with plans to reach 100M, while simultaneously increasing product usage per customer by surrounding them with more ecosystem products",
+      "evidence": "When I joined, we had maybe just slightly north to 20 million customers. Now we are 50 million customers. Soon we'll be at 100 million customers",
+      "metrics_mentioned": [
+        "20 million customers at join date",
+        "50 million current customers",
+        "100 million target customers",
+        "2-3x customer growth potential",
+        "10x usage growth potential"
+      ]
+    },
+    {
+      "topic": "Product portfolio scaling across markets",
+      "details": "Operating across 50 countries with 25 different currencies, launching products like joint accounts that rapidly scaled to over 1 million active users",
+      "evidence": "Joint accounts essentially an account that you could have with a significant other one was one of the recently launched feature and it grew significantly and now it has over a million active users",
+      "metrics_mentioned": [
+        "50 countries",
+        "25 different currencies",
+        "1 million active users for joint accounts"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Internal transfers from high-performing employees in other functions often become the most successful product owners",
+      "context": "Hiring and developing product talent at scale",
+      "evidence": "It's a quite substantial part of product owners who eventually become very successful by the way. So it's like a positive self-select, so it means that someone already succeeded in another role",
+      "level": "manager"
+    },
+    {
+      "lesson": "Product managers should think of themselves as builders, not just managers who delegate",
+      "context": "Defining the role and expectations for product management",
+      "evidence": "Great product owners are very hands-on. They don't think of themselves as managers who just give tasks to people and wait them to complete it. They just go and get things done",
+      "level": "IC"
+    },
+    {
+      "lesson": "The best career preparation is founding your own startup or working in early-stage companies across multiple functions",
+      "context": "Advice for accelerating product management careers",
+      "evidence": "I think that's probably the best way to boost career is to go and found something work in a startup, build things yourself or with a very small team, work in all different areas",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Extreme Organizational Flatness with Founder Involvement",
+      "description": "Founders remain deeply hands-on, reviewing every screen shipped and conducting weekly product reviews with all teams, while maintaining minimal hierarchy",
+      "evidence": "Every week they have product reviews with every team giving an opportunity to every product owner present directly to CEO and CTO",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Platform-First Architecture for Multi-Market Scaling",
+      "description": "Build scalable platform solutions from the start rather than custom solutions, enabling small teams to launch products across multiple countries efficiently",
+      "evidence": "Our credit team, they ship new products like loans or credit cards in the country literally every month. And it is just maybe 300 people... building it for 50 countries",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Obsession with building 'wow' products that customers love",
+      "description": "Focus heavily on look, feel, and emotional connection, not just functionality - making users feel cared for through extra attention to aesthetics and user experience",
+      "evidence": "We also want people to feel that we love our customers and we applied extra effort for the product to look great and feel great"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Hire for raw intellect and hunger over experience - experienced professionals often lack urgency to change status quo",
+    "Never compromise on quality even for early product versions - better to ship fewer features with high quality than many features with poor experience",
+    "Product managers should be line managers for engineers and designers, not just influencers",
+    "Going deep on 7-10 projects is more effective than staying high-level across 100 projects",
+    "If something is 99% done, it's closer to 0% than 100% complete"
+  ],
+  "actionable_takeaways": [
+    "When hiring PMs, prioritize problem-solving ability and building hunger over years of experience",
+    "Set up PM roles with real ownership - make them line managers with end-to-end responsibility",
+    "Focus deeply on your most impactful projects rather than trying to manage everything at a high level",
+    "Never ship low-quality early versions - cut features but maintain high UX standards",
+    "Build direct communication channels to customers rather than delegating all customer research",
+    "Look for PM candidates in companies that build products you admire",
+    "Consider internal transfers from high-performing employees in other functions",
+    "Establish weekly product reviews where teams present directly to leadership"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Hard Thing About Hard Things by Ben Horowitz",
+      "context": "Most recommended book for product managers - emphasizes building systematic solutions and the importance of grinding through difficult challenges"
+    },
+    {
+      "title": "Build by Tony Fadell",
+      "context": "Inspiring for product builders, especially those who see themselves as builders rather than just managers"
+    },
+    {
+      "title": "Revolut careers page",
+      "context": "400+ open positions including many product owner roles for those interested in joining"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__dmitry-zlokazov",
+    "input_tokens": 16151,
+    "output_tokens": 2932,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

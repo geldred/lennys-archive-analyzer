@@ -1,0 +1,138 @@
+{
+  "episode_title": "How to interview product managers",
+  "episode_date": "2022-03-22",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "hiring",
+      "interviewing",
+      "product strategy"
+    ],
+    "background": "Former Airbnb growth PM who now writes a popular newsletter on product management and advises companies on hiring and product strategy"
+  },
+  "core_topics": [
+    "PM interview process structure",
+    "Key PM skills to assess",
+    "Interview questions and techniques",
+    "Project-based assessments",
+    "Candidate evaluation and closing",
+    "Interview bias reduction"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "6-Step PM Interview Process",
+      "description": "A structured approach to PM interviews: recruiter screen, hiring manager screen, full-day interview (project + 1:1s), panel discussion, reference checks, and offer",
+      "application": "Use as a template for structuring PM interview processes with clear conversion rates at each stage",
+      "evidence": "1. Recruiter phone screen [30 minutes, optional] 2. Hiring manager phone screen [30 minutes] 3. A full-day interview [4-5 hours] 4. Post-interview panel discussion [30-60 minutes] 5. Reference checks 6. Make an offer",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "6 Core PM Skills Framework",
+      "description": "The essential skills to evaluate in PM interviews: Communication, Collaboration, Execution, Strategy, Impact, and Product sense",
+      "application": "Structure interview questions and assessments around these six core competencies",
+      "evidence": "There are 10 core skills of product management, but assuming you're interviewing an IC PM (i.e. not a manager), you can whittle it down to these six: 1. Communication 2. Collaboration 3. Execution 4. Strategy 5. Impact 6. Product sense",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Structured Interview Approach",
+      "description": "Standardize questions and predefined good/bad answers across all candidates to reduce bias",
+      "application": "Use consistent questions with predetermined evaluation criteria for fair candidate comparison",
+      "evidence": "Companies should rely on a structured interview that standardizes the process among candidates, eliminating much subjectivity. These interviews pose the same set of questions in the same order to all candidates, allowing clearer comparisons between them.",
+      "source_attribution": "Iris Bohnet, Harvard Business Review"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The project portion of PM interviews is the most informative component",
+      "reasoning": "It's the only time you see candidates tackle chunky new problems in action, which closely mirrors real PM work. Discussion quality often matters more than the solution itself.",
+      "context": "Many PM interview processes struggle to predict actual job performance",
+      "evidence": "I've found the project portion of the PM interview process to be the most informative component of the interview. It's the only time you'll get to see the candidate tackle a chunky new problem, be able to watch them in action, and have a discussion about it.",
+      "applicability": "All PM interview processes, regardless of company size or stage"
+    },
+    {
+      "insight": "Product sense isn't on career ladders but companies still interview for it",
+      "reasoning": "There's a disconnect between formal job requirements and what companies actually value in interviews",
+      "context": "Understanding what skills to actually test for in PM interviews",
+      "evidence": "Interestingly, product sense isn't ever on PM career ladders, but it is something that companies interview for, so I've included it in the list above.",
+      "applicability": "Companies designing PM interview processes and career frameworks"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "PM hiring funnel conversion rates",
+      "details": "Benchmark data showing conversion rates at each stage of the PM hiring process",
+      "evidence": "Here are hot-off-the-presses stats his team pulled for me, based on over 75,000 recent applications across high-growth tech companies. Takeaway: You need to talk to an average of 23 PM candidates to hire one great one.",
+      "metrics_mentioned": [
+        "23 PM candidates needed to hire one",
+        "only 13% of inbound applicants make it to first screen",
+        "About 50% should make it through recruiter screen",
+        "About 40% to 50% should make it through hiring manager screen"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Engineering managers often have no structured approach to PM interviews",
+      "context": "Many EMs wing it and develop completely different setups over time",
+      "evidence": "we EMs have no clue how to do these. At first, you wing it; by the third time, everyone has their own, completely different setup.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Interview best practices are generally anecdotal without predictive data",
+      "context": "Most people haven't validated whether their interview assumptions predict performance",
+      "evidence": "People have strong opinions about how to interview, but very few people have enough data (or have looked at their data) to know if their interview assumptions are actually predictive of performance. Interview best practices are generally anecdotal, so definitely do your own research.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "High-touch candidate closing process",
+      "description": "Treat closing candidates like closing investors with personalized demos, panel celebrations, and significant time investment",
+      "evidence": "We treat closing a candidate almost exactly the same as closing an investor. In fact, we've found the best candidates will do even more diligence than the average investor. Be prepared to commit ~100 hours for each hire you make.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Former Facebook PMs were too data-dependent and wouldn't make decisions without data, leading to interview failures",
+    "Take-home projects can actually generate excitement for missionary-type candidates who find the problem intrinsically motivating",
+    "The discussion after the project is often more valuable than the project solution itself"
+  ],
+  "actionable_takeaways": [
+    "Use a structured 6-step interview process with clear conversion rate targets",
+    "Focus interview questions on 6 core skills: Communication, Collaboration, Execution, Strategy, Impact, Product sense",
+    "Include a project component - either take-home or day-of interview",
+    "Use blind voting (Strong No, No, Yes, Strong Yes) in panel discussions",
+    "Standardize questions with predefined good/bad answers to reduce bias",
+    "Budget talking to 23 PM candidates to hire one great one",
+    "Commit ~100 hours per hire you want to make",
+    "Treat candidate closing like investor closing with personalized demos"
+  ],
+  "recommended_resources": [
+    {
+      "title": "My favorite PM interview questions",
+      "context": "Lenny's detailed post with specific questions and what to look for in answers"
+    },
+    {
+      "title": "The No Asshole Rule by Robert Sutton",
+      "context": "Referenced for assessing personality fit during recruiter screens"
+    },
+    {
+      "title": "Harvard Business Review article on taking bias out of interviews",
+      "context": "Cited for structured interview methodology by Iris Bohnet"
+    },
+    {
+      "title": "Ashby recruiting platform",
+      "context": "Source of hiring funnel conversion data from Benji Encz"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-interview-product-managers",
+    "input_tokens": 8947,
+    "output_tokens": 1933,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "episode_title": "Examples and templates of 1-Pagers and PRDs",
+  "episode_date": "2021-08-31",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "product documentation",
+      "product requirements",
+      "1-pagers",
+      "PRDs"
+    ],
+    "background": "Former growth PM at Airbnb, now runs a popular product management newsletter and advises companies on product strategy and execution"
+  },
+  "core_topics": [
+    "1-Pager and PRD structure and best practices",
+    "Real-world examples of product requirements documents",
+    "Templates and frameworks for product documentation",
+    "Problem-oriented product specification writing",
+    "Success criteria definition in product docs"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Five Elements of Great 1-Pagers/PRDs",
+      "description": "A framework for evaluating and creating effective product requirement documents with five key components: problem-oriented focus, clear success criteria, just enough direction, urgency with timeline, and brevity",
+      "application": "Use these elements as a checklist when writing or reviewing product specs to ensure they will be effective and actionable",
+      "evidence": "As you read through these 1-Pagers, look for these elements that make them effective: 1. Problem-oriented: They crystallize the problem being solved in a few strong sentences—ideally near the top of the document—to focus the brainpower of every teammate in the same direction. 2. Clear success criteria: They super-specifically define what success looks like when the product or feature ships, at first to make sure it's even worth doing, and later to help everyone make tradeoff decisions throughout the project. 3. Just enough direction: They give the reader (e.g. engineers, designers, managers) just enough an idea of what the project will entail—including requirements and constraints—without eliminating the opportunity for (your super-smart) teammates to come up with even better solutions. 4. Urgency: There's a clear (proposed) timeline by which to review, align on, build and ship the project, to keep the project moving forward (and from exploding in scope). 5. Short and sweet: In the end, if you want this document to be used, it needs to be readable.",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Most 1-Pagers and PRDs aren't very good, making access to real examples within your company extremely valuable",
+      "reasoning": "Real-world examples are rare because they contain confidential information and most aren't high quality → Companies have internal examples from successful projects → These provide the best learning opportunities",
+      "context": "Product managers struggling to find good examples of product requirement documents",
+      "evidence": "It's particularly hard to find real-life examples of great 1-Pagers and PRDs (product requirements documents), in part because honestly most of them aren't very good, but mostly because these documents have confidential information in them and thus aren't readily shared. The good news is that if you're at a mid-to large-size company, you have the rare gift of having access to boatloads of real-world 1-Pagers from past and current projects. Don't squander it. Pick a few projects that were big successes, find their original 1-Pagers, and study them.",
+      "applicability": "Mid-to-large size companies with access to historical project documentation"
+    },
+    {
+      "insight": "Problem crystallization should happen at the top of product specs to align team thinking",
+      "reasoning": "Clear problem definition → Focused team brainpower → Better solutions and alignment throughout the project",
+      "context": "Writing effective product requirement documents that get teams aligned",
+      "evidence": "They crystallize the problem being solved in a few strong sentences—ideally near the top of the document—to focus the brainpower of every teammate in the same direction.",
+      "applicability": "All product teams writing specs or requirement documents"
+    },
+    {
+      "insight": "Success criteria should be super-specific to enable better tradeoff decisions throughout the project",
+      "reasoning": "Vague success criteria → Unclear priorities during development → Poor tradeoff decisions. Specific criteria → Clear decision-making framework → Better project outcomes",
+      "context": "Defining what success looks like for product features and projects",
+      "evidence": "They super-specifically define what success looks like when the product or feature ships, at first to make sure it's even worth doing, and later to help everyone make tradeoff decisions throughout the project.",
+      "applicability": "All product projects where teams need to make scope and priority decisions"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Study successful projects from your company's history as a learning tool",
+      "context": "Product managers at mid-to-large companies looking to improve their documentation skills",
+      "evidence": "Pick a few projects that were big successes, find their original 1-Pagers, and study them. Seriously, add this to your to-do list for next week. You'll learn a lot.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [
+    {
+      "principle": "Give just enough direction without eliminating opportunity for better solutions",
+      "description": "Product specs should provide sufficient guidance for implementation while leaving room for smart teammates to innovate and improve on the proposed solution",
+      "evidence": "They give the reader (e.g. engineers, designers, managers) just enough an idea of what the project will entail—including requirements and constraints—without eliminating the opportunity for (your super-smart) teammates to come up with even better solutions."
+    },
+    {
+      "principle": "Keep documents readable through brevity and clean formatting",
+      "description": "Product docs should be brief, well-formatted, and put additional context in appendices to ensure they actually get used by the team",
+      "evidence": "In the end, if you want this document to be used, it needs to be readable. So keep it brief (that's why I like the term 1-Pager), clean up formatting and comments anytime it starts to get messy, and put additional context into an appendix at the end."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Most 1-Pagers and PRDs aren't very good - this goes against the assumption that companies generally produce high-quality product documentation"
+  ],
+  "actionable_takeaways": [
+    "Add studying successful 1-Pagers from past projects to your to-do list for next week",
+    "Use the five elements framework as a checklist when writing or reviewing product specs",
+    "Crystallize the problem in a few strong sentences at the top of your product docs",
+    "Define super-specific success criteria that enable tradeoff decisions",
+    "Keep additional context in appendices to maintain document readability",
+    "Clean up formatting and comments regularly to prevent documents from getting messy"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Lenny's 1-Pager template",
+      "context": "Recommended by Lenny as what he uses anytime he starts a new project"
+    },
+    {
+      "title": "Front's PRD template by Nate Abbott",
+      "context": "Recommended for its structure and clarity it enforces"
+    },
+    {
+      "title": "Kevin Yien's PRD template (PM at Square)",
+      "context": "Recommended particularly for the 'Non-Goals' section and step-by-step flow"
+    },
+    {
+      "title": "Asana's project brief template",
+      "context": "Recommended particularly for the problem statement framework"
+    },
+    {
+      "title": "Great One-Pagers by John Cutler",
+      "context": "Listed as further study material for learning about 1-Pagers"
+    },
+    {
+      "title": "How to Focus on the Purpose of Your Product by Product School",
+      "context": "Listed as further study material"
+    },
+    {
+      "title": "How to Write a Painless Product Requirements Document by Jerry Cao",
+      "context": "Listed as further study material for PRD writing"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__examples-and-templates-of-1-pagers-and-prds",
+    "input_tokens": 5101,
+    "output_tokens": 2033,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

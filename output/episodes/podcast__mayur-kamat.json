@@ -1,0 +1,199 @@
+{
+  "episode_title": "Unconventional product lessons from Binance, N26, Google, more | Mayur Kamat (CPO at N26, ex-Binance Head of Product)",
+  "episode_date": "2025-05-22",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Mayur Kamat",
+    "role": "Chief Product Officer at N26, former Global Head of Product at Binance",
+    "expertise_areas": [
+      "Product Management",
+      "FinTech",
+      "Growth",
+      "Experimentation",
+      "International Scaling"
+    ],
+    "background": "20-year product leader with experience at Google, Microsoft, Binance, Agoda, and N26. Known for building experimentation-driven product cultures and working at high-growth companies across multiple continents."
+  },
+  "core_topics": [
+    "Working at Binance and extreme execution culture",
+    "Career advice for product managers",
+    "Hiring and developing great PMs at N26",
+    "Working across different geographies (US, Asia, Europe)",
+    "Building experimentation-driven product cultures",
+    "Product strategy vs. fast hypothesis testing",
+    "High-leverage problem identification"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Daily Meeting Product Management",
+      "description": "Running critical products through daily leadership calls with extreme ownership - picking an owner for urgent problems who reports updates daily until resolved",
+      "application": "For solving urgent, complex problems that require cross-functional coordination and fast decision-making",
+      "evidence": "We would pick a owner for something really urgent at the nightly leadership call. Then that owner would be expected to have all hands on deck for however long that problem is every single day and then report the updates on the daily call.",
+      "source_attribution": "Mayur Kamat, developed from Binance culture"
+    },
+    {
+      "name": "High-Leverage Problem Selection",
+      "description": "Focus only on problems that have 10X positive or negative impact, moving physical workspace to work directly on the highest leverage opportunity",
+      "application": "Executive time allocation - literally move your desk to the department working on the highest leverage problem until it's solved",
+      "evidence": "He had a floating desk and he would move his desk to one of the departments, which I think had the highest leverage opportunity. And he would sit there at that desk when that department till that either problem was solved or the opportunity was realized",
+      "source_attribution": "Alex Algard at White Pages, adopted by Mayur Kamat"
+    },
+    {
+      "name": "Hypothesis-to-Data Speed Strategy",
+      "description": "Product strategy should focus on how fast you can go from hypothesis to data rather than traditional strategic planning",
+      "application": "Replace long-term strategic planning with rapid experimentation cycles",
+      "evidence": "For most product managers, your strategy should be, 'How fast can I go from hypothesis to data?'",
+      "source_attribution": "Mayur Kamat"
+    },
+    {
+      "name": "Strengths-Based Career Optimization",
+      "description": "Find roles where success is determined by using your superpowers rather than improving weaknesses",
+      "application": "Career decision-making - evaluate overlap between your superpowers and what the role/company needs",
+      "evidence": "you need to optimize for what you're great at... you need to find jobs where success is determined by how much of that superpowers you get to use",
+      "source_attribution": "Mayur Kamat"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product strategy is overrated - most strategic decisions can be tested quickly through experimentation",
+      "reasoning": "If you can test a hypothesis in days or weeks, you don't need months of strategic planning. Strategy becomes 'keep doing what works, stop doing what doesn't'",
+      "context": "Traditional product strategy often involves lengthy planning processes with uncertain outcomes",
+      "evidence": "Strategy is always keep doing more of it or don't do it, right? That's all that is to strategy. The key part is just figuring out which one goes in which bucket.",
+      "applicability": "Companies with high experimentation capability and reversible decisions"
+    },
+    {
+      "insight": "FinTech creates stronger PMs because every trade-off is existential",
+      "reasoning": "FinTech companies have two customers (users and regulators) with conflicting needs, requiring exceptional stakeholder management and trade-off skills",
+      "context": "Understanding why FinTech companies produce strong product talent",
+      "evidence": "In FinTech, every trade-off is existential. You may not exist as a business if you make a wrong decision.",
+      "applicability": "Highly regulated industries and companies with complex stakeholder environments"
+    },
+    {
+      "insight": "Experimentation democratizes performance and creates product discipline",
+      "reasoning": "Without experimentation, product decisions are based on opinions and loudest voices. With it, PMs have scientific backing for their decisions",
+      "context": "Building credibility and discipline in product management",
+      "evidence": "The moment you build experimentation, you've now made it scientific... it kind of gives the PMs the kind of, hey, I'm not just a general purpose technician, I'm a specialist now",
+      "applicability": "Any product team looking to establish data-driven decision making"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "KYC conversion optimization at scale",
+      "details": "Managing conversion rates across 500 different combinations of countries and document types, tracking each individually",
+      "evidence": "We had to, literally have this, the top 50 countries, the top 10 document types, this spreadsheet of basically 500 cells, the conversion rate at each level.",
+      "metrics_mentioned": [
+        "conversion rate dropped from 100% to 2%",
+        "500 different conversion rate cells"
+      ]
+    },
+    {
+      "topic": "Binance trading volume scale",
+      "details": "Operating at unprecedented scale with monthly KPI in trillions of dollars in trading volume",
+      "evidence": "When I was there as the head of product, my top line KPI was the trading volume, and my monthly KPI was in trillions of dollars.",
+      "metrics_mentioned": [
+        "trillions of dollars monthly trading volume"
+      ]
+    },
+    {
+      "topic": "Developer productivity gains from AI",
+      "details": "AI coding assistants integrated with company repositories provide measurable productivity boosts",
+      "evidence": "Having some sort of co-pilot that's integrated with your repositories. Rough data, maybe somewhere between 18 to 25% productivity boost for a developer",
+      "metrics_mentioned": [
+        "18 to 25% productivity boost"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Don't optimize for compensation early in career - 90% of career earnings come in the last 5 years",
+      "context": "Career decision-making for product managers in first 15 years",
+      "evidence": "If you're truly on a track to become an executive someday or found your own company and make it successful, you will find that the compensation is so much backloaded that you would make 90% of your compensation in the last five years of your career",
+      "level": "IC"
+    },
+    {
+      "lesson": "Decide early if you want to be a C-level executive - it requires genuine passion for the work, not just ambition",
+      "context": "Career path planning and avoiding suboptimal decisions",
+      "evidence": "determine very early in your career if you truly want to be a C-level someday... A lot of people think that and they make suboptimal decisions based on that",
+      "level": "general"
+    },
+    {
+      "lesson": "Work at fast-growing companies to accelerate learning through compound interest",
+      "context": "Career acceleration and skill development",
+      "evidence": "The best thing you can do is find companies that are growing fast because it compounds your learning at a much faster interval",
+      "level": "IC"
+    },
+    {
+      "lesson": "Have humility to work in details even as a senior leader",
+      "context": "Executive leadership and problem-solving",
+      "evidence": "Alex is like, 'Hey, the whole White Pages, I built based on SEO. People who type people's name and the first thing used to be a White Pages link. I'm one of the best people in the world to work on SEO... Let me run this product.'",
+      "level": "executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Flat organizational structure for speed",
+      "description": "One level between individual employees and CEO, with leaders having 50+ direct reports to enable rapid decision-making",
+      "evidence": "CZ, the founder and CEO at one point had 55 direct reports, and his direct reports had about the similar ones. For a large portion of the history of the company, there was just one level between the individual employees and the CEO.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Variable compensation for mission alignment",
+      "description": "Bonus structures ranging from 0% to 500% to align employees with outcomes rather than career progression",
+      "evidence": "Our bonus structure went from 0% to 500%, so a lot of people didn't really care getting a 10%, 20% pay. They just want to do incredible work because they know they would be taken care of.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "No-meeting calendar discipline for high-leverage work",
+      "description": "Keep calendar mostly free to enable focus on high-impact problems rather than filling time with meetings",
+      "evidence": "you should have plenty of open spaces on your calendar. A full calendar is a badge of shame, not a badge of honor.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Experimentation as product discipline",
+      "description": "Use systematic experimentation to create scientific backing for product decisions and establish PM credibility",
+      "evidence": "The challenge with being a product manager is, everybody thinks they can do the job... The moment you build experimentation, you've now made it scientific."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Product strategy is overrated - focus on speed from hypothesis to data instead of long-term planning",
+    "Don't optimize for compensation in the first 15 years of your career",
+    "A full calendar is a badge of shame, not honor",
+    "CEOs and senior leaders should work as individual contributors on high-leverage problems",
+    "Most companies should have no more than one management layer between employees and CEO"
+  ],
+  "actionable_takeaways": [
+    "Take strengths assessments (StrengthsFinder 2.0 or Ray Dalio's tool) to understand your superpowers",
+    "Evaluate job opportunities based on overlap between your strengths and role requirements",
+    "Build experimentation culture in your product team using tools like Statsig",
+    "Keep 50%+ of your calendar free to work on high-leverage problems",
+    "Work at fast-growing companies early in career for accelerated learning",
+    "Don't take on projects longer than 6 months due to macro uncertainty",
+    "Move your workspace to be physically close to the highest priority problem you're solving"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Five Kinds of Wealth by Sahil Bloom",
+      "context": "Recommended by Mayur for thinking holistically about wealth beyond just financial success"
+    },
+    {
+      "title": "StrengthsFinder 2.0",
+      "context": "For identifying your core strengths and superpowers to guide career decisions"
+    },
+    {
+      "title": "Ray Dalio's strengths assessment tool",
+      "context": "More advanced strengths assessment that includes 360-degree feedback from leadership team"
+    },
+    {
+      "title": "Statsig experimentation platform",
+      "context": "Tool for building experimentation-driven product culture, founded by ex-Facebook experimentation leader"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__mayur-kamat",
+    "input_tokens": 25348,
+    "output_tokens": 2932,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

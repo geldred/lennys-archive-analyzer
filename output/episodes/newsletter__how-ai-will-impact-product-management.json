@@ -1,0 +1,170 @@
+{
+  "episode_title": "How AI will impact product management",
+  "episode_date": "2024-04-09",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "product strategy",
+      "AI impact on product roles"
+    ],
+    "background": "Former Airbnb growth PM who runs one of the most influential product management newsletters, providing synthesized frameworks and insights to product leaders"
+  },
+  "core_topics": [
+    "AI's impact on product management roles",
+    "Evolution of PM skill requirements",
+    "Strategic vs tactical work automation",
+    "Soft skills vs hard skills in AI era",
+    "Product management task breakdown and AI disruption levels",
+    "Future of product management work",
+    "AI tools for product managers"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three Jobs of Product Management",
+      "description": "PM role consists of three core functions: Shape the product (determine what to build), Ship the product (help team deliver quality products on time), and Sync the people (keep stakeholders aligned)",
+      "application": "Use this framework to categorize PM work and assess which areas will be most impacted by AI",
+      "evidence": "As a framework to have this discussion, I think of the PM role as consisting of three jobs, each of which contains a number of tasks and skills",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "AI Impact Assessment Scale",
+      "description": "A 1-5 robot emoji scale to rate how much AI will disrupt specific PM tasks, where more robots indicate higher AI disruption potential",
+      "application": "Evaluate each PM task on disruption likelihood to prioritize skill development and tool adoption",
+      "evidence": "I've created a semi-comprehensive list of the day-to-day work that a PM does and ranked how much I believe AI will disrupt that work on a scale of 1 to 5 🤖s (the more 🤖, the more AI will take it over)",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "PM as Conductor/Quarterback/Glue",
+      "description": "The PM's core role is to 'deliver business impact by marshaling the resources of your team to identify and solve the most impactful customer problems' - essentially being the orchestrator who pulls disparate pieces together",
+      "application": "Focus on developing skills that help coordinate people and AI resources rather than just tactical execution",
+      "evidence": "I once defined the job of a product manager as to 'deliver business impact by marshaling the resources of your team to identify and solve the most impactful customer problems.' Essentially, to be the conductor/quarterback/glue of the team who pulls all the disparate pieces together",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI will most profoundly impact high-level PM skills (strategy, vision, opportunities) rather than low-level execution tasks, contrary to popular belief",
+      "reasoning": "AI excels at analyzing large amounts of data and generating insights, which directly applies to strategic work. Historical examples like AlphaGo's move 37 show AI can discover strategies humans never considered. Meanwhile, soft skills require human connection and nuance.",
+      "context": "Addressing the misconception that AI will first replace tactical PM work while leaving strategic thinking to humans",
+      "evidence": "I believe that AI will have the most profound impact on the high-level (and historically most valued) skills of product management: developing a strategy, crafting a vision, identifying new opportunities, and setting goals. Furthermore, soft skills like product sense, communication, creativity, and being the glue that enables a team to operate at their very best will become even more important",
+      "applicability": "All product management roles, especially senior PMs focused on strategy and vision work"
+    },
+    {
+      "insight": "Soft skills will become the primary differentiator for PMs and companies in an AI-enabled world",
+      "reasoning": "Once AI tools become widely available, technical capabilities will commoditize. Success will depend on human skills like empathy, communication, influence, and product sense that create superior user experiences and team dynamics.",
+      "context": "The future competitive landscape where AI tools are accessible to all companies",
+      "evidence": "This is where we'll need (and want) human input for a long while—if for nothing else than to keep the user experience simple, cohesive, and delightful. This is also where companies will have the most opportunity to compete, once everyone's got AI tools at their disposal",
+      "applicability": "All PM levels, but especially important for senior roles and companies seeking competitive differentiation"
+    },
+    {
+      "insight": "PMs should become editors of AI-generated strategic work rather than creators from scratch",
+      "reasoning": "AI will become increasingly sophisticated at generating strategic recommendations based on data analysis. The human value will shift to knowing what data to provide, asking the right questions, and refining AI outputs.",
+      "context": "The evolution of strategic planning and goal-setting processes in product management",
+      "evidence": "AI tooling will become increasingly smart at suggesting goals you should be optimizing for, based on your strategy, business requirements, and constraints. PMs will become editors of super-intelligent suggestions",
+      "applicability": "All PM roles, especially those involved in strategic planning and OKR setting"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI assistance in goal-setting and KPI selection",
+      "details": "AI tools will suggest optimal metrics and goals based on strategy, business requirements, and constraints, transforming PMs into editors rather than creators",
+      "evidence": "AI tooling will become increasingly smart at suggesting goals you should be optimizing for, based on your strategy, business requirements, and constraints. PMs will become editors of super-intelligent suggestions",
+      "metrics_mentioned": [
+        "KPIs",
+        "OKRs"
+      ]
+    },
+    {
+      "topic": "Quality assurance automation",
+      "details": "AI tools will become highly effective at catching bugs, UX issues, and confusing copy by analyzing PRDs and testing product behavior",
+      "evidence": "Tooling will likely become incredibly good at catching unexpected behaviors. Feed it your PRD/1-pagers, and AI will tell you where it got stuck",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Double down on soft skills development as AI handles more technical tasks",
+      "context": "The shift in valuable PM skills as AI capabilities expand",
+      "evidence": "Soft skills—like influence, communication, product sense, creativity, and empathy—will become ever more valuable to the role of product management. Lean into building these skills",
+      "level": "general"
+    },
+    {
+      "lesson": "Learn to work effectively with AI tools rather than competing against them",
+      "context": "The need to adapt PM workflows to incorporate AI assistance",
+      "evidence": "you'll want to learn how to work with AI tools (e.g. asking great questions) to build leverage in these areas",
+      "level": "general"
+    },
+    {
+      "lesson": "The PM role will become more important, not less, as AI adoption increases",
+      "context": "Addressing concerns about PM job security in the AI era",
+      "evidence": "The PM role isn't going away, and I believe it will become even more important",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI-Human Resource Orchestration",
+      "description": "PMs increasingly act as conductors who coordinate both human team members and AI tools as resources to drive business impact",
+      "evidence": "PMs will continue to be the 'glue' or 'conductor' who ties everything together, helping your company's most important assets (both people and AI) drive the most possible impact in the shortest amount of time",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Human oversight essential for UX quality",
+      "description": "While AI can assist with design feedback and UX analysis, human judgment remains critical for maintaining simple, cohesive, and delightful user experiences",
+      "evidence": "This is where we'll need (and want) human input for a long while—if for nothing else than to keep the user experience simple, cohesive, and delightful"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI will impact high-level strategic PM skills MORE than low-level tactical tasks (opposite of popular belief)",
+    "Soft skills will become MORE valuable, not less, as AI handles technical work",
+    "The PM role will become more important, not obsolete, in the AI era",
+    "Strategy and vision development will be significantly disrupted by AI before communication and team coordination"
+  ],
+  "actionable_takeaways": [
+    "Start using AI tools like ChatGPT, Claude, and Perplexity for strategic thinking and PRD creation",
+    "Invest more time developing soft skills: communication, influence, empathy, and product sense",
+    "Learn to ask better questions and provide better context when working with AI tools",
+    "Explore specific PM AI tools like ChatPRD, Dovetail, and Kraftful for user research",
+    "Practice being an 'editor' of AI-generated content rather than creating everything from scratch",
+    "Focus on becoming better at coordinating people and resources (the 'conductor' role)",
+    "Use AI meeting tools like Fireflies and Otter to make meetings more efficient"
+  ],
+  "recommended_resources": [
+    {
+      "title": "ChatPRD",
+      "context": "AI tool for creating product requirements documents recommended by Lenny"
+    },
+    {
+      "title": "Dovetail",
+      "context": "AI-powered user research analysis tool mentioned for discovery work"
+    },
+    {
+      "title": "Kraftful",
+      "context": "Tool for analyzing user feedback using AI, recommended for discovery"
+    },
+    {
+      "title": "Hume AI",
+      "context": "Emotional AI tool that could help with stakeholder alignment and influence"
+    },
+    {
+      "title": "How to use ChatGPT in your PM work",
+      "context": "Previous Lenny newsletter post for further study on AI in PM work"
+    },
+    {
+      "title": "The Art of Product Management in the Fog of AI by Tom Tunguz",
+      "context": "Recommended reading for further study on AI's impact on PM"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-ai-will-impact-product-management",
+    "input_tokens": 6838,
+    "output_tokens": 2592,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "episode_title": "How to develop product sense",
+  "episode_date": "2022-03-15",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Jules Walter",
+    "role": "Product leader at YouTube, formerly PM at Slack",
+    "expertise_areas": [
+      "product sense",
+      "growth",
+      "user research",
+      "product strategy"
+    ],
+    "background": "Former first PM on Slack's growth team where he spent 4+ years building experiences for millions of users, now product leader at YouTube building zero-to-one products. Prominent leader in the PM community with expertise in developing product sense through empathy and creativity."
+  },
+  "core_topics": [
+    "Product sense definition and development",
+    "Building empathy through user observation",
+    "Deconstructing products for learning",
+    "Learning from great product thinkers",
+    "Staying current with technology trends",
+    "Measuring product sense improvement"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Product Sense Definition Framework",
+      "description": "Product sense is the skill of consistently being able to craft products (or make changes to existing products) that have the intended impact on their users, relying on empathy to discover meaningful user needs and creativity to come up with solutions that effectively address those needs",
+      "application": "Use this two-part framework (empathy + creativity) to evaluate and develop product sense capabilities",
+      "evidence": "Product sense is the skill of consistently being able to craft products (or make changes to existing products) that have the intended impact on their users. Product sense relies on (1) empathy to discover meaningful user needs and (2) creativity to come up with solutions that effectively address those needs.",
+      "source_attribution": "Jules Walter"
+    },
+    {
+      "name": "Problem Reframing for Creative Solutions",
+      "description": "Understanding why a problem exists and framing it clearly to identify enough constraints that only a few solutions remain, streamlining decision-making",
+      "application": "Spend time understanding user problems before jumping to solutions, then frame problems with opinionated constraints to guide solution selection",
+      "evidence": "If you understand why a problem exists and frame it clearly, you will identify enough constraints that only a few solutions will be left, streamlining the decision-making process.",
+      "source_attribution": "Stewart Butterfield influence on Jules Walter"
+    },
+    {
+      "name": "Four-Practice Product Sense Development",
+      "description": "Building empathy through: 1) Observing people interacting with products, 2) Deconstructing everyday products. Improving creativity through: 3) Learning from great product thinkers, 4) Being curious about technology changes",
+      "application": "Systematically practice these four areas to develop product sense over time",
+      "evidence": "In this article, I will be discussing four practices for building product sense. Building empathy: 1. Observe people interacting with products 2. Deconstruct everyday products. Improving creativity: 3. Learn from great product thinkers 4. Be curious about changes in technology and your domain",
+      "source_attribution": "Jules Walter"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product sense is a learnable skill, not an innate talent",
+      "reasoning": "Many PMs believe product sense is something you're born with, but evidence shows it can be developed through deliberate practice and observation, just like any other PM skill",
+      "context": "Addressing the common misconception that product sense is only for naturally gifted individuals",
+      "evidence": "Contrary to what a lot of PMs believe, product sense is not something you need to be born with. It's a learned skill, just like any other PM skill.",
+      "applicability": "All product managers at any experience level"
+    },
+    {
+      "insight": "Details accumulate into meaningful user value",
+      "reasoning": "Small product details and thoughtful touches that individually seem minor can collectively create significant user attachment and differentiation",
+      "context": "Understanding why users love certain products even when they can't articulate specific reasons",
+      "evidence": "Sometimes people couldn't even say exactly why they loved Slack—partly because what drew them wasn't one big feature, but rather the attention to details across the product. I've learned that if you remove from your product lots of small annoyances that people deal with on a daily basis, the value you get from doing that adds up to something meaningful.",
+      "applicability": "All product teams, especially those focused on user experience and retention"
+    },
+    {
+      "insight": "Technology trends create new product opportunities",
+      "reasoning": "Changes in technology platforms, social behavior, and regulations unlock new ways to address existing user needs or create entirely new product categories",
+      "context": "Identifying when market conditions are right for new product approaches",
+      "evidence": "Cash App decided to support Bitcoin transactions, and as a result, 76% (nearly $4.6 billion) of its 2020 revenues came from Bitcoin... Uber became possible because of the proliferation of smartphones with GPS capabilities and the availability of Google Maps APIs.",
+      "applicability": "Product managers in fast-changing technology sectors and those building new products"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "User research for retention improvement",
+      "details": "Slack discovered through user observation that mobile users had high churn due to unclear value proposition, competing calls to action, and reluctance to share address books",
+      "evidence": "Through those questions and through observing users, we learned that: Many people didn't really understand what Slack did, even after visiting our homepage... People would land in the Slack app and not know what to do because of competing calls to action... People didn't want to give permission to their mobile address book",
+      "metrics_mentioned": [
+        "high churn rates for new mobile users",
+        "significantly increased retention rate"
+      ]
+    },
+    {
+      "topic": "Pricing page optimization through information reduction",
+      "details": "Moving some pricing information behind dropdown lists reduced cognitive load and increased purchases",
+      "evidence": "we ran pricing page experiments at Slack and saw increases in purchases when we moved some of the information on the various purchase options behind a dropdown list",
+      "metrics_mentioned": [
+        "increases in purchases"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Join companies with strong product thinkers early in your career",
+      "context": "Learning product fundamentals through exposure to great product leaders and their decision-making processes",
+      "evidence": "If you've never worked at a company with strong product thinkers, I recommend joining such a company at some point in your career to strengthen your product fundamentals—the earlier, the better.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Attend product reviews to learn decision-making patterns",
+      "context": "Observing how senior product leaders evaluate ideas and make trade-offs",
+      "evidence": "I recommend attending as many product reviews as you can. Take copious notes during the reviews, and look for patterns in the questions and feedback you hear... you'll understand the mental checklists your product leaders use to ensure that new product ideas will be successful",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Obsessive attention to user experience details",
+      "description": "Creating meaningful user value through thoughtful attention to small details rather than just big features",
+      "evidence": "One of the things I learned from my exposure to Stewart Butterfield is that every detail about the user experience matters. 'The details are not the details,' he would say, quoting designer Charles Eames. 'They make the design.'",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Every detail about user experience matters",
+      "description": "Small thoughtful touches like Slack's cartoon rooster warning about @channel notifications across time zones prevent user anxiety and show care",
+      "evidence": "if a user tries to use @channel to message a large number of teammates across multiple time zones in Slack, they'll see a cartoon rooster asking them to think twice about notifying these people. It's a detail that wasn't built to move metrics but rather to prevent anxiety for people who would otherwise receive work notifications at odd hours."
+    },
+    {
+      "principle": "Make primary actions obvious through visual design",
+      "description": "Use prominence, lack of distractions, and clear defaults because users are time-crunched and distracted",
+      "evidence": "People are time-crunched and distracted when they use your product. They might not read labels or text and might not be willing to spend even a few seconds to figure out what to do next. Pick the right defaults and use visual design and cues to make primary actions obvious"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Product sense is completely learnable and not an innate talent",
+    "Small product details matter more than most PMs think and can collectively create major user value",
+    "You should observe users 2-4 times per month, not just read research reports",
+    "Meditation can improve your product sense by making you more perceptive of user emotions"
+  ],
+  "actionable_takeaways": [
+    "Attend 2-4 user research sessions per month and observe facial expressions and hesitation moments",
+    "Spend 1-2 hours monthly trying new products and deconstructing their UX decisions",
+    "Take notes during product reviews to identify patterns in senior leaders' feedback",
+    "Ask open-ended questions during user research: 'What are you thinking right now? How does that make you feel?'",
+    "Compare competing products across dimensions like onboarding, core features, and monetization",
+    "Follow technology trends through developer conferences, industry analysts, and founder/investor Twitter",
+    "Start a meditation practice to improve observational skills",
+    "Meet with engineers to understand micro changes in platform capabilities"
+  ],
+  "recommended_resources": [
+    {
+      "title": "How to Do a Product Critique by Julie Zhuo",
+      "context": "Recommended by Jules Walter for learning how to systematically deconstruct products"
+    },
+    {
+      "title": "The First Secret of Great Design TED talk by Tony Fadell",
+      "context": "16-minute talk about keeping a beginner's mind for great design"
+    },
+    {
+      "title": "Inspired by Marty Cagan",
+      "context": "Book about creating products people love"
+    },
+    {
+      "title": "FitMind meditation app",
+      "context": "Recommended starting point for meditation practice to improve perceptiveness"
+    },
+    {
+      "title": "Are You Solving the Right Problems? by Thomas Wedell-Wedellsborg",
+      "context": "Example of how problem reframing leads to different solutions"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-develop-product-sense",
+    "input_tokens": 7351,
+    "output_tokens": 2592,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

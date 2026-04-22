@@ -1,0 +1,166 @@
+{
+  "episode_title": "Six rules of hiring for growth",
+  "episode_date": "2021-11-09",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Elena Verna",
+    "role": "Growth advisor and consultant, formerly at Netlify, MongoDB, Miro, SurveyMonkey",
+    "expertise_areas": [
+      "growth strategy",
+      "growth team building",
+      "data-driven growth",
+      "growth hiring",
+      "product-led growth"
+    ],
+    "background": "Over 10+ years of experience building growth teams at companies like Netlify, MongoDB, HP, and Krisp, and previously led growth at Miro, SurveyMonkey, and Malwarebytes. Recognized as one of the top growth experts in the industry."
+  },
+  "core_topics": [
+    "Growth hiring strategy",
+    "Building growth teams",
+    "Growth models and motions",
+    "Data-driven growth",
+    "Growth organizational design",
+    "Internal vs external growth talent",
+    "Growth team placement and structure"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Growth Model Framework",
+      "description": "A growth model consists of growth levers (acquisition, retention, monetization) paired with growth motions (product-led, sales-led, marketing-led, etc.) that describe which team or tactic is accountable for successful outcomes",
+      "application": "Map your business growth by identifying which levers need improvement and which motions (teams/tactics) will drive those levers. Mix, match, layer, and sequence different motions across levers to create a unique competitive advantage",
+      "evidence": "A growth model is made up of two parts: Growth levers and Growth motions... The unique combination, layering, and sequencing of the growth motions localized for your product and deployed against your growth model is what will create a predictable, sustainable, and competitively defensible growth model",
+      "source_attribution": "Elena Verna"
+    },
+    {
+      "name": "Data as Company Organizational Chart",
+      "description": "Structure your data hierarchy like a company org chart: Revenue is the CEO (outcome metric), acquisition/retention/monetization are leadership team, activation/engagement/conversion are team members (metrics growth drives), and North Star metric is chief of staff (predictor of revenue)",
+      "application": "Build your data organization starting with the 'leadership team' metrics to become data-informed, then identify 'team members' metrics to become data-driven. This helps identify friction points and empowers growth teams with insights",
+      "evidence": "Whether you are a marketplace, SaaS, direct-to-consumer, social network, or any other type of business, you can think of your data as a company organizational chart: Revenue is the 'CEO' (it's an outcome metric). Acquisition, retention, and monetization are part of the 'leadership team,' strategizing how to make the company successful",
+      "source_attribution": "Elena Verna"
+    },
+    {
+      "name": "Growth Profile Taxonomy",
+      "description": "Three types of growth professionals: Innovators (think big, ideate new loops/channels, VP-level), Builders (generalists who build systems/processes, PM/Marketing roles), and Optimizers (deep functional specialists, SEO/Adwords specialists)",
+      "application": "Start by hiring a Builder to prove your growth model validity. If assumptions are right and you see traction, move to Optimizers to capture value. If model is wrong, move to Innovators to evolve the model, then Optimizers after establishing traction",
+      "evidence": "In almost all cases, you want to start by hiring a Builder, to prove your model's validity. If most of your assumptions were right and you are enjoying early traction, you should move to Optimizers next to capture most of the value, finishing with Innovators to begin iterating on the model",
+      "source_attribution": "Elena Verna"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Great companies have product-market fit coupled with a strong growth model, not just great products",
+      "reasoning": "Products prove compelling value hypothesis for why customers use them, but companies need predictable, sustainable, and defensible strategies for maximum market distribution. Growth models, like products, need to be researched, built, launched, and iterated on",
+      "context": "Distinguishing between having a great product versus building a great company",
+      "evidence": "Great products have incredible product-market fit—they have correctly proved a compelling value hypothesis that describes why a customer is likely to use the product. Great companies, on the other hand, have product-market fit coupled with a strong growth model—predictable, sustainable, and defensible strategies that help achieve maximum distribution in the market",
+      "applicability": "All companies transitioning from product-market fit to scaling phase"
+    },
+    {
+      "insight": "Founders should create the first growth model themselves, not outsource it to a Head of Growth hire",
+      "reasoning": "Only founding teams know all the nuances of market, product, and customer to create authentic growth models that leverage PMF strengths. External hires will likely copy-paste solutions from their past and lack deep product/market understanding",
+      "context": "Common mistake of hiring Head of Growth to figure out growth strategy",
+      "evidence": "It is up to the core leadership team to figure out the first version of your growth model—the primary levers and motions that you believe will drive your business growth. Only you know all the nuances of the market, product, and customer, hence are best positioned to put together the first version of a growth model that will have the highest likelihood of success",
+      "applicability": "Early-stage companies with product-market fit looking to scale"
+    },
+    {
+      "insight": "Growth model determines organizational placement, not the other way around",
+      "reasoning": "The growth lever needing improvement (acquisition, retention, monetization) and the growth motion required (product-led, marketing-led, sales-led) should dictate which department houses the growth team and what type of person to hire",
+      "context": "Deciding whether growth team belongs in marketing, product, sales, or as standalone function",
+      "evidence": "Should the growth team be in marketing? Product? Sales? Community? Support? Although each organization and their leaders are unique and hence there is no universal right answer, your growth model should help inform the decision process",
+      "applicability": "Companies structuring their first growth teams or reorganizing existing ones"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Growth lever prioritization based on performance gaps",
+      "details": "Identify which growth lever needs the most improvement by comparing current performance to target: acquisition growth rates, activation/aha moment percentages, free-to-paid conversion rates",
+      "evidence": "Acquisition: My new user growth is 50%, but I believe I should be at hypergrowth of 75% due to current market demand and saturation. Retention: Less than 10% of my customers reach the aha moment, which prevents my loops from working, and I need it to be 30%. Monetization: My free-to-paid conversion is 2%, while the industry average is 5%",
+      "metrics_mentioned": [
+        "50% vs 75% user growth",
+        "10% vs 30% aha moment rate",
+        "2% vs 5% free-to-paid conversion"
+      ]
+    },
+    {
+      "topic": "Data efficacy stages for growth",
+      "details": "Progress from data-informed (focus on leadership team metrics: acquisition, retention, monetization) to data-driven (identify team member metrics: activation, engagement, conversion) to comprehensive data organization",
+      "evidence": "Focus on the 'leadership team' first, which will get you to a data-informed stage. Starting to identify team members will transition you to data-driven territory",
+      "metrics_mentioned": [
+        "North Star metric as CEO predictor",
+        "Revenue as outcome metric"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Most successful growth leaders transition from other functions rather than starting in growth",
+      "context": "Growth as a function has only existed for about a decade, making experienced talent scarce and expensive",
+      "evidence": "Growth is about evolution, not revolution. Almost nobody starts their career in growth. Most successful growth leaders came from other departments",
+      "level": "manager"
+    },
+    {
+      "lesson": "Look for internal candidates with natural abilities to connect actions to outcomes, be data-driven, have growth mindset, respect scientific method, and hunger for learning",
+      "context": "Identifying potential growth talent within existing teams across analytics, product, marketing, engineering, or FP&A",
+      "evidence": "Among the unifying qualities across all of these growth leaders are their natural powers to: 1. Connect actions to outcomes 2. Be data-driven 3. Have a growth mindset 4. Respect for scientific method 5. Hunger for learning",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Embedded vs Stand-alone Growth Teams",
+      "description": "Companies cycle between embedding growth within existing teams (cleaner org design, easier learning propagation) and creating standalone growth functions (full autonomy). Embedded risks losing growth focus; standalone risks organizational resistance",
+      "evidence": "Most companies end up going through cycles of centralization and functional distribution of the growth teams because both models have their strengths and weaknesses... I would recommend always starting with the embedded model, to ensure that growth is an evolution and not a revolution",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Growth Model Competitive Differentiation",
+      "description": "Companies with similar products can win by applying different growth models. Same product-market fit can succeed with different combinations of growth levers and motions tailored to different market segments",
+      "evidence": "SurveyMonkey hit product-market fit... with the product-led acquisition approach... Qualtrics, a direct competitor, was able to enter the online survey market by applying a sales-led acquisition motion, targeting educational institutions first... Nearly the same product was able to enter and succeed by applying a unique growth model",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Don't hire a Head of Growth as your first growth hire - founders should create the growth model themselves first",
+    "Prioritize internal talent over external growth hires despite the temptation to hire experienced growth leaders",
+    "Start with embedded growth teams rather than standalone growth organizations",
+    "Invest in data infrastructure before hiring growth people",
+    "Growth is about evolution, not revolution - most growth leaders come from other functions"
+  ],
+  "actionable_takeaways": [
+    "Map your growth model by identifying which growth levers (acquisition, retention, monetization) need improvement and which growth motions (product-led, sales-led, marketing-led) to apply",
+    "Build data infrastructure focusing on acquisition, retention, and monetization metrics before hiring growth team members",
+    "Create a growth model template with founding team before hiring external growth talent",
+    "Hire a Builder (Growth PM, Growth Marketing, Lifecycle Manager) as your first growth hire rather than a Head of Growth",
+    "Look internally for growth candidates from analytics, product, marketing, engineering, or FP&A teams who demonstrate data-driven thinking and ability to connect actions to outcomes",
+    "Use your prioritized growth lever and required growth motion to determine which department should house your growth hire",
+    "Start with embedded growth teams within existing functions rather than creating standalone growth organization"
+  ],
+  "recommended_resources": [
+    {
+      "title": "20VC podcast episode on the biggest mistakes you can make when hiring for growth",
+      "context": "Elena Verna's podcast appearance covering growth hiring mistakes"
+    },
+    {
+      "title": "Crystal Widjaja blog post on the journey to scale data",
+      "context": "Resource on scaling data infrastructure for growth at Reforge"
+    },
+    {
+      "title": "Andrew Chen's blog post on hiring for a Head of Growth",
+      "context": "Additional perspective on growth hiring from Andrew Chen"
+    },
+    {
+      "title": "Reforge's Growth Series course",
+      "context": "Comprehensive course on growth strategy and execution"
+    },
+    {
+      "title": "Sample growth model template",
+      "context": "Miro template provided by Elena Verna for mapping growth models"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__six-rules-of-hiring-for-growth",
+    "input_tokens": 7064,
+    "output_tokens": 2958,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

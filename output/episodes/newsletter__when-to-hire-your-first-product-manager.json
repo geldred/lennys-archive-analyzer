@@ -1,0 +1,146 @@
+{
+  "episode_title": "When to hire your first product manager",
+  "episode_date": "2020-09-15",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "product strategy",
+      "hiring",
+      "team building"
+    ],
+    "background": "Former growth PM at Airbnb, product advisor, and newsletter author who helps companies with product and growth decisions"
+  },
+  "core_topics": [
+    "When to hire first product manager",
+    "PM roles and responsibilities",
+    "Signs a company needs a PM",
+    "Timing of first PM hire",
+    "What to look for in first PM",
+    "PM hiring patterns at successful companies"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "The Three Jobs of a Product Manager",
+      "description": "A framework defining the core responsibilities of any PM: Shape the product, Ship the product, and Synchronize the people",
+      "application": "Use this to determine if someone on your team is already doing PM work or if you need to hire a dedicated PM",
+      "evidence": "Shape the product: Harness insights from customers, stakeholders, and data to prioritize and build a product that will have optimal impact on the business; Ship the product: Ship high-quality product on time and free of surprises; Synchronize the people: Align all stakeholders aligned around one vision, strategy, goal, roadmap, and timeline to avoid wasted time and effort",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Three Signs Framework for PM Hiring",
+      "description": "A diagnostic framework identifying when companies need their first PM: Frequent bottlenecks, Frequent misalignment, and A burning need to go deep on a problem post-PMF",
+      "application": "Evaluate your team against these three criteria to determine readiness for first PM hire",
+      "evidence": "I believe there are three signs: 🐌Frequent bottlenecks, ⚔️ Frequent misalignment, 💡 A burning need to go deep on a problem (post PMF)",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "PM Evolution Stages",
+      "description": "Companies typically evolve through stages: Founder does PM work → Engineering lead does PM work → Design lead does PM work → Dedicated PM hired",
+      "application": "Map your current stage and determine if the right people are good at and want to do PM work",
+      "evidence": "From what I've seen, the evolution of the PM function at most companies goes like this: [shows progression diagram]",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Good PMs always make product teams better, more productive, and happier",
+      "reasoning": "Contrary to some beliefs that PMs aren't needed, Lenny argues that the PM function is essential and if teams don't like their PM, the issue is finding a better PM, not eliminating the role",
+      "context": "Addressing the debate about whether companies need product managers",
+      "evidence": "Some people will have you believe that you don't ever need a PM. I disagree. In my experience, good PMs always make product teams better, more productive, and happier. If your team doesn't like their PM, find a better PM.",
+      "applicability": "All product teams, regardless of stage or size"
+    },
+    {
+      "insight": "Someone will always do PM work, whether you hire a PM or not",
+      "reasoning": "The three core PM functions (shape, ship, synchronize) are necessary for any product team to function effectively, so if there's no dedicated PM, these responsibilities fall to other team members",
+      "context": "Companies deciding whether to hire their first PM",
+      "evidence": "Here's the thing: Whether you hire a full-time PM or not, someone on a product team will need to do the jobs of a PM",
+      "applicability": "Early-stage companies and small product teams"
+    },
+    {
+      "insight": "First PM hiring typically happens between 15-100 employees and 2-4 years after founding",
+      "reasoning": "Based on data from successful companies, there's a consistent pattern in when first PMs are hired, though optimal timing varies by company factors",
+      "context": "Benchmarking when to make the first PM hire",
+      "evidence": "Based on this small sampling, the first PM is generally hired as the 15th - 100th employee, and 2 - 4 years after founding",
+      "applicability": "Startups and growing companies planning their hiring roadmap"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "PM hiring timing benchmarks",
+      "details": "Survey of successful companies showing first PM hire patterns: generally 15th-100th employee, 2-4 years post-founding",
+      "evidence": "Based on this small sampling, the first PM is generally hired as the 15th - 100th employee, and 2 - 4 years after founding",
+      "metrics_mentioned": [
+        "15-100 employees",
+        "2-4 years post-founding"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "First PM role involves tremendous ambiguity and requires flexibility while bringing clarity",
+      "context": "Advice for people joining as first product manager at a company",
+      "evidence": "The amount of ambiguity facing a 1st time PM is tremendous. Often the founders/execs are still extremely hands on and aren't comfortable sharing ownership. So there's a lot of tension. Your job is to bring clarity and focus (i.e. decrease ambiguity) yet stay extremely flexible to changing things all over again every six months.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Founder bottleneck as PM hiring signal",
+      "description": "When founders become bottlenecks for engineering and design teams, it signals time to hire dedicated PM",
+      "evidence": "We should have hired a PM sooner at Product Hunt so that I (as CEO) was no longer a bottleneck. — Ryan Hoover",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Team misalignment as organizational symptom",
+      "description": "When team members are frequently out of sync on priorities, timelines, or problems being solved, it indicates need for PM coordination",
+      "evidence": "At Microsoft, Product Management came when there was a realization that developers were writing and rewriting code because ideas had not been thought through and connected across the (even small) team. — Steven Sinofsky",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Post-PMF specialization trigger",
+      "description": "After finding product-market fit, companies often need dedicated PM focus for key initiatives like monetization",
+      "evidence": "Once we found some product/market fit, there was a lot of opportunitistic PM work like customer interviews, data exploration, new product/feature research. — Ryan Hoover",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Many companies hire PMs too early, before finding product-market fit",
+    "A 'starvation diet' when it comes to PMs is preferable to being overstuffed with too many PMs",
+    "Companies with founders who have deep product sense, build non-user-facing products, or have long beta periods tend to wait longer to hire first PM"
+  ],
+  "actionable_takeaways": [
+    "Assess if current team members are good at and want to do the three PM jobs before hiring",
+    "Look for these three warning signs: team bottlenecks, frequent misalignment, or burning need to go deep post-PMF",
+    "Consider your company's specific factors: founder product sense, product type, and development stage",
+    "Reference the timing benchmarks but don't use them as rigid rules - optimize for your specific situation",
+    "If hiring first PM, focus on someone who can handle ambiguity while bringing clarity and focus"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Product management conversion and training by Elad Gil",
+      "context": "Recommended reading for finding your first product manager"
+    },
+    {
+      "title": "Hiring your first Product Manager by Gokul Rajaram",
+      "context": "Recommended reading for finding your first product manager"
+    },
+    {
+      "title": "When and How to Make Your First Product Hire by Jonathan Golden",
+      "context": "Recommended reading for finding your first product manager"
+    },
+    {
+      "title": "How to be successful as a first product manager (previous Lenny post)",
+      "context": "Referenced for tips on succeeding as first PM at a company"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__when-to-hire-your-first-product-manager",
+    "input_tokens": 5529,
+    "output_tokens": 2204,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

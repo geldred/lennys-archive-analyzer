@@ -1,0 +1,202 @@
+{
+  "episode_title": "Building high-performing teams | Melissa Tan (Webflow, Dropbox, Canva)",
+  "episode_date": "2023-06-18",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Melissa Tan",
+    "role": "Former Head of Growth at Webflow, now full-time advisor",
+    "expertise_areas": [
+      "growth strategy",
+      "team building",
+      "B2B go-to-market",
+      "product-led growth",
+      "pricing and packaging",
+      "leadership development"
+    ],
+    "background": "Former head of growth for Dropbox's B2B business and their first growth PM. Led growth at Webflow for 2.5 years. Has advised companies like Canva, Grammarly, Miro, and Ro on growth strategy and team building."
+  },
+  "core_topics": [
+    "Building high-performing teams",
+    "Developing talent and leadership",
+    "Growth team structure and strategy",
+    "Hiring and interviewing practices",
+    "First principles thinking",
+    "Product-led vs sales-led growth decisions",
+    "Cross-functional collaboration and alignment"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "DACI Framework",
+      "description": "A framework to define roles in cross-functional projects: Driver (person driving the project), Accountable (ultimate decision maker), Contributor (teams that contribute), Informed (people who need to be informed)",
+      "application": "Used to clarify roles and responsibilities when teams work together, especially important for growth teams working across functions",
+      "evidence": "A DACI is a framework to think about the different roles on the team on a project or an area. So D stands for Driver... A is Accountable... C is Contributor... And then I is informed.",
+      "source_attribution": "Widely used framework, emphasized by Melissa Tan"
+    },
+    {
+      "name": "Flying Formation",
+      "description": "How different teams work together, including DACI roles plus operating rhythms and meeting cadences",
+      "application": "Defines how growth teams collaborate with product, marketing, and other functions with clear metrics ownership and regular sync points",
+      "evidence": "Flying formation essentially... is how do we work together across teams... part of it is a DACI of what are the different roles... I often also put operating rhythms in it, so it's clear what is happening at what point.",
+      "source_attribution": "Melissa Tan"
+    },
+    {
+      "name": "Portfolio Manager Approach to Growth",
+      "description": "Treating growth channels like a portfolio where you test different approaches to find the 80/20 channels that work",
+      "application": "For first growth hires, focus on someone who can manage multiple channels and find which ones provide 80% of results",
+      "evidence": "I see this person a little bit like a portfolio manager... Usually companies don't have many channels that are split evenly. They find one or two that really work and make up like it's 80/20 rule.",
+      "source_attribution": "Melissa Tan"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Start with product-led growth when the product is intuitive to onboard and has viral components, then layer in sales for enterprise features",
+      "reasoning": "Product-led works best when there's low learning curve and viral growth potential. As you scale, enterprise customers will request features that require sales support, creating natural transition points",
+      "context": "Companies deciding between product-led vs sales-led go-to-market strategies",
+      "evidence": "The signal is that is a good motion for you is if the product is really intuitive to onboard onto. There's a low learning curve so you don't need a human to onboard the user. Also, if there's a viral component to it",
+      "applicability": "Companies with intuitive products that have natural sharing or collaboration features"
+    },
+    {
+      "insight": "Growth should be infused into the company from the start, not layered on top of product later",
+      "reasoning": "When growth is treated as an afterthought, it creates friction and misalignment. Early integration leads to better user experiences and more effective go-to-market execution",
+      "context": "Companies that wait too long to think about monetization and growth strategy",
+      "evidence": "The best way to execute is just to have that be front and center from the start. What is our go-to market strategy? How are we thinking about monetization and having that infused into how you think about product development?",
+      "applicability": "Early-stage companies defining their product development process"
+    },
+    {
+      "insight": "Think about pricing and packaging strategy early to avoid massive restructuring pain later",
+      "reasoning": "Companies with scale face significant complexity when changing pricing models due to legacy customers, grandfathering issues, and migration challenges",
+      "context": "Companies that grow without intentional pricing strategy",
+      "evidence": "I've also seen companies that maybe weren't intentional enough about pricing from the start... That's actually quite a big headache to actually think about, okay, how do we grandfather users? How do we bring the legacy customers onto our new pricing?",
+      "applicability": "Early-stage companies before they reach significant scale"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "First growth hire should focus on acquisition, not product growth",
+      "details": "After reaching product market fit, the first growth person should act like a portfolio manager testing different acquisition channels to find scalable customer acquisition",
+      "evidence": "The first growth per person I see more often than not isn't someone driving acquisition. You need to find your first a thousand or thousands of customers and you need to do it at scale.",
+      "metrics_mentioned": [
+        "customer acquisition",
+        "signup volume",
+        "conversion rates"
+      ]
+    },
+    {
+      "topic": "Growth PM impact measurement at Dropbox",
+      "details": "Each growth product manager was generating over $1M ARR annually through experiments and optimizations",
+      "evidence": "As I was leaving Dropbox, the finance team looked at our metrics and saw that each growth PM was bringing over a million in AR per year just from all the experiments.",
+      "metrics_mentioned": [
+        "$1M ARR per growth PM per year"
+      ]
+    },
+    {
+      "topic": "Right-size experiments based on company stage",
+      "details": "Early stage companies need bigger experiments that move the needle, while scaled companies can benefit from smaller optimizations",
+      "evidence": "Sometimes teams are experimenting on things that are too small, that aren't going to move the needle because they heard it was really successful company X, but that company X might be a Dropbox where every 0.5% improvement in conversion makes a difference",
+      "metrics_mentioned": [
+        "0.5% conversion improvement"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Give direct feedback early and explicitly state your intention to help the person succeed",
+      "context": "Manager giving feedback to underperforming team member within first few weeks",
+      "evidence": "I gave them that feedback and afterwards, ever since then they have been just on a tear and they actually have mentioned that in later conversations a year into working together that they were so grateful that I had that conversation",
+      "level": "manager"
+    },
+    {
+      "lesson": "Develop talent internally rather than always hiring experts from outside",
+      "context": "Scaling companies deciding whether to promote from within or hire experienced external candidates",
+      "evidence": "The more that you develop talent within the company, the smoother transition is versus bringing someone from the outside where there's just a lot of different factors and there's risk there",
+      "level": "manager"
+    },
+    {
+      "lesson": "Look for managers whose success is tied to your success when choosing roles",
+      "context": "Individual contributors looking for development opportunities",
+      "evidence": "Looking for a manager who especially your success will be tied to their success... when I was one of the most critical people on their team and they really needed me to be successful and so they also just would spend a ton more time with me",
+      "level": "IC"
+    },
+    {
+      "lesson": "Build mentoring relationships organically rather than asking 'will you be my mentor'",
+      "context": "People seeking career guidance and mentorship",
+      "evidence": "Some people will go, 'Will you be my mentor?' And I've got that question too, and it's just a lot of pressure to get asked that question really early in and you don't really know the person",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Hiring for first principles thinking over experience in early-stage companies",
+      "description": "Hiring smart people who haven't done the role before can lead to innovation because they approach problems without preconceived notions",
+      "evidence": "We would hire a ton of really smart people that had never done sales and had them do sales... I do think it led to a ton of innovation... they come in with, I don't know anything. Let me just figure this out.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Infuse hiring and recruiting into company culture",
+      "description": "Make everyone at the company invested in recruiting by training them on selling the company and having them spend time interviewing",
+      "evidence": "The company just infused the topic of hiring and recruiting into the culture... everyone knew we were all going to be spending a ton of time interviewing. We all were trained on how to sell Dropbox",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Create clear scope ownership to maintain entrepreneurial feeling at scale",
+      "description": "As companies grow, explicitly carve out meaningful scope for each person so they feel ownership rather than diluted responsibility",
+      "evidence": "Something I directly saw at Dropbox is when we were a smaller company, everyone just felt a lot more ownership in accountability because there's just nobody else... As you scale, it's really easy to suddenly feel like that ownership is diluted",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Use prep calls before final interview presentations",
+      "description": "Have a call with candidates before their final presentation to give feedback and see how they incorporate it - this shows what it's like to work together",
+      "evidence": "I recommend a prep call between the two of us before that presentation. And I actually will give feedback on the presentation... I see how they incorporate it into the final product and that is always really interesting and sometimes it's the biggest signal to what it's going to be like to work with this person"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Hire people who have never done the role before over experts for innovation potential",
+    "First growth hire should focus on acquisition channels, not product growth optimizations",
+    "Give equity advisors shorter trial periods and be willing to part ways if not adding value",
+    "Ask candidates to present on the actual problem they'd work on, not past experience",
+    "Revenue metrics can be owned by finance in very early stage companies"
+  ],
+  "actionable_takeaways": [
+    "Create a DACI document for every cross-functional project defining Driver, Accountable, Contributor, and Informed roles",
+    "Set up weekly syncs between growth and product teams to review metrics and identify collaboration opportunities",
+    "Give feedback to new team members within the first 2-3 weeks, explicitly stating your intention to help them succeed",
+    "Include a prep call before final interview presentations where you give feedback on their draft",
+    "Define clear scope ownership for each team member that they can run independently",
+    "Use Loom recordings to help team members get visibility with leadership when calendars are hard to coordinate",
+    "Start pricing and packaging strategy discussions early, before reaching significant scale"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Leaders Eat Last by Simon Sinek",
+      "context": "Leadership book recommended by Melissa for understanding leadership principles"
+    },
+    {
+      "title": "The Untethered Soul",
+      "context": "Recommended by Melissa for learning about being present and mindfulness"
+    },
+    {
+      "title": "The Four Agreements",
+      "context": "Short read with good principles to live by, recommended by Melissa"
+    },
+    {
+      "title": "Radical Candor by Kim Scott",
+      "context": "Referenced as framework for caring deeply while challenging directly - Kim Scott was at Dropbox and workshopped the book with Melissa's team"
+    },
+    {
+      "title": "Reforge classes",
+      "context": "Recommended for early growth hires to learn growth fundamentals"
+    },
+    {
+      "title": "Webflow University videos",
+      "context": "For learning Webflow while building in the designer, now available side-by-side in the product"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__melissa-tan",
+    "input_tokens": 20332,
+    "output_tokens": 3087,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "episode_title": "How we restructured Airtable's entire org for AI | Howie Liu (co-founder and CEO)",
+  "episode_date": "2025-01-31",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Howie Liu",
+    "role": "Co-founder and CEO of Airtable",
+    "expertise_areas": [
+      "product strategy",
+      "AI product development",
+      "company building",
+      "product-led growth",
+      "organizational design"
+    ],
+    "background": "13-year journey building Airtable from a no-code database platform to an AI-native app building platform. Has led the company through multiple reorgs and pivots, including a recent restructuring to compete in the AI era."
+  },
+  "core_topics": [
+    "AI transformation of existing companies",
+    "IC CEO trend - founders becoming hands-on again",
+    "Organizational restructuring for AI speed",
+    "Product team skills evolution in AI era",
+    "Founder mode vs delegation",
+    "Product-led growth in AI products",
+    "Cross-functional skill development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Fast Thinking vs Slow Thinking Organizational Structure",
+      "description": "Restructuring EPD teams into two groups: Fast Thinking (AI Platform) for rapid weekly AI capability shipping, and Slow Thinking for deliberate infrastructure and scale work",
+      "application": "Fast thinking team ships new AI capabilities weekly with jaw-dropping value, while slow thinking handles complex infrastructure like multi-hundred million record data stores",
+      "evidence": "We now have what I call the fast thinking group, which officially is called AI platform, but it really means we want to just ship a bunch of new capabilities on a near weekly basis... And then separately, we have the slow thinking group",
+      "source_attribution": "Howie Liu, inspired by Daniel Kahneman's Thinking, Fast and Slow"
+    },
+    {
+      "name": "Clean Slate Mission Test",
+      "description": "A framework for AI transformation: ask if you were founding a new company today with the same mission, how would you execute using AI-native approach?",
+      "application": "If you can't execute better with existing assets than starting from scratch, you should find a buyer and start the next incarnation",
+      "evidence": "If you were literally founding a new company from scratch with the same mission, how would you execute on that mission using a fully AI native approach? If you can't, then you should find a buyer",
+      "source_attribution": "Howie Liu"
+    },
+    {
+      "name": "Chief Taste Maker Role",
+      "description": "CEO must be hands-on with product details to maintain quality standards and product vision, especially in rapidly evolving AI landscape",
+      "application": "You can't taste the soup without participating in creating it - requires direct engagement with AI tools and product building",
+      "evidence": "I think to really understand the solution space of what's possible, you have to be in the details... you can't just look at screenshots or a pre-recorded video of a new product feature. AI is something you have to play with",
+      "source_attribution": "Howie Liu"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI requires experiential discovery over traditional PRD-driven development",
+      "reasoning": "AI capabilities evolve so rapidly that you can't predict what will work until users interact with it. Traditional planning becomes obsolete when the underlying models change weekly.",
+      "context": "Shifting from incremental SaaS improvements to AI-native product development",
+      "evidence": "I think it's interesting. Clearly, there have been companies that have both been successful in PLG and more sales-led distribution for AI products... to me, the best way to get AI value out there is experientially",
+      "applicability": "All software products building AI capabilities, especially those with PLG motions"
+    },
+    {
+      "insight": "Product roles must become polymaths across EPD functions",
+      "reasoning": "AI development requires understanding across technical possibilities, product design, and user experience. Siloed roles can't move fast enough or understand the full solution space.",
+      "context": "Traditional EPD triangle becoming insufficient for AI product development",
+      "evidence": "There's a strong advantage to any of those three roles who can kind of cross over into the other two... As a PM, you need to start looking more like a hybrid PM prototyper, who has some good design sensibilities",
+      "applicability": "Product teams at companies building AI features or transforming existing products with AI"
+    },
+    {
+      "insight": "Existing companies need DSL advantages over pure AI code generation",
+      "reasoning": "Reliable, high-quality building blocks (domain-specific language) assembled by AI agents are more reliable than generating everything from scratch code",
+      "context": "Competition between established platforms and new AI-native startups",
+      "evidence": "It's almost like in programming terms, the Airtable pieces in our Lego kit today can be used by this agent as almost like a more expressive DSL, like a domain-specific language to build business apps",
+      "applicability": "Established SaaS companies with existing platform capabilities looking to compete with AI-native startups"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI inference cost as engagement metric",
+      "details": "CEO tracks personal AI usage through inference costs, spending hundreds of dollars on AI analysis of sales calls and other high-value use cases",
+      "evidence": "I take pride in being the number one most expensive in inference cost user of Airtable AI... hundreds of dollars spent on this exercise is trivial compared to the potential strategic value",
+      "metrics_mentioned": [
+        "hundreds of dollars in inference costs",
+        "700 million weekly active users for ChatGPT"
+      ]
+    },
+    {
+      "topic": "PLG success pattern for AI products",
+      "details": "ChatGPT achieved 700M weekly active users in under 3 years through pure product-led growth, demonstrating the power of experiential AI adoption",
+      "evidence": "ChatGPT is arguably the most successful kind of PLG product of all time... 700 million... Weekly active users. 10% of humans on earth use it weekly",
+      "metrics_mentioned": [
+        "700 million weekly active users",
+        "3 years to reach scale",
+        "10% of humans"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Don't step away from the details you love as you scale",
+      "context": "Reflecting on scaling Airtable and moving away from hands-on product work",
+      "evidence": "Don't step away from the details that both you love... Don't lose the essence of the thing that you love doing and that really made this product happen",
+      "level": "founder"
+    },
+    {
+      "lesson": "Reduce standing meetings to enable timely, insight-driven conversations",
+      "context": "Restructuring CEO schedule to be more hands-on and responsive",
+      "evidence": "I actually cut my one-on-one roster by default... I like to think of the best types of meetings as very urgency driven... I want to make most meetings very timely and very informed by real alpha",
+      "level": "executive"
+    },
+    {
+      "lesson": "Break down role silos across all functions, not just EPD",
+      "context": "Organizational changes needed for AI-era speed and effectiveness",
+      "evidence": "I think just to really, really try to break down role silos... I think it's true in marketing... Sales as well, I think you should start to be able to play more of an SE role",
+      "level": "executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI Native Operating Rhythm",
+      "description": "Weekly shipping of major AI capabilities with jaw-dropping value, matching pace of AI-native companies like Cursor",
+      "evidence": "I basically want to always ask the question, how would an AI native company, like a cursor or windsurf, et cetera, how would they execute? And are we executing as fast as them",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Experimentation Playground Over Deterministic Planning",
+      "description": "Shifting from traditional timeline-based execution to rapid prototyping and iteration cycles",
+      "evidence": "I think it's more like a experimentation playground it feels like how we need to execute, versus I think, in the past, it sometimes felt like a more deterministic resourcing and kind of timelines view",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Prototypes Over Decks Decision Making",
+      "description": "Requiring functional interactive demos rather than presentations or PRDs for AI product decisions",
+      "evidence": "I want to see actual interactive demos because, again, it's hard to... In a deck or in a PRD, you could say, 'Okay. Well, we're going to make Omni really good at handling this kind of app building.' Okay, those are just words",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Visual metaphors for AI capabilities",
+      "description": "Using rich web interfaces, colors, and visual representations to help users understand AI capabilities rather than blank chat interfaces",
+      "evidence": "I think to me what's under executed today in the world of AI products is there's so many awesome capabilities of AI, and most of them are really under merchandise... use the canvas of a web interface and all the richness interaction you create there",
+      "source": "Howie Liu's product UX philosophy"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Evals should come after vibes - start with open-ended experimentation before defining measurement criteria",
+    "The best way to learn AI capabilities is to be 'wasteful' with inference costs on high-value problems",
+    "Standing one-on-ones should be cut in favor of timely, insight-driven meetings",
+    "Everyone can learn to be a software engineer if they really want to - the skills are more learnable than people think",
+    "Traditional role separation in EPD teams is becoming a liability in the AI era"
+  ],
+  "actionable_takeaways": [
+    "Block out full days or weeks for team members to play with AI tools relevant to your product",
+    "Start using AI tools hourly to understand capabilities and form factors",
+    "Create functional prototypes instead of writing PRDs for AI features",
+    "Implement a fast/slow thinking team structure for AI development",
+    "Ask 'if we started today with our mission, what would we build?' to guide AI transformation",
+    "Share your own AI experiments and outputs to model the behavior for your team",
+    "Encourage cross-functional skill development - PMs learning design, engineers learning product",
+    "Focus on experiential product discovery over traditional market research for AI features"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Three-Body Problem series by Liu Cixin",
+      "context": "Recommended by Howie for mind-expanding sci-fi fiction"
+    },
+    {
+      "title": "Paul Conti's work on humility and gratitude",
+      "context": "Referenced for life philosophy grounded in cognitive science, including his podcast with Andrew Huberman"
+    },
+    {
+      "title": "Cursor IDE",
+      "context": "Recommended as the best tool for learning to code with AI assistance"
+    },
+    {
+      "title": "Self Edge (clothing store)",
+      "context": "Curates artisanal Japanese-made clothing using traditional methods"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__howie-liu",
+    "input_tokens": 26307,
+    "output_tokens": 2795,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

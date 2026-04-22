@@ -1,0 +1,193 @@
+{
+  "episode_title": "How Perplexity builds product",
+  "episode_date": "2024-04-30",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Johnny Ho",
+    "role": "Co-founder and head of product at Perplexity",
+    "expertise_areas": [
+      "AI product development",
+      "startup product management",
+      "organizational design",
+      "technical product management"
+    ],
+    "background": "Co-founder and head of product at Perplexity, an AI search company that has grown to tens of millions of users with fewer than 50 employees, generating over $20M ARR and recently valued at over $1 billion"
+  },
+  "core_topics": [
+    "AI-first product development",
+    "Organizational structure and team design",
+    "Product management in AI companies",
+    "Hiring and talent strategy",
+    "Product planning and roadmapping",
+    "Coordination and scaling challenges",
+    "Technical product management"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Slime Mold Organization",
+      "description": "Structure teams around minimizing coordination costs by parallelizing projects and reducing dependency chains",
+      "application": "Keep overall goals aligned while parallelizing projects that point toward the goal by sharing reusable guides and processes, using AI for rubber duck debugging instead of requiring perfect alignment",
+      "evidence": "My goal is to structure teams around minimizing 'coordination headwind,' as described by Alex Komoroske in this deck on seeing organizations as slime mold. The rough idea is that coordination costs (caused by uncertainty and disagreements) increase with scale, and adding managers doesn't improve things.",
+      "source_attribution": "Alex Komoroske"
+    },
+    {
+      "name": "75% Weekly Goals",
+      "description": "Set weekly objectives with the expectation of achieving 75% completion rather than 100%",
+      "application": "Each week everyone identifies their top priority and tries to hit 75% of that by the end of the week, providing realistic expectations while maintaining progress",
+      "evidence": "We have a culture of setting 75% weekly goals: everyone identifies their top priority for the week and tries to hit 75% of that by the end of the week.",
+      "source_attribution": "Johnny Ho / Perplexity"
+    },
+    {
+      "name": "AI-First Problem Solving",
+      "description": "Use AI as the first resource for learning and problem-solving before consulting humans",
+      "application": "Start every new challenge by asking AI 'What is X?' and 'How do we do X properly?' before involving colleagues or spending days figuring things out manually",
+      "evidence": "We had early access to GPT-3, and as we were figuring out how to build the company, we'd start everything by asking AI, 'What is X?' and then 'How do we do X properly?'",
+      "source_attribution": "Johnny Ho / Perplexity"
+    },
+    {
+      "name": "Parallel Task Decomposition",
+      "description": "Break projects into self-contained parallel tasks to minimize coordination and blockers",
+      "application": "First step for any project is breaking it down into parallel tasks where each task is self-contained and can be executed without blockers, allowing design, frontend, and backend to work simultaneously",
+      "evidence": "The first step for any project is to break it down into parallel tasks as much as possible to reduce coordination issues... each task to be self-contained—you should be able to execute on it without blockers.",
+      "source_attribution": "Johnny Ho / Perplexity"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI companies need fewer traditional PMs and more technical PMs with strong IC skills",
+      "reasoning": "AI enables PMs to do more individual contributor work, especially data analysis and customer insights. The need for process management and people coordination decreases when AI can handle rubber duck debugging and teams can be smaller and more self-directed.",
+      "context": "The evolving role of product management in AI-native companies",
+      "evidence": "I believe this becomes less important with the advent of AI. So you don't necessarily need skills around managing processes or leading people as much... if I had to guess, a technical PM or an engineer with product taste will become the most valuable people at a company over time.",
+      "applicability": "AI-first companies and startups with small, technical teams"
+    },
+    {
+      "insight": "Product roadmap flexibility is critical in AI due to rapid model developments",
+      "reasoning": "AI model capabilities and open-source releases change so quickly that they have unforeseeable downstream impacts on products, requiring nimble planning approaches",
+      "context": "Planning and roadmapping in fast-moving AI landscape",
+      "evidence": "things are changing so quickly in AI that it's hard to commit beyond that... Being nimble is critical as developments in AI often have unforeseeable impact. For example, the rapid developments in open-source models and context length have had downstream impact on the product, roadmap, and overall business.",
+      "applicability": "AI companies and any company heavily dependent on AI capabilities"
+    },
+    {
+      "insight": "AI products blur the line between tasks, bugs, and features due to non-deterministic behavior",
+      "reasoning": "Unlike traditional software where bugs are clearly defined, AI products have issues that aren't always deterministic enough to classify as clear bugs, requiring different approaches to issue tracking and product development",
+      "context": "Product development challenges specific to AI products",
+      "evidence": "For AI products, the line between tasks, bugs, and projects becomes blurred... Because of the nature of AI, many issues are not always deterministic enough to classify as bugs.",
+      "applicability": "AI-powered products and platforms"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "User growth and retention metrics",
+      "details": "Perplexity has grown to tens of millions of users with fewer than 50 employees, generating over $20M ARR",
+      "evidence": "With fewer than 50 employees, the company has a user base that's grown to tens of millions. They're also generating over $20 million ARR",
+      "metrics_mentioned": [
+        "tens of millions of users",
+        "$20 million ARR",
+        "fewer than 50 employees"
+      ]
+    },
+    {
+      "topic": "Quarterly goal completion rates",
+      "details": "Perplexity sets aggressive quarterly objectives and typically completes about 70%, using the remaining 30% to identify gaps in prioritization and staffing",
+      "evidence": "Our objectives are very aggressive, and often at the end of the quarter we only end up completing 70% in one direction or another. The remaining 30% helps identify gaps in prioritization and staffing.",
+      "metrics_mentioned": [
+        "70% completion rate",
+        "30% gap analysis"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Look for flexibility and initiative over traditional PM skills in AI companies",
+      "context": "Hiring product managers in a fast-paced AI startup environment",
+      "evidence": "Given the pace we are working at, we look foremost for flexibility and initiative. The ability to build constructively in a limited-resource environment (potentially having to wear several hats) is the most important to us.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Avoid hiring people whose strength is guiding others' work in favor of strong individual contributors",
+      "context": "Building lean, efficient teams in AI startups",
+      "evidence": "We look for strong ICs with clear quantitative impacts on users rather than within their company. If I see the terms 'Agile expert' or 'scrum master' in the resume, it's probably not going to be a great fit.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Technical PMs and engineers with product taste will become the most valuable roles",
+      "context": "The future evolution of product management roles",
+      "evidence": "if I had to guess, a technical PM or an engineer with product taste will become the most valuable people at a company over time.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Minimal Management Layers",
+      "description": "Operate with very few managers and avoid traditional hierarchical structures, instead hiring self-driven individual contributors",
+      "evidence": "We hire self-driven ICs and actively avoid hiring people who are strongest at guiding other people's work... I think in the future, I expect fewer layers of management in the industry in general.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Function-Based Team Structure",
+      "description": "Structure teams by function rather than product areas, with all energy directed toward improving the core product",
+      "evidence": "The teams are currently structured by function (product, R&D, design, business, etc.), and different teams think about different layers of the company and stack. But all energy is directed toward improving the core product.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Hackathon-Driven Feature Development",
+      "description": "Major features and products are built during focused one-week or shorter hackathons",
+      "evidence": "A lot of features and products at Perplexity were built during one-week (or less) hackathons. Focused sprints to build new features have proved to be the most exciting and memorable times.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "End-to-end ownership by individual contributors",
+      "description": "Single individuals can own entire product experiences from design to engineering to content, exemplified by their podcast being built and run by one brand designer",
+      "evidence": "For example, our podcast is built by one person end to end. He's a brand designer, but he does audio engineering and he's doing all kinds of research to figure out how to build the most interactive and interesting podcast."
+    },
+    {
+      "principle": "Dogfooding before launch",
+      "description": "Products don't get launched until they gain internal traction through internal use and testing",
+      "evidence": "the product doesn't get launched until it gains internal traction via dogfooding."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI companies should avoid hiring traditional process-oriented PMs and Agile experts",
+    "Management layers will decrease across the industry due to AI enabling better individual contributor work",
+    "Engineers with product taste will become more valuable than traditional product managers",
+    "Coordination through AI is more effective than human coordination for many tasks",
+    "Setting 75% completion goals is better than 100% goals for realistic planning"
+  ],
+  "actionable_takeaways": [
+    "Ask AI questions before bothering colleagues to reduce coordination costs",
+    "Break every project into parallel, self-contained tasks from the start",
+    "Set weekly 75% completion goals rather than 100% goals",
+    "Use AI for rubber duck debugging ideas instead of requiring human alignment",
+    "Maintain a 'who's who' list and encourage direct communication across the organization",
+    "Structure hiring around flexibility and initiative rather than traditional PM skills",
+    "Run focused hackathons for major feature development",
+    "Document chain-of-thought in writing for clearer decision-making",
+    "Use auto-archiving in task management to eliminate unimportant items"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Linear",
+      "context": "Primary tool for task management and bug tracking, especially useful for AI products where the line between tasks, bugs, and projects becomes blurred"
+    },
+    {
+      "title": "Notion",
+      "context": "Used for storing sources of truth like roadmaps, design docs, RFCs, documentation, and historical records"
+    },
+    {
+      "title": "Unwrap.ai",
+      "context": "Tool for consolidating, documenting, and quantifying qualitative feedback, especially useful for AI products where issues aren't always deterministic"
+    },
+    {
+      "title": "Alex Komoroske's Slime Mold deck",
+      "context": "Framework for understanding organizations and minimizing coordination costs, referenced as core to Perplexity's organizational design"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-perplexity-builds-product",
+    "input_tokens": 6311,
+    "output_tokens": 2943,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

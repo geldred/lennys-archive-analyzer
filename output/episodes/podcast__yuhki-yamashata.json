@@ -1,0 +1,175 @@
+{
+  "episode_title": "Yuhki Yamashita - How Figma builds product and scales product-led growth",
+  "episode_date": "2023-01-08",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Yuhki Yamashita",
+    "role": "Chief Product Officer at Figma",
+    "expertise_areas": [
+      "product management",
+      "product-led growth",
+      "design",
+      "community building",
+      "storytelling"
+    ],
+    "background": "Former PM at Microsoft (Hotmail, Windows), YouTube, and Uber. Previously Head of Design for New Mobility at Uber. Taught computer science at Harvard. Known for bridging product and design functions."
+  },
+  "core_topics": [
+    "Product development philosophy at Figma",
+    "Storytelling as a core PM skill",
+    "Proximity to customers and community-led growth",
+    "Product-led growth strategies",
+    "OKRs and goal-setting frameworks",
+    "Building high-quality software",
+    "Hiring and developing product managers"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Five Whys for Product Development",
+      "description": "Applying the engineering five whys technique to product decisions by asking why customers are asking for features, then why they have those problems, to find root causes",
+      "application": "Customer requests feature → Why do they need it? → Why do they have that problem? → Find underlying condition to fix",
+      "evidence": "A customer is asking for a feature, but then you would say, okay, why are they asking for it, and back up the problem. But I think there's one more step you can take, which is, why do they have that problem in the first place?",
+      "source_attribution": "Engineering postmortem practice adapted by Yuhki for product"
+    },
+    {
+      "name": "Memification of Insights",
+      "description": "Making insights so memorable and powerful that leaders naturally cite them in meetings without prompting",
+      "application": "Create insights that stick in people's minds and get repeated organically throughout the organization",
+      "evidence": "There's certain insights, data insights, research insights that were memmified to the point where someone like Travis or Dara would just cite this insight in the middle of a meeting",
+      "source_attribution": "Yuhki Yamashita, learned at Uber"
+    },
+    {
+      "name": "Three Pillars of Good OKRs",
+      "description": "Evaluating OKRs based on legibility (understandable), actionability (inspires action), and authenticity (reflects actual work)",
+      "application": "Test every OKR against these three criteria before finalizing goals",
+      "evidence": "I think that, for me, there are three things that really matter about the good OKR, and one is legibility... I think actionability... And the third one is authenticity",
+      "source_attribution": "Yuhki Yamashita"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "PMs must own the 'why' of product decisions, not necessarily the 'what' or 'how'",
+      "reasoning": "When you can't specify every detail at scale, teams need to understand the underlying reasoning to make good local decisions. If everyone understands why we're doing something, they can make great decisions independently.",
+      "context": "Scaling from small teams where PMs can specify everything to larger teams where autonomous decision-making is required",
+      "evidence": "I do think the why is something that I really always hold the PM uniquely responsible for... if everyone has an understanding of why we're doing this, what problem we're solving, then people can make really great decisions",
+      "applicability": "Companies scaling beyond small teams where PMs can't micromanage every decision"
+    },
+    {
+      "insight": "Product-led growth is really community-led growth driven by internal champions",
+      "reasoning": "The most effective growth comes from passionate users inside companies who evangelize the product internally. Sales teams should empower these champions rather than replace them.",
+      "context": "Building sustainable growth for B2B products",
+      "evidence": "I like to think about it more as community led growth or there are certain people inside a company that feel so strongly about Figma and that they're helping push for it",
+      "applicability": "B2B products with passionate user communities"
+    },
+    {
+      "insight": "Controversial product positions create revolutionary narratives that users can champion",
+      "reasoning": "When a product challenges conventional ways of working, it gives users something bigger to advocate for - not just a tool, but a new philosophy of work.",
+      "context": "Building products that fundamentally change workflows",
+      "evidence": "There's something controversial about this idea that everyone can see what you're doing... one of the first responses we saw to Figma was, if this is the future of design, I'm quitting... that is signal that you're part of this revolution",
+      "applicability": "Products that aim to transform how people work in their industry"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Community-driven growth through sharing and transparency",
+      "details": "Users can share Figma files showing how their companies work, creating insider views that drive interest and organic conversations",
+      "evidence": "You can share out a file that you've been working on, and effectively open source something... when people see that and when people feel like they have this insider view in how other companies work, that's where there's a lot of interest",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Friends of Figma community program",
+      "details": "Organized community of passionate users across geographies who meet in Discord and help evangelize the product",
+      "evidence": "We've really been focused on a program called Friends of Figma where we have people who are passing about Figma, and all our different geographies come together in a Discord channel",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Storytelling is the most important skill for product managers",
+      "context": "Years of experience across Microsoft, Google, Uber, and Figma observing what separates great PMs",
+      "evidence": "People who work with me know that I often talk about storytelling... I actually think that a lot of being a great product manager is being a great storyteller",
+      "level": "general"
+    },
+    {
+      "lesson": "Managing designers is harder than managing product managers",
+      "context": "Experience leading both design and product teams at Uber and Figma",
+      "evidence": "I would say managing designers is harder than managing product managers... it's really important to focus on growing their craft and helping them develop as designers",
+      "level": "manager"
+    },
+    {
+      "lesson": "Switching roles (PM to design) builds empathy and new perspectives",
+      "context": "Moving from PM to Head of Design at Uber's New Mobility team",
+      "evidence": "I think that it's, first of all, a really great empathy building exercise of understanding that point of view, and also pushing yourself to push on the product from a different angle",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Internal product usage drives quality",
+      "description": "Making everyone in the company use your own product regularly creates personal accountability and natural quality improvements",
+      "evidence": "It's so important that you're using your own products... The more hours people are spending inside your product, internally, I think, just naturally becomes better",
+      "stage": "general"
+    },
+    {
+      "pattern": "Concerning Tweets channel",
+      "description": "Private channel where CEO can share concerning customer feedback without creating panic or dropping-everything reactions across the company",
+      "evidence": "Chris, our CTO, and I intervened. We created this new channel, private channel called Concerning Tweets... Dylan can drop us in... tweets that aren't going viral... but he feels there's an essence of truth to them",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Bottom-up energy over top-down control",
+      "description": "Encouraging engineers and designers to fix problems they personally encounter rather than strictly controlling priorities",
+      "evidence": "One of the most powerful things, especially for startups, is that bottoms up energy... if people are doing that constantly, and everyone the company is trying to make the product better, that is sometimes a way more effective way",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Personal accountability drives quality",
+      "description": "When team members personally experience problems users face, they feel more motivated to fix them",
+      "evidence": "If an engineer working a driver app saw a driver struggling with something, they would find it embarrassing and feel personally accountable to go and fix that"
+    },
+    {
+      "principle": "Switching from memos to decks to increase product usage",
+      "description": "Changing internal processes to use your own product more, creating more touchpoints for quality feedback",
+      "evidence": "I was like, you know what? We should be a deck culture because we can build those decks in Figma, and just that act alone allows you to encounter a lot of issues"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Managing designers is harder than managing product managers",
+    "OKRs often become performative rather than driving real accountability",
+    "Sometimes it's better to use headline goals without specific metrics rather than force measurable OKRs",
+    "Product-led growth is really community-led growth in disguise",
+    "Controversial product positions are actually beneficial for creating user evangelists"
+  ],
+  "actionable_takeaways": [
+    "Create a 'Concerning Tweets' or similar channel to contain CEO/founder feedback without creating company-wide panic",
+    "Practice the 'reset your brain' exercise: explain your project from scratch assuming no context",
+    "Ask interview candidates about controversial product decisions to assess storytelling ability",
+    "Switch your company from memos to decks (or similar) to increase internal product usage",
+    "Use the 'fast forward to the future' technique in planning meetings - imagine experiment results before running them",
+    "Test your OKRs against legibility, actionability, and authenticity",
+    "Create templates in your product for common internal processes (performance reviews, meeting notes, etc.)",
+    "Build a Friends of [Product] community program with Discord or similar platform"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Switch (book on organizational change)",
+      "context": "Recommended by Shishir for understanding how to affect change in large organizations"
+    },
+    {
+      "title": "The Story of the Stone (Chinese novel)",
+      "context": "Yuhki's favorite book of all time, thousands of pages about life in a garden, demonstrates storytelling craft"
+    },
+    {
+      "title": "FigJam Alignment Scale widget",
+      "context": "Used at Figma for quick alignment checks in meetings - faces appear on a scale to show agreement levels"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__yuhki-yamashata",
+    "input_tokens": 19424,
+    "output_tokens": 2690,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "episode_title": "How to be prepared for layoffs",
+  "episode_date": "2023-02-21",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "career development",
+      "networking",
+      "financial planning"
+    ],
+    "background": "Newsletter author who crowdsourced advice from his audience of recently laid-off professionals to synthesize practical layoff preparation strategies"
+  },
+  "core_topics": [
+    "Layoff preparation strategies",
+    "Career documentation and accomplishments",
+    "Professional networking",
+    "Financial planning and savings",
+    "Side hustle development",
+    "Resume and LinkedIn optimization",
+    "Work-life identity balance"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Seven-Point Layoff Preparation Framework",
+      "description": "A comprehensive checklist approach covering documentation, networking, financial preparation, and identity management to prepare for potential job loss",
+      "application": "Proactively implement all seven areas while still employed to maximize readiness and reduce stress during potential job transitions",
+      "evidence": "1. Document your accomplishments 2. Build (and freshen up) your network 3. Update your resume 4. Add some cushion to your savings account 5. Explore additional sources of income (e.g. a side hustle) 6. Save your favorite people's contact info 7. Don't let work define you",
+      "source_attribution": "Crowdsourced from Lenny's audience of recently laid-off professionals"
+    }
+  ],
+  "product_strategy_insights": [],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Document accomplishments while you have access to data and fresh memory",
+      "context": "Preparing for potential job loss when you'll lose access to company systems and metrics",
+      "evidence": "Since you'll suddenly lose access to many of the details, and all of your future interviewers will ask about what you've accomplished, this is a high-ROI task.",
+      "level": "general"
+    },
+    {
+      "lesson": "Network proactively when you don't need help, not reactively when you do",
+      "context": "Building professional relationships before job loss occurs",
+      "evidence": "You've heard this a million times, but it's still true: it's not what you know, it's who you know. Networking sucks, but it sucks more when you don't have a job.",
+      "level": "general"
+    },
+    {
+      "lesson": "Separate work identity from personal identity",
+      "context": "Protecting mental health and maintaining perspective during career transitions",
+      "evidence": "And finally, some of the most important and lasting advice was about creating distance between your work and your identity. This is especially relevant if you're in your first full-time job, or if you've been there a long time.",
+      "level": "general"
+    },
+    {
+      "lesson": "Use career transitions to explore alternative paths",
+      "context": "Turning job loss into an opportunity for career exploration",
+      "evidence": "An editor friend of mine spent a year exploring career 'roads not taken,' including a seasonal job as an urban park ranger and an internship at an art museum. The experience helped her realize she wasn't as well suited to those occupations as to editing, but she was so thankful she'd tried.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Side hustles are unlikely to generate meaningful passive income despite popular belief",
+    "Being laid off can open up new opportunities that wouldn't have been explored otherwise"
+  ],
+  "actionable_takeaways": [
+    "Create a document listing your accomplishments with metrics, screenshots, timelines, and impact stories",
+    "Reach out to 5 talented friends/colleagues at other companies to catch up casually",
+    "Update your resume and LinkedIn profile using provided templates",
+    "Cancel unnecessary subscriptions using tools like Rocket Money",
+    "Set up a high-yield savings account and automatic savings app",
+    "Save personal contact information for favorite colleagues before losing access",
+    "Join professional communities like Indie Hackers or Friends of Lenny's Newsletter Slack",
+    "Participate in hackathons or local meetups in your field",
+    "Use budgeting apps like Copilot or YNAB to track spending",
+    "Ask successful friends for resume feedback"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Brag document templates",
+      "context": "Multiple guides provided for documenting accomplishments including jvns.ca template and Medium guide by Lauren Holliday"
+    },
+    {
+      "title": "Rocket Money app",
+      "context": "Recommended for canceling unnecessary subscription services"
+    },
+    {
+      "title": "Copilot, YNAB, and Simplifi budgeting apps",
+      "context": "Suggested for tracking spending and creating budgets"
+    },
+    {
+      "title": "Indie Hackers community",
+      "context": "Recommended for exploring side hustle and passive income opportunities"
+    },
+    {
+      "title": "My First Million podcast",
+      "context": "Suggested for side hustle inspiration and business ideas"
+    },
+    {
+      "title": "Mr. Money Mustache FIRE guide",
+      "context": "Referenced for learning about financial independence and early retirement strategies"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-be-prepared-for-layoffs",
+    "input_tokens": 3772,
+    "output_tokens": 1374,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

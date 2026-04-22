@@ -1,0 +1,134 @@
+{
+  "episode_title": "Using your working time well - Issue 22",
+  "episode_date": "2020-04-21",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "time management",
+      "productivity",
+      "growth"
+    ],
+    "background": "Former Airbnb growth PM with 7+ years experience, now newsletter author and product advisor sharing frameworks and insights for product professionals"
+  },
+  "core_topics": [
+    "time management for product managers",
+    "deep work vs shallow work",
+    "prioritization frameworks",
+    "productivity systems and tools",
+    "managing workload and expectations"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Deep Work vs Shallow Work",
+      "description": "Categorizing work into two types: Deep Work (cognitively demanding, distraction-free activities that create new value and are hard to replicate) vs Shallow Work (logistical tasks often performed while distracted that don't create much new value)",
+      "application": "Block off dedicated time slots for deep work and protect them fiercely, while batching shallow work into separate time periods",
+      "evidence": "Deep Work: Professional activities performed in a state of distraction-free concentration that push your cognitive capabilities to their limit. These efforts create new value, improve your skill, and are hard to replicate.",
+      "source_attribution": "Cal Newport (Deep Work book)"
+    },
+    {
+      "name": "Prioritize and Communicate",
+      "description": "A two-step technique for handling new work requests when you already have a full plate: first prioritize the new ask among existing work, then communicate that prioritization to stakeholders",
+      "application": "When given new work, respond with something like: 'Great idea! I've added this to my priority list, right after X, Y, Z. Let me know if you disagree with that prioritization.'",
+      "evidence": "Great idea Ms. Manager! I've added this to my priority list, right after X, Y, Z. Let me know if you disagree with that prioritization.",
+      "source_attribution": "Lenny's former manager"
+    },
+    {
+      "name": "Eisenhower Matrix",
+      "description": "A decision-making framework that categorizes tasks by urgency and importance to help determine what to do, when to do it, or whether to do it at all",
+      "application": "Classify tasks into four quadrants: urgent/important (do first), important/not urgent (schedule), urgent/not important (delegate), neither urgent nor important (eliminate)",
+      "evidence": "This classic framework (which I recently learned is called the 'Eisenhower Matrix') can help you decide whether something is worth doing, and if so, when",
+      "source_attribution": "Dwight D. Eisenhower"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "PMs are particularly prone to time management struggles because they rarely have clear deadlines or well-defined project plans",
+      "reasoning": "Unlike other roles with structured deliverables, PMs operate in ambiguous environments where it's easy for all time to be consumed by shallow work like emails, JIRA tasks, and meetings rather than high-value strategic work",
+      "context": "The unique challenges of product management role structure and responsibilities",
+      "evidence": "PMs are particularly prone because they rarely have clear deadlines or well thought out Gantt charts",
+      "applicability": "All product managers across companies and stages"
+    },
+    {
+      "insight": "Being prepared and staying ahead is the core foundation of effective time management",
+      "reasoning": "When you anticipate needs, review upcoming commitments, and work ahead of immediate demands, you create space for strategic thinking rather than constantly reacting to urgent requests",
+      "context": "Managing the reactive nature of PM work and creating proactive space",
+      "evidence": "At the very core of effective time management is simply being prepared. The more ahead of everyone else you are, the easier everything gets.",
+      "applicability": "All knowledge workers, especially those in cross-functional roles"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "You can and should say no to requests that don't align with your priorities",
+      "context": "Managing stakeholder expectations and workload boundaries as a PM",
+      "evidence": "Also, it's easy to forget you can actually say no to asks. Whether it's your manager, your peer, or another PM, you can say no. YOU CAN SAY NO.",
+      "level": "general"
+    },
+    {
+      "lesson": "Putting in extra hours strategically can help you get ahead and reduce reactive work",
+      "context": "Creating space for proactive work and preparation",
+      "evidence": "I normally set aside a few hours on Sunday evenings, to get ahead of the coming week, plus an hour or two most evenings to get as close to inbox zero as possible.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Putting in extra hours is beneficial for getting ahead (contrary to work-life balance orthodoxy)",
+    "Using a physical notebook for task management is more effective than apps",
+    "Hyperbolic calendar blocking language is necessary to protect deep work time"
+  ],
+  "actionable_takeaways": [
+    "Schedule 2-hour deep work blocks on Monday, Wednesday, and Friday right now",
+    "Create calendar entries with strong language to protect deep work time from meetings",
+    "Implement a trusted TODO system with two lists: current priorities as concrete actions and people you're waiting on",
+    "Use a physical notebook to write daily TODOs, cross off completed items, and rewrite unfinished tasks the next day",
+    "Review your calendar weekly and daily to identify preparation needs and potential cancellations",
+    "Practice the 'Prioritize and Communicate' technique the next time you receive a new work request",
+    "Use the Eisenhower Matrix to categorize and decide on task priority",
+    "Anticipate likely upcoming asks from your manager and team and start working on them proactively"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Deep Work by Cal Newport",
+      "context": "Recommended as one of the most important professional development books for understanding the concept of deep vs shallow work"
+    },
+    {
+      "title": "Getting Things Done by David Allen",
+      "context": "Recommended as a life-changing system for task management and mental clarity"
+    },
+    {
+      "title": "Centered app",
+      "context": "Productivity app combining music, mindfulness, and TODO system that Lenny uses daily"
+    },
+    {
+      "title": "Magic Mind nootropics",
+      "context": "Supplement that helps with brain focus and concentration"
+    },
+    {
+      "title": "Jabra Elite 85h headphones",
+      "context": "Noise-canceling headphones for focus, described as one of Lenny's favorite possessions"
+    },
+    {
+      "title": "The PARA Method",
+      "context": "Alternative productivity system that Lenny hasn't personally used but has heard good things about"
+    },
+    {
+      "title": "Pomodoro Technique",
+      "context": "Time management method for additional reading on productivity"
+    },
+    {
+      "title": "Eat That Frog! by Brian Tracy",
+      "context": "Book on overcoming procrastination"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__using-your-working-time-well---issue-22",
+    "input_tokens": 4609,
+    "output_tokens": 1854,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "episode_title": "How Snowflake builds product",
+  "episode_date": "2023-07-11",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Jeff Hollan",
+    "role": "Director of Product for Snowflake's Developer Platform and Ecosystem",
+    "expertise_areas": [
+      "Product management",
+      "Developer platforms",
+      "Data cloud products",
+      "Enterprise software"
+    ],
+    "background": "Director of Product at Snowflake focusing on developer platform and ecosystem, with experience in building large-scale enterprise products at a company generating $2B in revenue with 150% net revenue retention"
+  },
+  "core_topics": [
+    "Annual and quarterly planning processes",
+    "Product review meetings and leadership involvement",
+    "Team organization around customer workloads",
+    "Data-driven product development",
+    "Company culture and hiring practices",
+    "Product philosophy of unified platform approach",
+    "Bottom-up vs top-down idea generation"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Big Boulders Framework",
+      "description": "Company-wide alignment around 6-10 major focus areas identified annually by leadership team, which cascade down to all product planning",
+      "application": "Each product area creates annual six-page plans that map back to these big boulders, with quarterly plans getting more specific on customer deliverables",
+      "evidence": "At the start of every year, Snowflake's leadership team identifies 6 to 10 'big boulders' for us to focus on as a company. For example, in FY '24, two of our boulders are 'Snowflake application development' and 'workload and cost optimizations.'",
+      "source_attribution": "Snowflake leadership team"
+    },
+    {
+      "name": "Customer Workload Organization",
+      "description": "Teams organized around customer workloads rather than specific features, enabling cross-functional collaboration",
+      "application": "Eight different workloads: applications, collaboration, cybersecurity, data engineering, data lake, data science and ML, data warehouse, and Unistore",
+      "evidence": "Teams at Snowflake are organized more around customer workloads (various programs or applications running in the Data Cloud), rather than specific features or feature areas.",
+      "source_attribution": "Snowflake organizational design"
+    },
+    {
+      "name": "BTCG Priority Resolution",
+      "description": "Quarterly planning roundtable led by founders and senior leadership to resolve competing priorities across teams",
+      "application": "Open forum where any team can flag priority conflicts for discussion and resolution by Benoit Dageville, Thierry Cruanes, Christian Kleinerman, and Greg Czajkowski",
+      "evidence": "It's led by 'BTCG,' the common acronym you'll hear in the Snowflake halls for Benoit Dageville and Thierry Cruanes (Snowflake co-founders), Christian Kleinerman (SVP of Product), and Greg Czajkowski (SVP of Engineering).",
+      "source_attribution": "Snowflake leadership structure"
+    },
+    {
+      "name": "Unified Platform Philosophy",
+      "description": "Product development principle that maintains Snowflake as one single, unified platform rather than collection of separate tools",
+      "application": "When releasing new product functions, solve integration problems for all customers rather than passing the complexity to individual customers",
+      "evidence": "When we release a new product function, instead of passing the integration problem on to our thousands of customers to solve in thousands of different ways, we take time on the front end to solve it for all customers, so they don't have to.",
+      "source_attribution": "Snowflake product philosophy"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Performance and simplicity are non-negotiable core principles that drive product success",
+      "reasoning": "These two elements differentiate Snowflake in the market and drive customer love, even though simplicity makes product managers' jobs harder by requiring extra cycles and iterations",
+      "context": "Building enterprise data cloud products where customers have high performance expectations and need simple user experiences",
+      "evidence": "Performance is a non-negotiable in everything we build, and we continue to invest and optimize to ensure we remain the most performant Data Cloud on the planet. We have and will hold products back from shipping until they can meet our high expectations around performance.",
+      "applicability": "Enterprise B2B products, particularly data and infrastructure tools where performance is critical"
+    },
+    {
+      "insight": "Embedded data science organization within product teams accelerates data-driven decision making",
+      "reasoning": "Having dedicated data scientists integrated with each product area enables real-time insights and faster iteration, leveraging the company's own data platform",
+      "context": "Large-scale B2B product organization needing to make data-driven decisions across multiple product areas",
+      "evidence": "One unique element of Snowflake is that we have a data science organization embedded into our product organization, so every product area has a dedicated data scientist integrated with their team to help surface insights from the data—using Snowflake, of course!",
+      "applicability": "Companies with significant data capabilities and multiple product teams that need rapid data insights"
+    },
+    {
+      "insight": "Heavy leadership involvement in product reviews drives alignment and quality at scale",
+      "reasoning": "When founders and senior leadership actively participate in product reviews, it ensures consistent vision, catches potential issues early, and maintains high standards across teams",
+      "context": "Fast-growing company with multiple product teams that need to maintain consistency and quality",
+      "evidence": "One of the things that impressed me the most when joining Snowflake was how involved the leadership team is in these reviews. Snowflake's co-founders Benoit Dageville and Thierry Cruanes attend each review, alongside Christian and Greg.",
+      "applicability": "Growing companies where maintaining product quality and vision consistency is critical"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Real-time leadership engagement with product metrics",
+      "details": "Senior leadership monitors product dashboards daily and asks questions about changes within 24-48 hours of occurrence",
+      "evidence": "I quickly got accustomed to Slack messages from Christian Kleinerman asking me questions on changes or trends on the dashboards. I don't mean monthly changes; I'm talking about things that happened 24 to 48 hours ago",
+      "metrics_mentioned": [
+        "$2B annual revenue",
+        "150% net revenue retention",
+        "70% YoY growth",
+        "NPS of 72",
+        "$50B market cap"
+      ]
+    },
+    {
+      "topic": "Comprehensive success metrics tracking",
+      "details": "Teams track multiple metrics including product revenue, retention, engagement, and customer satisfaction with quarterly business reviews",
+      "evidence": "To measure success, we also look at various metrics like product revenue, net revenue retention rate, impressions, active usage, engagement, customer satisfaction/Net Promoter Score (NPS), and more.",
+      "metrics_mentioned": [
+        "Net revenue retention rate",
+        "NPS scores",
+        "Active usage metrics",
+        "Product revenue"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Look for 'drivers' not 'passengers' when hiring product managers",
+      "context": "Snowflake's approach to maintaining high performance culture through selective hiring",
+      "evidence": "We strive to keep a high bar and are tenacious about finding 'drivers' instead of 'passengers,' as Frank puts it. We look for people who get satisfaction from making things happen and feel a strong sense of ownership.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Junior product managers can lead discussions with senior leadership when empowered properly",
+      "context": "Snowflake's culture of ownership regardless of title or experience level",
+      "evidence": "We've had many individuals be surprised to find themselves in product reviews and leading discussions with our senior leadership when they're just one or two years into their career.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Zero tolerance for organizational politics enables better customer outcomes",
+      "context": "Cultural principle that prevents internal competition from hurting product decisions",
+      "evidence": "This tenet even permeates the culture of the product organization: there's no tolerance for organizational politics. There is no 'what's best for my team' or 'what's best for your team.' It's all about 'what's best for Snowflake and our customers.'",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Six-page product review documents",
+      "description": "Structured documents shared one week before product reviews that include executive summary, goals, background, problem statement, key tenets, use cases, requirements, risks, timeline, and FAQ",
+      "evidence": "A week before a product review, Snowflake product managers share a six-page document for the topic with meeting attendees that outlines the customer problem, proposed solution, risks, and other key data points around a specific product investment.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Quarterly planning roundtables for priority alignment",
+      "description": "Open forum where competing priorities are discussed and resolved by senior leadership with transparent decision-making process",
+      "evidence": "If there's ever a question about competing priorities, we flag them and review them in our quarterly planning roundtable the last week of every planning cycle. Anyone is welcome to add an item to the agenda for this roundtable",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Snowvation hackathon weeks",
+      "description": "Company-wide weeklong hackathon where product and engineering teams build innovative solutions using Snowflake platform, culminating in presentations to founders",
+      "evidence": "Another favorite tradition for Snowflake's product teams is the 'Snowvation' hackathon week—we love our snow puns ❄️. This is a huge weeklong event at Snowflake across all of product and engineering.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Simplicity makes product managers' lives harder but customers' lives easier",
+      "description": "Taking extra cycles, pain, and iterations to ensure new capabilities are simple for users, even when it requires more internal complexity",
+      "evidence": "Christian recently shared a truth of this principle: 'simplicity makes our lives harder' as product managers. However, it is rewarding and a large part of why our customers love Snowflake."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "85% of product ideas come bottom-up rather than top-down, even at a large $2B revenue company",
+    "Heavy founder involvement in detailed product reviews scales effectively even with 30+ global offices",
+    "Making simplicity harder for internal teams is worth the customer experience benefit",
+    "Organizing teams around customer workloads rather than features enables better cross-team collaboration"
+  ],
+  "actionable_takeaways": [
+    "Identify 6-10 company-wide 'big boulders' annually to align all product planning",
+    "Embed data scientists directly within product teams for faster insights",
+    "Create six-page product review documents with standard sections before major reviews",
+    "Establish quarterly priority resolution meetings with senior leadership",
+    "Organize product interviews to start with candidate presentations on topics they're passionate about",
+    "Use public Slack channels for each feature/workload to enable cross-functional collaboration",
+    "Hold products back from shipping until they meet performance standards",
+    "Create hackathon weeks to drive innovation and test new ideas"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Snowflake's annual NPS report",
+      "context": "Published externally each year to demonstrate customer satisfaction metrics and transparency"
+    },
+    {
+      "title": "Snowflake Summit",
+      "context": "Annual company conference with over 12,000 attendees where many features originating from hackathons are announced"
+    },
+    {
+      "title": "Google Docs",
+      "context": "Primary tool for product documentation and collaboration across global teams"
+    },
+    {
+      "title": "Notion",
+      "context": "Adopted from Streamlit acquisition team for organized note-taking, customer conversations, and product updates"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-snowflake-builds-product",
+    "input_tokens": 6457,
+    "output_tokens": 2961,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

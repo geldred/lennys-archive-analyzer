@@ -1,0 +1,133 @@
+{
+  "episode_title": "What is good waitlist conversion",
+  "episode_date": "2022-03-01",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Various founders and executives from companies like Linear, Opal, Flux, Rows, Levels, Everlane",
+    "expertise_areas": [
+      "waitlist management",
+      "product launches",
+      "conversion optimization",
+      "growth tactics"
+    ],
+    "background": "Collection of founders and growth leaders who have direct experience managing waitlists at various companies, providing real-world data on conversion rates and optimization tactics"
+  },
+  "core_topics": [
+    "Waitlist conversion benchmarks",
+    "Factors affecting waitlist conversion rates",
+    "Waitlist optimization tactics",
+    "Timing and engagement strategies",
+    "Email deliverability and targeting"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Waitlist Conversion Rate Framework",
+      "description": "A framework for understanding waitlist conversion rates based on timeline and product type: free sign-ups convert 25-85% (avg 50% under 1 month, below 20% over 3 months), paid accounts convert 5-25% (avg 20% under 1 month, below 10% over 3 months), physical products convert below 5%",
+      "application": "Use these benchmarks to set expectations and measure performance of your waitlist strategy",
+      "evidence": "For converting to a free sign-up, conversion rates range widely, from 25% to 85%, averaging around 50% if you get people off the waitlist in under a month and below 20% if you wait over three months.",
+      "source_attribution": "Lenny Rachitsky based on survey of founders"
+    },
+    {
+      "name": "Waitlist Decay Model",
+      "description": "Conversion rates decay exponentially with time on waitlist as users lose interest and forget what they signed up for",
+      "application": "Prioritize getting users off waitlist quickly, especially highest-intent users first",
+      "evidence": "With Linear, we probably saw 30%-50% in the first few months, and then 10% 12 months later.",
+      "source_attribution": "Karri Saarinen, Linear"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Audience targeting quality is more important than waitlist size for conversion rates",
+      "reasoning": "Diehard fans convert at much higher rates than broad audiences like Hacker News users because they have higher intent and engagement",
+      "context": "Companies building waitlists often focus on size over quality of signups",
+      "evidence": "We've got a waitlist of 40K, and in the first batch of invites, almost 90% have converted. They've been very excited to get their Opal camera since we started working on it.",
+      "applicability": "Pre-launch products building waitlists"
+    },
+    {
+      "insight": "Older waitlist cohorts require full-funnel re-engagement approach",
+      "reasoning": "Users who signed up months ago have forgotten what the product does and need to be re-educated before being asked to convert",
+      "context": "Converting waitlisted users after extended periods",
+      "evidence": "The older the cohorts, the more of a full-funnel approach you have to take. Start top-of-funnel—awareness, education, reeducating them on what the product is.",
+      "applicability": "Products with long development cycles or extended waitlists"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Waitlist conversion benchmarks by product type",
+      "details": "Free products: 25-85% conversion (avg 50% under 1 month), Paid software: 5-25% conversion (avg 20% under 1 month), Physical products: below 5% conversion",
+      "evidence": "For converting to a free sign-up, conversion rates range widely, from 25% to 85%, averaging around 50% if you get people off the waitlist in under a month",
+      "metrics_mentioned": [
+        "25-85% free conversion",
+        "5-25% paid conversion",
+        "below 5% physical product conversion",
+        "50% average under 1 month",
+        "below 20% over 3 months"
+      ]
+    },
+    {
+      "topic": "Time decay impact on conversion",
+      "details": "Conversion rates drop significantly after 3 months on waitlist, with exponential decay over time",
+      "evidence": "With Linear, we probably saw 30%-50% in the first few months, and then 10% 12 months later.",
+      "metrics_mentioned": [
+        "30-50% first few months",
+        "10% at 12 months",
+        "below 20% after 3 months",
+        "below 10% paid after 3 months"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Act with urgency on time-sensitive opportunities",
+      "context": "Managing waitlist conversions where delay directly impacts business outcomes",
+      "evidence": "Conversion drops exponentially the longer you wait. Start with the people who are the best fit, and keep expanding out.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Waitlist warming strategy",
+      "description": "Maintain engagement with waitlisted users through regular valuable content and product updates to prevent interest decay",
+      "evidence": "Something that mattered a lot for conversion rates was keeping our waitlist warm by sending regular product update emails (changelogs) and other meaningful content.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Aggressive onboarding for re-engagement",
+      "description": "Use intensive onboarding experiences when converting older waitlist users who need re-education",
+      "evidence": "Something that helped was an extremely aggressive onboarding movie on clickthrough."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Physical product waitlist conversion rates are dramatically lower (below 5%) compared to software products",
+    "Hacker News audiences are poor quality for waitlists despite being highly engaged with tech products",
+    "Email bounce filtering is critical for waitlist conversion success"
+  ],
+  "actionable_takeaways": [
+    "Set waitlist conversion expectations: 50% for free products under 1 month, 20% for paid products under 1 month",
+    "Process waitlisted users within 30 days to maintain high conversion rates",
+    "Run email lists through bounce filters like ZeroBounce before sending conversion emails",
+    "Send at least 3 re-engagement emails, not just one",
+    "Include re-education content for users who've been waitlisted over 3 months",
+    "Track conversion rates by traffic source to identify highest-quality audiences",
+    "Send regular product updates and valuable content to keep waitlist warm"
+  ],
+  "recommended_resources": [
+    {
+      "title": "ZeroBounce email validation service",
+      "context": "Recommended by Henrique Cruz from Rows for filtering out invalid email addresses to improve deliverability and conversion rates"
+    },
+    {
+      "title": "Turning your waitlist into actual users by Taskable",
+      "context": "Listed in further study section for additional waitlist optimization guidance"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__what-is-good-waitlist-conversion",
+    "input_tokens": 4625,
+    "output_tokens": 1806,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

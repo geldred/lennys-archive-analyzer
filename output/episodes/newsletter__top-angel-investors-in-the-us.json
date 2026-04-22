@@ -1,0 +1,103 @@
+{
+  "episode_title": "Top angel investors in the U.S.",
+  "episode_date": "2024-12-24",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "fundraising",
+      "angel investing"
+    ],
+    "background": "Former growth PM at Airbnb, now runs popular newsletter and podcast for product leaders, conducts original research on startup ecosystems"
+  },
+  "core_topics": [
+    "Angel investing landscape",
+    "Early-stage fundraising",
+    "Investor identification and outreach",
+    "Investment activity patterns",
+    "Startup ecosystem analysis"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Warm Introduction Filter",
+      "description": "Best investors prefer warm introductions from trusted sources rather than cold emails as a filtering mechanism",
+      "application": "Build a target list of investors, then find connections who can provide warm introductions rather than cold outreach",
+      "evidence": "the best investors look for warm introductions from people they trust, vs. cold emails... a warm introduction is an effective filter for the best deals, and it keeps them from getting overwhelmed",
+      "source_attribution": "Terrence Rohan and Jack Altman"
+    }
+  ],
+  "product_strategy_insights": [],
+  "growth_and_metrics": [
+    {
+      "topic": "Angel investor activity measurement",
+      "details": "Analysis of most active angel investors over 5-year period, current year activity, and historical exit success using Crunchbase data",
+      "evidence": "Edward and their fund (Pareto Holdings) have invested in more than 1,000 startups, including over 25 unicorns, like Ramp, Mercury, OpenStore, Modern Treasury, Misfits Market, Truebill",
+      "metrics_mentioned": [
+        "1,000+ startups",
+        "25+ unicorns"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Successful operators often become successful angel investors",
+      "context": "Analysis showing that top angel investors typically have strong operational backgrounds at major tech companies",
+      "evidence": "Gokul is an investor, operator, and also just a super-nice guy... He's been a senior operator at Google, Facebook, Square, and most recently DoorDash",
+      "level": "executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Operator-to-investor transition",
+      "description": "Successful executives from major tech companies leverage their operational expertise and networks to become prolific angel investors",
+      "evidence": "Elad, like Gokul, is both a legendary operator and investor. His list of investments is what dreams are made of: Airbnb, Airtable, Anduril... He started two successful companies, Mixer Labs (bought by Twitter) and Color Health, and was a VP at Twitter",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Consumer product focus is rare in current angel landscape",
+      "description": "Most active angels focus on B2B, with consumer-focused investors being notable exceptions",
+      "evidence": "He seems to gravitate most to consumer products, which is rare these days... Naval and Scott Belsky are the two most frequent B2C investors on this list"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Cold emails to investors can work despite preference for warm intros: 'if you can't find a warm intro, craft a good cold email. These don't convert as well, but there is almost zero downside to sending one'",
+    "Some of the most active angel investors are relatively unknown outside investing circles (Edward Lando, Sahin Boydas)",
+    "Web3 investors can be among the most active angels even in a broader tech downturn"
+  ],
+  "actionable_takeaways": [
+    "Make a target list of relevant angel investors from the provided rankings",
+    "Research your network to find warm introduction paths to target investors",
+    "If no warm intro exists, craft a compelling cold email as a backup approach",
+    "Focus on investors whose investment thesis aligns with your company stage and category",
+    "Research investor backgrounds to understand their expertise areas and portfolio companies"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Raising a seed round 101",
+      "context": "Referenced as comprehensive guide to early-stage fundraising by Terrence Rohan and Jack Altman"
+    },
+    {
+      "title": "How to Angel Invest, Part 1 and 2",
+      "context": "Naval Ravikant's guides on angel investing methodology"
+    },
+    {
+      "title": "How to be an angel investor",
+      "context": "Paul Graham's essay on angel investing fundamentals"
+    },
+    {
+      "title": "Crunchbase",
+      "context": "Data source for investment tracking and investor research"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__top-angel-investors-in-the-us",
+    "input_tokens": 6158,
+    "output_tokens": 1255,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

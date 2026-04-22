@@ -1,0 +1,189 @@
+{
+  "episode_title": "How to build a team that can \"take a punch\": A playbook for building resilient, high-performing teams",
+  "episode_date": "2025-06-15",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Hilary Gridley",
+    "role": "Head of Core Product at Whoop",
+    "expertise_areas": [
+      "product leadership",
+      "team resilience",
+      "AI adoption",
+      "behavioral psychology",
+      "health tech"
+    ],
+    "background": "Former senior director of product at Big Health and senior product marketing manager at Dropbox. Known for applying cognitive behavioral therapy principles to product management and team building. Author of popular posts on AI and management."
+  },
+  "core_topics": [
+    "Building resilient teams that can handle adversity",
+    "Mental models and transparency in leadership",
+    "Behavioral psychology applied to team management",
+    "AI adoption and learning acceleration",
+    "Work-life balance and preventing burnout",
+    "Product strategy in health tech",
+    "Habit formation for professional development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Taking a Punch Framework",
+      "description": "When someone feels criticized or worried about others' perceptions, focus on counter-programming the narrative through action rather than defending or explaining",
+      "application": "Ask: 'What is one thing you can do that demonstrates the opposite of what you think this person thinks about you?' Then take that small action instead of trying to litigate what happened",
+      "evidence": "If they come to me and they're upset, I try to focus them less around how you litigate another person's impression of you and more on what is the action that you can take to counter program the narrative that you are afraid that this other person has of you.",
+      "source_attribution": "Hilary Gridley"
+    },
+    {
+      "name": "Behavioral Activation",
+      "description": "Instead of waiting to feel better before acting, take specific actions to improve your mood and break negative spirals",
+      "application": "Identify specific actions that reliably lift your mood. Act first, then you'll feel better - not the other way around",
+      "evidence": "The misconception is I'll feel better and then I'll act. And the thing that therapists try to teach people, they're working with them in therapy is I will act and then I will feel better.",
+      "source_attribution": "Cognitive Behavioral Therapy / Big Health clinical team"
+    },
+    {
+      "name": "Magic Questions Technique",
+      "description": "Instead of asking open-ended questions to understand someone's thinking, make statements ending with 'Do you agree?' or 'Is that right?' to understand their mental model faster",
+      "application": "Replace 'What do you think?' with 'I think X, do you agree?' Then calibrate based on their yes/no response and explanation",
+      "evidence": "I have found this, the most helpful way for kind of trying to understand a person's mental model is to just put facts in front of them and see what they say no to and what they say yes to.",
+      "source_attribution": "Hilary Gridley"
+    },
+    {
+      "name": "Habit Formation for Teams",
+      "description": "Build team habits using consistency (daily practice), reduced friction (make it easy), and powerful immediate emotional reward loops",
+      "application": "Start with very small daily actions, remove barriers to completion, and design rewards that make people 'feel like a million bucks' when they do the behavior",
+      "evidence": "If I'm trying to build any kind of habit on my team, it's less about the accountability of how I'm enforcing this, and more about how I make it so rewarding for people to do it, that they do it naturally.",
+      "source_attribution": "Hilary Gridley"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "There's always an invisible shot clock when building products - build vs buy decisions are always live",
+      "reasoning": "Companies will acquire solutions if internal development takes too long, regardless of quality. Time pressure exists even when not explicitly communicated.",
+      "context": "Learned when her depression therapeutic was replaced by an acquisition after a year of development",
+      "evidence": "The sort of build versus buy question is always live and it's always fair... there is a point at which it makes more sense for the company. If it is taking too long to develop something and there is a solution out there that works, it is the right decision to acquire that.",
+      "applicability": "Zero-to-one products, especially in competitive markets with available alternatives"
+    },
+    {
+      "insight": "Your job as a product leader is to operationalize the CEO's vision, not replace it with your own",
+      "reasoning": "The CEO defines the company's vision based on their unique insights and experience. Product leaders should focus on execution rather than trying to be the protagonist.",
+      "context": "Advice received when transitioning to report directly to a CEO",
+      "evidence": "What your job is to do is to understand what the CEO's vision is and what they care about, again, sort of how they think about things and figure out how to operationalize that in a way that results in the best possible manifestation of it in the form of product.",
+      "applicability": "Product leaders, especially those reporting to founders or CEOs"
+    },
+    {
+      "insight": "Understanding how leaders think is more valuable than knowing what they think",
+      "reasoning": "Documents become outdated quickly, but mental models help predict responses to new situations and enable faster decision-making",
+      "context": "Managing in dynamic environments where strategy changes frequently",
+      "evidence": "What is much more helpful than understanding what your CEO thinks is, I think understanding how your CEO thinks... when I feel confident that people on my team understand how I think, I don't need to read their emails, I don't need to approve things.",
+      "applicability": "All team dynamics, especially in fast-moving companies"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Reward loops drive behavior change more effectively than education",
+      "details": "WHOOP's recovery score creates powerful emotional reactions that change drinking behavior despite users already knowing alcohol affects sleep",
+      "evidence": "I hear people say, 'I've had problems with my drinking for years. And it wasn't until I got on WHOOP, that I was really able to get a handle on my drinking.' I'm always, again, amazed by this, because I'm like, 'You had all the information you needed before,' but there's something about the, you wake up, and you get that red score, that's just, it manages to override whatever was driving people to do it in the first place.",
+      "metrics_mentioned": [
+        "red/yellow/green recovery scores",
+        "14-day battery life"
+      ]
+    },
+    {
+      "topic": "AI adoption requires habit formation, not just training",
+      "details": "30-day GPT challenge with daily small tasks builds consistent usage habits better than comprehensive training programs",
+      "evidence": "I have a 30 days of GPT, I call it, of a list of 30 things to do, one every single day, that I don't know anyone who has gone through this, and not come out the other side, feeling a hundred times more confident in their skills, and actually using it every day as a habit, because it's built as a habit formation tool, and not an education tool.",
+      "metrics_mentioned": [
+        "30 daily tasks",
+        "one minute or two to do"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Product leadership requires controlling the voices in your head or they will destroy you",
+      "context": "Transitioning to report directly to a CEO and handling the pressure of constant criticism",
+      "evidence": "Product leadership is the type of role where if you are not in control of the voices in your head, they will eat you alive.",
+      "level": "executive"
+    },
+    {
+      "lesson": "Focus on rewarding behaviors you want to see more of, not just acknowledging hard work",
+      "context": "Managing team habits and preventing burnout culture",
+      "evidence": "I try to find ways that I really am impressed with my team, and the ways that they take care of themselves outside of work, because I think that makes them better at their jobs, frankly, and just happier humans.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Ask team members daily: 'What do you do for joy?' and treat 'nothing' as a problem to solve",
+      "context": "Preventing burnout and maintaining team performance",
+      "evidence": "If I, in my one on one lens, and I'm checking in with people, I'm asking them, 'What do you do for joy? Are you doing something every single day that's bringing you joy in your life?' And if they say no, I'm like, 'That's a problem. What are we going to do about that?'",
+      "level": "manager"
+    },
+    {
+      "lesson": "You're probably not the protagonist in your company's story - embrace your supporting role",
+      "context": "Learning to work effectively within organizational hierarchies",
+      "evidence": "People think that the game is all about influencing the CEO, influencing the people around them. You come up thinking like you're the protagonist. But in the story of work, you are probably not the protagonist. You're not special.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Mental Model Transparency",
+      "description": "Leaders regularly share not just decisions but their reasoning process, enabling teams to operate independently with confidence",
+      "evidence": "I try to make an effort every week... to send my team just a quick rundown in Slack of, 'Here are the most important conversations or the most interesting conversations I had this week. Here's what that person said verbatim... And here's what I interpret that as. Here's why I think they say that.'",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Behavioral Activation for Teams",
+      "description": "Apply therapeutic principles to help team members break negative thought spirals and maintain performance during difficult periods",
+      "evidence": "I want to help them counter-program it in themselves. And also, as I said, counter-program the things that you are worried about out there as well.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Build reward loops that are powerful, immediate, and emotional",
+      "description": "Design product experiences that create strong positive feelings when users perform desired behaviors",
+      "evidence": "The reward loop needs to be powerful, it needs to be immediate, and it needs to be emotional, so that when this person does the thing that you want them to do, they feel like a million bucks."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Too many PMs are playing on 'easy mode' - building for people like themselves at companies with no real pricing pressure instead of tackling hard problems for underserved populations",
+    "Fiction books teach product skills better than business books by helping you sit with ambiguity and tension",
+    "AI will make learning faster, not eliminate entry-level jobs - we just need to redesign how people get experience",
+    "You don't need to be the protagonist at work - understanding and operationalizing others' visions can be more fulfilling than pushing your own"
+  ],
+  "actionable_takeaways": [
+    "When feeling criticized, ask yourself: 'What's one small thing I can do to demonstrate the opposite of what I fear this person thinks of me?' Then do it instead of defending yourself",
+    "Create a list of 'behavioral activations' - specific actions that reliably improve your mood when you're in a negative spiral",
+    "Replace open-ended questions with statements ending in 'Do you agree?' to understand others' mental models faster",
+    "Send weekly summaries to your team of important conversations, including what was said and your interpretation of the reasoning behind it",
+    "Ask direct reports in 1:1s: 'What do you do for joy every day?' and treat 'nothing' as a problem to solve",
+    "Build AI adoption through 30 daily micro-tasks rather than comprehensive training sessions",
+    "Design immediate emotional rewards for behaviors you want to encourage on your team"
+  ],
+  "recommended_resources": [
+    {
+      "title": "East of Eden by John Steinbeck",
+      "context": "Recommended by Hilary for learning to sit with tension and ambiguity, essential skills for product managers"
+    },
+    {
+      "title": "The Sun Also Rises by Ernest Hemingway",
+      "context": "Hilary's 'comfort book' - another fiction recommendation for developing emotional resilience"
+    },
+    {
+      "title": "30 Days of GPT challenge",
+      "context": "Hilary's habit-formation tool for AI adoption, available through her newsletter at hils.substack.com"
+    },
+    {
+      "title": "Super Manager with AI course on Maven",
+      "context": "Hilary's course on leveraging AI for management, searchable by 'super manager' or her name on maven.com"
+    },
+    {
+      "title": "Sea Grapes poem by Derek Walcott",
+      "context": "About 'the ancient war between obsession and responsibility' - Hilary's guiding philosophy for balancing craft with business needs"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__hilary-gridley",
+    "input_tokens": 34119,
+    "output_tokens": 3209,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

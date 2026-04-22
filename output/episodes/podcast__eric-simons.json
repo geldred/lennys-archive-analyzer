@@ -1,0 +1,195 @@
+{
+  "episode_title": "Inside Bolt: From near-death to ~$40m ARR in 5 months—one of the fastest-growing products in history | Eric Simons (founder and CEO of StackBlitz)",
+  "episode_date": "2025-03-13",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Eric Simons",
+    "role": "Co-founder and CEO of StackBlitz",
+    "expertise_areas": [
+      "AI coding tools",
+      "developer tools",
+      "browser-based development",
+      "product strategy",
+      "startup scaling"
+    ],
+    "background": "Serial entrepreneur who started coding at 13, previously bootstrapped a company to acquisition, spent 7 years building WebContainer technology before launching Bolt, which grew from 0 to 40M ARR in 5 months"
+  },
+  "core_topics": [
+    "Bolt's explosive growth from 0 to 40M ARR in 5 months",
+    "WebContainer technology and 7-year journey building browser-based OS",
+    "AI coding tools and the transformation of software development",
+    "How org charts will change as non-technical people can now code",
+    "Product prioritization during hypergrowth",
+    "Team scaling and maintaining small team leverage",
+    "Future of PM/designer roles in AI-enabled world"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Technology-First Deep Bet Framework",
+      "description": "Building foundational technology first, then finding problems it can solve, rather than starting with a problem",
+      "application": "Spend years building core technology infrastructure, maintain low burn rate, take many shots on goal until finding product-market fit",
+      "evidence": "We basically were building a tech first, and then looking for a problem to solve later, which is often what people tell you not to do. And it worked out, in this case.",
+      "source_attribution": "Eric Simons / StackBlitz approach"
+    },
+    {
+      "name": "Compute Model Scalability Pattern",
+      "description": "Products that scale to billions use end-user compute (browser/device) rather than cloud servers for core functionality",
+      "application": "Build systems that run on user devices to achieve zero marginal cost, instant performance, and unlimited scale",
+      "evidence": "If you look at the other productivity apps that have really worked on the web, they've all had this compute model, right? Figma, when you open a Figma document, there's not like some cloud VM that gets spun up for you... Same thing with Google Docs. That's the only model that's ever scaled to a billion users.",
+      "source_attribution": "Eric Simons / StackBlitz insight"
+    },
+    {
+      "name": "Survival-First Resource Management",
+      "description": "Maintain extremely low burn rate and maximize shots on goal until seeing clear product pull",
+      "application": "Default to 'no' on spending, negotiate everything down, keep team small with high context per person until demand is proven",
+      "evidence": "Until you see pull, just people pulling the product out of your hands, you don't want to be spending money. You should be like, default, no... because you need as many shots on goal as you can possibly get.",
+      "source_attribution": "Eric Simons"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The future org chart will flip: PMs and designers will code directly, developers will focus on complex problems",
+      "reasoning": "AI has crossed the threshold where non-technical people can build production software through prompting, eliminating the translation layer between product vision and implementation",
+      "context": "67% of Bolt users are non-developers successfully building real applications",
+      "evidence": "PMs are going to be 'writing code', quote, unquote, instead of just writing a JIRA ticket and waiting for a developer to do it. The developers are going to be able to work on intellectually challenging tasks that LLMs are not well suited for.",
+      "applicability": "All software companies building user interfaces and standard business applications"
+    },
+    {
+      "insight": "Product managers are best positioned to thrive in the AI coding era",
+      "reasoning": "PM skills (defining scope, articulating requirements, debugging problems) directly translate to effective AI agent management",
+      "context": "The challenge shifts from building things to knowing what to build and how to specify it clearly",
+      "evidence": "The people that we see that are most successful with Bolt, outside of developers, the people we see that are most successful are people that are amazing PMs... There's a huge overlap of the skill set of being a rock star PM, and being really good at using, frankly, any of these text to apps or Cogen tools.",
+      "applicability": "Product managers, designers, and product-minded founders across all industries"
+    },
+    {
+      "insight": "AI coding tools enable 99% cost reduction and 10x speed improvement for greenfield projects",
+      "reasoning": "AI can now produce production-grade code that previously required expensive agencies or long development cycles",
+      "context": "Customers building full CRMs and business applications from scratch using Bolt",
+      "evidence": "He had gotten a quote from an agency for this, it was going to be 30 grand, and take six months. He had done in three weeks, and I think he spent 300 bucks on Bolt for the thing... 99% cheaper. Six months versus three weeks.",
+      "applicability": "Greenfield software projects, especially business applications, CRMs, and marketing sites"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Hypergrowth scaling with minimal team",
+      "details": "Achieved 0 to 40M ARR in 5 months with only 15-20 people through high-context, high-trust team structure",
+      "evidence": "It's rare to find startups where you have the core group of five, six, seven people, that have been there for five years, plus... having less people, and more context per head.",
+      "metrics_mentioned": [
+        "0 to 20M ARR in 2 months",
+        "30M ARR by month 4",
+        "approaching 40M ARR by month 5",
+        "3M registered users",
+        "1M monthly active users",
+        "team of 15-20 people"
+      ]
+    },
+    {
+      "topic": "Pricing model innovation for AI inference",
+      "details": "Shifted from Netflix-style flat pricing to usage-based model because customers wanted to pay more for valuable AI inference",
+      "evidence": "People burn through nine bucks in 48 hours. And they're like, 'I want to buy more. How do I buy more? Why won't you take my money?' So it was like, within the week we rolled out just completely new pricing plans... All the other guys in the space have copied this.",
+      "metrics_mentioned": [
+        "$9 original price point",
+        "customers burning through in 48 hours"
+      ]
+    },
+    {
+      "topic": "Launch strategy and early traction signals",
+      "details": "Launched with single tweet, saw immediate unusual retention and daily growth rather than typical launch spike and decline",
+      "evidence": "Day one... we added 60K of ARR... And then the next day we added 80K, or whatever it was, and it just kind of kept going.",
+      "metrics_mentioned": [
+        "60K ARR day 1",
+        "80K ARR day 2",
+        "continued daily growth instead of decline"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Maintain contrarian conviction during consensus pressure periods",
+      "context": "Resisted 2020-2021 pressure to scale team and spending during market exuberance",
+      "evidence": "There are periods of time where you have to make judgment calls that are not going to be the consensus view... if we had tripled the company and kicked up the burn rate, there would be no Bolt.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Hire from your user community for better product-team fit",
+      "context": "Most successful hires came from existing StackBlitz users who understood the product",
+      "evidence": "The majority of people we've hired at the company have been people that actually came from our community, basically. So when we want to hire people, we put out a tweet and say, 'Hey, we're hiring an engineer,' and then we get DMs.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Daily all-hands meetings enable zero communication loss during hypergrowth",
+      "context": "Entire 20-person team meets daily for 1+ hours to maintain perfect information flow",
+      "evidence": "Pretty much the entire company gets on a call... every day at 8:00 AM Pacific, we're on a Zoom for at least an hour... there's 0% fidelity loss in that. Everything, every day, is being audited front to back.",
+      "level": "executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Seven-Year Deep Technology Investment",
+      "description": "Invest years building foundational technology before finding the right product application",
+      "evidence": "It was kind of like, Bolt's this overnight success, seven years in the making... WebContainer was the key piece, and what we struggled with, it took us four or five years or something, to build WebContainer.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "High-Context Small Team Structure",
+      "description": "Maintain small team where everyone has full company context and can make independent decisions",
+      "evidence": "Having less people, and more context per head... everyone has agency to actually get stuff done, front to back. And there's no political community to get stuff approved by.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Technology-Enabled Defensive Moat",
+      "description": "Build proprietary technology that enables business model advantages competitors cannot replicate",
+      "evidence": "Everyone else runs those things on cloud servers, which those can take minutes to boot up... With Bolt... what our company's been doing has been building an operating system that runs inside of your browser locally, using your CPU.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Extreme Simplicity in Core User Experience",
+      "description": "Make the primary interface as simple as possible - just a text box",
+      "evidence": "It's really simple. You go there, there's a text box, and you tell it what you want to build... it's just dead simple. Whether you're logged in or logged out, it's the same UI, it's extremely simple, it's just a text box."
+    },
+    {
+      "principle": "Real Working Prototypes Over Static Designs",
+      "description": "Build functional prototypes instead of static designs because they communicate intent more effectively",
+      "evidence": "It's faster to do this with Bolt, in code, and have a real working software product, than dragging around frames and Figma to actually make a static version of it... if a picture is worth a thousand words, a live actual demo is worth millions."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Building technology first then finding problems to solve can work better than problem-first approaches",
+    "Daily all-company meetings for 20+ person teams during hypergrowth actually improve efficiency",
+    "Most front-end engineering work will shift to non-technical team members within 5 years",
+    "College may not be worth the debt for many people, especially in tech",
+    "Small teams with high context beat large teams with specialized roles for most scenarios",
+    "Local compute (browser-based) is the only model that scales to billions of users"
+  ],
+  "actionable_takeaways": [
+    "Treat AI coding tools like you're talking to a developer teammate - be specific on what matters, let it be creative where appropriate",
+    "Try building a personal website with AI as your first project to understand capabilities",
+    "For PMs: Start using AI coding tools now to stay ahead of the organizational changes coming",
+    "Keep burn rate extremely low until you see clear product pull from users",
+    "Consider hiring from your user community rather than traditional recruiting channels",
+    "Build working prototypes with AI tools instead of static mockups for faster product development",
+    "Default to 'no' on all spending until you have proven demand"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Bolt.new",
+      "context": "Eric's AI coding platform for building full-stack applications from text prompts"
+    },
+    {
+      "title": "Cursor",
+      "context": "Recommended AI coding tool that Eric's team uses for development work"
+    },
+    {
+      "title": "Anthropic's Claude (Sonnet)",
+      "context": "The breakthrough AI model that made reliable AI coding possible, according to Eric"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__eric-simons",
+    "input_tokens": 26143,
+    "output_tokens": 3113,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

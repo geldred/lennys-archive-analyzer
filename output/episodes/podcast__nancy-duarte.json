@@ -1,0 +1,167 @@
+{
+  "episode_title": "Storytelling with Nancy Duarte: How to craft compelling presentations and tell a story that sticks",
+  "episode_date": "2023-06-01",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Nancy Duarte",
+    "role": "CEO and Principal of Duarte Design",
+    "expertise_areas": [
+      "presentation design",
+      "storytelling",
+      "communication strategy",
+      "visual narrative"
+    ],
+    "background": "Founded Duarte Design 35+ years ago, helped craft 250,000+ presentations including Al Gore's Inconvenient Truth, worked with Apple since day one, authored multiple books on presentation and storytelling including 'Resonate' and 'Illuminate'"
+  },
+  "core_topics": [
+    "Storytelling frameworks for presentations",
+    "Empathy-driven communication",
+    "Visual design principles",
+    "Presentation structure and flow",
+    "Remote presentation best practices",
+    "Overcoming presentation anxiety",
+    "Leadership communication and change management"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "What Is / What Could Be / New Bliss Structure",
+      "description": "A presentation framework that alternates between current state problems and future state solutions, creating contrast that builds longing for change",
+      "application": "Start by stating 'what is' (current reality), move up to 'what could be' (solution/vision), return to 'what is', back to 'what could be', ending with 'new bliss' (the transformed future state)",
+      "evidence": "You could picture a line at the bottom of your screen and that line going left to is what is. And you need to set up every talk by stating what is. And then it moves straight up and you move to what could be come back down to the bottom line again say what is, back up, what could be",
+      "source_attribution": "Nancy Duarte (original framework)"
+    },
+    {
+      "name": "Audience as Hero Framework",
+      "description": "Positioning the presenter as the mentor and the audience as the hero who must make the journey and decision",
+      "application": "Come alongside the audience to help them get unstuck, provide tools for their outer journey (practical solutions) and inner journey (emotional resolution)",
+      "evidence": "When I got to really digging into the mentor, I realized it's really the mentor in myths and movies that's the presenter and who really holds the power in the room of a presentation is the audience, the audience gets to make a choice if they accept or reject your idea",
+      "source_attribution": "Nancy Duarte (adapted from Joseph Campbell's Hero's Journey)"
+    },
+    {
+      "name": "Five-Act Movement Structure (Torch Bearer Model)",
+      "description": "Framework for leading organizational change through five phases: Dream, Leap, Fight, Climb, Arrive",
+      "application": "Use speeches, stories, ceremonies and symbols at each phase to provide emotional fuel for people traversing toward a bigger initiative",
+      "evidence": "So, it's five steps, it's a five act story structure, if you want to call it five acts. It's dream, leap, fight, climb, arrive. So, the torch bearer, the reason we called that is the leaders know where they're headed, but they might not ever see it super, super clearly",
+      "source_attribution": "Nancy Duarte and Patti Sanchez"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Story-driven customer journey mapping can reveal fundamental strategic misalignments",
+      "reasoning": "When Airbnb hired a Pixar illustrator to walk through a day-in-the-life of their customer, the storytelling exercise revealed they needed to shift to mobile-first strategy immediately",
+      "context": "Product teams often focus on features without understanding the full customer experience context",
+      "evidence": "They realized from this little walk in the shoes of their customer just this day in the life, which is a classic storytelling method for any product, they realized that they had their strategy wrong, that they needed to move as soon as possible to a mobile first strategy",
+      "applicability": "Any product team looking to validate or challenge their current strategic direction"
+    },
+    {
+      "insight": "Product storytelling is critical throughout the entire development lifecycle, not just at launch",
+      "reasoning": "Teams invest years in product development but often can't articulate the meaning or passion behind their choices, leading to poor adoption decisions",
+      "context": "Product managers struggle to communicate the value and reasoning behind their work to stakeholders",
+      "evidence": "They'll spend a year or two on a shoe and be like, chunk, put it on the table. And they're like, what do you have to say about it? They're like, 'It's red.' And it's like all these years of investment, all these years, they couldn't unpack any sort of story",
+      "applicability": "Product managers at all stages, especially when presenting to executives or getting buy-in for roadmap decisions"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Authentic vs. polished content performance",
+      "details": "Informal, authentic video content significantly outperformed high-production value content on professional platforms",
+      "evidence": "I had some videos I had done, and one of them, like you said, was me looking in the camera. I even had HD makeup, a film crew. I was well lit, I looked amazing... And then I thought what would happen if I just posted a rando shot of me? And that was my highest viewed video so far",
+      "metrics_mentioned": [
+        "highest viewed video"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Thoughtful, nervous presenters often have better content than confident speakers",
+      "context": "Working with executives and speakers who are anxious about presentations",
+      "evidence": "I think people who are more thoughtful and contemplative about speaking have better content. They tend to really think through stuff than someone who's like, I got this. I'll just wing it",
+      "level": "general"
+    },
+    {
+      "lesson": "Empathy must be at the core of all communication, especially for leaders raised without it",
+      "context": "Personal experience being raised by a narcissistic parent lacking empathy",
+      "evidence": "Empathy is important to Duarte, everything we do is empathy first. And some of it comes from my own childhood story a little bit. I was raised by a clinically narcissistic mom and narcissist are missing the empathy gene",
+      "level": "general"
+    },
+    {
+      "lesson": "Internal presentations to your own team are often harder than external speaking",
+      "context": "Annual company meetings and strategy presentations",
+      "evidence": "So, when I travel and speak, they're like, oh my God, I love your models... But when I'm standing in front of my own team, they're like, I wonder what she's going to say, because she's about to either make my job harder or she's going to change my priorities",
+      "level": "executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Listening tour before major organizational changes",
+      "description": "Conduct surveys and interviews with team members before creating vision presentations to understand current state and gaps",
+      "evidence": "Most of what we do is under MSAs because they're fantastical brands. So, in my own company, before I do a presentation that's going to require goals or them reaching goals or we do an annual vision talk, we do a listening tour first",
+      "stage": "general"
+    },
+    {
+      "pattern": "Rough cut feedback loops for high-stakes communications",
+      "description": "Create ugly, rough versions of important presentations to test messaging with leadership before investing in polish",
+      "evidence": "And then we invite the next level of leaders in and we do a fake, I mean the slides are ugly, we don't spend time on the slides. This is about the message and maybe a model or two or three",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "One idea per slide principle",
+      "description": "Each slide should make exactly one point in support of the presentation's big idea to avoid cognitive overload",
+      "evidence": "The concept that each slide should make one point. So, your whole presentation should be grounded in what we call the audience journey... Then a big idea is what is your point of view and what's at stake if they do or do not adopt it? That's the organizing mechanism for your whole deck"
+    },
+    {
+      "principle": "Can they see what you're saying",
+      "description": "Use visual tools, diagrams, and physical demonstration to help audiences understand complex concepts",
+      "evidence": "For people to see what you're saying, that you have an opportunity to use visual tools like the presentation software... When people can see that and it accompanies your verbal narrative, they can actually understand what you're conveying and move on"
+    },
+    {
+      "principle": "Push the medium beyond default templates",
+      "description": "Customize presentation tools to match brand guidelines and create cinematic experiences rather than using generic templates",
+      "evidence": "We take their brand guidelines and really push it into the spoken word medium where when they stand up on a stage, it's cinematic. The visuals can become an experience in itself"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Remote presentations require completely different skills - soft skills have suffered since COVID",
+    "Sometimes the best presentations have no slides at all - verbal painting can be more powerful than visuals",
+    "Dense, technical slides are appropriate for internal teams who share common frameworks and shorthand",
+    "The What Is/What Could Be framework works for any influence situation, even getting your spouse to do chores",
+    "Nervous, thoughtful presenters typically create better content than naturally confident speakers"
+  ],
+  "actionable_takeaways": [
+    "Practice the What Is/What Could Be/New Bliss structure in low-stakes situations like team meetings",
+    "Do a listening tour (surveys + interviews) before any major presentation requiring organizational change",
+    "Create rough cut versions of important presentations to test messaging before investing in design",
+    "Ask yourself 'Can they see what I'm saying?' and add visuals, diagrams, or demonstrations accordingly",
+    "Position yourself as the mentor helping the audience (hero) rather than being the star of the presentation",
+    "Practice passionate presentations on topics you care about to build skills for business presentations",
+    "Look directly at the camera dot during virtual presentations, not at faces on screen",
+    "Use one idea per slide and ensure every slide supports your one big idea",
+    "Conduct gap analysis between audience current state and what you're asking them to do"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Writer's Journey by Chris Vogler",
+      "context": "Nancy's top recommendation for understanding story structure - takes Joseph Campbell's Hero's Journey and makes it 12 actionable steps, written by a Disney story analyst"
+    },
+    {
+      "title": "The Gospels",
+      "context": "Nancy's classical recommendation for foundational thinking about love and groundbreaking communication"
+    },
+    {
+      "title": "Writer.com",
+      "context": "AI writing tool Nancy recently started using that can be trained on personal IP and writing style to help create content faster"
+    },
+    {
+      "title": "duarte.com/nancy",
+      "context": "Nancy's personal page with free resources covering the frameworks discussed in the episode"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__nancy-duarte",
+    "input_tokens": 21289,
+    "output_tokens": 2754,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "episode_title": "Sequoia CEO coach: Why it's never been easier to start a company, and never been harder to scale one | Brian Halligan (co-founder, HubSpot)",
+  "episode_date": "2026-02-15",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Brian Halligan",
+    "role": "Co-founder and former CEO of HubSpot, CEO Coach at Sequoia",
+    "expertise_areas": [
+      "CEO coaching",
+      "scaling companies",
+      "go-to-market strategy",
+      "enterprise sales",
+      "company building"
+    ],
+    "background": "Co-founded and led HubSpot for ~20 years, building it into a multi-billion dollar public company. Now serves as Sequoia's in-house CEO coach, working with dozens of top CEOs and hosting the 'Long Strange Trip' podcast. Part owner of the Boston Red Sox and teaches at MIT."
+  },
+  "core_topics": [
+    "CEO development and coaching",
+    "Scaling from startup to enterprise",
+    "Hiring and building executive teams",
+    "Company culture and values alignment",
+    "Go-to-market strategy evolution",
+    "AI's impact on business operations",
+    "Leadership frameworks and mental models"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "LOCK Algorithm for CEO Evaluation",
+      "description": "Framework for evaluating CEO potential based on four key traits: Lovable (inspiring followership), Obsession (deep founder-market fit), Chip on shoulder (motivation from adversity), and Knowledge (deep domain expertise)",
+      "application": "Used by Sequoia to evaluate potential investments and CEO candidates",
+      "evidence": "I look for four things, I call it my lock algorithm. L is for lovable... Two is just obsession... The C is something I wouldn't have thought of, but this is a Sequoia thing, like chip on the shoulder... And the K is just for deeply knowledgeable about the domain.",
+      "source_attribution": "Brian Halligan at Sequoia"
+    },
+    {
+      "name": "EV > TV > MEV Priority Framework",
+      "description": "Hierarchy for decision-making where Enterprise Value comes before Team Value, which comes before My (individual) Value. Later expanded to CV > EV > TV > MEV (Customer Value first).",
+      "application": "Used to prevent departmental silos and ensure company-wide optimization over local optimization",
+      "evidence": "EV is enterprise value, TV is your team's value, MEV is your value... We always put on the wall, 'Solve for EV over TV over MEV,' and then we added CV in front of EV, solve for the customers first, then for HubSpot, then the employee, then yourself.",
+      "source_attribution": "Brian Halligan/HubSpot"
+    },
+    {
+      "name": "2004 Red Sox Team Building Model",
+      "description": "Mix of homegrown talent with selective external hires, avoiding over-reliance on expensive 'big company' talent",
+      "application": "Build core team from internal promotions supplemented by strategic external hires with relevant experience",
+      "evidence": "I think that's the key. I think people underrate their homegrown talent, almost across the board they underrate it. And I think you want that mix. You don't want to hire a whole bunch of been there, done that, and you don't want to hire all homegrown.",
+      "source_attribution": "Brian Halligan"
+    },
+    {
+      "name": "Kids Table vs Adults Table CEO Development",
+      "description": "CEOs under 100 employees focus on product and growth, while CEOs over 100 employees primarily focus on building and managing their executive team",
+      "application": "Different coaching approaches and peer groups based on company size and corresponding CEO challenges",
+      "evidence": "The adults are really focused on, all they really want to talk about is their exec team... And on average, I would say the adults are spending half their time just recruiting and interviewing.",
+      "source_attribution": "Brian Halligan"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Starting companies has never been easier, but scaling them has never been harder due to increased competition and noise",
+      "reasoning": "Technology infrastructure (AWS, AI tools) has dramatically lowered barriers to entry, but this creates exponentially more competitors, making distribution and standing out the key challenge",
+      "context": "Modern startup landscape with AI-powered development tools and cloud infrastructure",
+      "evidence": "Starting a company has never been easier, scaling one into a durable high impact organization has never been harder... The number of companies formed is going to much fewer over the next 10 years relative to the last 10 years, it's just going to be hard to stand out and really accelerate.",
+      "applicability": "All modern startups, especially in crowded markets"
+    },
+    {
+      "insight": "Companies should hire 'spiky' candidates with clear strengths and weaknesses rather than well-rounded generalists",
+      "reasoning": "Spiky candidates bring unique perspectives and challenge conventional thinking, while well-rounded candidates may lack the distinctive capabilities needed for breakthrough performance",
+      "context": "Executive hiring at scale-up stage companies",
+      "evidence": "Almost every time we hired the three out of four, the person with the least amount of weaknesses. And we changed it, and we went with the spikier people, we went with people with weaknesses, we with people who would challenge stuff, and that has worked out quite well.",
+      "applicability": "Companies hiring senior executives and building diverse leadership teams"
+    },
+    {
+      "insight": "Go-to-market will fundamentally change as AI agents become primary research tools",
+      "reasoning": "Buyers will start research in AI platforms rather than Google/websites, requiring new optimization strategies and avatar-based website experiences",
+      "context": "Future evolution of B2B sales and marketing processes",
+      "evidence": "I think it's going to get turned on its head, where people are evaluating a product, they start in Gemini or they start in Anthropic, or they start in ChatGPT... And then they go to your site, I think sites will change where you're going to have a really high quality avatar.",
+      "applicability": "B2B companies planning future go-to-market strategies"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Executive team turnover at high-growth companies",
+      "details": "High mortality rate for C-level executives, with approximately 50% turnover within 18 months of hiring",
+      "evidence": "I interviewed Dave, the CEO from MongoDB the other day... On average over his 10-year lifespan as a CEO of Mongo, there were two C-levels turned over per year. That's a lot of turnover at the top.",
+      "metrics_mentioned": [
+        "2 C-level turnovers per year",
+        "50% turnover within 18 months"
+      ]
+    },
+    {
+      "topic": "Employee and customer NPS tracking for early warning signals",
+      "details": "Quarterly employee NPS surveys by department can predict management failures before they become critical",
+      "evidence": "We did a quarterly employee net promoter... Sales net promoter score was like, 65, 62, 68, 30. Ooh, that's a big drop... And they almost never actually recovered.",
+      "metrics_mentioned": [
+        "Employee NPS scores",
+        "Department-level NPS tracking"
+      ]
+    },
+    {
+      "topic": "Sales as the last job AI will replace",
+      "details": "Enterprise sales requiring trust between humans will be slow to be automated, unlike development and support",
+      "evidence": "But ye old enterprise sales, where there's actual trust built up between two carbon-based life forms, I think will be very, very, very late to go in the white collar world.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "CEOs must develop comfort with giving difficult feedback, especially when transitioning from individual contributor to managing executives",
+      "context": "Young founders scaling from startup to scale-up phases",
+      "evidence": "Every one of the CEOs struggling with a couple of things... you've never managed a team, you're probably never even captain of a sports team before, and in order to scale, you have to give people feedback constantly. It's very unnatural.",
+      "level": "founder"
+    },
+    {
+      "lesson": "The job shifts from 90% perspiration/10% inspiration to 90% inspiration/10% perspiration as companies scale",
+      "context": "CEO role evolution from startup to scale-up",
+      "evidence": "I have a little rubric where it's like, in the startup phase it's 90% perspiration, 10% inspiration. When you get the scale up phase, it's 90% inspiration, 10% perspiration.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Hire slow and fire fast, especially for executive roles",
+      "context": "Building leadership teams at growing companies",
+      "evidence": "My other piece of advice, and no one listens to me on this, is hire slow and fire fast. People hire fast and fire slow. If I had to guess, Lenny, with 18 months after you hire a C-level exec, at least 50% of the time they're gone.",
+      "level": "executive"
+    },
+    {
+      "lesson": "Trust issues become a scaling limitation for CEOs who can't delegate effectively",
+      "context": "Personal limitations that constrain company growth",
+      "evidence": "I only trusted a small number of people at HubSpot to be a DRI, and to really drive something important. It drove people crazy, that I didn't have a larger trust surface... That was a limit for me. I wasn't trusting enough.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Over-correction as a change management technique",
+      "description": "When changing company culture or direction, deliberately swing the pendulum far in the opposite direction to overcome organizational inertia",
+      "evidence": "Usually very good things came out of crises... We always over-corrected. Yeah, we almost, we purposely swung the pendulum hard the other way.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Center of gravity evolution from employee-centric to customer-centric",
+      "description": "Companies often start overly focused on employee satisfaction and must consciously shift to customer focus as they mature",
+      "evidence": "We were very employee-centric, more than customer-centric in the first several years... I was like, we need to take... I would give up 10 points of employee net promoter score to get 10 points of customer net promoter score.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "DRI (Directly Responsible Individual) becomes critical at scale",
+      "description": "As companies grow beyond everyone-in-the-room size, clear ownership becomes essential to prevent coordination failures",
+      "evidence": "If you want to kill a plant, have two people water it... Everything important happens cross-functionally inside a company at scale, and you need someone powerful to own it.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Planning cycles compress from annual to quarterly",
+      "description": "Technology acceleration and competitive pressure require faster decision-making and shorter planning horizons",
+      "evidence": "The planning cycles used to be a year, I think the planning cycles now are three months long... I think it puts pressure on the CEOs to be faster and better decision makers.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Avoid big company hires due to impedance mismatch",
+      "description": "Executives from large companies often have unrealistic expectations about startup operational maturity and process",
+      "evidence": "There's just a massive impedance mismatch when you hire them on what their expectations are, and what your expectations are... We hired so many people from Salesforce, and Google, and Microsoft, like 100% attrition rate on all those folks.",
+      "application": "Focus on candidates from similar-stage companies or promote internally"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "McKinsey hires never work for startups because they're too conservative for disruptive founders",
+    "Being #1 on Glassdoor as best place to work isn't necessarily a good thing for a CEO",
+    "There's a massive tax on optionality when you can move fast - better to make one-way door decisions quickly",
+    "Companies should hire spiky candidates with clear weaknesses rather than well-rounded generalists",
+    "Life-work balance is not realistic for successful founders/CEOs during the critical scaling phase"
+  ],
+  "actionable_takeaways": [
+    "Conduct blind reference checks with specific questions like 'Would you enthusiastically rehire this person?' and 'On a scale of 1-10, how likely would you try to rehire them?'",
+    "Reduce interview panels from 8 people to 4 to improve decision quality",
+    "Implement quarterly employee NPS surveys by department to catch management issues early",
+    "Use the spiky hiring approach - hire people with clear strengths and weaknesses rather than generalists",
+    "Establish DRI (Directly Responsible Individual) for every important cross-functional initiative",
+    "Optimize website content for AI platforms (AEO - AI Engine Optimization) rather than just Google SEO",
+    "Include EV > TV > MEV priorities in performance review criteria",
+    "Hold customer panels at management meetings and board meetings with tough questions",
+    "Use Parker Conrad's NDA + board deck interview technique for C-level candidates"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Long Strange Trip podcast",
+      "context": "Brian Halligan's podcast interviewing CEOs about scaling companies"
+    },
+    {
+      "title": "Delphi AI clone platform",
+      "context": "Tool for creating personal AI avatars that can handle office hours and customer interactions"
+    },
+    {
+      "title": "Marketing Lessons From the Grateful Dead book",
+      "context": "Brian's book connecting music industry innovation to startup principles"
+    },
+    {
+      "title": "Ken Burns Revolutionary War documentary",
+      "context": "10+ hour documentary showing startup-like lessons from America's founding"
+    },
+    {
+      "title": "Halliganisms blog posts",
+      "context": "Brian's compilation of lessons learned from 15 years as HubSpot CEO"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__brian-halligan",
+    "input_tokens": 23149,
+    "output_tokens": 3517,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "episode_title": "On taking time off",
+  "episode_date": "2021-04-20",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "DJ DiDonna",
+    "role": "Founder of The Sabbatical Project",
+    "expertise_areas": [
+      "sabbaticals",
+      "extended time off",
+      "career transitions",
+      "personal development",
+      "work-life balance"
+    ],
+    "background": "Former fintech founder who transitioned to starting a research and advocacy organization on extended leave. Has interviewed more than 250 people from all walks of life about their sabbatical experiences and conducts academic research on sabbaticals as 'peak life experiences.'"
+  },
+  "core_topics": [
+    "Sabbatical planning and execution",
+    "Career breaks and transitions",
+    "Work-life balance and burnout recovery",
+    "Personal identity beyond work",
+    "Time off best practices",
+    "Professional development through extended leave",
+    "Family considerations for sabbaticals"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three-Stage Sabbatical Structure",
+      "description": "A framework for organizing extended time off into three distinct phases: Disconnection (6+ weeks to heal and detach from work identity), Exploration (pursuing curiosities and experimenting with new directions), and Integration (reflecting on learnings and planning next steps)",
+      "application": "Structure your sabbatical timeline with adequate time for each phase, starting with disconnection before moving to exploration",
+      "evidence": "I'd recommend breaking up your sabbatical into three stages: 1. Disconnection 2. Exploration 3. Integration",
+      "source_attribution": "DJ DiDonna"
+    },
+    {
+      "name": "Identity Workspace Concept",
+      "description": "Sabbaticals create a safe, 'liminal space' for transitioning across identities - like a yoga room or dojo for personal development - that allows reflection upon and experimentation with life directions",
+      "application": "Use extended time off as a protected space to explore different aspects of yourself beyond your work identity",
+      "evidence": "In our study, we found that sabbaticals create a safe, 'liminal space' for transitioning across identities. This 'identity workspace'—think of it like a yoga room or dojo for your personal development—allows us to reflect upon, and experiment with, our lives.",
+      "source_attribution": "DJ DiDonna"
+    },
+    {
+      "name": "Minimum Effective Dose for Sabbaticals",
+      "description": "A time-based framework suggesting 2-3 months minimum, 6 months ideally, and up to 12 months for maximum benefit, based on the time needed to truly disconnect from work identity",
+      "application": "Plan sabbaticals of sufficient length to move beyond just 'doing' activities to actually 'being' in a different state",
+      "evidence": "The short answer is: Two to three months minimum, six-ish months ideally, and up to twelve is great.",
+      "source_attribution": "DJ DiDonna"
+    }
+  ],
+  "product_strategy_insights": [],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Extended time off can be a career differentiator rather than a liability",
+      "context": "Addressing concerns about how sabbaticals impact career prospects and job searching",
+      "evidence": "Most sabbatical-takers actually use the story of their time-off as a differentiator in the interview process. One of our interviewees talked about how he was able to break away from the 'boring consultant' stereotype by talking about traveling to countries on the US State Department's do not travel list.",
+      "level": "general"
+    },
+    {
+      "lesson": "Work identity detachment takes much longer than expected",
+      "context": "Understanding the psychological process of transitioning away from work-focused identity",
+      "evidence": "Most people in our study described needing at least six weeks(!) just to lose the anxiety around tasks piling up, phantom phone alerts, and old responsibilities that were no longer theirs.",
+      "level": "general"
+    },
+    {
+      "lesson": "Sabbaticals enable risk-taking and non-conventional career moves",
+      "context": "How extended time off changes risk tolerance and career decision-making",
+      "evidence": "I was willing to relocate to a place where I didn't have any connections, and I was willing to start a brand new program without the requisite background in academia... I no longer feel the same pressure to do things the way that other people have done them.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "It takes 6+ weeks just to disconnect from work anxiety and phantom alerts - much longer than most people expect",
+    "Working even a few hours consulting during sabbatical defeats the purpose and should be avoided",
+    "Sabbaticals should be seen as spaces to 'be' rather than something to 'do' or optimize",
+    "The most successful sabbaticals often include seemingly 'unproductive' activities like silent meditation retreats"
+  ],
+  "actionable_takeaways": [
+    "Plan for minimum 2-3 months off, ideally 6+ months for full benefits",
+    "Start sabbatical with travel or other disconnection activities to symbolically separate from work life",
+    "Uninstall work apps and set up email auto-responses to create boundaries",
+    "Include somatic/physical activities to reconnect your 'knowledge worker' self with your body",
+    "Spend time in nature for transformative effects on mood and creativity",
+    "Structure sabbatical in three phases: disconnection, exploration, integration",
+    "Keep a journal throughout to capture learnings and insights",
+    "If you have a partner, carve out some individual time for personal goals",
+    "Give yourself 6+ weeks just for the disconnection phase before exploring new directions",
+    "Use sabbatical story as a differentiator in future job interviews"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Sabbatical Project website and research",
+      "context": "DJ DiDonna's organization for sabbatical research and advocacy, mentioned as a resource for planning and connecting with other sabbatical-takers"
+    },
+    {
+      "title": "Elizabeth Gilbert's concept of following your curiosities",
+      "context": "Referenced by DJ DiDonna as guidance for the exploration phase of sabbaticals - focusing on questions you want to explore rather than impressive-sounding goals"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__on-taking-time-off",
+    "input_tokens": 5812,
+    "output_tokens": 1595,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "episode_title": "How to build trust and grow as a product leader | Fareed Mosavat (Reforge, Slack, Instacart, Zynga, Pixar)",
+  "episode_date": "2022-10-23",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Fareed Mosavat",
+    "role": "Chief Development Officer at Reforge",
+    "expertise_areas": [
+      "Product Management",
+      "Growth",
+      "Product Leadership",
+      "Career Development",
+      "Content Strategy"
+    ],
+    "background": "Started at Pixar Animation Studios for 7 years working on films like Finding Nemo, Cars, WALL-E, and Up. Then moved through various product leadership roles at Zynga, Runkeeper, Instacart (building first growth team), Slack (Director of Product for Lifecycle team), and now Chief Development Officer at Reforge helping develop content and programs for product leaders."
+  },
+  "core_topics": [
+    "Product management career development",
+    "Building trust as a product leader",
+    "Transitioning from IC to manager",
+    "Four types of product work framework",
+    "Learning acceleration loops for PMs",
+    "Alternative career paths (advisory/fractional roles)",
+    "Sponsorship vs mentorship"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "PM Learning Loop",
+      "description": "A cycle of Execute → Generalize → Communicate → Scale Opportunities → Execute again",
+      "application": "PMs accelerate growth by executing real work, generalizing learnings into frameworks, communicating impact, and earning bigger opportunities",
+      "evidence": "At the core is you have to actually execute and deliver great products, and you have to do it over, and over, and over again... The real acceleration happens from doing it and getting more reps.",
+      "source_attribution": "Fareed Mosavat"
+    },
+    {
+      "name": "Four Types of Product Work",
+      "description": "Feature work (new capabilities for existing users), Growth work (connecting customers to existing experiences), Product-Market Fit Expansion (new audiences/products), and Scaling work (technical and user scaling challenges)",
+      "application": "Product leaders must understand and lead across all four types rather than being expert in just one",
+      "evidence": "As you go up the stack of product leadership, you are going from being probably an expert in one of these, so for me, growth, to needing to think about all these other ones",
+      "source_attribution": "Fareed Mosavat and Casey Winters"
+    },
+    {
+      "name": "Two Stack Levels Up/Down Curiosity",
+      "description": "Understanding your boss's priorities and your boss's boss's priorities (up), plus technical implementation details (down), plus adjacent teams (left/right)",
+      "application": "Builds trust and sponsorship by showing understanding of how your work fits into broader company context",
+      "evidence": "When I say two stack levels down, I like to understand how we build customers, how it works in Stripe, what are our dunning policies... It's like technical curiosity, those kinds of things, but also mental models for what's above you.",
+      "source_attribution": "Fareed Mosavat"
+    },
+    {
+      "name": "Manager Death Spiral",
+      "description": "New managers keep the most interesting work for themselves while delegating less important tasks, failing to scale and develop their team",
+      "application": "Avoid by shifting from 'doer' to 'editor' mindset, trusting team members, and focusing on making others' work better",
+      "evidence": "The first thing you do is start to figure out, 'What are the most interesting and valuable projects that I can work on? As an IC, I can only have one person on my team to go dive in and work on those things'",
+      "source_attribution": "Fareed Mosavat"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product management requires specific knowledge that can only be gained through real execution, not theoretical training",
+      "reasoning": "Unlike engineering where bootcamps/CS education provide foundational knowledge, PM skills are context-dependent and learned through practice. You can't simulate real customer problems, data, and business constraints.",
+      "context": "Why PM career development is uniquely difficult compared to other roles",
+      "evidence": "You can't do homework. You can't do exercises. You can't do fake stuff. You have to work on real products at real companies with real customers, with real data to get better at product management.",
+      "applicability": "All PMs at all stages - training and courses are supplementary to hands-on experience"
+    },
+    {
+      "insight": "End user experience matters more than technical correctness or internal process perfection",
+      "reasoning": "From Pixar: what appears on screen and creates emotional impact is what matters, not whether the physics simulation is perfectly realistic. Similarly in product, customer outcomes trump internal elegance.",
+      "context": "Lessons from Pixar about prioritizing end results over process purity",
+      "evidence": "What I learned there is that actually, you're trying to deliver an end experience, and product, and story to your viewers, to your audience. It doesn't actually matter what's real. It matters what you see on the screen.",
+      "applicability": "All product work - prioritize user outcomes over internal technical or process perfection"
+    },
+    {
+      "insight": "Higher friction onboarding can outperform low-friction when products have high activation bars",
+      "reasoning": "For complex products where users need setup to be successful, more upfront investment in onboarding can lead to better long-term outcomes than trying to minimize steps",
+      "context": "Instacart onboarding experiments testing minimal vs comprehensive setup flows",
+      "evidence": "For products that had a high bar to activation, sometimes more set up and higher friction, good friction could actually help those customers be successful.",
+      "applicability": "Products with complex value props, enterprise tools, or high-commitment use cases"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Activation vs. friction trade-offs in onboarding",
+      "details": "Tested minimal steps vs. comprehensive onboarding at Instacart. Found that for high-activation-bar products, more setup friction can improve success rates",
+      "evidence": "We tried the slimmest, fastest, lowest friction, least number of steps path in, and then we had this hypothesis about helping people get set up. So we took the opposite approach, which was a really long onboarding",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Sponsorship (someone giving you bigger opportunities) is more impactful than mentorship (day-to-day coaching)",
+      "context": "Reflecting on career inflection points and what drove rapid advancement",
+      "evidence": "I don't have a ton of examples of that in my career. But what I do have is a couple examples of people who deeply trusted me to solve big problems",
+      "level": "general"
+    },
+    {
+      "lesson": "New managers must shift from maximizing their own output to maximizing team leverage",
+      "context": "The transition from IC to manager and common failure patterns",
+      "evidence": "You have to shift from doer to editor is the way I think about it. You have to shift from, 'My job is to do the work,' to, 'My job is to make the work better.'",
+      "level": "manager"
+    },
+    {
+      "lesson": "Leaders must own business outcomes and marshal resources, not just optimize given constraints",
+      "context": "Common mistake of treating management like senior IC work",
+      "evidence": "When you're a leader, it's now your job to propose, 'What are the resources we need to have the most impact on this problem?' ... It is not just your job to get what you can get done with the resources in front of you.",
+      "level": "director"
+    },
+    {
+      "lesson": "Build trust through deep understanding of how your work connects to broader business context",
+      "context": "How to earn sponsorship and bigger opportunities",
+      "evidence": "I have found for me... that connecting the dots of how the whole company works and how all the pieces fit together has been one of the ways that I've driven that sponsorship.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Portfolio approach to senior talent",
+      "description": "Senior operators increasingly choosing fractional/advisory roles across multiple companies rather than single full-time roles",
+      "evidence": "We are seeing a larger percentage of our executive network... working on things like newsletters, podcasts... but also, full-time advisors, fractional heads of growth, fractional heads of product one day a week",
+      "stage": "mature"
+    },
+    {
+      "pattern": "Scaling through content and expertise sharing",
+      "description": "Companies like Reforge built around unlocking expertise from top operators and scaling their impact through structured programs",
+      "evidence": "Our job is to help unlock the expertise that's locked in the heads of the greatest operators in the world",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Prioritize end experience over technical perfection",
+      "description": "Focus on what the user sees and feels rather than internal technical accuracy or elegance",
+      "evidence": "It doesn't actually matter what's real. It matters what you see on the screen. It matters the emotion that it creates, the story that it creates, how it reinforces all of the other pieces."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Higher friction onboarding can be better than low friction for complex products",
+    "Most PM career development comes from execution, not courses or training",
+    "Sponsorship matters more than mentorship for career advancement",
+    "The best senior operators may create more value working across multiple companies rather than focusing on one"
+  ],
+  "actionable_takeaways": [
+    "Ask your manager about their top priorities and their manager's priorities to understand context",
+    "When you execute on projects, explicitly generalize the learnings into frameworks you can apply elsewhere",
+    "Communicate your work's impact, not just what you shipped - others can't read your mind",
+    "As a new manager, deliberately give interesting projects to your team members instead of keeping them",
+    "When given a business outcome to achieve, propose the resources needed rather than just working with what you have",
+    "Choose roles that work on top 4-5 company priorities to maximize visibility and sponsorship opportunities",
+    "Understand two levels up (strategic context) and two levels down (implementation details) from your role"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Reforge programs",
+      "context": "Fareed mentioned their experimentation and testing program, and product strategy program as ways to accelerate PM learning through structured frameworks"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__fareed-mosavat",
+    "input_tokens": 19210,
+    "output_tokens": 2636,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

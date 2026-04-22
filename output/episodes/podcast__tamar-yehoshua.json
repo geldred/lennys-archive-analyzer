@@ -1,0 +1,200 @@
+{
+  "episode_title": "Lessons in product leadership and AI strategy from Glean, Google, Amazon, and Slack | Tamar Yehoshua (Product at Glean, ex-Google and Slack)",
+  "episode_date": "2024-09-26",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Tamar Yehoshua",
+    "role": "President of Product and Technology at Glean",
+    "expertise_areas": [
+      "Product Leadership",
+      "AI Strategy",
+      "Enterprise Search",
+      "Cross-functional Leadership",
+      "Product-Market Fit",
+      "Engineering Management"
+    ],
+    "background": "Former CPO at Slack (4 years, led through 10x revenue growth, IPO, and Salesforce acquisition), extensive experience at Google (search experience), Amazon/A9 (director/VP), venture partner at IVP, board member at ServiceNow, Snyk, RetailMeNot, and Yext. Has master's in AI and started career as engineer."
+  },
+  "core_topics": [
+    "Product leadership and career advancement",
+    "Cross-functional relationships and engineering partnerships",
+    "AI integration in products and workplace productivity",
+    "Company building and organizational effectiveness",
+    "Product strategy and decision-making",
+    "Leadership lessons from top executives",
+    "Career planning and following talent"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Impact-First Career Advancement",
+      "description": "Focus on driving business impact rather than just hitting assigned goals or seeking next role",
+      "application": "Ask 'Are you helping the business move forward?' and 'Did you build something people actually used?' rather than just completing tasks",
+      "evidence": "It's not about I achieve what I was asked to do, but did you build something that people actually used? It's not about just launching something and did you do the right thing for the company?",
+      "source_attribution": "Tamar Yehoshua"
+    },
+    {
+      "name": "Follow People, Not Plans",
+      "description": "Career advancement through following exceptional people rather than rigid career planning",
+      "application": "Look for the best product thinkers, engineers, or salespeople and follow them to learn skills. Go where great people congregate.",
+      "evidence": "You follow people who are the best at what they do... You want to follow somebody who's either the best product thinker or the best engineer or the best salesperson. And so that you will learn the skill of how to be the best at that.",
+      "source_attribution": "Tamar Yehoshua"
+    },
+    {
+      "name": "Operational Chaos vs Product-Market Fit",
+      "description": "Companies don't need to be well-run operationally to win if they have strong product-market fit and key fundamentals",
+      "application": "Focus on the things that really matter: product-market fit, great product, distribution, effective sales, sufficient funding. Don't get derailed by operational chaos.",
+      "evidence": "You see it over and over again and people get very upset about these things that aren't working... But then there are some that really matter. So what are the things that really matter?",
+      "source_attribution": "Tamar Yehoshua"
+    },
+    {
+      "name": "Prototyping for Product Discovery",
+      "description": "Use rapid prototyping to understand what works rather than relying solely on specs or mockups",
+      "application": "Build multiple throwaway prototypes to test ideas. Requires engineering infrastructure that enables fast iteration and willingness to discard code.",
+      "evidence": "He would always say, 'I can't tell you if this is going to work. I have to feel it. I have to try it. And a mock-up doesn't tell you what it's going to feel like.'",
+      "source_attribution": "Stewart Butterfield via Tamar Yehoshua"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Design for future users, not just current vocal minorities",
+      "reasoning": "Current users represent a smaller number than future users. Vocal minorities using edge features shouldn't drive product decisions.",
+      "context": "When removing features or redesigning UIs, some current users will be unhappy but optimizing for future users creates better outcomes",
+      "evidence": "The number of people using your product today is usually unless you're a Google far smaller than the number of people who are going to be using your product tomorrow. So design it for the bigger number of people who are going to be using it tomorrow.",
+      "applicability": "Scaling products, UI redesigns, feature deprecation decisions"
+    },
+    {
+      "insight": "Intuition complements metrics in product decisions",
+      "reasoning": "Over-reliance on metrics can lead to poor decisions. Product intuition developed through deep customer understanding enables better judgment.",
+      "context": "Product managers getting too focused on data without developing product sense",
+      "evidence": "You don't want to be too overly reliant on metrics and you want to also have an intuition... sometimes you'll make decisions because you just know it's the right thing to do because it feels right",
+      "applicability": "Product decision-making, feature prioritization, customer research"
+    },
+    {
+      "insight": "AI will blur traditional role boundaries but won't eliminate jobs",
+      "reasoning": "AI tools will enable cross-functional capabilities (PMs building prototypes, designers coding) but creative and strategic work remains human",
+      "context": "Evolution of product roles in AI-enabled workplace",
+      "evidence": "In five to 10 years, I think the lines between product managers and engineers and designers are going to blur because AI will enable product managers to build prototypes, to build designs.",
+      "applicability": "Career planning, skill development, team structure planning"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Hyper-growth creates operational chaos",
+      "details": "Companies experiencing strong product-market fit and rapid growth will naturally have broken processes, high turnover, and infrastructure issues",
+      "evidence": "A lot of it is that because if you are in hyper growth, you've got customers coming at a really fast pace, you're growing your company really quickly... at any given point 50% of the company has been there less than six months.",
+      "metrics_mentioned": [
+        "50% of company has less than 6 months tenure during hypergrowth"
+      ]
+    },
+    {
+      "topic": "Product-market fit as existential requirement",
+      "details": "Without product-market fit, companies face death sentence. It's the most critical factor for success.",
+      "evidence": "Well, no product market fit is a death sentence. I would say it more like that. If you built a product that people aren't really excited to use, then you don't have a company",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Excellence in current role is prerequisite for advancement",
+      "context": "Many ambitious people focus on next role instead of excelling at current one",
+      "evidence": "Do a really good job at whatever your job is at that point. People have a tendency... they want to get to the next level and they're always eyeing the next job, but you're not going to get the next job unless you do really well at the job that you're in.",
+      "level": "general"
+    },
+    {
+      "lesson": "Understanding people and motivations is critical for leadership",
+      "context": "Building products and leading teams requires deep understanding of human psychology and motivations",
+      "evidence": "You need to understand motivations in people for building products and for building teams... why does somebody want to join your team? Why do they want to work hard? What are they trying to accomplish?",
+      "level": "manager"
+    },
+    {
+      "lesson": "Skills can't be taken away, unlike company success",
+      "context": "Focusing on skill development provides lasting career value regardless of company outcomes",
+      "evidence": "Skills can't be taken away. A company can fail, but if you learn a skill, you will always have that skill.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Engineering-Product Partnership Alignment",
+      "description": "Clear role division and unified decision-making between product and engineering leadership prevents organizational confusion",
+      "evidence": "You understand your roles and responsibilities and where you're going to divide and conquer and where you're going to be aligned. You don't want any of this... People in the organization, they ask mom, they asked dad and they got different opinions",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Async OKR Reviews at Scale",
+      "description": "Use video-based async reviews instead of live meetings to manage OKR process efficiently across many teams",
+      "evidence": "We added up all the hours of OKR reviews and all the people in them and it was some insane number, like 300 and something... So then we moved them to Async.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Consistency in Leadership Principles",
+      "description": "Leaders with consistent principles enable organizations to operate more effectively by providing predictable decision-making frameworks",
+      "evidence": "His consistency, which is he had principles that it made it easier for you to operate in his company because you knew what he cared about because he always had these principles.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Prototype to feel, not just visualize",
+      "description": "Build interactive prototypes with real data to understand user experience beyond what mockups can show",
+      "evidence": "I can't tell you if this is going to work. I have to feel it. I have to try it. And a mock-up doesn't tell you what it's going to feel like."
+    },
+    {
+      "principle": "Engineering infrastructure must enable rapid prototyping",
+      "description": "Technical architecture should include abstraction layers that allow fast iteration and throwaway code for exploration",
+      "evidence": "You have to have an engineering infrastructure that enables prototyping... you have to have engineers who have a prototyping mindset, and if you build multiple things and you have this mindset as I'm willing to throw it away"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Companies don't need to be well-run to win - operational chaos doesn't prevent success if fundamentals are strong",
+    "You don't need a career plan - following great people and learning skills is more valuable than rigid planning",
+    "Don't worry too much about making current users unhappy when designing for future users",
+    "AI will make PM roles more important, not less, as creative and strategic thinking becomes more valuable",
+    "Having fewer resources can be an advantage in product development"
+  ],
+  "actionable_takeaways": [
+    "Make a list of people you most respect professionally and see where they work - that's your target company list",
+    "Evaluate engineering partnerships before joining any product role - ensure you have a strong counterpart",
+    "Use AI tools daily: try ChatGPT, Claude, and other tools for summarizing articles, analyzing data, and automating tasks",
+    "Create async video reviews for team updates instead of live meetings to save time",
+    "Build prototypes with real data, not just mockups, to truly understand user experience",
+    "Document and align on roles/responsibilities with cross-functional partners to prevent organizational confusion",
+    "Focus on business impact, not just task completion, in your current role before seeking advancement"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Switch: How to Change Things When Change Is Hard by Chip and Dan Heath",
+      "context": "Recommended by Shashir for organizational change - about setting paths and motivating people to follow them"
+    },
+    {
+      "title": "Team of Rivals (book about Lincoln)",
+      "context": "Leadership lessons from Lincoln's cabinet formation during Civil War"
+    },
+    {
+      "title": "How to Talk So Your Kids Will Listen & How to Listen So Your Kids Will Talk",
+      "context": "Parenting book that applies to product management and customer relationships"
+    },
+    {
+      "title": "Working Backwards by Colin Bryar",
+      "context": "Book about Jeff Bezos and Amazon's methods"
+    },
+    {
+      "title": "No Priors podcast by Gil and Sarah Guo",
+      "context": "AI-focused podcast for staying current with developments"
+    },
+    {
+      "title": "Ben's Bites and The Neuron newsletters",
+      "context": "AI newsletters for staying updated on latest developments"
+    },
+    {
+      "title": "ChatPRD by Claire Vo",
+      "context": "AI tool for product managers to create PRDs, mentioned as example of AI productivity tools"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__tamar-yehoshua",
+    "input_tokens": 20630,
+    "output_tokens": 3088,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

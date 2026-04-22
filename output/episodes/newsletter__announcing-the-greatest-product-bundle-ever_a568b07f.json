@@ -1,0 +1,133 @@
+{
+  "episode_title": "Announcing the greatest product bundle ever: Get a year free of Granola, Notion, Superhuman, Linear, and Perplexity with an annual subscription",
+  "episode_date": "2025-02-04",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "newsletter publishing",
+      "product partnerships"
+    ],
+    "background": "Former growth PM at Airbnb, now runs one of the most popular product management newsletters with a large subscriber base and deep network in the product community"
+  },
+  "core_topics": [
+    "Product partnerships",
+    "Newsletter monetization strategy",
+    "Bundle pricing strategy",
+    "Product tool curation",
+    "Customer acquisition through partnerships"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Product Curation Framework",
+      "description": "Select products for bundles based on survey data from your community to identify the most beloved and valuable tools",
+      "application": "Use community feedback and surveys to identify which products resonate most with your audience before creating partnerships",
+      "evidence": "I specifically selected these tools because they were among the most beloved products in my recent 'What's in your stack' survey. They represent the height of what products can be—they're beautiful and fast, and they make your life better.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Value Anchor Pricing",
+      "description": "Position a bundle by emphasizing the total value of individual components versus the bundle price to create perception of extreme value",
+      "application": "Calculate and prominently display the total value of all bundle components compared to the bundle price",
+      "evidence": "This bundle is worth over $13,000, all for just $200.",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Exclusive partnership deals can differentiate your offering when companies haven't offered similar deals before",
+      "reasoning": "Exclusivity creates scarcity and perceived value. When established companies make exceptions to their usual policies, it signals the partnership's special nature and increases customer motivation to act.",
+      "context": "Creating a product bundle with established SaaS companies",
+      "evidence": "Other than Perplexity (which I partnered with on my original bundle), none of these companies have ever offered this kind of deal before.",
+      "applicability": "Newsletter publishers, content creators, and platforms looking to create exclusive partner deals"
+    },
+    {
+      "insight": "Product quality and user experience should be the primary criteria for partnership selection, not just commercial terms",
+      "reasoning": "By selecting partners based on community love and product excellence rather than just business terms, you maintain trust and credibility with your audience while creating genuine value.",
+      "context": "Selecting partners for a product bundle",
+      "evidence": "I specifically selected these tools because they were among the most beloved products in my recent 'What's in your stack' survey. They represent the height of what products can be—they're beautiful and fast, and they make your life better.",
+      "applicability": "Any business creating curated product bundles or making product recommendations"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Bundle value proposition and pricing strategy",
+      "details": "Created a bundle worth over $13,000 priced at $200 annual subscription, emphasizing the extreme value differential",
+      "evidence": "This bundle is worth over $13,000, all for just $200.",
+      "metrics_mentioned": [
+        "$13,000+ total value",
+        "$200 bundle price",
+        "$10,000+ Granola value",
+        "$2,000+ Notion value",
+        "$336 Linear value",
+        "$300 Superhuman value",
+        "$240 Perplexity value"
+      ]
+    },
+    {
+      "topic": "Annual subscription conversion strategy",
+      "details": "Use exclusive bundle access to drive annual subscription upgrades and prevent churn through valuable partner benefits",
+      "evidence": "You must get an annual subscription to Lenny's Newsletter to be eligible for this bundle. Monthly subscribers won't have access to the deal.",
+      "metrics_mentioned": [
+        "Annual subscription required",
+        "Monthly subscribers excluded"
+      ]
+    }
+  ],
+  "career_and_leadership": [],
+  "company_building_patterns": [
+    {
+      "pattern": "Strategic Partnership Bundle",
+      "description": "Partner with complementary product companies to create exclusive value for subscribers while driving subscription upgrades and retention",
+      "evidence": "I've partnered with my favorite product companies to offer annual newsletter subscribers a deal you won't find anywhere else.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Community-Driven Product Curation",
+      "description": "Use community surveys and feedback to identify which products to partner with, ensuring alignment with subscriber preferences",
+      "evidence": "I specifically selected these tools because they were among the most beloved products in my recent 'What's in your stack' survey.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [],
+  "actionable_takeaways": [
+    "Survey your community to identify their most beloved tools before creating partnership bundles",
+    "Require annual subscriptions for exclusive deals to drive subscription upgrades and improve retention",
+    "Calculate and prominently display total bundle value compared to your price to create strong value perception",
+    "Partner with companies that have never offered similar deals to create true exclusivity",
+    "Set clear restrictions (new customers only, no refunds) to protect partnership terms",
+    "Position L&D budget expense as an option for B2B newsletter subscriptions"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Granola",
+      "context": "AI-powered meeting notes tool selected as one of the most beloved products from community survey"
+    },
+    {
+      "title": "Notion Plus",
+      "context": "Workspace and collaboration tool with unlimited AI, identified as highly valued by the product community"
+    },
+    {
+      "title": "Linear",
+      "context": "Issue tracking and project management tool popular among product teams"
+    },
+    {
+      "title": "Superhuman",
+      "context": "Email client known for speed and efficiency, valued by productivity-focused professionals"
+    },
+    {
+      "title": "Perplexity Pro",
+      "context": "AI-powered search and research tool, part of previous bundle offering"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__announcing-the-greatest-product-bundle-ever_a568b07f",
+    "input_tokens": 2167,
+    "output_tokens": 1601,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

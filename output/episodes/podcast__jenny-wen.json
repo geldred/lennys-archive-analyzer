@@ -1,0 +1,167 @@
+{
+  "episode_title": "Jenny Wen - How AI is transforming design and the future of the design process",
+  "episode_date": "2026-03-01",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Jenny Wen",
+    "role": "Head of Design for Claude Cowork at Anthropic",
+    "expertise_areas": [
+      "AI product design",
+      "design process transformation",
+      "team leadership",
+      "product strategy",
+      "frontend implementation"
+    ],
+    "background": "Former Director of Design at Figma (led FigJam and Slides teams), previously at Dropbox, Square, and Shopify. Currently living at the forefront of AI-driven design at Anthropic, both as IC and manager."
+  },
+  "core_topics": [
+    "AI's impact on the design process",
+    "Evolution of designer roles and responsibilities",
+    "Design team management in AI era",
+    "Building AI products like Claude Cowork",
+    "Future of design tooling and workflows",
+    "Hiring and team building strategies",
+    "Design craft in rapid development cycles"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Two-Type Design Work Framework",
+      "description": "Design work is becoming stratified into two distinct types: (1) Supporting implementation and execution where engineers use AI tools to rapidly build features, and (2) Creating vision/direction for 3-6 month horizons through prototypes rather than traditional decks",
+      "application": "Designers should allocate time between real-time collaboration with engineers on shipping features and creating directional prototypes to align teams",
+      "evidence": "There are basically two types of design work, and design work is becoming really stratified in this new world. So there's the first one, which is really just supporting the implementation and execution... And then I think there's the second kind of work that feels also really important, which is creating the sort of vision or direction for things.",
+      "source_attribution": "Jenny Wen"
+    },
+    {
+      "name": "Legibility Framework for Innovation",
+      "description": "A 2x2 framework where founders and ideas can each be either 'legible' (clear/obvious) or 'illegible' (unclear/frontier). The most valuable opportunities exist where ideas are illegible but have energy around them",
+      "application": "Designers should spot illegible ideas that have internal energy/excitement and work to make them legible through UX and storytelling",
+      "evidence": "I think this is obviously a good way for a VC to operate, because you're trying to look for the opportunities that people don't see and put them out there in the world. But I also think that part of the role of the designer, at least, at least at a frontier lab at Anthropic, is spotting the ideas that are illegible",
+      "source_attribution": "Evan Tana (SPC), adapted by Jenny Wen"
+    },
+    {
+      "name": "Building Trust Through Speed",
+      "description": "Launching products early as 'research previews' while committing to rapid iteration based on user feedback maintains brand trust despite initial imperfections",
+      "application": "Release early with clear caveats, but ensure you respond quickly to feedback and visibly improve the product to maintain user trust",
+      "evidence": "But I think the promise you sort of have to make your users is like, 'Hey, we're going to put it out there, but we're going to iterate. We're going to take your feedback and we're going to iterate and we're going to make it better.'",
+      "source_attribution": "Jenny Wen"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Traditional design processes are becoming obsolete in AI-powered development environments",
+      "reasoning": "Engineering velocity has increased dramatically with AI tools → Designers can't keep up with traditional mock-heavy processes → Must adapt to support real-time execution rather than gate it",
+      "context": "The shift from engineers building slowly to engineers spinning up multiple AI agents to build rapidly",
+      "evidence": "This design process that designers have been taught, we sort of treat it as gospel. That's basically dead... given now that engineers can go off and spin off their seven Claudes, I think as designers, we really have to let go of that process.",
+      "applicability": "AI-forward companies and teams using AI development tools extensively"
+    },
+    {
+      "insight": "Design vision timelines must compress from years to months due to AI's rapid evolution",
+      "reasoning": "Technology changes too quickly → Long-term visions become obsolete → Short-term directional work becomes more valuable",
+      "context": "Planning product roadmaps in an era of rapid AI model improvements",
+      "evidence": "We used to go off and make this two-year, five-year, 10-year vision even. Now it becomes a vision that's three to six months out, and isn't necessarily creating this beautiful deck, sometimes just creating a prototype that points people in the right direction.",
+      "applicability": "Companies building on rapidly evolving AI technology platforms"
+    },
+    {
+      "insight": "AI products require building with actual models rather than mocked experiences",
+      "reasoning": "AI models are non-deterministic → Cannot predict all states in mocks → Must test with real usage to discover use cases",
+      "context": "Designing experiences that involve AI model interactions",
+      "evidence": "especially as we're all working with these new developing AI models that are non-deterministic, you can't mock up all the states, and you can't theorize and you can't even make a clickable prototype with it. You sort of have to use the actual models underneath",
+      "applicability": "Products that integrate AI models as core functionality"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Research preview launch strategy",
+      "details": "Launch early versions with explicit caveats about quality, then iterate rapidly based on user feedback to build trust through improvement speed",
+      "evidence": "we sometimes will launch things and we will say, 'Hey, this is a research preview. It's early. It's going to have a bunch of these flaws,' and we caveat that a bunch... but we're going to put it out there because we believe the benefits outweigh the cons.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Senior designers should return to IC work periodically to understand how rapidly the role is evolving",
+      "context": "Managing design teams during a period of dramatic technological change",
+      "evidence": "I think actually what being an IC across this past year has taught me, is that it actually just gave me a lot of skills that I don't think I would've gained if I was just managing throughout this year... I think it's actually pretty hard to empathize if you are not working in that way",
+      "level": "director"
+    },
+    {
+      "lesson": "Low-leverage tasks can become high-leverage when done by senior leaders",
+      "context": "Common management advice to avoid low-leverage work",
+      "evidence": "when I think about leaders and managers that I respect the most, I actually think some of their best traits is that they choose low leverage tasks that they take on themselves, and that actually ends up being actually a very high leverage thing, because it's them who's doing it.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Psychological safety can be built through allowing team members to roast each other and leadership",
+      "context": "Building high-performing, comfortable team dynamics",
+      "evidence": "I think it can be a really good sign when the people on your team feel comfortable just poking fun at each other a little bit... there's just an element of they don't fear you as much, and they feel like there's a sense of safety",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Rapid prototyping and internal energy detection",
+      "description": "Build many internal prototypes, watch for which ones generate excitement and energy even if they seem illegible, then extract the valuable components",
+      "evidence": "there was this internal prototype that we called Claude Studio... I looked at it and I was like, 'I don't know what's going on. I don't really get it.' But then I sort of saw the folks in research... there's just a lot of energy around it. And I was like, 'Cool, I think there's something here'",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Cross-functional skill building in AI teams",
+      "description": "Designers need to learn implementation skills while engineers need design sensibility as roles blur in AI-accelerated development",
+      "evidence": "And then I spend a part of my day in code, polishing, implementing stuff. Sometimes what happens is an engineer and I have worked through something and they've implemented a first version of it, and I just go in and polish it with them.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design time allocation shift from mocking to collaboration",
+      "description": "Designers should spend less time creating mocks (30-40% vs previous 60-70%) and more time directly collaborating with engineers and implementing",
+      "evidence": "I think as a designer a few years ago, I would say maybe 60 to 70% of it was mocking and prototyping stuff up... But now I feel like the mocking up part of it is 30 to 40%. And then there's that other 30 to 40% there that is now jamming and pairing directly with engineers."
+    },
+    {
+      "principle": "Maintain craft through principled feedback rather than gatekeeping",
+      "description": "Instead of blocking engineer work, provide explanatory feedback that helps them extract design principles for future use",
+      "evidence": "Whenever I do work with engineers on projects, and it's more on a consulting basis, I do just try to explain why I'm thinking a way that I'm thinking, to help them extract principles. As opposed to me just being like, 'No, I don't think this should go here.'"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "The traditional design process (diverge/converge, extensive research, detailed mocks) is 'basically dead' in AI development",
+    "Low-leverage management tasks can actually be high-leverage when done by senior leaders",
+    "Designers should encourage team members roasting each other as a sign of psychological safety",
+    "Design managers should return to IC work to stay current with rapidly changing roles",
+    "Young designers without ingrained processes may be more valuable than experienced ones in AI era"
+  ],
+  "actionable_takeaways": [
+    "Shift design time allocation: spend less time on mocks, more time collaborating directly with engineers",
+    "Learn basic coding/implementation skills to polish work rather than just handoff designs",
+    "Look for 'illegible' internal projects that have energy around them and help make them legible",
+    "Launch products early as 'research previews' with commitment to rapid iteration",
+    "Explain design reasoning to engineers to help them extract principles for future work",
+    "Build psychological safety by allowing appropriate humor and roasting on teams",
+    "If managing designers, spend time as IC to understand how rapidly the role is changing",
+    "Focus hiring on strong generalists, deep specialists, or eager new grads rather than traditional mid-level designers"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Power Broker by Robert Caro",
+      "context": "Recommended by Jenny for understanding long-term thinking and how people change over decades, despite being 1100 pages"
+    },
+    {
+      "title": "Insomniac City by Bill Hayes",
+      "context": "Beautiful memoir about Oliver Sacks' final days, recommended for thinking about mortality and life"
+    },
+    {
+      "title": "Claude Code with VS Code",
+      "context": "Jenny's primary coding tool for implementing design polish and working directly with engineers"
+    },
+    {
+      "title": "Retro app",
+      "context": "Weekly photo sharing app that Jenny has used for 2 years, noting how it creates a special way to review life week by week"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__jenny-wen",
+    "input_tokens": 22050,
+    "output_tokens": 2922,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

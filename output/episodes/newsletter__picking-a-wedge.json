@@ -1,0 +1,164 @@
+{
+  "episode_title": "Picking a wedge",
+  "episode_date": "2021-10-26",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Various VCs and startup experts",
+    "expertise_areas": [
+      "venture capital",
+      "product strategy",
+      "startup growth",
+      "market entry"
+    ],
+    "background": "Collection of insights from prominent VCs including Sarah Tavel (Benchmark), Ann Miura-Ko (Floodgate), Mike Duboe (Greylock), Leo Polovets (Susa Ventures), and startup founders like David Sacks (PayPal) and Olivier Pomel (Datadog)"
+  },
+  "core_topics": [
+    "wedge strategy",
+    "market entry tactics",
+    "product-market fit",
+    "go-to-market strategy",
+    "startup positioning",
+    "competitive advantage",
+    "market segmentation"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Wedge Strategy Framework",
+      "description": "A strategy to win a large market by initially capturing (1) a tiny part of a larger market or (2) a large part of a small adjacent market. Consists of two parts: the right tool (initial product) and the right place to strike (initial market).",
+      "application": "Focus all energy at one precise point to break into a market, build momentum, then expand from there rather than attacking the entire market head-on",
+      "evidence": "Twilio started with an API to send SMSs and is now the de facto communication API platform, worth over $60B. Airbnb started out allowing people to rent their extra rooms and now accounts for a fifth of the $90B vacation rental market.",
+      "source_attribution": "Lenny Rachitsky synthesis with input from multiple VCs"
+    },
+    {
+      "name": "Two-Step Wedge Selection Process",
+      "description": "A systematic approach to choosing a wedge: (1) Pick a very narrow and very painful problem, (2) Pick a very specific segment of people to solve that problem for",
+      "application": "Start with a large market, then narrow down both the problem and the customer segment to find the most effective entry point",
+      "evidence": "For Carta, it was cap table management for startups. For Twilio, it was Ruby on Rails developers. For Square, it was small independent offline retailers.",
+      "source_attribution": "Lenny Rachitsky synthesis"
+    },
+    {
+      "name": "Good Wedge Characteristics",
+      "description": "Six criteria that define an effective wedge: (1) narrow and focused, (2) builds momentum, (3) naturally extends into bigger opportunity, (4) avoids competition, (5) is hard to replicate, (6) educates the market",
+      "application": "Evaluate potential wedge strategies against these six criteria to determine viability",
+      "evidence": "Wedge selection should be very intentional. Don't just build for the first customer persona you think of... Build for the group that has the most acute pain point, or the highest willingness to pay, or the fastest sales cycles.",
+      "source_attribution": "Leo Polovets, GP at Susa Ventures"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Wedge strategies are most essential when entering entrenched or crowded markets, but not always necessary for all product categories",
+      "reasoning": "Some products can succeed by going straight at large markets if they solve infrastructure problems or have broad utility from day one. The need for a wedge depends on market dynamics rather than being universally required.",
+      "context": "Decision of whether to use a wedge strategy when entering a market",
+      "evidence": "We kept hearing that to enter a big market, you need a wedge... It turns out for some classes of problems, such as infrastructure management, which is what we do, the wedge doesn't work. There is a large amount of stuff you need to do from day one if you want your product to be useful.",
+      "applicability": "Infrastructure and platform products may not need wedges; products entering established markets with incumbents typically do"
+    },
+    {
+      "insight": "Starting narrow improves likelihood of discovering and solving a precise pain point, especially for marketplace businesses",
+      "reasoning": "Narrower focus enables faster liquidity building, better playbook development, deeper product differentiation, and clearer user empathy. Breadth introduces noise in early product work.",
+      "context": "Marketplace and network effects businesses need density to succeed",
+      "evidence": "Liquidity is the name of the game with marketplaces. It's faster to build liquidity in more narrowly defined market segments... The narrower the initial focus, the more likely one is to build a deeper and differentiated product.",
+      "applicability": "Particularly critical for marketplace and network effects businesses"
+    },
+    {
+      "insight": "A wedge provides multiple compounding advantages through focused execution",
+      "reasoning": "Narrower focus leads to clearer value proposition, faster sales cycles, quicker social proof building, faster iteration cycles, and expansion opportunities within existing customers.",
+      "context": "Startups competing against established players or entering competitive markets",
+      "evidence": "With a more focused value prop, your pitch and sales process become quicker and easier, which drives more revenue that you can reinvest in growth and the product... Once you've 'wedged' into a company, you can expand revenue by offering additional products and services.",
+      "applicability": "Early-stage startups seeking to build momentum and establish market position"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "PayPal's eBay wedge growth trajectory",
+      "details": "After focusing on eBay sellers as their wedge, PayPal achieved explosive user growth from finding product-market fit",
+      "evidence": "At the end of 1999, PayPal had less than 10,000 users. By the end of January 2000, we hit 100,000 users. A few months after that, 1 million. By the summer of 2000, 5 million. It felt like the servers were melting. The growth curve looked like a perfect hockey stick.",
+      "metrics_mentioned": [
+        "10,000 users (end of 1999)",
+        "100,000 users (January 2000)",
+        "1 million users (few months later)",
+        "5 million users (summer 2000)"
+      ]
+    },
+    {
+      "topic": "Gainsight's ASP expansion through wedge strategy",
+      "details": "Starting with a simple customer 360-degree view dashboard, Gainsight was able to significantly increase average selling prices over time by expanding their product footprint",
+      "evidence": "Gainsight was able to significantly increase ASPs (application service providers) from 10-15K to 30K to much, much higher over time",
+      "metrics_mentioned": [
+        "10-15K initial ASP",
+        "30K expanded ASP",
+        "much higher over time"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Customer discovery can reveal unexpected wedge opportunities that become the foundation for massive growth",
+      "context": "PayPal discovering eBay sellers as their key use case through customer service feedback",
+      "evidence": "Our customer service rep forwarded me an email from an eBay power seller... eBay sellers were desperate for a [payments] solution because their alternative was to wait a week for a check to arrive in the mail and then wait for it to clear. Some of them had already found PayPal on their own.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Sometimes going against conventional investor wisdom (like needing a wedge) can be the right strategy for certain product categories",
+      "context": "Datadog's experience with investors wanting a wedge strategy for infrastructure management products",
+      "evidence": "We kept hearing that to enter a big market, you need a wedge... It turns out for some classes of problems, such as infrastructure management, which is what we do, the wedge doesn't work... That disconcerted some investors.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Wedge-to-Platform Evolution",
+      "description": "Start with a narrow, specific solution to gain market entry, then expand horizontally and vertically to become a comprehensive platform serving the broader market",
+      "evidence": "Twilio started with an API to send SMSs and is now the de facto communication API platform... Amazon started out selling books and now represents about 40% of all U.S. e-commerce",
+      "stage": "pre-PMF to scaling"
+    },
+    {
+      "pattern": "Customer Success Function Building Through Wedges",
+      "description": "Use a simple, fast-to-implement solution as an entry point to help customers recognize the value of building out an entire new organizational function",
+      "evidence": "When Gainsight launched initially, the market wasn't ready for this big of a transformation, but the customer-360 health score was a great wedge to help the early adopters recognize the power of building out a customer success function",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Not all companies need a wedge - some can successfully attack large markets head-on with great products (Zoom, Slack, Datadog, Notion)",
+    "For infrastructure management products, wedge strategies may actually be counterproductive because customers need comprehensive solutions from day one",
+    "Sometimes the best wedge isn't planned - it emerges from unexpected customer usage patterns discovered through customer service interactions"
+  ],
+  "actionable_takeaways": [
+    "If entering an entrenched or crowded market, identify a very narrow problem and a very specific customer segment to focus on initially",
+    "For marketplace businesses, prioritize building liquidity in narrow segments before expanding broadly",
+    "Build for the customer group with the most acute pain point, highest willingness to pay, or fastest sales cycles",
+    "Monitor customer service feedback and usage patterns to discover unexpected wedge opportunities",
+    "Once you've established a wedge, systematically expand by offering additional products and services to existing customers",
+    "Evaluate potential wedges against the six criteria: narrow focus, builds momentum, extends naturally, avoids competition, hard to replicate, educates market"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The sharp startup: When PayPal found product-market fit by David Sacks",
+      "context": "Detailed case study of how PayPal discovered and leveraged their eBay wedge strategy"
+    },
+    {
+      "title": "The product wedge: How to scope your initial product by Nathan Baschez and Austin Langlinais",
+      "context": "Further reading on product wedge strategy from Every.to"
+    },
+    {
+      "title": "The market wedge: How to pick your initial market by Nathan Baschez and Eric Thompson",
+      "context": "Companion piece on market selection for wedge strategies"
+    },
+    {
+      "title": "The 'thin edge of the wedge' strategy by Chris Dixon",
+      "context": "Classic essay on wedge strategy fundamentals"
+    },
+    {
+      "title": "All wedges are not created equal by Nikhil Basu Trivedi",
+      "context": "Analysis of different types of wedge strategies and their effectiveness"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__picking-a-wedge",
+    "input_tokens": 6623,
+    "output_tokens": 2746,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

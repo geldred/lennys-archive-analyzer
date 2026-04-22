@@ -1,0 +1,180 @@
+{
+  "episode_title": "Building Lovable: $10M ARR in 60 days with 15 people | Anton Osika (co-founder and CEO)",
+  "episode_date": "2025-03-09",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Anton Osika",
+    "role": "Co-founder and CEO of Lovable",
+    "expertise_areas": [
+      "AI software engineering",
+      "product development",
+      "startup scaling",
+      "technical leadership"
+    ],
+    "background": "Former CTO at YC startup, creator of GPT Engineer (50K+ GitHub stars), built the fastest growing startup in Europe with Lovable reaching $10M ARR in 60 days with just 15 people"
+  },
+  "core_topics": [
+    "AI-powered software development",
+    "Rapid product scaling with small teams",
+    "Building products for non-technical users",
+    "Hiring and team building at high-growth startups",
+    "Future of software engineering and product development",
+    "Product strategy and prioritization",
+    "European startup ecosystem"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Minimum Lovable Product (MLP)",
+      "description": "Evolution of MVP concept focusing on building products that users genuinely love rather than just viable products",
+      "application": "Progress from MLP to Lovable Product to Absolutely Lovable Product as the quality bar for product development",
+      "evidence": "A lot of jargon that I like to use to emphasize what we should be striving for is building a minimum lovable product and then building a lovable product and then building an absolutely lovable product.",
+      "source_attribution": "Anton Osika / Lovable"
+    },
+    {
+      "name": "AI Scaling Law for Code Generation",
+      "description": "When you put in more work on AI systems, the product reliably gets better by identifying and addressing places where AI gets stuck",
+      "application": "Systematically identify bottlenecks where AI fails, tune the system quantitatively, and maintain fast feedback loops",
+      "evidence": "What we did was to painstakingly identify places where it got stuck and address the places where it gets stuck, tune the entire system quantitatively and having a very fast feedback loop to improve it",
+      "source_attribution": "Anton Osika / Lovable team"
+    },
+    {
+      "name": "Biggest Bottleneck Prioritization",
+      "description": "Simple algorithm for feature prioritization: identify the biggest problem, solve it completely, then move to the next biggest problem",
+      "application": "Don't overthink or create long roadmaps - focus intensely on one major bottleneck at a time with fast iteration",
+      "evidence": "Just top line? I think identifying what is the biggest bottleneck, what's the biggest problem and iterating fast on saying, 'Okay, this is the biggest problem, let's really, really solve that problem.' And then picking in the next one and not overthinking, not dreaming out the long roadmap",
+      "source_attribution": "Anton Osika"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The best growth driver is people loving the product, not marketing tactics",
+      "reasoning": "Lovable achieved unprecedented growth rates primarily through word-of-mouth because users genuinely love using the product",
+      "context": "Achieving $10M ARR in 60 days with minimal marketing spend",
+      "evidence": "People love the product. That's the driver of the growth.",
+      "applicability": "Products with strong inherent value propositions that solve real user problems"
+    },
+    {
+      "insight": "Building end-to-end user experience is more important than having the best underlying technology",
+      "reasoning": "Previous company failed because they built great AI API but didn't solve the complete user problem - retrofitting AI into existing products doesn't work well",
+      "context": "Learning from failure at previous AI startup Summer Labs",
+      "evidence": "The big learning is that you have to start with how is this product working end-to-end and then add AI or think where should we add AI? So that was a big learning for me that you really want to see what does the big picture of the user",
+      "applicability": "AI-powered products and any technology that requires integration into existing workflows"
+    },
+    {
+      "insight": "Engineering-led product development is essential for highly technical products",
+      "reasoning": "Product decisions are deeply entangled with technical constraints and possibilities, requiring engineering expertise to make the right choices",
+      "context": "Building AI-powered development tools where technical and product decisions are inseparable",
+      "evidence": "For a product like ours, it's hard to be have product managers that are not engineers say, oh, this is what we should do now because the right solution to the problem might be entangled in things that are technical details.",
+      "applicability": "Highly technical products, AI tools, developer tools, infrastructure products"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Unprecedented SaaS growth rates",
+      "details": "Hit $4M ARR in first 4 weeks, $10M ARR in first 2 months, now growing faster than $1M ARR per week",
+      "evidence": "We just hit 1 million ARR in a week and then it kept growing at that pace. It still growing at even faster than that pace.",
+      "metrics_mentioned": [
+        "300,000 monthly active users",
+        "30,000 paying users",
+        "$4M ARR in 4 weeks",
+        "$10M ARR in 2 months",
+        "$1M+ ARR per week"
+      ]
+    },
+    {
+      "topic": "Organic word-of-mouth growth strategy",
+      "details": "Growth driven primarily by users loving the product and sharing demos on social media, minimal paid marketing",
+      "evidence": "it is growing at the same rates, just almost only through organic word of mouth... For getting awareness, we've mainly been posting what we've shipped on social media, that's how people know about us.",
+      "metrics_mentioned": [
+        "300,000 MAU",
+        "30,000 paying users"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Hire for raw cognitive capability combined with startup mindset over specialized skills",
+      "context": "Building a team of 18 people to handle massive scale and technical complexity",
+      "evidence": "I think raw cognitive capability is the strongest, the strongest correlate of being at Lovable. But there is this startup mindset that I think is also very strong. Being much more interested in moving very fast and iterating fast",
+      "level": "founder"
+    },
+    {
+      "lesson": "Generalist skills are becoming much more valuable than specialization",
+      "context": "The changing landscape of software development with AI tools",
+      "evidence": "Doing a bit of everything. Being a generalist, I think much more important than it used to be. If I'm putting together a product team today, I would really obsess about getting as many skill sets as possible for each person I hire.",
+      "level": "general"
+    },
+    {
+      "lesson": "Use work simulations of at least a day, often a full week, for hiring",
+      "context": "Ensuring cultural and capability fit for high-intensity startup environment",
+      "evidence": "Then something that I think is more uncommon is that we do, I pretty much always have people join the work simulation for at least a day, often a full week.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Extreme ambition filtering in hiring",
+      "description": "Create job descriptions that clearly communicate the intensity and mission to attract only the most ambitious candidates",
+      "evidence": "Long hours, high pace, candidates must thrive under a high urgency under AGI timelines approaching, difficult mission ahead, honor and recognition in case of success, those seeking comfortable work need not apply.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Office-based collaboration for speed",
+      "description": "Working from office with shared lunches enables high-bandwidth communication and cross-pollination of ideas",
+      "evidence": "We work from the office most of the time... And especially I think lunch, eating lunch together is a pretty productive hour where you're cross pollinating.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Weekly planning with demo cadence",
+      "description": "Simple planning rhythm with weekly focus areas and regular demos to keep everyone aligned",
+      "evidence": "we mainly said, 'Okay, let's do this weekly planning.' We do have a big jam board where we have all the main problems and then we have kind of ranked them... And then we have a demo where we say, 'Okay, these are things we ship this week.'",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Visual editing capabilities for non-technical users",
+      "description": "Allow users to make simple changes visually without going through the AI agent or code editor",
+      "evidence": "What we just realized is that you can actually edit this, this is a fully functioning product, but you can edit it visually like you do in Squarespace and Wix and so on. So I'll just change the text to buy now and then it instantly changes."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "The best way to learn AI tools is to spend a full week solving one real problem end-to-end - this puts you in the top 1% globally",
+    "Engineering talent in Europe is abundant but lacks ambition compared to Silicon Valley - this creates an opportunity",
+    "Product managers shouldn't exist for highly technical products early on - engineers should lead product decisions",
+    "The main skill people need to learn is how to get AI unstuck, but this will become less important as AI gets better"
+  ],
+  "actionable_takeaways": [
+    "Spend a full week using AI tools to solve one real problem end-to-end to get in the top 1% of users",
+    "When prompting AI, be extremely specific about what you expect and what you're not getting",
+    "Use chat mode in AI tools to ask questions when you don't understand something",
+    "For hiring, do work simulations of at least a day to test cultural and capability fit",
+    "Focus on solving the biggest bottleneck completely before moving to the next problem",
+    "Eat lunch together as a team to enable high-bandwidth communication and idea sharing",
+    "Create job descriptions that filter for ambition and intensity to attract the right candidates"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Lovable",
+      "context": "AI software engineer tool for building products from English prompts - recommended as the best way to learn AI-assisted development"
+    },
+    {
+      "title": "Cursor",
+      "context": "Code editor used by Lovable team - 17% of newsletter readers already use it according to Lenny's survey"
+    },
+    {
+      "title": "Linear",
+      "context": "Used for project management, talent tracking, and other company operations - described as 'amazing product'"
+    },
+    {
+      "title": "GPT Engineer",
+      "context": "Open source tool created by Anton with 50K+ GitHub stars for showcasing AI's ability to create applications"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__anton-osika",
+    "input_tokens": 17885,
+    "output_tokens": 2739,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "episode_title": "What sets great teams apart | Lane Shackleton (CPO of Coda)",
+  "episode_date": "2023-10-01",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Lane Shackleton",
+    "role": "Chief Product Officer at Coda",
+    "expertise_areas": [
+      "Product Management",
+      "Team Operations",
+      "Product Strategy",
+      "Team Rituals",
+      "Product Leadership"
+    ],
+    "background": "Started at Google in ad approvals and customer support, worked his way up to PM roles at Google and YouTube (including work on skippable ads), now CPO at Coda. Former mountain guide in Alaska. Known for writing about product principles and team rituals."
+  },
+  "core_topics": [
+    "Principles of great product managers",
+    "Rituals of great product teams",
+    "Career progression and growth",
+    "Product decision-making processes",
+    "Team communication and feedback",
+    "Product strategy and planning",
+    "Customer-centric product development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Systems Not Goals",
+      "description": "Focus on building consistent systems and processes rather than being obsessed with specific goals. The system is what gets you to the goal repeatedly.",
+      "application": "Instead of setting a goal to talk to 10 customers this quarter, create a default-on system where customer conversations happen regularly (e.g., scheduled customer sessions every Friday)",
+      "evidence": "Goals with good intentions don't work. I really need to give a common example... the latter team tends to have really good product instincts or really good customer instincts. It's because they've just had this default on mindset of talking to customers.",
+      "source_attribution": "Inspired by Jerry Seinfeld's approach to comedy writing"
+    },
+    {
+      "name": "Cathedrals Not Bricks",
+      "description": "Help teams understand the bigger vision (cathedral) they're building rather than just focusing on individual tasks (bricks). Different people need to see different facets of the cathedral.",
+      "application": "When planning, provide writeups, metrics, directional mocks, and show how the homepage might change - take the mystery out of where you're headed",
+      "evidence": "Do they know their cathedral? Do they have a cathedral?... you want your teams to feel like they're building a cathedral and not laying bricks.",
+      "source_attribution": "Shishir Mehrotra (CEO of Coda)"
+    },
+    {
+      "name": "Learn by Making Not Talking",
+      "description": "Instead of endless discussions and debates, prototype and test ideas quickly to learn what works",
+      "application": "When facing a controversial product decision, test the extremes immediately rather than debating for months",
+      "evidence": "You know what? Just test the extremes. Start the experiment tomorrow. We'll figure it out... stop talking about it and go make something. Go run an experiment.",
+      "source_attribution": "Phil Farhi (former boss at YouTube)"
+    },
+    {
+      "name": "Oh Shit Moments Career Growth Framework",
+      "description": "Growth comes from moments that stretch you or make you feel underqualified. These uncomfortable moments are indicators of professional growth.",
+      "application": "Instead of asking 'Do you feel like you're growing?' ask 'How many oh shit moments have you had in the last six months and what are they?'",
+      "evidence": "Moments that stretch you or moments that you feel uncomfortable in or you find yourself saying, 'Oh shit. I shouldn't be here,' or, 'I'm under qualified to be here,' those are the moments you should be seeking out.",
+      "source_attribution": "Originally from Seth Godin"
+    },
+    {
+      "name": "Flash Tag Feedback Framework",
+      "description": "Four-level system for calibrating feedback intensity: FYI, Suggestion, Recommendation, Plea. Helps teams understand how much attention to pay to different pieces of feedback.",
+      "application": "Use these tags in feedback docs or meetings to indicate the strength of your opinion, from casual thoughts (FYI) to critical issues (Plea)",
+      "evidence": "FYI is basically like I had a thought, take it or leave it... Plea is hopefully rarely used in the organization. It's like, I don't like dying on hills. That's not what we do here. But this is a pretty good candidate for it.",
+      "source_attribution": "Dharmesh Shah (HubSpot)"
+    },
+    {
+      "name": "10% Planning Rule",
+      "description": "Don't spend more than 10% of an execution period on planning for that period",
+      "application": "If you're planning for a quarter (13 weeks), don't spend more than 1.3 weeks planning. If planning for a month, spend no more than 3 days planning.",
+      "evidence": "ensure that you're not for a given time period planning for more than 10% of that execution period... you end up just planning way too much and oftentimes you really don't know what's ahead until you've launched or learned something.",
+      "source_attribution": "Lane Shackleton / Coda"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The core job of a product person is to turn ambiguity into clarity",
+      "reasoning": "Everything in product work is ambiguous - roles, problems, customers, solutions. Success requires systematically identifying and resolving these ambiguities.",
+      "context": "Applies to all product work, from individual contributor to leadership roles",
+      "evidence": "if you think about the job of a product leader or a product manager, everything is ambiguous all the time. It's like what's my role on this team? What problem are we solving? Who's the target customer?",
+      "applicability": "All product roles and company stages"
+    },
+    {
+      "insight": "OKRs are not strategy - separate strategy discussions from goal setting",
+      "reasoning": "Conflating strategy with OKRs leads to poor strategic thinking. Strategy should inform OKRs, not be confused with them.",
+      "context": "Common mistake in planning processes across many companies",
+      "evidence": "OKRs are not actually strategy... it's critical to disconnect strategy discussions from OKR discussions... do we have a separate strategy process or strategy ritual that is distinct from OKR setting",
+      "applicability": "All companies doing strategic planning"
+    },
+    {
+      "insight": "Customer-facing experience is essential for product intuition",
+      "reasoning": "Direct customer contact builds product instincts that can't be gained through secondhand information. This expertise becomes valuable leverage in tech organizations.",
+      "context": "Career advice for aspiring PMs and ongoing development for existing PMs",
+      "evidence": "you have to get customer facing from the very beginning because you're going to end up serving a customer your whole career... if you're in a customer facing role, you are the expert on the customer and that is really, really valuable",
+      "applicability": "Early career professionals and ongoing PM development"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "YouTube skippable ads development",
+      "details": "Tested extreme versions (tiny skip button vs giant skip button covering entire player) to quickly validate the concept rather than debating internally",
+      "evidence": "Tiny little skip button on one experiment, giant skip button that covered the entire player on the other side of the experiment. And within a few weeks, I think we had developed some conviction",
+      "metrics_mentioned": [
+        "view-through rates",
+        "advertiser willingness to pay per view"
+      ]
+    },
+    {
+      "topic": "Tim Ferriss Day traffic spike",
+      "details": "Single mention in Tim Ferriss newsletter drove massive traffic and signups, demonstrating power of content distribution and publishing flywheels",
+      "evidence": "we wake up one morning and traffic is just spiking through the roof, signups are spiking, no one knows what's going on... we had been featured in Tim Ferriss' email newsletter",
+      "metrics_mentioned": [
+        "traffic spikes",
+        "signup increases"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Seek out 'oh shit moments' for career growth",
+      "context": "Moments of feeling underqualified or uncomfortable are actually growth opportunities",
+      "evidence": "those are the moments you should be seeking out. Those are the moments that stretch you and give you a new foundation",
+      "level": "general"
+    },
+    {
+      "lesson": "Start customer-facing regardless of your ultimate career goal",
+      "context": "Early career advice based on mentor guidance at Google",
+      "evidence": "you have to get customer facing from the very beginning because you're going to end up serving a customer your whole career",
+      "level": "IC"
+    },
+    {
+      "lesson": "Notice patterns in your mentoring to scale your impact",
+      "context": "Realized he was giving similar advice repeatedly in one-on-ones",
+      "evidence": "I just found myself giving a similar set of advice in one on ones. And so I think anytime you find as a leader yourself repeating the same lessons, it should be a good flag to say like, oh, I should probably scale this in some way",
+      "level": "manager"
+    },
+    {
+      "lesson": "Learn by seeking out the best practitioners in any field",
+      "context": "Approach to learning new skills or improving existing ones",
+      "evidence": "the way that you learn or the way that everyone including me learns new things is you go seek out the best at that given craft... And then you just unpack what they're doing and how they're doing it",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Catalyst Review System",
+      "description": "Dynamic meeting system where attendees and topics are matched based on need rather than standing meetings. Uses Driver, Maker, Braintrust, and Interested roles.",
+      "evidence": "three one hour blocks throughout the week, and the assumption is that the whole company is free... you have specific topics that get added. So there may be three topics going all at the same time because they don't have overlapping attendees",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Tag-up Group One-on-ones",
+      "description": "Replace individual one-on-ones with small group sessions including key stakeholders to avoid telephone game effects",
+      "evidence": "have a group one-on-one with the key stakeholders... oftentimes it's like, okay, we're talking to your manager about product work, what's not happening in that moment is your eng lead and your design lead, they're not hearing that",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Two-way Writeups",
+      "description": "Interactive documents that include sentiment tracking, priority voting, and structured feedback rather than just comment threads",
+      "evidence": "you have a done reading button at the end of a writeup... putting those in a table and then letting people upload those... sentiment or pulse, which is, well, how do you feel overall about this particular proposal",
+      "stage": "general"
+    },
+    {
+      "pattern": "Five-level Role Stages (not titles)",
+      "description": "Simplified leveling system from apprentice to principal with same framework across disciplines. Levels not visible company-wide, centralized compensation decisions.",
+      "evidence": "We basically have five levels and we call them role stages and they go from apprentice to principal... role stages are not visible across the whole company... we have a centralized compensation committee",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Beginner's mind in product walkthroughs",
+      "description": "Put yourself in the shoes of someone who knows nothing about the topic and walk through with others watching to identify problems",
+      "evidence": "The prompt is essentially put yourself in the shoes of someone who knows nothing about this topic whatsoever and have beginner's mind and then walk through with five or 10 people watching you"
+    },
+    {
+      "principle": "Start with assumption that people don't care",
+      "description": "Assume your audience (internal or external) doesn't care about your product, which forces you to be sharper and more concise in communication",
+      "evidence": "most people don't care. You should assume that people don't care... When you start with that assumption, you really force yourself to be a little bit sharper in your communication style"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Career ladders at most companies are overly complex and counterproductive - better to have just 5 clear levels",
+    "Goals with good intentions don't work - focus on systems instead",
+    "Most customers don't actually care about your product - they care about their problem being solved",
+    "You should spend only 10% of execution time on planning",
+    "Standing meeting attendees and single-threaded reviews create major bottlenecks",
+    "OKRs are not strategy and conflating them hurts strategic thinking"
+  ],
+  "actionable_takeaways": [
+    "Ask 'How many oh shit moments have you had lately?' instead of 'Do you feel like you're growing?'",
+    "Create default-on systems for customer conversations rather than quarterly goals",
+    "Use flash tags (FYI, Suggestion, Recommendation, Plea) to calibrate feedback intensity",
+    "Test extremes quickly rather than debating product decisions for months",
+    "Replace standing review meetings with dynamic attendee matching based on topic relevance",
+    "Add sentiment/pulse tables to important documents instead of relying only on comments",
+    "Spend no more than 10% of execution time on planning that execution period",
+    "Show different facets of your vision (writeups, mocks, metrics) to help teams see their cathedral",
+    "Move project discussions from one-on-ones to small group tag-ups with key stakeholders",
+    "Use $100 voting exercises in planning to surface disagreements and priorities"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Storyworthy by Matthew Dicks",
+      "context": "Lane recommends for learning storytelling - core insight is that great stories focus on 5 seconds of transformation"
+    },
+    {
+      "title": "Good Strategy/Bad Strategy by Richard Rumelt",
+      "context": "Lane recommends for simple strategy framework he reuses frequently"
+    },
+    {
+      "title": "Turning the Flywheel by Jim Collins",
+      "context": "Lane recommends as succinct read about how flywheels work"
+    },
+    {
+      "title": "The Obstacle is the Way by Ryan Holiday",
+      "context": "Lane mentions as example of running toward obstacles rather than away from them for growth"
+    },
+    {
+      "title": "Inventing on Principle talk by Bret Victor",
+      "context": "Inspired Lane to develop clear principles and follow them - example of how powerful operating with principles can be"
+    },
+    {
+      "title": "Working Backwards by Colin Bryar",
+      "context": "Lane recommends for understanding Amazon's six-pager ritual and one-way writeups"
+    },
+    {
+      "title": "Waking Up by Sam Harris",
+      "context": "Lane recommends for mindfulness, along with corresponding meditation app"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__lane-shackleton",
+    "input_tokens": 22112,
+    "output_tokens": 3700,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

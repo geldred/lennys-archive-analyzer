@@ -1,0 +1,114 @@
+{
+  "episode_title": "This Week #15: When should a SaaS startup raise money 💰",
+  "episode_date": "2020-02-25",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "fundraising",
+      "startup strategy"
+    ],
+    "background": "Former growth PM at Airbnb, founder of Localmind, now writes influential newsletter on product management and growth"
+  },
+  "core_topics": [
+    "SaaS fundraising timing",
+    "Product/market fit",
+    "Startup growth stages",
+    "Premature scaling risks",
+    "Team hiring decisions"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three-Stage Business Evolution Framework",
+      "description": "Every successful business goes through three distinct stages: 1) Search for product/market fit, 2) Growth, 3) Maturity",
+      "application": "Use this to determine when to raise money - stage two (Growth) is the optimal time for meaningful fundraising",
+      "evidence": "Every successful business goes through roughly three stages: 1. Search for product/market fit 2. Growth <— Best to raise money here 3. Maturity",
+      "source_attribution": "Morgan Brown"
+    },
+    {
+      "name": "PMF-Based Hiring Strategy",
+      "description": "Hiring decisions should be tied directly to whether you've achieved product/market fit",
+      "application": "Hire conservatively before PMF to maximize runway and iteration speed; hire aggressively after PMF to accelerate growth",
+      "evidence": "In general, hiring before you get product/market fit slows you down, and hiring after you get product market fit speeds you up. Until you get product/market fit, you want to a) live as long as possible and b) iterate as quickly as possible.",
+      "source_attribution": "Sam Altman"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Premature scaling is one of the most common causes of startup failure",
+      "reasoning": "Companies that spend significant money on growth before discovering PMF waste resources and create unsustainable burn rates, leading to death before finding market fit",
+      "context": "SaaS startups deciding when to raise money and scale their teams",
+      "evidence": "One of the most common ways that startups die is premature scaling, a term first used by Steve Blank. A business is scaling prematurely if it is spending significant amounts of money on growth before it has discovered and developed PMF.",
+      "applicability": "All early-stage startups, particularly SaaS companies considering fundraising"
+    },
+    {
+      "insight": "Fundraising should be evaluated through a growth rate vs dilution trade-off",
+      "reasoning": "Capital should only be raised when you're confident it will generate higher growth rates that justify the equity dilution, as higher growth rates increase business value and multiples",
+      "context": "Profitable companies or post-PMF startups considering additional funding",
+      "evidence": "Raise capital when you are confident that you can use it to attain a higher growth rate and the higher growth rate is worth a trade-off in dilution. Higher growth rates increase the value of a business. Higher growth rates fetch greater multiples.",
+      "applicability": "Post-PMF companies, particularly profitable bootstrapped startups"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Optimal fundraising timing for growth acceleration",
+      "details": "After achieving PMF, funding becomes valuable for accelerating hiring, investing in paid growth channels, building sales teams, and expanding infrastructure like office space",
+      "evidence": "This stage is where funding can be most valuable — with accelerating hiring, allowing you to invest in paid growth channels and/or a sales team, and with practical things like larger office space.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Founders should avoid raising money before PMF to maintain control and reduce time pressure",
+      "context": "Early-stage fundraising decisions and founder equity preservation",
+      "evidence": "As a founder, if you can avoid raising money here you'll be better off both in terms of dilution, and time pressure.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Conservative pre-PMF, aggressive post-PMF resource allocation",
+      "description": "Before PMF, minimize burn and maximize iteration speed; after PMF, invest heavily in growth acceleration through hiring and marketing spend",
+      "evidence": "Until you get product/market fit, you want to a) live as long as possible and b) iterate as quickly as possible.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Profitable companies should still consider raising capital if it can accelerate growth rates beyond the dilution cost",
+    "Hiring before product/market fit actually slows companies down rather than speeding them up"
+  ],
+  "actionable_takeaways": [
+    "Determine if you have product/market fit before making major hiring or fundraising decisions",
+    "Calculate whether new hires and spending will generate returns that justify the dilution from fundraising",
+    "Focus on extending runway and iteration speed before PMF, then shift to growth acceleration after PMF",
+    "Ask yourself: what do your new hires need to achieve for the raise to be a net win for your business?"
+  ],
+  "recommended_resources": [
+    {
+      "title": "When, if ever, should profitable bootstrapped startups raise capital? by Tomasz Tunguz",
+      "context": "Recommended for thinking through tactical fundraising strategy"
+    },
+    {
+      "title": "When to Raise a Series A by Aaron Harris",
+      "context": "One of three excellent guides for fundraising strategy"
+    },
+    {
+      "title": "What does it take to raise capital, in SaaS, in 2019?",
+      "context": "Tactical guide for SaaS fundraising strategy"
+    },
+    {
+      "title": "Required reading for marketplace entrepreneurs (Andreessen Horowitz)",
+      "context": "Part of a comprehensive marketplace content series"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__this-week-15-when-should-a-saas-startup-raise-money",
+    "input_tokens": 2973,
+    "output_tokens": 1560,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

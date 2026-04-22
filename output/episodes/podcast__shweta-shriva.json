@@ -1,0 +1,67 @@
+{
+  "episode_title": "Product lessons from Waymo | Shweta Shrivastava (Waymo, Amazon, Cisco)",
+  "episode_date": "2023-04-09",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Shweta Shrivastava",
+    "role": "Senior Director of Product Management at Waymo",
+    "expertise_areas": [
+      "autonomous vehicles",
+      "product management",
+      "database and analytics",
+      "driver safety",
+      "hardware-software integration"
+    ],
+    "background": "Senior product leader with experience across autonomous vehicles (Waymo), cloud services (AWS database and analytics), driver safety AI (Nauto as CPO), and networking (Cisco). Authority on building products that integrate hardware and software in complex technical domains."
+  },
+  "core_topics": [
+    "autonomous vehicle product management",
+    "challenging assumptions in product development",
+    "building trust in autonomous systems",
+    "hardware-software product integration"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Assumption Challenge Framework",
+      "description": "A systematic approach to proactively questioning your own assumptions as a product manager or leader",
+      "application": "Actively seek out conflict and contention in product decisions as indicators of thorough assumption testing",
+      "evidence": "Are you proactively trying to challenge your own assumptions is extremely important, right? As a big enough product manager as well as a seasoned product leader, if you're not doing enough of that, then I think you might not be listening. If there's no conflict, if there's no contention, then something is missing.",
+      "source_attribution": "Shweta Shrivastava"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Lack of conflict in product decisions indicates insufficient assumption testing",
+      "reasoning": "If product discussions are too harmonious, it suggests that assumptions aren't being challenged rigorously enough, which can lead to blind spots and missed opportunities for improvement",
+      "context": "Product management in complex technical domains where assumptions can have significant consequences",
+      "evidence": "If there's no conflict, if there's no contention, then something is missing.",
+      "applicability": "Complex technical products, autonomous systems, enterprise software, hardware-software integration products"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Senior product leaders must actively challenge their own assumptions and create space for productive conflict",
+      "context": "Leading product teams in complex technical environments across multiple companies",
+      "evidence": "Are you proactively trying to challenge your own assumptions is extremely important, right? As a big enough product manager as well as a seasoned product leader, if you're not doing enough of that, then I think you might not be listening.",
+      "level": "director"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Productive conflict and contention in product decisions is a positive indicator of thorough assumption testing, not a sign of team dysfunction"
+  ],
+  "actionable_takeaways": [
+    "Actively seek out disagreement and conflict in product decisions as a health check for assumption testing",
+    "Create processes to systematically challenge your own assumptions as a product leader",
+    "If your product discussions are too harmonious, investigate whether critical assumptions are going unexamined"
+  ],
+  "recommended_resources": [],
+  "_meta": {
+    "custom_id": "podcast__shweta-shriva",
+    "input_tokens": 1748,
+    "output_tokens": 841,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "episode_title": "Behind the product: Duolingo streaks | Jackson Shuttleworth (Group PM, Retention Team)",
+  "episode_date": "2024-12-15",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Jackson Shuttleworth",
+    "role": "Group Product Manager, Retention Team at Duolingo",
+    "expertise_areas": [
+      "product management",
+      "retention",
+      "user engagement",
+      "experimentation",
+      "growth"
+    ],
+    "background": "Leads the retention team at Duolingo, focusing on the streaks feature which is considered the most impactful feature after core lessons. Former management consultant who has driven significant DAU growth through hundreds of experiments on engagement mechanics."
+  },
+  "core_topics": [
+    "Duolingo streaks feature development and evolution",
+    "Retention-focused product strategy",
+    "Experimentation methodology and testing frameworks",
+    "User psychology and behavioral design",
+    "Team operations and metric-driven product development",
+    "Engagement mechanics and habit formation",
+    "Product iteration and optimization"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "CURR (Current User Retention Rate) Framework",
+      "description": "Duolingo's primary growth metric focusing on getting existing users (not new or resurrected) to come back tomorrow. Found to be the most effective metric for driving DAUs.",
+      "application": "Teams focus on improving CURR rather than just acquiring new users, as retention compounds growth more effectively",
+      "evidence": "what we found is that, if we wanted to drive DAUs, and Duolingo cares, our growth North Star is DAUs, the metric that is most effective, where a percentage change in that metric is most effective at driving DAUs is current user retention rate",
+      "source_attribution": "Duolingo product team, documented in Jorge's newsletter post"
+    },
+    {
+      "name": "Streak Serenity Prayer Philosophy",
+      "description": "Balance between flexibility (allowing users to miss days) and perfection (encouraging daily use), with celebration regardless of outcome",
+      "application": "Design streak features with built-in flexibility while still maintaining the value and meaning of the streak",
+      "evidence": "Luis, grant me the serenity to accept the flexibility I need, the courage to reach perfection when I can, and the wisdom to celebrate regardless",
+      "source_attribution": "Jackson Shuttleworth's team at Duolingo"
+    },
+    {
+      "name": "Unit of Use Design Principle",
+      "description": "Streak mechanics should be based on the core unit of engagement for your app, not arbitrary metrics",
+      "application": "Define streaks around meaningful user actions (like completing a lesson) rather than complex point systems",
+      "evidence": "The unit of use for Duolingo is doing a lesson. And so, if what we care about is users coming back every day and doing a lesson, because it shows that they're actually engaging with the app, then it doesn't hurt us to make our streak focus on just do one unit versus multiple",
+      "source_attribution": "Jackson Shuttleworth"
+    },
+    {
+      "name": "Seven-Day Loss Aversion Threshold",
+      "description": "Loss aversion kicks in around day 7 of streaks, where users become significantly more likely to retain",
+      "application": "Focus heavily on getting users from 0-7 days, as retention gains flatten after day 7",
+      "evidence": "once you get to seven days, loss aversion kicks in, and you retain. So, going from a one to a two-day streak, huge jump in retention, two to three day streak, slightly less but still huge and it's up until day seven. Once you hit day seven, it flans out",
+      "source_attribution": "Duolingo retention data analysis"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Engagement features only work well when layered on top of apps that users genuinely want to use",
+      "reasoning": "Streaks are engagement hacks that amplify existing user desire → Without core product value, engagement mechanics become manipulative and unsustainable → Users must find underlying value to sustain long-term engagement",
+      "context": "Building retention features for products that don't have strong core value proposition",
+      "evidence": "Streaks are a great engagement hack. I'm of the opinion that any team, any app out there can introduce a streak, and if you figure it out, it probably works to retain users, but at the core, you have to have an app that people want to use",
+      "applicability": "Any product considering engagement mechanics like streaks, badges, or gamification"
+    },
+    {
+      "insight": "Simplicity in feature design often outperforms complexity, especially for global audiences",
+      "reasoning": "Complex features create cognitive load → Global user base has varying tech literacy and cultural contexts → Clear, simple mechanics are more universally understood and adopted",
+      "context": "Designing features for diverse, global user bases",
+      "evidence": "making sure that your feature is even something as simple as the streak is understandable is critical. your user base is not a bunch of tech workers, it's not people in America, it's people all over the world of all ages of all cultures",
+      "applicability": "Products with global reach or diverse user demographics"
+    },
+    {
+      "insight": "Test your way to feature clarity rather than designing for perfection upfront",
+      "reasoning": "User psychology is complex and unpredictable → Small changes can have massive impact → Testing reveals insights that planning cannot → Copy and UX changes often outperform feature additions",
+      "context": "Feature development and optimization",
+      "evidence": "we used to say continue, our standard CTA is continue, and we changed that to commit to my goal, and it was a massive win",
+      "applicability": "Any product team with sufficient user base for experimentation"
+    },
+    {
+      "insight": "Metric-focused teams outperform feature-focused teams for driving growth",
+      "reasoning": "Clear metric focus provides better prioritization framework → Teams can work across features to optimize for outcomes → Avoids local optimization within single features",
+      "context": "Organizing product teams for maximum impact",
+      "evidence": "when you can be really laser focused on, my goal each quarter is to make this metric go up, I think it's much easier to make sure that you're working on the highest ROI thing",
+      "applicability": "Product organizations looking to improve team effectiveness and impact"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Massive scale of streak engagement",
+      "details": "Duolingo has over 9 million users with year-plus streaks, making it one of their biggest DAU drivers",
+      "evidence": "we have right now over 9 million users with a year plus streak",
+      "metrics_mentioned": [
+        "9 million users",
+        "year plus streak",
+        "DAUs"
+      ]
+    },
+    {
+      "topic": "Experimentation velocity and impact",
+      "details": "Team runs over 600 experiments on streaks in 4 years (every other day), with ~50% success rate",
+      "evidence": "we've run in the last four years over 600 experiments on the streaks, so every other day",
+      "metrics_mentioned": [
+        "600 experiments",
+        "4 years",
+        "50% success rate"
+      ]
+    },
+    {
+      "topic": "Notification timing optimization",
+      "details": "Practice reminder sent 23.5 hours after previous session performs better than user-selected times",
+      "evidence": "we send two notifications related to your core streak each day, the first is a practice reminder, we send it, this is actually an interesting insight, 23 and a half hours after you practice the day before",
+      "metrics_mentioned": [
+        "23.5 hours",
+        "two notifications per day"
+      ]
+    },
+    {
+      "topic": "Copy testing impact",
+      "details": "Simple copy change from 'Continue' to 'Commit To My Goal' drove over 10,000 incremental DAUs",
+      "evidence": "I think it was in the order of magnitude of over 10,000 DAUs for us",
+      "metrics_mentioned": [
+        "10,000 DAUs"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Balance individual contributor expertise with team leadership through process excellence",
+      "context": "Managing high-velocity experimentation while maintaining strategic direction",
+      "evidence": "my team lead runs, Antonia runs the most... A really process, if you're going to run this experiments, you have to be really process-oriented and really thoughtful about which experiments am I going to run when",
+      "level": "manager"
+    },
+    {
+      "lesson": "Protect team members from performance pressure when shipping experiments that don't win",
+      "context": "Creating culture where failed experiments are learning opportunities rather than performance failures",
+      "evidence": "we shut down about half of our experiments, so half of our experiments lose, we still learned a ton by virtue of running them",
+      "level": "manager"
+    },
+    {
+      "lesson": "Develop domain expertise through obsessive focus rather than broad generalization",
+      "context": "Building deep knowledge in specific product areas to drive outsized impact",
+      "evidence": "I feel very much like a amateur armchair psychologist with everything that, at least as far as people who want to learn languages on their phone go, I really understand those folks",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Founder-level product review for all changes",
+      "description": "Luis reviews every single experiment and change, maintaining product coherence at scale",
+      "evidence": "all of our changes at Duolingo go through product review that are reviewed by Luis, so Luis reviews every single change that we propose, every experiment that we run",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Cross-team knowledge sharing for experiment insights",
+      "description": "Teams share successful patterns across different product areas to accelerate learning",
+      "evidence": "I shared how this idea came partially from a monetization win that they had, I think there's a lot of, because Duolingo runs... We're just constantly learning so many things and there's a really great cross-sharing",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Metric ownership with feature collaboration",
+      "description": "Teams own metrics but can work across features; soft ownership prevents silos",
+      "evidence": "retention owns streak, I guess, but that's only because we've seen streak drive CURR better than any feature. But we are not, we have this IAP hook with our streak freeze purchases, there are other teams that work on, that can and have worked on the streak",
+      "stage": "mature"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Form follows function in engagement design",
+      "description": "Visual design should clearly communicate the mechanics rather than obscure them with metaphor",
+      "evidence": "as you're thinking about designing around a streak, don't get too caught up into what is this the beautiful story that you're trying to tell, at the expense of it being a really comprehensible feature"
+    },
+    {
+      "principle": "Progressive feature complexity based on user journey stage",
+      "description": "Show simpler versions to new users and more complex features to engaged users",
+      "evidence": "A lot of our cooler streak features, you got to get on a long enough streak. And not to say we haven't tested it because we have, because we test everything, introducing these features earlier, but what we've found is that pretty universally they lose when we introduce too many things, too many concepts to users too early"
+    },
+    {
+      "principle": "Use celebration and animation to create memorable moments",
+      "description": "Strategic use of haptics, animation, and visual celebration to increase user attachment to features",
+      "evidence": "animations that are cool, and that cause you to really soak it in, haptics that feel good, all of that comes together to make you really focus on that moment, all of that just gets users more connected to their streak"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Every app can benefit from a streak feature if implemented thoughtfully around their core usage pattern",
+    "Adding friction (like opt-out buttons) to commitment flows can actually increase engagement",
+    "Giving users more flexibility with streaks (like extra streak freezes) drives more long-term retention than strict enforcement",
+    "Revealed behavior (23.5 hours after last use) is better than stated preferences for notification timing",
+    "Neutral experiments should usually be shut down to avoid feature bloat, even if they don't hurt metrics"
+  ],
+  "actionable_takeaways": [
+    "Start with the simplest possible version of a feature and iterate based on user response rather than building complex V1s",
+    "Set up infrastructure for rapid copy testing - small word changes can drive massive impact",
+    "Focus new user experience on getting to 7-day usage milestone where loss aversion kicks in",
+    "Use revealed user behavior rather than surveys to optimize timing and frequency",
+    "Assign someone to be the 'keeper' of feature integrity to prevent over-optimization",
+    "Structure teams around metrics/outcomes rather than features to improve prioritization",
+    "Test giving users flexibility in habit-forming features rather than enforcing strict rules",
+    "Use celebration, animation, and visibility to signal to users what they should care about",
+    "Plan experiment roadmaps months in advance with dependencies mapped across functions"
+  ],
+  "recommended_resources": [
+    {
+      "title": "A Guide to Midwest Conversation",
+      "context": "Recommended by Jackson for understanding indirect communication patterns and cultural context"
+    },
+    {
+      "title": "Fate is the Hunter",
+      "context": "Memoir of early commercial airline pilot, recommended for perspective on hardware vs software challenges"
+    },
+    {
+      "title": "Jorge's Duolingo growth model newsletter post",
+      "context": "Most popular post in Lenny's newsletter about CURR and Duolingo's growth strategy"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__jackson-shuttleworth",
+    "input_tokens": 26073,
+    "output_tokens": 3375,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

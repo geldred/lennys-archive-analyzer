@@ -1,0 +1,205 @@
+{
+  "episode_title": "The secret to better AI prototypes: Why Tinder's CPO starts with JSON, not design | Ravi Mehta (product advisor, previously EIR at Reforge)",
+  "episode_date": "2025-09-29",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Ravi Mehta",
+    "role": "Founder of Outpace, previously CPO at Tinder",
+    "expertise_areas": [
+      "product strategy",
+      "product leadership",
+      "coaching",
+      "team management",
+      "product execution"
+    ],
+    "background": "Started coding at age 9, founded game company in high school, worked at Microsoft on Xbox Live, held product leadership roles at TripAdvisor, Facebook, and Tinder as CPO. Built product leadership and strategy programs at Reforge. Now founder of Outpace, making elite coaching more accessible."
+  },
+  "core_topics": [
+    "Product Strategy Stack framework",
+    "Startup vs big company product leadership differences",
+    "Product management competencies framework",
+    "Goal setting and the frontier of understanding",
+    "Visual strategy development with wireframes",
+    "Selective micromanagement vs scalable leadership",
+    "AI-enhanced coaching and product development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Product Strategy Stack",
+      "description": "A hierarchical framework with 5 layers: Company Mission (top) → Company Strategy → Product Strategy → Product Roadmap → Product Goals (bottom). Each layer informs the one below it.",
+      "application": "Use top-down to define strategy, bottom-up to debug issues. If struggling with goals, check if roadmap aligns with product strategy, etc.",
+      "evidence": "The goal of the product strategy stack is to help people take a set of terms that are normally conflated together, like goals, roadmap, strategy, and separate them into really clearly defined parts.",
+      "source_attribution": "Ravi Mehta"
+    },
+    {
+      "name": "Frontier of Understanding",
+      "description": "Framework for setting goals based on four types of risk: understanding risk, dependency risk, execution risk, and strategic risk. Goals should match where your frontier currently sits.",
+      "application": "Set understanding goals when you don't know what moves a metric. Set execution goals when you know what to do but need to prove you can do it. Set outcome goals only when you understand the levers and can execute.",
+      "evidence": "There's a point at which what the team knows and what the team doesn't know. There's a junction point there, which is this frontier.",
+      "source_attribution": "Ravi Mehta"
+    },
+    {
+      "name": "Selective Micromanagement vs Scalable Leadership Matrix",
+      "description": "Two effective leadership modes: scalable leadership (high confidence, team autonomy) and selective micromanagement (temporary detailed involvement to course-correct). Avoids micro-mismanagement and hands-off failure modes.",
+      "application": "When you lose confidence in team direction, temporarily micromanage with clear frameworks to get back to scalable leadership. Don't stay hands-off when team is going wrong direction.",
+      "evidence": "Your ideal goal is to lead in a scalable way... There's another really effective way of leading, which is selective micromanagement, which if you don't feel confident in the direction that your team is moving, the right answer is not to be hands-off and to let them go in that wrong direction.",
+      "source_attribution": "Ravi Mehta"
+    },
+    {
+      "name": "12 Product Management Competencies Framework",
+      "description": "Four areas with 3 competencies each: Product Execution (functional specification, product delivery, product quality), Customer Insight (data fluency, voice of customer, UX design), Product Strategy (business outcomes, vision/roadmapping, strategic impact), Leadership (stakeholder inclusion, team leadership, managing up).",
+      "application": "Use for self-assessment, performance reviews, hiring criteria, and career development. Rate yourself and have manager rate you on each competency to identify growth areas.",
+      "evidence": "These 12 areas are equally important regardless of where you are within your product management journey. The specifics might change, but the overlying structure remains the same.",
+      "source_attribution": "Ravi Mehta"
+    },
+    {
+      "name": "Speed vs Latency in Startups",
+      "description": "Distinction between velocity (quantity of work done) and latency (time from idea to test results). Big companies have high velocity but high latency. Startups have low velocity but can achieve low latency.",
+      "application": "At startups, optimize for tight turning radius and fast learning cycles rather than trying to match big company velocity. Focus on rapid iteration and quick feedback loops.",
+      "evidence": "The advantage a smaller company has really is in latency... startups have a really tight turning radius and bigger companies have a really high rate of velocity.",
+      "source_attribution": "Ravi Mehta"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Strategy documents should include wireframes to create alignment and avoid misinterpretation",
+      "reasoning": "Words alone allow different interpretations of strategy, but wireframes force specificity about what will actually be built. Everyone needs to see the same vision.",
+      "context": "When developing complex new features or products where alignment is critical",
+      "evidence": "oftentimes when you talk about strategy in words alone, everyone takes away a different interpretation of that strategy, whereas when you actually can show people wireframes of what the product will look like when that strategy is implemented, it creates much more alignment.",
+      "applicability": "Any product team working on strategy documents, especially for new features or product directions"
+    },
+    {
+      "insight": "Product goals should come after roadmap, not before it",
+      "reasoning": "Goals-first approach leads to optimizing metrics without strategic context. Strategy defines the destination, roadmap defines the path, then goals measure progress toward that destination.",
+      "context": "Traditional OKR processes that start with outcome goals before establishing strategic direction",
+      "evidence": "that goals first approach puts the entire energy of the product team on moving the goals without any sort of structure of what success looks like and why.",
+      "applicability": "Teams struggling with goal setting or finding their goals don't align with strategic direction"
+    },
+    {
+      "insight": "Mission differences drive dramatically different product decisions even for similar products",
+      "reasoning": "Tinder's mission (make single life more fun) vs Hinge's mission (designed to be deleted) leads to completely different product strategies despite serving the same core use case.",
+      "context": "Competitive product strategy and differentiation",
+      "evidence": "Both of them are dating apps, but they have missions that are really different... One is a temporary use case, the other is a continuous use case.",
+      "applicability": "Companies in competitive markets needing to differentiate through strategic positioning"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "High-value user discovery through spend analysis",
+      "details": "Identified users spending hundreds monthly on Tinder microtransactions. Instead of wealthy users showing off, found users with intense use cases (military, sales, new to city) who valued dating efficiency over entertainment.",
+      "evidence": "what we found was that there was a set of people that were spending hundreds of dollars a month on boost and super like... They weren't earning any more than the average Tinder user. They just had a much more intense use case.",
+      "metrics_mentioned": [
+        "hundreds of dollars per month",
+        "single digit percentage of users",
+        "three times more likely to match"
+      ]
+    },
+    {
+      "topic": "Pricing strategy based on user mental models",
+      "details": "Heavy spenders framed Tinder costs against dating expenses (hundreds per month) rather than other subscription costs, enabling premium pricing for new features.",
+      "evidence": "they were framing it on the cost of dating. And they were saying, 'If I go on a few dates a month, that's probably a couple hundred dollars.'",
+      "metrics_mentioned": [
+        "couple hundred dollars a month"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Networks are stage-specific - big company networks don't translate to startup needs",
+      "context": "Transitioning from CPO role to founding a startup",
+      "evidence": "the people sort of really build their lifestyles and their careers around a particular stage... A lot of people that are at larger companies, they like the benefits that come with that.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Early-stage founders should plug into startup networks before making the leap",
+      "context": "Advice for people at big companies who want to start companies",
+      "evidence": "I think it's important to plug into an early stage network as soon as possible... connecting with folks that are builders that are excited about entrepreneurship",
+      "level": "general"
+    },
+    {
+      "lesson": "Dynamic range is more important than getting high-level as you become senior",
+      "context": "Moving from IC to leadership roles",
+      "evidence": "I often encourage product leaders to think about their process of becoming more senior, not as a matter of getting more and more high level, but of increasing their dynamic range.",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "Exponential feedback focuses on root causes and behaviors rather than symptoms",
+      "context": "Providing feedback that has compounding returns for growth",
+      "evidence": "if instead you help a person understand the underlying behaviors that led to that particular situation, then they can focus on growing themselves... that leads to compounding returns",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Conviction-based decision making for early stage",
+      "description": "Startups can't rely on experimental approaches due to lack of users for statistical significance. Must shift to informed conviction and rapid execution rather than extensive analysis.",
+      "evidence": "I've had to shift my mindset from an experimental-oriented approach to making decisions to much more of a conviction-oriented approach.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Rotational programs for scaling product teams quickly",
+      "description": "Hire people without product experience into structured 2-year rotational programs (4 six-month rotations) to build senior PMs faster than external hiring.",
+      "evidence": "hiring a product out of industry... was taking between three and six months... we would hire people directly out of business school and out of undergrad into their first product role",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "PMs should develop basic design and wireframing skills",
+      "description": "Product managers need ability to think visually about UX/UI to communicate ideas effectively, even without formal design training. Tools like Balsamiq enable rapid conceptual wireframing.",
+      "evidence": "Having that ability to think at a conceptual level about how UI and UX works is I think a critical part of being a product manager."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Goals should come after roadmap in the strategy stack, not before",
+    "Micromanagement can be effective when done selectively and temporarily",
+    "Startups are not necessarily faster than big companies - they have different types of speed (latency vs velocity)",
+    "Strategy documents should always include wireframes, not just written specifications",
+    "High-spending users aren't necessarily wealthy - they may just have more intense use cases"
+  ],
+  "actionable_takeaways": [
+    "Rate yourself and have your manager rate you on the 12 PM competencies to identify growth areas",
+    "Add wireframes to your strategy documents using tools like Balsamiq or sketching",
+    "When setting goals, first define your strategy and roadmap, then determine appropriate goals based on your frontier of understanding",
+    "Join indie hacker and startup communities while still at big companies if you plan to found something",
+    "Ask coaches 'tell me about the client you're most proud of helping' to evaluate fit",
+    "Use the interview question 'tell me about a product you love' for comprehensive product sense evaluation",
+    "Practice selective micromanagement: zoom in temporarily when team lacks direction, then pull back with frameworks"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Hooked by Nir Eyal",
+      "context": "Recommended by Ravi for its effective model for thinking about creating engaging products"
+    },
+    {
+      "title": "Working Backwards (Amazon book)",
+      "context": "Recommended for understanding Amazon's unique approach to building product"
+    },
+    {
+      "title": "The Ezra Klein Show podcast",
+      "context": "Ravi's favorite podcast for contrarian points of view and diverse topics"
+    },
+    {
+      "title": "Balsamiq wireframing tool",
+      "context": "Ravi's go-to tool for rapid conceptual wireframing, used for over 10 years"
+    },
+    {
+      "title": "Indie Hacker community",
+      "context": "Recommended community for people who want to build something solo and learn generalist skills"
+    },
+    {
+      "title": "Everything Marketplaces community",
+      "context": "Recommended as example of well-curated founder community, specifically for marketplace businesses"
+    },
+    {
+      "title": "Outpace.co",
+      "context": "Ravi's company offering coaching and free resources including 'Unlock Your Product Manager Potential'"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__ravi-mehta",
+    "input_tokens": 23223,
+    "output_tokens": 3263,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

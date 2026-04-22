@@ -1,0 +1,101 @@
+{
+  "episode_title": "Setting goals - Issue 23",
+  "episode_date": "2020-04-29",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "team leadership",
+      "goal setting",
+      "organizational alignment"
+    ],
+    "background": "Former Airbnb growth PM who now writes about product management and leadership, sharing frameworks from his experience scaling teams and products"
+  },
+  "core_topics": [
+    "Goal setting frameworks",
+    "Team alignment",
+    "Strategic execution",
+    "Leadership responsibilities",
+    "Organizational clarity"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Mission-Vision-Strategy-Goals-Roadmap Framework",
+      "description": "A hierarchical framework showing how goals fit into the bigger strategic picture, flowing from mission through vision and strategy to specific goals and roadmap execution",
+      "application": "Use this sequence to ensure goals are strategically grounded: start with mission, define vision of success, create strategy for achievement, set measurable goals to track progress, build roadmap for execution",
+      "evidence": "Mission → Vision → Strategy → Goals → Roadmap",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Silver Burrito Metaphor",
+      "description": "A metaphor illustrating how team members can appear aligned on a project while actually having completely different goals and expectations, like people seeing different contents inside a wrapped burrito",
+      "application": "Use this to identify when apparent team alignment is actually misalignment - when everyone thinks a project looks good but for different reasons",
+      "evidence": "That burrito looks delicious because we're all picturing our favorite burrito inside the silver wrapping. Similarly, projects often look delicious to team members because they're each imagining different goals — goals that they are personally most excited about (e.g. increase conversion vs. make users happier vs. refactoring code). A product leader's job is to unwrap the burrito and make sure everyone is seeing the same thing.",
+      "source_attribution": "Lenny Rachitsky (inspired by a former colleague)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Goals serve as the measurement mechanism for whether you're successfully executing your strategy",
+      "reasoning": "Strategy defines how you plan to achieve your vision and mission, but without measurable goals, you have no way to know if your strategy is actually working in practice",
+      "context": "The challenge of translating high-level strategy into actionable, measurable progress indicators",
+      "evidence": "You need to find a way to tell whether you're successfully executing your Strategy (and thus your vision and mission). That's where goals come in.",
+      "applicability": "All product teams and companies that need to measure strategic progress"
+    },
+    {
+      "insight": "Apparent team alignment often masks fundamental disagreement about objectives",
+      "reasoning": "Team members can enthusiastically support a project while having completely different ideas about what success looks like, leading to misaligned effort and eventual conflict",
+      "context": "Product leaders assuming their teams are aligned when launching new initiatives or projects",
+      "evidence": "I want to highlight one of the biggest traps I see leaders fall into: assuming that everyone on their team is aligned on what success looks like.",
+      "applicability": "Product teams working on complex projects with multiple potential success metrics"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "A leader's most important job is ensuring everyone moves in the same direction",
+      "context": "The fundamental challenge of leadership - channeling diverse team energy toward unified outcomes",
+      "evidence": "As a leader, one of your most important jobs is to make sure everyone is moving in the same direction — channeling all of their energy, focus, and resources towards the same outcome.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Product leaders must actively 'unwrap the burrito' to surface hidden misalignment",
+      "context": "The responsibility of leaders to proactively identify and resolve underlying team misalignment",
+      "evidence": "A product leader's job is to unwrap the burrito and make sure everyone is seeing the same thing.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Strategic Hierarchy Implementation",
+      "description": "Building organizational clarity by implementing a clear hierarchy from mission down to roadmap, ensuring each level informs and measures the next",
+      "evidence": "Mission → Vision → Strategy → Goals → Roadmap",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Apparent team alignment is often actually dangerous misalignment in disguise",
+    "The primary value of goals is not motivation but alignment and clarity"
+  ],
+  "actionable_takeaways": [
+    "Map out your Mission → Vision → Strategy → Goals → Roadmap hierarchy to ensure strategic alignment",
+    "Before starting any project, explicitly state what success looks like to surface hidden disagreements",
+    "Use the 'silver burrito' test - ask team members individually what they think the project will achieve",
+    "Actively 'unwrap the burrito' by having explicit conversations about goals rather than assuming alignment"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Tesla's public goals and strategy",
+      "context": "Used as an example of how clear goals flow from mission and strategy, referenced via Bloomberg article about Elon Musk's goal-setting approach"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__setting-goals---issue-23",
+    "input_tokens": 2340,
+    "output_tokens": 1384,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

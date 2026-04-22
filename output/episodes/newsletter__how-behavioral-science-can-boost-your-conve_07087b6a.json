@@ -1,0 +1,181 @@
+{
+  "episode_title": "How behavioral science can boost your conversion rates",
+  "episode_date": "2021-09-17",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Kristen Berman",
+    "role": "Co-founder at Irrational Labs",
+    "expertise_areas": [
+      "behavioral economics",
+      "behavioral design",
+      "conversion optimization",
+      "user research",
+      "product design"
+    ],
+    "background": "Co-founded Irrational Labs, which helps companies and nonprofits understand and leverage behavioral economics to increase user health, wealth, and happiness. Expert in applying behavioral science principles to drive user behavior change and improve conversion rates."
+  },
+  "core_topics": [
+    "Behavioral science principles for conversion optimization",
+    "Forced choice and present bias in product design",
+    "Endowment effect and psychological ownership",
+    "Friction reduction and existing behavior patterns",
+    "Day-one user commitment strategies",
+    "Behavioral design methodology",
+    "Theory-based experimentation"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "3Bs Framework (Barriers, Benefits, Behaviors)",
+      "description": "A framework for driving behavior change by reducing barriers and increasing immediate benefits. Humans tend to follow the path of least resistance and respond to immediate incentives.",
+      "application": "At each step of the user journey, identify barriers and benefits to optimize for the desired key behavior",
+      "evidence": "To drive a key behavior, we need to reduce the barriers and increase the (immediate) benefits. Translation: Humans tend to follow the path of least resistance and respond to immediate incentives.",
+      "source_attribution": "Kristen Berman / Irrational Labs"
+    },
+    {
+      "name": "Forced Choice Architecture",
+      "description": "Asking users to 'accept' or 'decline' rather than offering a 'skip' or 'maybe later' option, making the cost of not accepting more definitive and final",
+      "application": "Replace soft exits with binary choices to increase conversion rates",
+      "evidence": "By asking people if they wanted to decline (which is definitive and final), there was now a cost to not accepting it—you might not get a second chance. Suddenly, 'accept' looks much better in comparison.",
+      "source_attribution": "Behavioral science literature"
+    },
+    {
+      "name": "Behavioral Design Process",
+      "description": "An end-to-end methodology including behavioral diagnosis, mapping decision-making environment, data collection on existing behaviors, and literature review",
+      "application": "Use for product development that drives behavior change rather than just feature adoption",
+      "evidence": "Behavioral design is a process. We don't just interview users. In behavioral design, we do an in-depth behavioral diagnosis that maps the user's environment of decision-making; we collect data about existing behaviors, and we conduct a literature review to deep-dive into the user's psychology.",
+      "source_attribution": "Kristen Berman / Irrational Labs"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Day 1 is when users have maximum momentum and highest opt-in rates",
+      "reasoning": "Users are most engaged and committed at the moment of initial signup. Capturing behavioral commitments during onboarding is far more effective than trying to change behavior later through emails or notifications.",
+      "context": "Comparing conversion rates between day-one onboarding flows versus post-signup email campaigns",
+      "evidence": "Day 1 is the day your users have the most momentum they will ever have. Catching them at this moment with the right features and mental model will drive higher opt-in rates and engagement than at any other time in the user's lifecycle.",
+      "applicability": "All products with onboarding flows, especially those requiring behavior change"
+    },
+    {
+      "insight": "Focus on what users actually do rather than what they say they'll do",
+      "reasoning": "Users often can't articulate the true psychological barriers to their behavior, and stated intentions don't predict actual actions",
+      "context": "Traditional user research methods versus behavioral science approaches",
+      "evidence": "Behavioral scientists go beyond what users say they'll do (or what they say they want) and focus instead on what they're actually doing, as well as the underlying psychology behind it.",
+      "applicability": "User research and product development across all stages"
+    },
+    {
+      "insight": "Lean into existing user behaviors rather than creating new ones",
+      "reasoning": "It's psychologically easier for users to do more of what they're already doing than to adopt completely new behaviors",
+      "context": "Payment and financial behavior design",
+      "evidence": "We already mentally round up the amount we pay on loans. EarnUp's new feature (rounding up your payment) made it psychologically easy for people to do more of what they were already doing.",
+      "applicability": "Products that involve regular user behaviors like payments, habits, or routines"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Bank linkage conversion optimization using forced choice",
+      "details": "Steady app increased bank account linking from 7.1% to 11.6% by changing from 'skip/maybe later' options to 'accept/decline' binary choice",
+      "evidence": "By redesigning the choice architecture and creating CTAs with this in mind, linkage jumped by 63%, from 7.1% to 11.6%.",
+      "metrics_mentioned": [
+        "63% increase",
+        "7.1% baseline",
+        "11.6% final conversion"
+      ]
+    },
+    {
+      "topic": "Goal gradient effect on conversion",
+      "details": "Adding completion progress messaging boosted Steady's conversion further to 15.9% by leveraging users' desire to complete tasks",
+      "evidence": "By focusing a user's attention on 'completing' setup, we boosted conversion from the base of 7.1% to 15.9%.",
+      "metrics_mentioned": [
+        "15.9% conversion rate",
+        "7.1% baseline"
+      ]
+    },
+    {
+      "topic": "Endowment effect in registration",
+      "details": "Livongo increased registration by 120% by changing email copy from 'Join the program' to 'Claim your welcome kit'",
+      "evidence": "They made one simple change that drove a 120% increase in registration. What was it? Switching email phrasing from 'Join the program' to 'Claim your welcome kit.'",
+      "metrics_mentioned": [
+        "120% increase"
+      ]
+    },
+    {
+      "topic": "Rounding behavior in financial products",
+      "details": "Users naturally prefer round numbers: 48% of Digit users set goals in multiples of $500, 87% in multiples of $100, and 93% of Qapital users chose multiples of $50",
+      "evidence": "In a sample of data obtained from the fintech company Digit, 48% of users set goals that were multiples of $500, and 87% of users set goals that were multiples of $100.",
+      "metrics_mentioned": [
+        "48% multiples of $500",
+        "87% multiples of $100",
+        "93% multiples of $50",
+        "88.5% multiples of $100",
+        "2.6% non-round numbers"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Get uncomfortably specific about key behaviors when leading product teams",
+      "context": "Most teams focus on engagement and retention but fail to make clear hypotheses about the most important actions",
+      "evidence": "When designing for behavior change, the most important thing is—quite literally—to pick the behavior you want to change. Most teams we work with focus on engagement and retention but fail to make a clear and unified hypothesis about the most important action to drive this.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Behavioral design integration from product conception",
+      "description": "Building behavioral science insights into the core product mental model from day one rather than as afterthought optimizations",
+      "evidence": "This time, instead of an afterthought in an email, 'round up' was a part of the core product's mental model from day one, and part of onboarding. The product was designed from the ground up with core behavioral science insights.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design environments that make good decisions easier",
+      "description": "Focus on the decision-making environment and context rather than just user interfaces or features",
+      "evidence": "These examples highlight the power our environment has on driving our decisions. The truth is, people want to manage their diabetes. They want to track their variable income. There's no lack of intent—there's lack of action."
+    },
+    {
+      "principle": "Detailed behavioral mapping beyond journey maps",
+      "description": "Map every cognitive and logistical step in the user's decision-making process with much more granularity than typical user journey maps",
+      "evidence": "What is every single step someone needs to do to get to your key behavior? These are cognitive steps (making decisions) and logistical ones (filling out a form field). This is different from any 'journey map' we've seen, in that it's wildly more detailed."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "User interviews can be misleading - small samples are noisy and one misguided answer can lead to misdirection at critical early stages",
+    "40% of premature deaths result from our own poor decision-making, not lack of knowledge",
+    "People can't explain why they didn't complete flows - they won't mention endowment or choice architecture as barriers"
+  ],
+  "actionable_takeaways": [
+    "Replace 'skip' or 'maybe later' options with 'accept' or 'decline' binary choices",
+    "Change copy to create psychological ownership (e.g., 'claim your' instead of 'join the')",
+    "Add completion progress indicators to leverage goal gradient effect",
+    "Use round numbers for payment amounts and financial goals",
+    "Conduct literature reviews before starting user research",
+    "Define key behaviors with uncomfortable specificity (timeframes, quantities, specific actions)",
+    "Create detailed behavioral maps of every decision step",
+    "Design behavioral commitments into day-one onboarding flows",
+    "Test one behavioral principle at a time rather than launching redesigns"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Behavioral Design Interactive bootcamp by Kristen Berman",
+      "context": "4-week bootcamp starting October 8, with 10% off using code 'Lenny'"
+    },
+    {
+      "title": "5-step guide to doing a literature review (Irrational Labs)",
+      "context": "Methodology for researching existing behavioral science before conducting user interviews"
+    },
+    {
+      "title": "3Bs framework guide (Irrational Labs)",
+      "context": "Framework for identifying barriers and benefits in user behavior"
+    },
+    {
+      "title": "Experimentation guide (Irrational Labs)",
+      "context": "Guide for conducting theory-based experiments in behavioral design"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-behavioral-science-can-boost-your-conve_07087b6a",
+    "input_tokens": 6464,
+    "output_tokens": 2688,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

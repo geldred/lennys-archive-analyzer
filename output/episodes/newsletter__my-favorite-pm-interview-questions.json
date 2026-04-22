@@ -1,0 +1,136 @@
+{
+  "episode_title": "My favorite PM interview questions",
+  "episode_date": "2021-06-15",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "hiring",
+      "interviewing",
+      "product strategy"
+    ],
+    "background": "Former Airbnb growth PM who now writes about product management and advises companies. Known for synthesizing insights from his network of product leaders and creating frameworks for PM practice."
+  },
+  "core_topics": [
+    "Product manager interviewing",
+    "PM job evaluation frameworks",
+    "Interview question design",
+    "Candidate assessment criteria",
+    "Hiring best practices",
+    "PM competency evaluation"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "10 Jobs of a PM Interview Framework",
+      "description": "A structured approach to interviewing PMs that maps specific questions to the ten distinct jobs/competencies of product management",
+      "application": "Use one question per PM job area, distribute across multiple interviewers, and tailor based on company expectations",
+      "evidence": "Building on last month's post where I dissected the ten jobs of a product manager—based on reviewing 20+ PM career ladders at some of today's biggest tech companies—in this post I'm going to share my favorite interview questions for PMs, one question per PM 'job'",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "One-Way-Door Decision Assessment",
+      "description": "Evaluating a candidate's decision-making process by asking about irreversible, high-stakes product decisions they've made",
+      "application": "Ask about their biggest one-way-door decision to understand decision-making process, stakeholder management, and risk mitigation",
+      "evidence": "What's the biggest one-way-door product decision you've ever had to make?",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The breadth of PM roles makes interviewing challenging because you're essentially interviewing one person for ten different jobs",
+      "reasoning": "PM roles are inherently broad and ill-defined, covering everything from strategy to execution to leadership, making it difficult to assess all competencies in a single interview process",
+      "context": "The challenge of hiring effective product managers",
+      "evidence": "Interviewing product managers is tough, mostly because the job of a PM is so broad and ill-defined. How does one interview one person for ten different jobs?",
+      "applicability": "All companies hiring product managers, especially those with undefined PM roles"
+    },
+    {
+      "insight": "Structured interview rubrics are essential for maintaining consistent hiring standards and avoiding bias",
+      "reasoning": "Without clear evaluation criteria, different interviewers will use inconsistent standards, leading to unfair assessments and poor hiring decisions",
+      "context": "Maintaining quality and fairness in PM hiring processes",
+      "evidence": "This helps you and your teammates keep a consistent bar for each candidate, and is a key ingredient to avoiding bias",
+      "applicability": "All companies with multiple people involved in hiring decisions"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Impact measurement in PM interviews",
+      "details": "Evaluate candidates on their ability to define and measure impact, ensuring alignment with company definitions",
+      "evidence": "How do they measure impact/importance, and does it match your definition",
+      "metrics_mentioned": [
+        "impact",
+        "importance"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Taking ownership of failures demonstrates maturity and learning capability",
+      "context": "Assessing how PMs handle product failures and setbacks",
+      "evidence": "Ownership of the failure... Taking away a lesson that informs how they build product today",
+      "level": "manager"
+    },
+    {
+      "lesson": "Strong PMs proactively solve team dynamics issues rather than viewing it as someone else's responsibility",
+      "context": "Evaluating leadership and team management capabilities",
+      "evidence": "Taking it upon themselves to solve this problem—a history of spending time and energy on improving team dynamics",
+      "level": "manager"
+    },
+    {
+      "lesson": "Effective PMs create deadlines collaboratively rather than mandating them",
+      "context": "Understanding how PMs manage timelines and team commitments",
+      "evidence": "Working with their teammates to co-create deadlines... vs... Mandating deadlines to the team without involving them",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Collaborative Decision Making",
+      "description": "Bringing stakeholders along in decision-making processes rather than working in isolation",
+      "evidence": "Not bringing people along, working in a silo",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Customer-Centric Research Integration",
+      "description": "PMs should actively conduct user research that directly impacts product decisions",
+      "evidence": "Examples of them talking to customers before launch... These conversations impacting what they launch"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Use deadlines as a motivational tool rather than a forcing mechanism",
+    "The best PM interview insights come from what candidates choose NOT to share (red flags)",
+    "Communication skills can be assessed through all other questions rather than needing a dedicated section"
+  ],
+  "actionable_takeaways": [
+    "Create interview rubrics with specific evaluation criteria for each question",
+    "Map interview questions to the specific PM competencies your company needs",
+    "Ask for multiple examples of failures to identify patterns",
+    "Spend 7-10 minutes on execution deep-dives with follow-up questions",
+    "Look for candidates who get excited when discussing product strategy",
+    "Ask about one-way-door decisions to understand decision-making processes",
+    "Use generalist questions to assess cultural fit and working style"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Evan Goldin's PM interview rubric at Chariot",
+      "context": "Example of a structured interview rubric for maintaining consistent evaluation standards"
+    },
+    {
+      "title": "Google's rubric template builder",
+      "context": "Tool for creating structured interview rubrics to reduce bias"
+    },
+    {
+      "title": "First Round Review interview questions collection",
+      "context": "Additional inspiration for interview questions across functions"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__my-favorite-pm-interview-questions",
+    "input_tokens": 5532,
+    "output_tokens": 1627,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

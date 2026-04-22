@@ -1,0 +1,66 @@
+{
+  "episode_title": "Using behavioral science to improve your product",
+  "episode_date": "2022-10-02",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Kristen Berman",
+    "role": "CEO and co-founder of Irrational Labs",
+    "expertise_areas": [
+      "behavioral science",
+      "behavioral design",
+      "product psychology",
+      "behavioral economics"
+    ],
+    "background": "Co-founder and CEO of Irrational Labs, where she applies behavioral science to help major companies like Google, Airbnb, PayPal, Microsoft, Fidelity, and TikTok build better products through understanding human psychology and decision-making patterns"
+  },
+  "core_topics": [
+    "behavioral economics vs traditional economics",
+    "applying behavioral science to product design",
+    "human psychology in decision-making",
+    "predictable behavioral patterns",
+    "behavioral design frameworks"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Behavioral Economics Framework",
+      "description": "Combines psychology and economics to understand how people actually make decisions, acknowledging that humans are emotional, present-biased, and follow social norms rather than being purely rational",
+      "application": "Used to design products that work with human psychology rather than against it, by understanding predictable behavioral patterns",
+      "evidence": "Economics says, 'Look, people are rational. We make decisions with no emotion. We use lots of computational energy, weigh the pros and cons.' I mean, obviously, that's just not true. It ignores the whole field of psychology. And so, in behavioral economics, you combine the field of psychology and economics and say, 'Look, people make decisions with lots of emotion. We are present bias. We over-weighed our present selves. We follow social norms.'",
+      "source_attribution": "Behavioral economics field (combining psychology and economics)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Human behavior is predictably irrational, which creates opportunities for product design",
+      "reasoning": "Traditional economics assumes rational decision-making, but behavioral science shows people consistently make emotional, biased decisions in predictable patterns. This predictability means product teams can design solutions that work with these patterns rather than against them.",
+      "context": "Product teams often design assuming users will behave rationally, leading to products that don't align with actual human behavior",
+      "evidence": "But the good news is that we do these things in predictable ways. And once you understand how and why people behave, you can start to change it. And so, behavioral science and behavioral design basically uses those insights on psychology to actually apply it within real world problems.",
+      "applicability": "All consumer and B2B products where human decision-making is involved"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [],
+  "company_building_patterns": [],
+  "design_and_craft": [
+    {
+      "principle": "Design with human psychology rather than against it",
+      "description": "Apply behavioral science insights to create products that align with how people actually make decisions, accounting for emotions, biases, and social influences",
+      "evidence": "behavioral science and behavioral design basically uses those insights on psychology to actually apply it within real world problems"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Traditional economic assumptions about rational decision-making are fundamentally flawed and ignoring psychology leads to poor product design"
+  ],
+  "actionable_takeaways": [
+    "Study behavioral economics to understand how users actually make decisions rather than how you think they should",
+    "Identify the predictable biases and emotional patterns in your user behavior",
+    "Design product features that work with human psychology rather than assuming rational behavior"
+  ],
+  "recommended_resources": [],
+  "_meta": {
+    "custom_id": "podcast__kristen-berman",
+    "input_tokens": 2110,
+    "output_tokens": 911,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

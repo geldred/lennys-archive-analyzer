@@ -1,0 +1,139 @@
+{
+  "episode_title": "What's in your software stack — Product, Design, Analytics, DS, Research, and more",
+  "episode_date": "2021-03-09",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "startup tools",
+      "product analytics"
+    ],
+    "background": "Former growth PM at Airbnb, now runs influential product newsletter and advises startups on product strategy and tooling"
+  },
+  "core_topics": [
+    "startup software stacks",
+    "product management tools",
+    "design tools",
+    "analytics platforms",
+    "user research tools",
+    "data science tools",
+    "early-stage company tool adoption"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Go-to vs Up-and-comer Tool Analysis",
+      "description": "Framework for evaluating software tools by categorizing them into established safe bets versus emerging alternatives worth testing",
+      "application": "When selecting tools, identify the current market leader (safe bet) and evaluate promising newcomers (early-adopter bet) to balance stability with innovation",
+      "evidence": "As you read through the results below, focus on two things: what's today's go-to product (i.e. the safe bet), and who are the up-and-comers that are worth checking out (i.e. the early-adopter bet)",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Typical Stack Pattern Recognition",
+      "description": "Identifying common tool combinations that work well together across different functional areas",
+      "application": "Use established stack patterns as starting points when building out your company's toolset",
+      "evidence": "A typical stack: Segment + GA/Amplitude/Mixpanel + BigQuery/Snowflake + dbt + Fivetran",
+      "source_attribution": "Synthesized from Twitter poll responses"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Slack dominates as the foundational communication tool for startups",
+      "reasoning": "Slack consistently appears as the most mentioned tool across multiple categories and is the top tool companies set up in their first months",
+      "context": "Early-stage companies prioritizing team coordination and communication",
+      "evidence": "Slack being so far ahead as number one... Slack being the most mentioned",
+      "applicability": "All startup stages, especially pre-PMF and early scaling"
+    },
+    {
+      "insight": "Figma has achieved clear market dominance in design tooling",
+      "reasoning": "Figma significantly outpaces traditional design tools like Sketch and Adobe XD in adoption",
+      "context": "Design tool market evolution from desktop to web-based collaborative tools",
+      "evidence": "How far ahead Figma is at this point",
+      "applicability": "All companies with design needs, from early-stage to mature"
+    },
+    {
+      "insight": "Tool consolidation around platforms like Google and Notion indicates preference for integrated ecosystems",
+      "reasoning": "Google appears in multiple tool categories, and Notion consistently shows up across different functional stacks",
+      "context": "Startups seeking to minimize tool sprawl and integration complexity",
+      "evidence": "Google having seven products in the list... that Notion continues to come up in these stacks",
+      "applicability": "Resource-constrained startups seeking operational efficiency"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Analytics stack standardization",
+      "details": "Most companies use a combination of Segment for data collection, Amplitude/Mixpanel for product analytics, and BigQuery/Snowflake for data warehousing",
+      "evidence": "A typical stack: Segment + GA/Amplitude/Mixpanel + BigQuery/Snowflake + dbt + Fivetran",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Customer support tools driving highest monthly spend",
+      "details": "Intercom leads in monthly software spending, suggesting high value placed on customer communication",
+      "evidence": "Intercom being so far ahead",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Prioritize communication and collaboration tools in early company setup",
+      "context": "First few months of starting a company when foundational infrastructure decisions are made",
+      "evidence": "Slack, G-Suite, GitHub, Notion, Figma, Zapier, Quickbooks",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Early-stage tool prioritization sequence",
+      "description": "Companies consistently set up communication (Slack), productivity (G-Suite), code management (GitHub), documentation (Notion), and design (Figma) tools first",
+      "evidence": "Most common: Slack, G-Suite, GitHub, Notion, Figma, Zapier, Quickbooks",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Automation tool adoption pattern",
+      "description": "Zapier frequently appears both in early setup and highest spend categories, indicating growing importance of workflow automation",
+      "evidence": "Zapier coming up so often... Zapier and Heroku seeing so many mentions",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Collaborative design tool dominance",
+      "description": "Web-based, collaborative design tools (Figma) have overtaken traditional desktop tools (Sketch) for team-based design work",
+      "evidence": "How far ahead Figma is at this point"
+    },
+    {
+      "principle": "Design-development integration importance",
+      "description": "Tools like Webflow that bridge design and development are gaining significant adoption",
+      "evidence": "that Webflow had so many mentions"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Zoom and Calendly being the top user research tools (focusing on logistics over specialized research platforms)",
+    "Webflow having unexpectedly high adoption rates for early-stage companies",
+    "Google having products across seven different categories in the product management stack",
+    "Intercom commanding the highest monthly spend despite being primarily a support tool"
+  ],
+  "actionable_takeaways": [
+    "Start with Slack, G-Suite, and GitHub as your foundational tools in the first months",
+    "Choose Figma over Sketch for design collaboration needs",
+    "Implement Segment early for analytics data collection to enable future tool flexibility",
+    "Consider Zapier for workflow automation to reduce manual processes",
+    "Budget significantly for customer communication tools like Intercom as they tend to be expensive",
+    "Evaluate up-and-coming tools like Notion, Linear, and Productboard against established alternatives",
+    "Use the typical stack patterns as starting templates for your functional area needs"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Product Hunt",
+      "context": "Referenced as source for discovering new product launches daily"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__whats-in-your-software-stack---product-desi_78cc73d6",
+    "input_tokens": 4301,
+    "output_tokens": 1775,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

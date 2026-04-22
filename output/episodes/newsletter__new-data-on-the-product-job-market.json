@@ -1,0 +1,136 @@
+{
+  "episode_title": "New data on the product job market",
+  "episode_date": "2024-07-23",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "career advice",
+      "data analysis"
+    ],
+    "background": "Former Airbnb growth PM turned newsletter author and product advisor, known for synthesizing industry data and trends for product professionals"
+  },
+  "core_topics": [
+    "Product job market analysis",
+    "Hiring trends across product roles",
+    "Growth roles expansion",
+    "User research market dynamics",
+    "Product management role stability",
+    "Company hiring patterns"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Real-time employment tracking methodology",
+      "description": "Using prompt-engineering of major search engines to capture near-real-time employment data, monitoring job changes for over 88 million people across companies, roles, functions, levels, industries, and locations",
+      "application": "Track hiring trends and market dynamics across specific roles and companies to inform career and business decisions",
+      "evidence": "Live Data Technologies has developed a method of prompt-engineering major search engines (e.g. Google, Bing, Baidu, Yandex, etc.) to capture near-real-time data on employment changes in the U.S. Leveraging this publicly available information, they use a proprietary process to monitor job changes for over 88 million people.",
+      "source_attribution": "Live Data Technologies"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Companies are increasingly focusing on product-led growth over traditional sales and marketing approaches",
+      "reasoning": "Growth roles are growing much faster than sales and marketing roles, suggesting a shift toward product-led growth strategies driven by capital efficiency demands from investors",
+      "context": "Market recovery phase where companies need to balance growth with capital efficiency",
+      "evidence": "It's also interesting to see that growth roles are growing much faster than sales and marketing roles—although those roles show an upward inflection. This might mean an increasing focus on product-led growth, potentially driven by a need for capital efficiency—something investors and public markets are increasingly prioritizing.",
+      "applicability": "Companies in growth or recovery phases, especially those seeking capital efficiency"
+    },
+    {
+      "insight": "The PM role has reached market maturity after two decades of hypergrowth",
+      "reasoning": "Data shows PM hiring acceleration through 2022 followed by steady state, indicating the role has stabilized rather than continuing explosive growth",
+      "context": "After two decades of rapid expansion in product management roles",
+      "evidence": "The story I see is that there was a hiring acceleration through 2022 and then a steady state (i.e. the number of PMs being hired and fired each month staying relatively even) over the past 1.5 years. That feels healthy to me.",
+      "applicability": "Product professionals and companies planning PM org structure"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Growth roles market size and hiring velocity",
+      "details": "Growth roles represent about 80,000 active positions with 1,000 to 2,000 monthly hires, making them the fastest-growing product-adjacent roles",
+      "evidence": "To give you a sense of scale, there are about 80,000 active 'growth' roles in the U.S. right now and about 1,000 to 2,000 growth hires made per month.",
+      "metrics_mentioned": [
+        "80,000 active growth roles",
+        "1,000 to 2,000 monthly hires"
+      ]
+    },
+    {
+      "topic": "Product management market scale",
+      "details": "PM roles represent about 450,000 active positions with 2,500 to 4,500 monthly hires, showing market stability",
+      "evidence": "Numbers-wise, there are about 450,000 active PMs in the U.S. right now, and 2,500 to 4,500 are being hired each month.",
+      "metrics_mentioned": [
+        "450,000 active PMs",
+        "2,500 to 4,500 monthly hires"
+      ]
+    },
+    {
+      "topic": "User research market recovery",
+      "details": "UXR represents only 14,000 active roles with about 200 monthly hires, but is the second-fastest-growing role after experiencing significant layoffs",
+      "evidence": "There are only around 14,000 active UXR roles in the U.S., according to the data, and about 200 are being hired each month.",
+      "metrics_mentioned": [
+        "14,000 active UXR roles",
+        "200 monthly hires"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Growth roles offer the strongest career opportunity in the current market",
+      "context": "Market analysis showing growth roles as fastest-growing with strong hiring across major companies",
+      "evidence": "Growth roles are the #1 fastest-growing roles right now",
+      "level": "general"
+    },
+    {
+      "lesson": "User research professionals should time their job search strategically during market recovery",
+      "context": "UXR went through overhiring, then massive layoffs, now recovering as companies realize they overcorrected",
+      "evidence": "Companies realized their UXR teams were not adding enough value, and thus those saw some of the most significant layoffs in the tech industry. Now that the market is returning, companies are starting to rehire these roles after realizing they went too far.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "UXR boom-bust-recovery cycle",
+      "description": "Companies overhired UX researchers, then overcorrected with massive layoffs, and are now rehiring as they realize they went too far in cutting these roles",
+      "evidence": "I believe what's happening is that the UXR function went through a huge overhiring phase (see the large bump in late 2022) and then a reckoning as the market tanked last year. Companies realized their UXR teams were not adding enough value, and thus those saw some of the most significant layoffs in the tech industry. Now that the market is returning, companies are starting to rehire these roles after realizing they went too far.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Role title evolution reflecting organizational priorities",
+      "description": "Companies are shifting from scrum master titles to product owner titles, potentially reflecting a move toward more product-focused rather than process-focused roles",
+      "evidence": "I'm guessing this in part explains the growth in product owners—people who used to be called scrum masters are now called product owners.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Growth roles are the fastest-growing in tech right now, despite being perceived as niche",
+    "Product owners (65,000 roles) are growing faster than traditional PM roles and show very steady growth",
+    "User research is the second-fastest-growing role despite recent layoffs and market skepticism",
+    "Scrum master roles are the only category actively shrinking in the market"
+  ],
+  "actionable_takeaways": [
+    "Target growth roles for fastest career opportunities - companies like HubSpot, Salesforce, TikTok are actively hiring",
+    "If seeking PM roles, focus on top hirers: Amazon, Microsoft, Capital One, Google, Meta, ServiceNow",
+    "Consider user research roles during current market recovery phase",
+    "Avoid scrum master roles or transition to product owner titles",
+    "Track company-specific hiring patterns using the provided top hiring company lists"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Live Data Technologies free trial",
+      "context": "Recommended by Lenny for tracking job changes at up to five companies to stay informed about hiring trends"
+    },
+    {
+      "title": "Human Capitalist newsletter by Jason Saltzman",
+      "context": "Recommended for ongoing insights from employment data trends"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__new-data-on-the-product-job-market",
+    "input_tokens": 3831,
+    "output_tokens": 1995,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

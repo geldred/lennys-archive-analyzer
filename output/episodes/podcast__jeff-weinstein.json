@@ -1,0 +1,240 @@
+{
+  "episode_title": "Building product at Stripe: craft, metrics, and customer obsession",
+  "episode_date": "2024-07-11",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Jeff Weinstein",
+    "role": "Product Lead at Stripe",
+    "expertise_areas": [
+      "product strategy",
+      "customer research",
+      "metrics",
+      "craft and quality",
+      "zero-to-one products",
+      "payment infrastructure"
+    ],
+    "background": "Led Stripe's payment infrastructure teams scaling to hundreds of billions in volume annually, led zero-to-one bets, and recently scaled Stripe Atlas to enable same-day company incorporation. Previously founded a SQL analytics startup that was acquired by Box."
+  },
+  "core_topics": [
+    "Customer obsession and direct customer engagement",
+    "Product craft and quality excellence",
+    "Metrics selection and optimization",
+    "Building zero-to-one products at large companies",
+    "Stripe Atlas automation and company formation",
+    "Study Groups for customer empathy",
+    "Getting things done at scale"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Go, Go, Go ASAP + Long-term Compounding",
+      "description": "Balance immediate optimistic action with strategic long-term investments that will compound over time",
+      "application": "Mix urgent execution mindset with patient infrastructure building - always invest in things you'll never regret",
+      "evidence": "We'll never regret spending time making the latency of our payments APIs at Stripe faster. We'll never regret making it more reliable to send 83B election mails to the IRS.",
+      "source_attribution": "Jeff Weinstein"
+    },
+    {
+      "name": "Study Groups",
+      "description": "Random groups of employees pretend to be customers using the product with two rules: you don't work at the company, and you're not solving problems - just practicing empathy",
+      "application": "4-8 people spend 1-1.5 hours embodying a fake company trying to accomplish real tasks through your product",
+      "evidence": "Rule one is you do not work at Stripe and rule two is we're not here to solve any problems. This is just about practicing empathy for the customer.",
+      "source_attribution": "Jeff Weinstein/Stripe"
+    },
+    {
+      "name": "Users Having a Bad Day Metric",
+      "description": "Emit log lines whenever users encounter problems that would cause them to have a bad day, then visualize as a stacked bar chart",
+      "application": "Track 404s, delayed payouts, excessive payment declines, login issues - anything that would frustrate users",
+      "evidence": "Just make a user having a bad day chart, emit a log line and count it as a bar chart and then anybody else can add their own bar chart on top of it.",
+      "source_attribution": "Jeff Weinstein/Stripe"
+    },
+    {
+      "name": "Zero Support Tickets Metric",
+      "description": "Measure success by percentage of customers who complete entire journey with zero support interactions",
+      "application": "Track cohorts from first page load through completion plus buffer time - any support contact = failure",
+      "evidence": "We looked at the percentage of founders that were going through the service with zero support tickets... only 15% of founders were getting through Atlas with zero support tickets... over about 18 months, we took that number from 15% to 85%.",
+      "source_attribution": "Jeff Weinstein/Atlas team"
+    },
+    {
+      "name": "Paying Customer Filter",
+      "description": "Only pay attention to feedback from people actually paying for your product, discount all other feedback to zero",
+      "application": "Set a rule that feedback from non-paying users (friends, beta users) is not considered in product decisions",
+      "evidence": "We discount all of that feedback from our friends to zero. That is not of interest to us. We don't even write it down. We are only interested in Sarah, our target customer.",
+      "source_attribution": "Jeff Weinstein"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Craft and quality are desserts you get after solving a real burning problem",
+      "reasoning": "If people don't desperately need your product, no amount of beautiful design will save it. Must establish product-market fit first through solving urgent problems.",
+      "context": "Learning from a failed startup where beautiful product didn't create urgency",
+      "evidence": "There is no amount of craft, there is no amount of beauty, there's no amount delight or touches you can add to a thing that will solve the problem we had at our startup, which is that people didn't really need this.",
+      "applicability": "All products, especially early-stage startups"
+    },
+    {
+      "insight": "Speed of response to customer feedback is a competitive advantage",
+      "reasoning": "When customers take time to share feedback, responding immediately creates loyalty and turns potential detractors into promoters",
+      "context": "Customer reaching out about problems or bugs",
+      "evidence": "I will leave a meeting to just get one message back to them. Even if it's, 'Hey, I got this. I'm about to go to dinner. Can I hit you up tomorrow?' They're like, 'Oh yeah, thank you. Awesome. I can't even believe you responded.'",
+      "applicability": "B2B products, customer-facing teams"
+    },
+    {
+      "insight": "The difference between 'willing to pay' and 'paying' is enormous",
+      "reasoning": "Many customers say they'll pay but won't actually exchange money. Only actual payment validates true need and commitment.",
+      "context": "Validating product-market fit and customer commitment",
+      "evidence": "Ready to pay is different than paying. Significantly different... Paying is an independent group of people saying, 'My problem is burning enough that I'm willing to exchange something I have that has value for the promise of what you're going to do.'",
+      "applicability": "Early-stage validation, enterprise sales"
+    },
+    {
+      "insight": "Product experiences extend beyond software to include all customer touchpoints",
+      "reasoning": "Revenue comes from customers, so every interaction that affects customer success is part of the product experience",
+      "context": "Thinking holistically about customer journey",
+      "evidence": "I include the sales process, I include the support process, I include tools that help with compliance and everything else... let's figure out exactly what is causing the business to happen and make a product.",
+      "applicability": "B2B SaaS, service-heavy products"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Cohort-based success metrics",
+      "details": "Track percentage of users who complete entire journey successfully rather than averages - forces binary success definition",
+      "evidence": "We could have the average as 0.3, but that doesn't necessarily mean that they're getting to 0.2 is going to cause them to tell their friends more.",
+      "metrics_mentioned": [
+        "15% to 85% zero support tickets",
+        "Atlas NPS above 80",
+        "Apple in low 60s",
+        "AirPods 75 NPS"
+      ]
+    },
+    {
+      "topic": "Revenue acceleration through automation",
+      "details": "Automating company formation process led to faster time to first customer payment",
+      "evidence": "Companies are charging their customers sooner when they go through this automated process versus waiting... half the time it takes to get to your first customer.",
+      "metrics_mentioned": [
+        "2024 cohort reached $50M revenue 2x faster than 2023",
+        "$5 billion annual revenue from Atlas companies",
+        "55,000 companies started"
+      ]
+    },
+    {
+      "topic": "Market share tracking",
+      "details": "Simple metric of market penetration can show product-market fit progress",
+      "evidence": "One in six new Delaware corporations are started on Stripe Atlas... I'm very excited to tell you when it's one in five.",
+      "metrics_mentioned": [
+        "1 in 6 Delaware corporations",
+        "20% of multi-founder teams have cross-border founders"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on problems 1 and 2, not problems 3 through 100",
+      "context": "Feedback from John Collison about prioritization and impact",
+      "evidence": "You are one of the best people I've ever worked with at solving problems three through 100, but I need you stuck on problems one and two.",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "Being in the hardest class teaches more than being the best in an easy class",
+      "context": "Educational philosophy that shaped professional approach",
+      "evidence": "I actually know that, that's why I'm in this class. I want to be in the class that I'm potentially the worst at.",
+      "level": "general"
+    },
+    {
+      "lesson": "Don't make ideas your own - let customer problems drive direction",
+      "context": "Getting buy-in for new initiatives at large companies",
+      "evidence": "Not having things be your idea I think is really powerful. I just talked to 50 customers who all yelled the same thing.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Diverse teams require intentional up-funnel candidate pool management",
+      "context": "Building the Atlas team with intentional diversity",
+      "evidence": "It's not a down funnel problem, it is an up funnel problem... early the candidate poll must match where you want the team to go.",
+      "level": "director"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Proof of Existence over Proof by Theory",
+      "description": "Show working prototypes and tangible progress rather than debating concepts in meetings",
+      "evidence": "I find proof of existence to be an incredibly powerful proof, rather than proof by theory or proof by debate. It's like, 'Look, we did it one time.'",
+      "stage": "general"
+    },
+    {
+      "pattern": "Franchise Internal Programs",
+      "description": "Start programs centrally then enable teams to run their own versions to scale culture",
+      "evidence": "Teams have adopted for themselves. And so, we've kind of franchised Study Group internally already where different teams will run it.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Economic Viability as Survival Mechanism",
+      "description": "Zero-to-one products must demonstrate clear business value to survive long-term at large companies",
+      "evidence": "Making something economically viable is extremely important... you can't just have half the story of just the product quality and the tweets. You have to have the economics.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Sharpie-level fidelity for early vision work",
+      "description": "Use low-fidelity tools to focus on concepts rather than polish during ideation",
+      "evidence": "Storyboard some solution visually with a Sharpie and not a pencil, not Figma initially... What is the unconstrained perfect solution to this burning problem?"
+    },
+    {
+      "principle": "Customers as co-designers",
+      "description": "Invite customers to directly design solutions rather than guessing their needs",
+      "evidence": "Rather than doing a UXR about it, we just say, 'What would you hope this dashboard would have?' And they'd grab a thing, and they start typing, and they start drawing what they want."
+    },
+    {
+      "principle": "Metric dashboard aesthetics drive usage",
+      "description": "Clean, well-named metrics with good visual hygiene increase team engagement",
+      "evidence": "Percentages shouldn't have 41 significant digits if only two of the digits are relevant. You should keep all the measures of your dashboard on the same X-axis."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Discount all feedback from non-paying customers to zero - even friendly beta users",
+    "Invite customers directly into design processes rather than relying on user research",
+    "Speed of customer response matters more than perfect solutions",
+    "Collaborate openly with competitors when missions align",
+    "Internal friction logs aren't enough - need theatrical role-playing to understand customer experience",
+    "Economic viability is required for product survival at large companies, not just user love"
+  ],
+  "actionable_takeaways": [
+    "Share your email publicly and respond to customer feedback within hours",
+    "Set up a 'users having a bad day' metric tracking system",
+    "Run monthly Study Group sessions with random employees pretending to be customers",
+    "Create a single metric the whole team rallies around (like zero support tickets)",
+    "Practice charging $1 from potential customers to validate willingness to pay",
+    "Storyboard ideal solutions with Sharpies before building anything",
+    "Set up automated customer feedback channels flowing into team Slack",
+    "Use silence in customer conversations to let real problems emerge",
+    "Focus on problems 1 and 2, delegate problems 3-100"
+  ],
+  "recommended_resources": [
+    {
+      "title": "High Output Management by Andy Grove",
+      "context": "Jeff called it essential for leaders - 'should swap the Bible out for it at all hotels'"
+    },
+    {
+      "title": "Orbiting the Giant Hairball by Gordon MacKenzie",
+      "context": "Guide for staying creative and innovative within large organizations"
+    },
+    {
+      "title": "7 Powers by Hamilton Helmer",
+      "context": "Strategy framework for sustainable competitive advantages - helped shape Stripe's strategy"
+    },
+    {
+      "title": "Raycast",
+      "context": "Automation tool that Jeff installs first on every new laptop"
+    },
+    {
+      "title": "CleanShot",
+      "context": "Screenshot tool with annotation features - essential for product communication"
+    },
+    {
+      "title": "How To with John Wilson (HBO)",
+      "context": "TV show demonstrating deep customer observation through found footage"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__jeff-weinstein",
+    "input_tokens": 35797,
+    "output_tokens": 3410,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

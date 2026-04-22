@@ -1,0 +1,166 @@
+{
+  "episode_title": "Lessons learned from a startup that didn't make it",
+  "episode_date": "2023-10-31",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Jake Fuentes",
+    "role": "Co-founder and CEO of Cascade (now advisor)",
+    "expertise_areas": [
+      "startup leadership",
+      "product strategy",
+      "B2B software",
+      "data analytics",
+      "entrepreneurship"
+    ],
+    "background": "Repeat entrepreneur with prior exits, co-founded Cascade in 2019 (a no-code data analysis platform), raised $5.3M seed round backed by First Round Capital and Redpoint, recently shut down the company and now advises on strategic options"
+  },
+  "core_topics": [
+    "Startup failure analysis",
+    "Ideal customer profile (ICP) definition",
+    "Horizontal vs vertical product strategy",
+    "Competitive analysis and market positioning",
+    "Early market signals and validation",
+    "Product-market fit challenges",
+    "B2B startup lessons"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "ICP Specificity Framework",
+      "description": "An ICP must be a single market segment: a group of people for whom the value of solving a problem is roughly the same, and who can be reached in roughly the same way",
+      "application": "Define ICPs with both problem value clarity and reachability, not just demographic characteristics",
+      "evidence": "Simply put, an ICP must be a single market segment: a group of people for whom the value of solving a problem is roughly the same, and who can be reached in roughly the same way. 'People who use Excel' is not a market segment, because it says nothing about either the value of their problem or how to reach them.",
+      "source_attribution": "Jake Fuentes"
+    },
+    {
+      "name": "ICP Fray Detection",
+      "description": "When your customer base expands beyond your defined ICP, it creates confusion in every business decision because you lose clarity on who you're solving problems for",
+      "application": "Monitor for signs that new customers fall outside your ICP and either validate the new segment as a pivot or reject the expansion",
+      "evidence": "If we had a properly defined ICP, we would have seen it start to fray with each new use case. ICP fray confuses every decision for a very simple reason: to know what problem you're solving, you need to know who you're solving it for.",
+      "source_attribution": "Jake Fuentes"
+    },
+    {
+      "name": "Horizontal Product Success Criteria",
+      "description": "Horizontal products win when a specific audience encounters enough use cases that they want one tool to address them all, rather than trying to serve multiple disconnected audiences",
+      "application": "Focus on one buyer who has multiple related problems rather than multiple buyers with single problems",
+      "evidence": "Horizontal products win if a specific audience encounters enough use cases that they want one tool to address them all. Figma won because it captured a much larger portion of an app designer's workflow than Sketch or Illustrator did.",
+      "source_attribution": "Jake Fuentes"
+    },
+    {
+      "name": "True Switching Costs Framework",
+      "description": "Real switching costs include politics, emotions, career ambitions, esoteric business processes, competing priorities, and sheer laziness - not just time and money to install/remove solutions",
+      "application": "When competing with incumbents, address the full spectrum of switching barriers including emotional and political factors",
+      "evidence": "But true switching costs are much more than that: they include the politics, emotions, career ambitions, esoteric business processes, competing priorities, and sheer laziness that all favor the existing solution.",
+      "source_attribution": "Jake Fuentes"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Supporting customers outside your ICP seems positive but dramatically reduces your chances of finding product-market fit",
+      "reasoning": "Products often change quickly on the journey to PMF, but if the market is also changing, the complexity becomes unmanageable. Every decision depends on knowing who you're solving for.",
+      "context": "Early-stage B2B companies encountering demand from multiple customer segments",
+      "evidence": "On the journey to product-market fit, we know products often change quickly. But the chances of finding fit go down dramatically if the market is changing as well. Therefore, every other decision is downstream of a clear definition of who your audience is.",
+      "applicability": "Pre-PMF B2B startups, especially those with broad value propositions"
+    },
+    {
+      "insight": "Old, clunky competitive products may actually be stronger than they appear due to deep integration and user attachment",
+      "reasoning": "Users may genuinely like products that seem outdated because they deliver on their promise and have built community/workflow integration over time. Career-defining tools create strong switching resistance.",
+      "context": "When evaluating opportunities to disrupt established enterprise software",
+      "evidence": "The problem was that Alteryx users actually liked the product. It was clunky and probably needed to be moved to the cloud, but it delivered on its promise, giving its nontechnical users the ability to build logic the way their engineering teams did.",
+      "applicability": "B2B startups targeting established enterprise software markets"
+    },
+    {
+      "insight": "Early deals based on founder relationships are not true market signal",
+      "reasoning": "Supporters will help accelerate progress and want you to succeed, but this movement is founder-driven rather than product-driven. Once founders step back, the product must stand on its own.",
+      "context": "Interpreting early customer traction and validation signals",
+      "evidence": "Our customers hired us because they liked or trusted us and because the founders were involved in the deal. But once the founders stepped out of the room, things got a lot more difficult. The founding team could push the car forward, but we mistook that movement for a machine that could run on its own.",
+      "applicability": "Early-stage B2B startups relying on founder-led sales"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Revenue milestone and team scale at shutdown",
+      "details": "Cascade raised $5.3M seed round, grew to 10 people team, served marquee customers but lacked clear path to breakout growth",
+      "evidence": "Over the next four years, Cascade raised a $5.3 million seed round, grew to be a team of 10, and served some marquee customers. However, without a clear path to breakout growth, in 2023 we decided to pursue a soft landing.",
+      "metrics_mentioned": [
+        "$5.3 million seed round",
+        "team of 10",
+        "4 years operating"
+      ]
+    },
+    {
+      "topic": "Competitive pricing analysis",
+      "details": "Alteryx charged over $5,000 per user annually, creating buyer frustration despite user satisfaction",
+      "evidence": "Their only product was a Windows-only, clunky desktop application for which each user paid over $5,000 a year... we knew that Alteryx was horrendously expensive, which left buyers frustrated even if end users were not.",
+      "metrics_mentioned": [
+        "over $5,000 per user per year",
+        "billion dollars in annual revenue"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Founder confidence and happy ears can accelerate you in the wrong direction",
+      "context": "Interpreting early investor and customer support as validation of strategy rather than support for the team",
+      "evidence": "On some level, all founders suffer from 'happy ears'—the chronic confirmation bias pervading conversations with customers, partners, team members, and investors. We tend to have irrational levels of confidence anyway, but that gets compounded when we mistake support for market signal.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Sticking to your guns for too long can feel like landing on a melting island",
+      "context": "Persisting with a horizontal product strategy for over three years despite unclear PMF signals",
+      "evidence": "We stuck to our guns for over three years, convinced that we could build our way out of it. But the further we got, the more it felt like we had landed on a melting island.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Soft landing exit strategy",
+      "description": "When clear path to breakout growth is absent, pursuing acquisition or strategic exit rather than continuing to burn resources",
+      "evidence": "However, without a clear path to breakout growth, in 2023 we decided to pursue a soft landing.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "ICP expansion trap",
+      "description": "Companies accidentally expand their customer base beyond their defined ICP, creating decision-making confusion across all functions",
+      "evidence": "So we ended up with a large basket of ICPs: a scooter company used us to manage location data, an HR team used us to manage employee data, and a retailer used us to analyze distribution. We didn't really have a framework for accepting one and rejecting another, so we tried to support them all.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Product interfaces can be deceptive indicators of competitive vulnerability",
+      "description": "Modern, sleek interfaces don't automatically win against older, clunky ones if the older product delivers core value effectively",
+      "evidence": "one look at the interface revealed a stark contrast with the lightweight, browser-native applications we were used to. We set out to build a competitor, confident that we could out-execute them and steal major market share."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Horizontal products are harder to build successfully than commonly believed - they require one audience with multiple problems, not multiple audiences",
+    "Old, clunky enterprise software may be more defensible than it appears due to deep integration and user attachment",
+    "Early customer success based on founder relationships is often misleading market signal",
+    "Supporting customers outside your ICP reduces your chances of finding product-market fit, even though it seems like growth"
+  ],
+  "actionable_takeaways": [
+    "Define your ICP with both problem value specificity and reachability - not just demographics",
+    "Create a framework for accepting or rejecting customers to prevent ICP fray",
+    "When evaluating horizontal product opportunities, ensure one specific buyer has multiple related problems",
+    "Distinguish between buyer frustration and user frustration when assessing competitive opportunities",
+    "Separate founder-driven early deals from true market signal by testing product adoption without founder involvement",
+    "Look for switching cost factors beyond time and money - including politics, emotions, and career implications",
+    "Be extremely cautious about expanding beyond your ICP even when encountering demand"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Multiple ICP definition approaches (linked articles)",
+      "context": "Referenced as examples of different methods for defining ideal customer profiles"
+    },
+    {
+      "title": "Jake Fuentes' advisory services",
+      "context": "For companies considering acquisitions or strategic options, available through his website soundcheck.net"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__lessons-learned-from-a-startup-that-didnt-make-it",
+    "input_tokens": 4794,
+    "output_tokens": 2702,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

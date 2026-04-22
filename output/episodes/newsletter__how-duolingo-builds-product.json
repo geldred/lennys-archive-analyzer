@@ -1,0 +1,202 @@
+{
+  "episode_title": "How Duolingo builds product",
+  "episode_date": "2023-03-21",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Cem Kansu",
+    "role": "VP of Product at Duolingo",
+    "expertise_areas": [
+      "product management",
+      "org structure",
+      "experimentation",
+      "educational technology",
+      "mobile product"
+    ],
+    "background": "VP of Product at Duolingo since 2016, has scaled the product organization from 3 PMs to 37 PMs, experienced in building cross-functional product teams and establishing product processes at scale"
+  },
+  "core_topics": [
+    "Product organization structure and co-lead model",
+    "OKR planning process and quarterly cycles",
+    "Product review meetings and approval processes",
+    "Team planning, estimation, and velocity tracking",
+    "Resource allocation between new features and maintenance",
+    "Product team culture and rituals",
+    "Experimentation-driven product development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Co-lead Team Structure",
+      "description": "Cross-functional teams led by 2-3 co-leads from different functions (PM, Engineering, Learning Science, etc.) who share leadership responsibilities and own decisions in their respective domains",
+      "application": "Used across all Duolingo product teams to combine complementary skills and reduce individual leadership burden",
+      "evidence": "PM and engineering brought complementary skills to team leadership, bringing together business acumen with technical expertise. Together, they were more effective than one lead from either function.",
+      "source_attribution": "Duolingo product organization"
+    },
+    {
+      "name": "Metric-based vs Feature-based Team Structure",
+      "description": "Teams organized either around clear metrics (like IAP revenue or retention) or around product problems without clear quantifiable metrics (like social features)",
+      "application": "Metric-based teams focus on driving specific KPIs, while feature-based teams use qualitative and quantitative signals to measure progress toward their mission",
+      "evidence": "Metric-based teams are structured around clear metrics that impact something the company wants to improve, like revenue or DAUs... Feature-based teams are defined by the product problem we want to solve, and in most cases there isn't a good metric that can accurately quantify success.",
+      "source_attribution": "Cem Kansu / Duolingo"
+    },
+    {
+      "name": "Investment Portfolio Approach to Resource Allocation",
+      "description": "Treating the balance between new product work and maintenance/incremental work as an investment portfolio with different allocations based on product maturity",
+      "application": "Mature teams might use 50/50 split, while early-stage teams use 90/10 favoring new features over incremental improvements",
+      "evidence": "Our general philosophy is treating balancing resources between new work vs. incremental work as an investment portfolio. Depending on the stage the product team is in and what they are working on, the diversification of this portfolio will look different.",
+      "source_attribution": "Cem Kansu / Duolingo"
+    },
+    {
+      "name": "Staged Product Review Process",
+      "description": "Four-stage review process: One-pager (early feedback), 1.5-pager (direction choice), Spec (final approval), and Prototype (experience feedback)",
+      "application": "Teams choose which stages to go through based on project complexity and need for stakeholder input",
+      "evidence": "Product reviews can happen at different stages of the product life cycle, and we have different types of product review discussions depending on the stage of the project",
+      "source_attribution": "Duolingo product review process"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Mission-driven decision making constrains product choices in favor of accessibility",
+      "reasoning": "Duolingo's mission to make education universally available drives specific product decisions like not charging for learning content, which prioritizes accessibility over revenue maximization",
+      "context": "Product teams at mission-driven companies need clear principles to guide tradeoffs",
+      "evidence": "Our mission is at the heart of how we make product decisions. We are here to develop the world's best education and make it universally available. For example, we don't charge for learning content so that Duolingo can remain accessible to learners worldwide.",
+      "applicability": "Mission-driven consumer products, especially in education and social impact sectors"
+    },
+    {
+      "insight": "Fun and gamification are essential for products requiring sustained user engagement",
+      "reasoning": "Language learning requires thousands of hours of effort, making traditional utility insufficient - products must be inherently enjoyable to maintain long-term engagement",
+      "context": "Products that require significant time investment and behavioral change from users",
+      "evidence": "Learning a language is hard, and reaching fluency takes thousands of hours of work. We have to build fun and gamified learning experiences in order for our products to be sticky, so learners will have fun spending time with our products and be more likely to reach their learning goals.",
+      "applicability": "Educational products, fitness apps, habit-forming products, any product requiring sustained user engagement"
+    },
+    {
+      "insight": "Product teams should structure differently based on measurability of success",
+      "reasoning": "Some product areas have clear metrics while others solve problems that can't be easily quantified, requiring different team structures and success measurement approaches",
+      "context": "Organizational design for product teams working on different types of problems",
+      "evidence": "Obviously it's harder to measure success with feature-based teams, but we've learned to work with that. We use a combination of qualitative and quantitative signals to see if we are tracking toward success",
+      "applicability": "Product organizations with diverse portfolio of features and problems to solve"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Comprehensive A/B testing at scale",
+      "details": "Duolingo runs more than 200 A/B tests simultaneously, with every product change being tested as an experiment first",
+      "evidence": "Every product change is first tested as an A/B experiment. We have more than 200 A/B tests running at any given time, and our product teams are experts in experimentation and data analysis.",
+      "metrics_mentioned": [
+        "200+ A/B tests running simultaneously"
+      ]
+    },
+    {
+      "topic": "Long-term holdout experiments for social features",
+      "details": "For features with long-term effects like social features, they use holdout experiments lasting more than 3 months with majority in experiment condition and small control group",
+      "evidence": "Results from long-term holdout experiments, where we launch the experiment condition to the majority of our users and hold a small percentage in the control condition for a long time (more than three months). Social features have long-term effects, since it takes time for learners to add friends and have meaningful interactions.",
+      "metrics_mentioned": [
+        "3+ months",
+        "small percentage in control"
+      ]
+    },
+    {
+      "topic": "Current User Retention (CURR) as key growth metric",
+      "details": "Duolingo uses CURR as a primary metric owned by the Retention team, which heavily influences DAUs",
+      "evidence": "The Retention team owns the metric current user retention (CURR) and is part of the Growth area. The Growth area owns the metric of DAUs, which is heavily influenced by CURR.",
+      "metrics_mentioned": [
+        "CURR (current user retention)",
+        "DAUs (Daily Active Users)"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Shared leadership reduces individual burden and combines complementary skills",
+      "context": "Evolution from single engineering leads to co-lead structure with PMs and engineers",
+      "evidence": "Division of leadership responsibilities made it easier to run a team. Having co-leads enabled them to split responsibilities and reduce the time invested to lead a high-performing team.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Product leaders should regularly use their own products to understand user experience",
+      "context": "Duolingo product team members maintain long daily usage streaks",
+      "evidence": "We use Duolingo every day. In order for us to understand what our learners experience when they use our features, we use our own products daily. It's pretty cool to have long streaks on Duolingo on the product team.",
+      "level": "general"
+    },
+    {
+      "lesson": "New PMs should observe decision-making processes to learn company-specific approaches",
+      "context": "Onboarding process for new product managers at Duolingo",
+      "evidence": "In fact, we encourage new PMs and product designers to watch at least 10 product reviews when they join Duolingo because we believe it's a great way to understand how Duolingo makes product decisions.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Hierarchical OKR Planning with Team Autonomy",
+      "description": "Three-week quarterly OKR process where teams draft first, then areas consolidate, then senior leadership reviews, maintaining autonomy while ensuring alignment",
+      "evidence": "We believe in giving latitude to product teams to do what they think is right and empowering PMs to set their own strategy. Having this two-step OKR process with area and team OKRs helped us have clear alignment on team priorities while giving autonomy to teams.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Product Ops Ownership of Review Processes",
+      "description": "Dedicated Product Ops team takes ownership of standardizing and running product review meetings, improving decision quality and consistency",
+      "evidence": "About a year ago, Product Ops stepped in to own the product review process, and that has been transformational. We've standardized a lot of best practices: simplified our spec templates, standardized how things are presented, improved how the meeting itself runs, and started analyzing the quality of the decisions made in product review.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Weekly Release Cadence for Planning",
+      "description": "Teams plan work around weekly mobile app releases, using release dates as planning anchors for feature development timelines",
+      "evidence": "We release a new version of our mobile apps on a weekly basis, so teams generally use app release dates to plan their work. For example, when a product team is working on a feature and they estimate the work to take three weeks, they plan for that feature to go into the app release three weeks from today.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Do more with less design philosophy",
+      "description": "Minimalist approach putting minimal elements on screen to achieve core functionality and nothing more",
+      "evidence": "For example, one of our product principles is 'do more with less,' which means we put a minimal amount of elements on a screen to achieve the core functionality of that screen, and nothing more."
+    },
+    {
+      "principle": "Simple, fun, and intuitive design language",
+      "description": "Duolingo maintains a specific design aesthetic that balances simplicity with engagement to support educational goals",
+      "evidence": "Duolingo has a very specific design language: it's simple, fun, and intuitive... The product team understands what makes a great user experience on Duolingo and applies it to the features they build."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Feature-based teams without clear metrics can still be effective using qualitative signals and long-term holdout experiments",
+    "Co-leadership structure is more effective than single leaders for product teams",
+    "Product review meetings should be open for anyone to observe",
+    "New employees should watch 10+ decision-making meetings as part of onboarding",
+    "Teams should have quarterly 'grease weeks' dedicated entirely to bug fixes"
+  ],
+  "actionable_takeaways": [
+    "Implement co-lead structure for product teams with PM and Engineering leads sharing responsibilities",
+    "Create staged product review process with one-pagers, specs, and prototypes",
+    "Use investment portfolio thinking to allocate resources between new features and maintenance",
+    "Run quarterly 'grease weeks' dedicated to addressing technical debt and bugs",
+    "Have new team members observe 10+ product decision meetings during onboarding",
+    "Make product review meetings open to observers company-wide",
+    "Use weekly release cadences as planning anchors for feature development",
+    "Implement dogfooding culture where all employees use internal builds before public release",
+    "Structure teams as either metric-based or feature-based depending on measurability of success",
+    "Limit OKR planning cycles to 3 weeks total to balance planning with execution time"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Duolingo's growth model blog post",
+      "context": "Referenced as further reading on how Duolingo measures and drives growth"
+    },
+    {
+      "title": "Duolingo's experimentation methodology blog post",
+      "context": "Referenced as further reading on their A/B testing approach"
+    },
+    {
+      "title": "Kahoot",
+      "context": "Tool used for creating trivia parties and team celebrations"
+    },
+    {
+      "title": "GPT-4",
+      "context": "Emerging tool used by product teams for content generation, document summarization, and creative presentations"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-duolingo-builds-product",
+    "input_tokens": 7542,
+    "output_tokens": 3214,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

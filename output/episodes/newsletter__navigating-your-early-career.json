@@ -1,0 +1,131 @@
+{
+  "episode_title": "Navigating your early career",
+  "episode_date": "2020-08-11",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "career development",
+      "growth"
+    ],
+    "background": "Former growth PM at Airbnb who transitioned to newsletter writing and product advising. Started as an engineer, founded a startup, then joined Airbnb before launching his newsletter."
+  },
+  "core_topics": [
+    "Early career navigation",
+    "Career planning vs following interests",
+    "Learning and skill development",
+    "Job transition timing",
+    "Working with great people",
+    "Resume optimization"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three-Circle Career Framework",
+      "description": "A Venn diagram approach to career decisions based on the intersection of what you enjoy, what you're good at, and what creates value for others",
+      "application": "Use as a north star when evaluating career opportunities - look for roles that combine all three elements",
+      "evidence": "When I consider career opportunities, I always come back to this Venn diagram: [shows intersection of enjoy, good at, creates value]",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Energy-Based Career Navigation",
+      "description": "Making career decisions based on activities that give you energy versus those that drain it",
+      "application": "Strive to do more of the things that give you energy, and less of the things that sap it. Over time, you'll gravitate towards the right work",
+      "evidence": "strive to do more of the things that give you energy, and less of the things that sap it. Over time, you'll gravitate towards the right work",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Connecting the Dots Backward",
+      "description": "You can't plan career paths looking forward, only understand them looking backward by following interests and trusting they will connect",
+      "application": "Follow your interests and trust that the experiences will build on each other, even if you can't see how initially",
+      "evidence": "You can't connect the dots looking forward; you can only connect them looking backward. So you have to trust that the dots will somehow connect in your future",
+      "source_attribution": "Steve Jobs"
+    }
+  ],
+  "product_strategy_insights": [],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Don't over-optimize for resume checkboxes",
+      "context": "Early career decisions driven by need to check boxes like top school, manager title, unicorn startup, fancy title",
+      "evidence": "Many of our career decisions early on are driven by a need to check checkboxes: ✔️ Go to a top school ✔️ Become a manager ✔️ Work at a unicorn startup ✔️ Get a fancy title ✔️ Start a company",
+      "level": "general"
+    },
+    {
+      "lesson": "Passion follows hard work, not the other way around",
+      "context": "Career advice about following your passion",
+      "evidence": "Passion is not something you follow. It's something that will follow you as you put in the hard work to become valuable to the world",
+      "level": "general"
+    },
+    {
+      "lesson": "Shake things up when you're comfortable too long",
+      "context": "Lenny's experience staying 9 years at first job and 7 years at second job",
+      "evidence": "I got a bit too comfy and stuck around too long. And when I think about the most pivotal moments in my career, they always came at the end of these long stretches",
+      "level": "general"
+    },
+    {
+      "lesson": "Work with great people - they significantly influence your trajectory",
+      "context": "Choosing jobs and companies based on people and culture",
+      "evidence": "Once your career begins, you'll spend more time with your co-workers than most anyone else in your life. As a result, these people will significantly influence the trajectory of your career",
+      "level": "general"
+    },
+    {
+      "lesson": "Never stop learning - good things happen when you learn for learning's sake",
+      "context": "Lenny getting his first job at 16 after taking an MCSE certification test",
+      "evidence": "This experience taught me that good things happen when you follow your interests and learn for learning's sake",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Don't over-optimize for resume building - the pressure to keep building your resume never ends",
+    "Passion is not something you follow, but something that follows you as you put in hard work",
+    "You can't plan career paths looking forward, only understand them looking backward"
+  ],
+  "actionable_takeaways": [
+    "Use the three-circle framework (enjoy + good at + creates value) when evaluating career opportunities",
+    "Do more things that give you energy and fewer things that drain it",
+    "When comfortable for too long, make a change - switch teams, roles, or companies",
+    "Research your future colleagues as much as the job details when choosing roles",
+    "Ask: Does this company attract people I want to work with and aspire to become?",
+    "Continue learning new skills even outside of work requirements"
+  ],
+  "recommended_resources": [
+    {
+      "title": "So Good They Can't Ignore You: Why Skills Trump Passion in the Quest for Work You Love by Cal Newport",
+      "context": "Recommended for further reading on career development"
+    },
+    {
+      "title": "How to Fail at Almost Everything and Still Win Big by Scott Adams",
+      "context": "Recommended for further reading on career development"
+    },
+    {
+      "title": "The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life by Mark Manson",
+      "context": "Recommended for further reading on career development"
+    },
+    {
+      "title": "Great at Work: The Hidden Habits of Top Performers by Morten T. Hansen",
+      "context": "Recommended for further reading on career development"
+    },
+    {
+      "title": "The 7 Habits of Highly Effective People by Stephen R. Covey",
+      "context": "Recommended for further reading on career development"
+    },
+    {
+      "title": "Steve Jobs' 2005 Stanford commencement speech",
+      "context": "Featured as inspiration for the week"
+    },
+    {
+      "title": "How to get rich by Naval",
+      "context": "Featured as inspiration for the week"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__navigating-your-early-career",
+    "input_tokens": 5694,
+    "output_tokens": 1712,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

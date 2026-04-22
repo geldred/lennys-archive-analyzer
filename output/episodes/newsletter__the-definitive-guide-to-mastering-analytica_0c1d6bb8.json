@@ -1,0 +1,183 @@
+{
+  "episode_title": "The definitive guide to mastering analytical thinking interviews",
+  "episode_date": "2025-07-01",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Ben Erez",
+    "role": "Full-time interview coach, former PM at Facebook and three startups, founder",
+    "expertise_areas": [
+      "Product management interviewing",
+      "Analytical thinking",
+      "Product strategy",
+      "Interview coaching"
+    ],
+    "background": "After a decade in product at Facebook, as the first PM at three different startups, and as a founder, Ben is now a full-time interview coach helping PMs land their dream roles. He teaches a top-rated course on PM interviewing and co-hosts Supra Insider podcast."
+  },
+  "core_topics": [
+    "Analytical thinking interviews",
+    "Product metrics frameworks",
+    "Goal-setting methodology",
+    "Interview preparation strategies",
+    "Tradeoff evaluation",
+    "Product strategy assessment",
+    "Debugging and estimation questions"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Five-Step Analytical Thinking Interview Framework",
+      "description": "A structured approach for analytical thinking interviews consisting of: 1) Assumptions and game plan, 2) Product rationale, 3) Metrics framework, 4) Goal-setting, 5) Tradeoff evaluation",
+      "application": "Use this linear flow to maximize chances of providing strong signals across all evaluation dimensions in a structured way during 35 minutes of actual working time",
+      "evidence": "Since the interviewer won't be looking for a 'correct' answer—rather, they're evaluating your thought process—I recommend approaching the interview with this linear flow to maximize your chances of providing strong signals",
+      "source_attribution": "Ben Erez"
+    },
+    {
+      "name": "Ecosystem-First Metrics Framework",
+      "description": "Structure metrics by identifying all ecosystem players, their value propositions, key actions they take, and track these through specific measurable behaviors",
+      "application": "Start by listing key players who derive value from the product ecosystem, identify their value proposition and required actions, then define metrics that track these actions with specific time frames",
+      "evidence": "Ecosystem value: Start by listing key players who derive value from the product ecosystem rather than jumping straight to metrics. For each ecosystem player, identify their value proposition for participating ('What's in it for me?') and the specific actions they must take to realize this value",
+      "source_attribution": "Ben Erez"
+    },
+    {
+      "name": "North Star Metric with Guardrails Pattern",
+      "description": "Define a primary metric that reflects value creation across ecosystem players and can grow indefinitely, paired with guardrail metrics that prevent unintentional damage to ecosystem health",
+      "application": "Choose a North Star metric that measures total volume of unifying action benefiting all players, then identify 1-2 ways NSM growth could damage ecosystem health and create specific guardrail metrics",
+      "evidence": "Define a North Star metric (NSM) that reflects value creation across ecosystem players and can grow indefinitely as the product succeeds... Call out the drawbacks of your NSM, identifying 1-2 ways that NSM growth could unintentionally damage ecosystem health",
+      "source_attribution": "Ben Erez"
+    },
+    {
+      "name": "Altitude Shift Goal-Setting",
+      "description": "Transition from company/product-level metrics (50,000-foot view) to specific team-level goals (ground level) by focusing on one ecosystem player and working backward from NSM contributions",
+      "application": "Pick one ecosystem player who can drive the most growth, map their user journey working backward from NSM events, identify friction points, score goals on impact and ability to influence within 3-6 months",
+      "evidence": "making an 'altitude shift' from company/product-level metrics to specific team-level goals... if your metrics section focuses on the 50,000-foot view of what constitutes a healthy ecosystem, then your goals section shows you can operate at ground level",
+      "source_attribution": "Ben Erez"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Approach interviews as games with clear rules rather than casual conversations",
+      "reasoning": "Interviewers are evaluating structured thought processes, not looking for correct answers. Having a clear game plan signals competence and allows interviewers to redirect if needed, preventing wasted time",
+      "context": "Opening minutes of analytical thinking interviews where candidates often struggle by jumping straight into solutions",
+      "evidence": "My advice is to approach the interview as a game with clear rules rather than a casual conversation... Interviewers love hearing this because it tells them you have a plan to generate the signals they need",
+      "applicability": "All analytical thinking interviews across tech companies"
+    },
+    {
+      "insight": "Product rationale must establish strategic foundation before metrics to avoid arbitrary-feeling recommendations",
+      "reasoning": "Without contextual grounding in product purpose, competitive positioning, and business alignment, metrics feel disconnected from actual business needs and strategic priorities",
+      "context": "Setting up the analytical framework before diving into specific measurements",
+      "evidence": "Without this contextual grounding, your metrics will feel arbitrary rather than aligned with the product's purpose and the business needs... Top candidates don't just describe a product's features but establish a compelling case for why it matters",
+      "applicability": "All product strategy discussions and metric definition exercises"
+    },
+    {
+      "insight": "Avoid averages and ratios as North Star metrics because they can show false positives during ecosystem decline",
+      "reasoning": "If your NSM increases while your ecosystem actually shrinks, you get misleading signals. Total volume metrics better reflect actual ecosystem health and growth",
+      "context": "Defining primary success metrics for products and teams",
+      "evidence": "Metric selection can also become problematic if you use averages or ratios as North Star metrics... if your NSM increases while your ecosystem actually shrinks, you're getting a false positive",
+      "applicability": "Product metrics definition at all company stages"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "North Star Metric Selection Criteria",
+      "details": "NSM should reflect value creation across ecosystem players, grow indefinitely as product succeeds, include specific time frames, and be implementable by data scientists. Examples: 'total streaming hours per week' for Spotify, 'total Reels watch time per week' for Instagram",
+      "evidence": "Define a North Star metric (NSM) that reflects value creation across ecosystem players and can grow indefinitely as the product succeeds. Make sure you include a time frame (e.g. 'weekly') with the NSM definition",
+      "metrics_mentioned": [
+        "total streaming hours per week",
+        "total Reels watch time per week",
+        "total completed deliveries per week"
+      ]
+    },
+    {
+      "topic": "Metric Specificity Requirements",
+      "details": "All metrics must be defined specifically enough for data scientists to implement immediately. Focus on 3-5 primary metrics per ecosystem player rather than trying to capture everything comprehensively",
+      "evidence": "If you can't describe your metric to a data scientist in a way that they could run a query with, it's not a useful metric. Always define metrics so specifically that someone could implement them tomorrow",
+      "metrics_mentioned": [
+        "3-5 primary metrics per ecosystem player"
+      ]
+    },
+    {
+      "topic": "Guardrail Metrics Strategy",
+      "details": "Identify specific ways North Star growth could damage ecosystem health and create targeted guardrail metrics. Examples include content quality metrics when optimizing watch time, retention rates when pursuing delivery volume",
+      "evidence": "Define guardrail metrics that specifically address the key drawbacks... Guardrail metrics prevent optimizing watch time at the expense of content quality or broad user adoption",
+      "metrics_mentioned": [
+        "content quality metrics",
+        "retention rates",
+        "profit margins"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Time management is critical in interviews - let your inner 'time cop' run the show",
+      "context": "45-minute analytical thinking interviews with only 35 minutes of actual working time",
+      "evidence": "Although an AT interview normally lasts 45 minutes, you'll have only about 35 minutes of actual working time after accounting for introductions and wrap-up questions. That might seem like plenty of time, but it flies by, so you'll want to let your inner 'time cop' run the show",
+      "level": "general"
+    },
+    {
+      "lesson": "Be decisive rather than hedging when making recommendations",
+      "context": "Tradeoff evaluation and goal-setting phases of interviews",
+      "evidence": "End with a clear decision rather than hedging between multiple options... Then clearly state your decision rather than hedging or dodging... And remember to be decisive!",
+      "level": "general"
+    },
+    {
+      "lesson": "Interview skills development translates directly to stronger job performance",
+      "context": "The broader value of structured analytical thinking beyond just interviews",
+      "evidence": "The analytical skills you develop by practicing this framework will benefit you beyond interviews! My students consistently tell me that their new interviewing muscle also makes them stronger in their current role",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Ecosystem Player Value Mapping",
+      "description": "Systematically identify all players who derive value from a product ecosystem, map their specific value propositions, and track the actions they must take to realize value",
+      "evidence": "Start by listing key players who derive value from the product ecosystem rather than jumping straight to metrics. For each ecosystem player, identify their value proposition for participating ('What's in it for me?') and the specific actions they must take to realize this value",
+      "stage": "general"
+    },
+    {
+      "pattern": "Mission-Metrics-Goals Throughline",
+      "description": "Create clear connection from company vision to product mission to specific metrics to team goals, ensuring all levels of strategy are aligned",
+      "evidence": "Create a concise, powerful mission statement that captures the product's core purpose... establish a clear throughline from company mission to product mission... connecting your rationale back to the company strategy, product maturity, product mission, and any relevant metrics",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Approach interviews as games with clear rules rather than casual conversations",
+    "Spend significant time on product rationale before jumping to metrics to avoid arbitrary-feeling recommendations",
+    "Avoid using averages or ratios as North Star metrics because they can show false positives during ecosystem decline",
+    "Reserve substantial time for tradeoff evaluation (10 minutes) rather than rushing through it"
+  ],
+  "actionable_takeaways": [
+    "Start interviews by stating assumptions to narrow scope and outlining your game plan for time allocation",
+    "Spend 2 minutes organizing thoughts before each major section (product rationale, metrics, goals, tradeoffs)",
+    "Define metrics specifically enough that a data scientist could implement them immediately",
+    "Choose one ecosystem player to focus goals on rather than trying to address all players simultaneously",
+    "Practice with friends by walking through frameworks and asking them to repeat back your key points",
+    "Use the provided template to work through multiple practice questions before real interviews",
+    "Map user journeys working backward from North Star metric events to identify friction points",
+    "Score potential goals on both impact on NSM and team's ability to influence within 3-6 months"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Analytical Thinking Interview Template (Google Sheets)",
+      "context": "Practice template created by Ben Erez for working through multiple analytical thinking questions"
+    },
+    {
+      "title": "PM Interview Bootcamp with AI Copilot course",
+      "context": "Ben's top-rated Maven course with code 'LENNYSLIST' for $100 off"
+    },
+    {
+      "title": "Lewis Lin's PM Question Bank",
+      "context": "Recommended as the best PM interview question bank, updated daily"
+    },
+    {
+      "title": "Free 30-minute lightning lesson on using AI for interview practice",
+      "context": "July 9th session hosted by Ben Erez showing how to use AI to practice analytical thinking interviews"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__the-definitive-guide-to-mastering-analytica_0c1d6bb8",
+    "input_tokens": 8678,
+    "output_tokens": 2953,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

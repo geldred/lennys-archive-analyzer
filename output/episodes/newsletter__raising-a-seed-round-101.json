@@ -1,0 +1,172 @@
+{
+  "episode_title": "Raising a seed round 101",
+  "episode_date": "2024-09-17",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Terrence Rohan (Otherwise Fund), Jack Altman (Alt Capital), plus 13 successful founders",
+    "expertise_areas": [
+      "seed investing",
+      "venture capital",
+      "startup fundraising",
+      "company building"
+    ],
+    "background": "Terrence and Jack have collectively been involved with over 1,000 seed rounds. Terrence previously managed seed practice at Index Ventures, backing companies like Figma, Notion, Vanta. Jack founded Alt Capital and previously founded/CEO'd Lattice. The guide also includes insights from founders who collectively raised nearly $9 billion."
+  },
+  "core_topics": [
+    "Seed fundraising fundamentals",
+    "Fundraising strategy and tactics",
+    "Investor selection and evaluation",
+    "Valuation and dilution management",
+    "Round composition and timing",
+    "Fundraising process optimization",
+    "Post-raise considerations"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "24-36 Month Runway Formula",
+      "description": "A framework for determining how much to raise based on runway needs with buffer",
+      "application": "Aim for 24-36 months of runway building in a 25% buffer for unexpected events",
+      "evidence": "A simple formula is to aim for a 24- to 36-month runway, building in a 25% buffer. Why 24 to 36 months? Generally, this is the right amount of time because it tends to be about how long it takes to hit product-market fit",
+      "source_attribution": "Terrence Rohan and Jack Altman"
+    },
+    {
+      "name": "FOMO Creation Framework",
+      "description": "Strategic approach to maximize fundraising success by creating fear of missing out among investors",
+      "application": "Compress timeline, speak to many investors simultaneously, build social proof through early commitments",
+      "evidence": "The most surefire to get a yes from many investors is to get a yes from other investors. In short, you have to create FOMO among investors",
+      "source_attribution": "Terrence Rohan and Jack Altman"
+    },
+    {
+      "name": "Three Pillars of VC Readiness",
+      "description": "Framework for determining if you're ready to raise venture capital",
+      "application": "Evaluate scale ambition, dilution tolerance, and funding necessity before pursuing VC",
+      "evidence": "You should pursue raising a seed round if you have conviction on the following points: 1. Scale: You want to build a massive company 2. Dilution: You are OK with selling off approximately 10% to 20% of your company 3. Funding: You believe raising outside capital will have concrete upsides",
+      "source_attribution": "Terrence Rohan and Jack Altman"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Building great product trumps fundraising tactics",
+      "reasoning": "Energy allocation matters, and focusing on product development over fundraising can be more effective since great products naturally attract investors and networks",
+      "context": "Founders often over-optimize fundraising tactics at the expense of product development",
+      "evidence": "You can decide your energy allocation between selling/socializing vs. building. At least for Notion, I believe if you built something great, the network will come and the investors will say yes. So we spent most of ours on the latter",
+      "applicability": "All stages, but particularly relevant for technical founders with strong product conviction"
+    },
+    {
+      "insight": "Customer validation must be quantitative and realistic",
+      "reasoning": "Vague positive feedback isn't sufficient - you need specific conversion rates and willingness to pay from realistic customer interactions",
+      "context": "Many founders mistake polite interest for genuine demand",
+      "evidence": "Speak with buyers (100+ in the consumer space, 30+ in SMB, 10+ in enterprise) to deeply understand their pain point, and offer them your solution in the most realistic way possible (a prototype is better than a pitch deck) and name a price. You're looking for at least 40% of 'wow!' and 'when can I get this?'",
+      "applicability": "Pre-seed and seed stage companies validating product-market fit"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Typical seed round benchmarks",
+      "details": "Current market standards for seed rounds including size, valuation, and dilution",
+      "evidence": "Most seed rounds now are around $2M to $4M. As of today, a typical post-money valuation will be around $20M (in the San Francisco Bay Area). It is typical to sell around 15% equity in a seed round",
+      "metrics_mentioned": [
+        "$2M-$4M round size",
+        "$20M post-money valuation",
+        "15% equity dilution",
+        "23 months median time from seed to Series A"
+      ]
+    },
+    {
+      "topic": "Dilution targets through Series A",
+      "details": "Framework for managing total dilution across early funding rounds",
+      "evidence": "As a rule of thumb in the early stage, it's ideal if you can get through your series A with less than 40% dilution from investors. You'll also incur a typical 10% to 15% of additional dilution from your ESOP",
+      "metrics_mentioned": [
+        "<40% investor dilution target",
+        "10-15% ESOP dilution",
+        "50-55% total dilution"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Optimize for helpful investors over terms",
+      "context": "Founders often over-optimize on valuation and terms rather than investor value-add",
+      "evidence": "My top advice to founders is to try to optimize their rounds to get the most helpful investors involved early, and to worry less about optimizing the price and other terms of the round",
+      "level": "founder"
+    },
+    {
+      "lesson": "Treat fundraising as relationship building, not transaction optimization",
+      "context": "Long-term perspective on investor relationships yields better outcomes",
+      "evidence": "Treat this as the start of a very long-term relationship, not a one-off transaction or optimization puzzle. Find people you love spending time with and want to learn from over time",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Start small to build social proof",
+      "description": "Begin with smaller angel checks to create momentum before approaching larger lead investors",
+      "evidence": "You don't need a lead investor to start taking on capital in a seed round. In fact, it is often better to open a SAFE at reasonable valuation and start collecting the checks of smaller angels while you are having conversations with larger funds",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Investor vetting as hiring analogy",
+      "description": "Treat investor selection with the same rigor as hiring key employees since you can't fire investors",
+      "evidence": "A good approach is to think about choosing investors like you'd think about hiring an employee who you can never fire. Don't just accept a check from anyone",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Substance over visual polish in pitch materials",
+      "description": "Focus on compelling content and clear thinking rather than beautiful design",
+      "evidence": "But craft doesn't have to mean visual finesse. It's more important for the deck to be substantive than beautiful. Airbnb's seed deck is a good example"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Raising money too early teaches bad habits - spending rather than earning skills",
+    "Mystery is more seductive than transparency when discussing other investors",
+    "Announcing funding rounds can be counterproductive by alerting competition",
+    "Verbal commits don't count - you need actual term sheets",
+    "It's often better to start with smaller angels rather than immediately seeking lead investors"
+  ],
+  "actionable_takeaways": [
+    "Use the 24-36 month runway formula with 25% buffer to determine raise amount",
+    "Research investors on Crunchbase before outreach, focusing on similar companies they've backed",
+    "Compress fundraising timeline into 2-3 week window to create scarcity and FOMO",
+    "Get warm introductions from portfolio founders or successful operators, not other service providers",
+    "Practice pitch extensively before meeting with target investors",
+    "Start collecting small angel checks while talking to larger funds",
+    "Ask directly 'Are you interested in investing?' to get clear yes/no quickly",
+    "Reference check investors by talking to their portfolio founders",
+    "Plan downside scenarios before starting fundraise process"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Crunchbase Pro (20% discount with code LENNY20)",
+      "context": "Most comprehensive resource for finding and researching investors"
+    },
+    {
+      "title": "Sample fundraising timeline spreadsheet",
+      "context": "Template for planning 2-3 week fundraising process"
+    },
+    {
+      "title": "Investor research tracking spreadsheet",
+      "context": "Tool for organizing investor outreach and research"
+    },
+    {
+      "title": "Sequoia pitch deck template",
+      "context": "High-quality template for seed stage presentations"
+    },
+    {
+      "title": "Y Combinator pitch deck guide",
+      "context": "YC's framework for building effective seed presentations"
+    },
+    {
+      "title": "Rippling Series A memo",
+      "context": "Gold standard example of investment memo writing"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__raising-a-seed-round-101",
+    "input_tokens": 9187,
+    "output_tokens": 2395,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

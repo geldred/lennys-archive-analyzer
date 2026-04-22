@@ -1,0 +1,146 @@
+{
+  "episode_title": "Preparing for a PM interview",
+  "episode_date": "2022-04-19",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "hiring",
+      "career development"
+    ],
+    "background": "Former growth PM at Airbnb, now runs popular product management newsletter and advises companies on product and growth. Has interviewed hundreds of PMs over his career."
+  },
+  "core_topics": [
+    "PM interview preparation",
+    "Interview frameworks and methodologies",
+    "Product management skills assessment",
+    "Mock interview practice",
+    "Company and product research strategies"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three-Part PM Interview Preparation Framework",
+      "description": "A structured approach dividing interview prep into Research, Practice, and Study phases",
+      "application": "Used to systematically prepare for PM interviews by first researching the company/product, then practicing with real people, and finally studying frameworks and core skills",
+      "evidence": "Broadly, there are three parts to the preparation process: 1. Research 2. Practice 3. Study",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "CIRCLES Method",
+      "description": "Framework for approaching product design questions in interviews",
+      "application": "Used to structure answers to product design interview questions",
+      "evidence": "CIRCLES, for product design questions",
+      "source_attribution": "ProductPlan"
+    },
+    {
+      "name": "STAR Method",
+      "description": "Framework for answering behavioral interview questions",
+      "application": "Used to structure responses to behavioral questions by covering Situation, Task, Action, Result",
+      "evidence": "STAR and DIGS, for behavioral questions",
+      "source_attribution": "General interview methodology"
+    },
+    {
+      "name": "AARM Method",
+      "description": "Framework for selecting metrics for products",
+      "application": "Used when asked to pick or define metrics for a product in interviews",
+      "evidence": "AARM, for picking a metric for a product",
+      "source_attribution": "Lewis Lin"
+    },
+    {
+      "name": "Broad Then Deep Approach",
+      "description": "Strategy for tackling any interview question by starting with a high-level overview then drilling into specifics",
+      "application": "Applied to any type of interview question to provide structured, comprehensive answers",
+      "evidence": "Broad then deep, for any question",
+      "source_attribution": "Exponent"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Interview preparation can significantly improve performance even with minimal time investment",
+      "reasoning": "Interviewing requires different skills than doing the actual job, and preparation helps candidates navigate the artificial constraints of the interview format",
+      "context": "Many candidates underestimate the value of interview preparation, thinking their experience alone will carry them",
+      "evidence": "Preparing gives you a big leg up, even if you spend just a few hours. A little prep helps you nail common questions, build frameworks for confronting unexpected questions, and gets your mind into the interviewing game (which is very different from doing the job itself).",
+      "applicability": "All PM interview candidates regardless of experience level"
+    },
+    {
+      "insight": "Using the actual product is essential for credible interview performance",
+      "reasoning": "Direct product experience allows candidates to form informed opinions and demonstrate genuine interest and analytical thinking",
+      "context": "Many candidates interview without having deeply explored the product they'd be working on",
+      "evidence": "Use the product. Form an opinion about what could be improved, what you'd prioritize if you were in charge, and where the product might go in the future.",
+      "applicability": "All PM candidates, especially those interviewing at product companies"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Identifying company interview focus areas",
+      "details": "Companies typically assess PMs across six key skill areas, with different emphasis depending on the role and company",
+      "evidence": "Identify the typical question structure, and the skill sets the company seems to care most about, e.g.: Product design/sense, Execution, Strategy, Leadership/behavioral, Analytical skills, Technical skills",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Practice with real people is more valuable than studying theory",
+      "context": "Many candidates over-invest in reading about interviews rather than actually practicing",
+      "evidence": "Nothing will better help you prepare for an interview than actually doing interviews. Instead of reading about interviewing, start practicing with real people. I put this section above 'Study' because too many people spend their time studying and not doing.",
+      "level": "general"
+    },
+    {
+      "lesson": "Prepare specific stories for common behavioral questions",
+      "context": "Behavioral questions are predictable and candidates should have polished stories ready",
+      "evidence": "Prepare stories and answers to common interview questions: Walk me through your resume. Why are you excited about this role? What's your biggest weakness? What's your favorite product and why?",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Interview skills are different from job skills - being good at interviews doesn't necessarily mean you'll be good at the job",
+    "Practice should come before study - too many people over-invest in reading and under-invest in actual practice"
+  ],
+  "actionable_takeaways": [
+    "Use the product you're interviewing for and form opinions about improvements",
+    "Research the company's mission, recent launches, and competitors",
+    "Find PMs to do mock interviews with through peer groups or coaching services",
+    "Watch mock interview videos and pause to answer questions yourself",
+    "Learn the CIRCLES, STAR, AARM, and RICE frameworks",
+    "Read 'Cracking the PM Interview' and 'Decode and Conquer'",
+    "Prepare polished stories for 9 common behavioral interview questions",
+    "Review interview questions on Glassdoor, Exponent, and PMExercises for your target company"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Cracking the PM Interview",
+      "context": "One of the two most popular books on PM interviewing recommended by Lenny"
+    },
+    {
+      "title": "Decode and Conquer",
+      "context": "One of the two most popular books on PM interviewing recommended by Lenny"
+    },
+    {
+      "title": "Exponent",
+      "context": "Platform for practice interviews, mock interview videos, and coaching"
+    },
+    {
+      "title": "PMExercises",
+      "context": "Resource for interview questions, practice, and coaching"
+    },
+    {
+      "title": "IGotAnOffer",
+      "context": "Platform for technical mock interviews and coaching"
+    },
+    {
+      "title": "Ruthless prioritization by Brandon Chu",
+      "context": "Core reading for understanding PM prioritization skills"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__preparing-for-a-pm-interview",
+    "input_tokens": 3798,
+    "output_tokens": 1788,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

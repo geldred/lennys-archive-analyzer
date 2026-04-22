@@ -1,0 +1,169 @@
+{
+  "episode_title": "What working at Figma taught me about customer obsession",
+  "episode_date": "2023-06-02",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Sho Kuwamoto",
+    "role": "VP of Product at Figma, former first product leader",
+    "expertise_areas": [
+      "product management",
+      "design tools",
+      "customer obsession",
+      "product culture",
+      "user experience"
+    ],
+    "background": "First product leader at Figma who helped shape the company's product and culture for seven years as VP of Product leading the editor experience. Previously worked at Macromedia, Adobe, and Medium building design and creative tools."
+  },
+  "core_topics": [
+    "Customer obsession culture",
+    "Service-oriented product mindset",
+    "Product feel and user experience",
+    "Customer support as competitive advantage",
+    "Product-led growth strategies",
+    "Building beloved products",
+    "Early-stage product development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Service-Oriented Product Mindset",
+      "description": "Thinking of software development as literally providing a service to people, like running a hotel or restaurant, where the product is just a tool to solve user problems rather than the ultimate goal",
+      "application": "Prioritize customer experience over internal business metrics, invert traditional 'jobs to be done' frameworks to put user needs first",
+      "evidence": "I imagine that Figma is a hotel or a restaurant, and our customers are our guests. It's taking the term 'Software as a Service' (SaaS) and breaking it down, word by word, as if we are literally providing a service to people.",
+      "source_attribution": "Sho Kuwamoto"
+    },
+    {
+      "name": "Customer Support as Everyone's Job",
+      "description": "Making customer support a core responsibility for all team members, not just dedicated support staff, to maintain direct customer connection",
+      "application": "Have designers and developers respond directly to customers, spend up to 20% of engineering time on customer support, use support as product development intelligence",
+      "evidence": "Customer support is everyone's job. Even after we hired a dedicated support team, our designers and developers continued to respond directly to customers in our support channel.",
+      "source_attribution": "Figma team culture"
+    },
+    {
+      "name": "Three-Step Customer Problem Resolution",
+      "description": "Simple rhythm for handling customer issues that turns support into product development insight",
+      "application": "For every customer issue: (1) understand the problem, (2) unblock the customer immediately, (3) change the product to prevent others from hitting the same issue",
+      "evidence": "Our rhythm was simple: (1) understand the customer's problem, (2) unblock the customer by giving them immediate support, and (3) if needed, change the product so that other customers don't run into the same problem.",
+      "source_attribution": "Figma team process"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Customer velocity perception matters more than engineering velocity",
+      "reasoning": "When engineers spend time on customer support, it seems like it should slow product development, but customers judge velocity based on how quickly you solve their important problems, not lines of code written",
+      "context": "Early-stage product development where customer trust and satisfaction are critical",
+      "evidence": "Your users don't judge your velocity based on how many lines of code you write. They judge you based on how quickly you do the things that matter.",
+      "applicability": "Early-stage products, B2B tools, products requiring high user engagement"
+    },
+    {
+      "insight": "Focus on end-user happiness over everything else in design tools",
+      "reasoning": "In design tools, customers make decisions based on how tools 'feel' rather than rational feature comparisons, similar to musicians choosing instruments",
+      "context": "Product-led growth strategies for creative and productivity tools",
+      "evidence": "When you talk to designers about their preferred tools, they start talking about how things 'feel.' It's almost like talking to a musician about their favorite instrument.",
+      "applicability": "Design tools, creative software, high-frequency use products"
+    },
+    {
+      "insight": "Ship with limited but polished features rather than comprehensive but mediocre ones",
+      "reasoning": "Starting with something that feels bad creates a credibility problem requiring most effort to convince people you're 'not bad anymore', while polished limited features build trust for future development",
+      "context": "Product launch strategy and feature prioritization",
+      "evidence": "if we had started with something that felt bad—even with all the right features—we would've started with a credibility problem. We would've had to then spend the majority of our time convincing people that we weren't bad anymore.",
+      "applicability": "Product launches, especially in competitive markets with established players"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Product feel as PLG driver",
+      "details": "The 'feeling' of software is vital for product-led growth because people respond instinctively to how something feels and you can't fake it",
+      "evidence": "It's my belief that the feel of software is vital to adoption, especially when you are going for product-led growth. People respond instinctively to how something feels, and you can't fake it.",
+      "metrics_mentioned": [
+        "60 frames per second performance target"
+      ]
+    },
+    {
+      "topic": "Figma's exceptional business metrics",
+      "details": "Figma demonstrates exceptional growth and retention metrics that exemplify successful product-led growth",
+      "evidence": "net dollar retention of over 150%, gross margins of 90%, generating $400m+ in ARR, and, 10 years in, still growing more than 2x year over year",
+      "metrics_mentioned": [
+        "150%+ net dollar retention",
+        "90% gross margins",
+        "$400m+ ARR",
+        "2x+ year over year growth"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Embrace when your boss cares more about customers than you do",
+      "context": "Early experience at Figma when CEO Dylan Field insisted on immediately fixing a bug affecting only ~10 stealth mode users",
+      "evidence": "I liked that my boss cared more about customers than I did, which had never happened before.",
+      "level": "general"
+    },
+    {
+      "lesson": "Constant struggle to maintain customer perspective over internal perspective",
+      "context": "As companies grow, it becomes tempting to prioritize internal concerns over customer needs",
+      "evidence": "I personally find that it's a constant struggle to keep the customer in mind over my own perspective.",
+      "level": "VP/executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Early customer intimacy through shared experience",
+      "description": "Creating a feeling of building the product together with early users through intensive support interaction, like being in a giant private chat group",
+      "evidence": "We would go back and forth with our beta users so much that it was like being in a giant private chat group, talking about this experiment called Figma that we were all building together.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Extreme customer care culture",
+      "description": "Going to extraordinary lengths to help customers, including driving hours to visit customers with technical issues and weekend support for important projects",
+      "evidence": "We would do things like drive an hour to go visit a customer who was having performance issues on their computer that didn't show up on ours. Or we would respond and chat with someone over the weekend if they were working on an important project.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Performance as fundamental to product feel",
+      "description": "Maintaining 60fps performance target for real-time editing to ensure the tool feels responsive and professional",
+      "evidence": "Performance—We measure how fast we are able to display changes as the user edits the document. We try to hold ourselves to a bar of 60 frames per second whenever we can."
+    },
+    {
+      "principle": "Familiarity through respecting user muscle memory",
+      "description": "Design tools must accommodate existing keyboard shortcuts and behaviors that users expect from years of using other tools",
+      "evidence": "Design tools have a long history of keyboard shortcuts and muscle memory. For example, certain modifier keys affect how objects get resized, and there is certain behavior that users expect."
+    },
+    {
+      "principle": "Consistency through internal rule systems",
+      "description": "Complex products need internal rules that make the tool predictable even when users can't articulate what those rules are",
+      "evidence": "We have an internal set of rules for how everything operates, and these rules help people feel like the tool is predictable, even when they can't quite put their finger on what those rules are."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Having engineers spend 20% of their time on customer support actually makes development feel faster, not slower",
+    "Cut multiplayer (a key differentiating feature) from initial Figma launch to focus on core tool feel",
+    "Customer problems should be your problems - their weekend emergencies become your weekend work",
+    "In design tools, 'feel' matters more than feature completeness for adoption"
+  ],
+  "actionable_takeaways": [
+    "Encourage all team members (especially engineers and designers) to engage directly with customer support",
+    "Implement the three-step process: understand customer problem, unblock immediately, fix product to prevent recurrence",
+    "Measure and optimize for 60fps performance in interactive applications",
+    "Research existing user expectations and muscle memory patterns before building new interactions",
+    "Ask customers directly if they like using your product, and dig deep into 'it feels clunky' feedback",
+    "Show customer reaction videos to convince stakeholders of the importance of product feel",
+    "Think of your role as a host inviting users into your application for a wonderful experience"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Config (Figma's annual design conference)",
+      "context": "Mentioned by Sho as an upcoming event featuring product and design leaders"
+    },
+    {
+      "title": "Okta's Businesses at Work 2023 report",
+      "context": "Referenced as source for Figma being #1 fastest-growing enterprise software product"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__what-working-at-figma-taught-me-about-custo_59ef06d8",
+    "input_tokens": 6127,
+    "output_tokens": 2514,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

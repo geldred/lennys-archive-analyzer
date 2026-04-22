@@ -1,0 +1,163 @@
+{
+  "episode_title": "What is a good growth rate",
+  "episode_date": "2022-04-26",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Two dozen top-tier venture capital investors",
+    "expertise_areas": [
+      "venture capital",
+      "startup growth",
+      "B2B SaaS",
+      "consumer products",
+      "investment benchmarks"
+    ],
+    "background": "Representatives from leading VC firms including a16z, Sequoia, Lightspeed, Greylock, Founders Fund, and others, providing collective insights on growth rate expectations across different business stages and funding rounds"
+  },
+  "core_topics": [
+    "Growth rate benchmarks by business stage",
+    "Investor expectations for B2B vs consumer businesses",
+    "ARR ramp velocity for early-stage companies",
+    "Engagement and retention metrics for consumer products",
+    "Triple-triple-double-double growth framework",
+    "Quality of growth vs absolute growth rates",
+    "Alternative success metrics beyond revenue growth"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Triple-Triple-Double-Double-Double Framework",
+      "description": "A growth rate benchmark where companies should triple revenue for two years, then double for three years after reaching $1M ARR",
+      "application": "Used to evaluate B2B SaaS companies: 1M to 3M to 9M to 18M to 36M ARR progression",
+      "evidence": "Classic top-level growth for Tier 1 ventures investors is 3x, 3x, 2x, 2x, 2x after 1M in revenue, so 1M to 3M to 9M to 18M to 36M, etc.",
+      "source_attribution": "Industry standard framework mentioned by Jonathan Golden (NEA) and Nina Achadjian (Index)"
+    },
+    {
+      "name": "Time-to-$1M-ARR Velocity Metric",
+      "description": "Measures how quickly B2B companies reach $1M ARR after going live, rather than focusing on month-over-month percentages with small bases",
+      "application": "Start the growth clock at general availability launch; aim for $1M ARR within 12 months (good) or 9 months (great)",
+      "evidence": "You start the growth clock the month you go GA... Generally, 0 to $1m ARR in 12mo or shorter is great",
+      "source_attribution": "John Luttig (Founders Fund) and Sandhya Hegde (Unusual Ventures)"
+    },
+    {
+      "name": "Consumer Engagement Trinity",
+      "description": "For consumer businesses, prioritize engagement, retention, and virality over revenue growth in early stages",
+      "application": "Look for >50% DAU/MAU or >50% D30 retention, organic growth over paid acquisition, and strong K-factor for viral products",
+      "evidence": "For consumer, I focus on engagement and retention first and foremost. >50% DAU/MAU or >50% D30 retention is excellent",
+      "source_attribution": "Mike Vernal (Sequoia) and Andrew Chen/Olivia Moore (a16z)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Revenue growth is an output metric, not an input - focus on underlying drivers first",
+      "reasoning": "Growth rates reflect customer love and acquisition efficiency. Without strong retention and product-market fit, growth numbers are misleading and unsustainable",
+      "context": "Early-stage companies often chase growth numbers before establishing solid fundamentals",
+      "evidence": "Revenue growth is really an output for what else is happening in the business—basically how much customers love the product and how efficient it is to get more of them",
+      "applicability": "All stages but especially critical for pre-PMF and early post-PMF companies"
+    },
+    {
+      "insight": "Launch timing is strategic - no data is better than bad data",
+      "reasoning": "Once you have numbers, investors scrutinize them heavily. Launching too early with weak traction is worse than staying in stealth mode longer",
+      "context": "Companies deciding when to announce general availability or first public metrics",
+      "evidence": "If you've launched and have very little traction, it's worse than being pre-launch, because it shows the market/value prop is already demonstrably weak. This is why no data is better than bad/small data",
+      "applicability": "Pre-launch B2B SaaS companies and consumer products preparing for public launch"
+    },
+    {
+      "insight": "Quality of ARR matters as much as growth rate",
+      "reasoning": "Sustainable growth requires analyzing ARR components, customer concentration, and capital efficiency - not just top-line growth",
+      "context": "Companies showing strong growth rates that may not be sustainable or high-quality",
+      "evidence": "Beyond simply growth, it's equally important to look at components of ARR (new, retained, expansion, resurrection, contraction, churn) and customer concentration, and be mindful of the sustainability of growth",
+      "applicability": "Post-$1M ARR B2B companies, especially those preparing for Series A and beyond"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Early-stage B2B month-over-month growth benchmarks",
+      "details": "Below $1M ARR, investors expect 15-25% MoM growth but care more about acceleration than absolute percentages",
+      "evidence": "We don't anchor on the specific percentages for MoM growth because the percentage represents a pretty small dollar difference with small denominators. For example, 10% vs. 20% growth at $100K ARR isn't substantial",
+      "metrics_mentioned": [
+        "15-25% MoM growth",
+        "$100K ARR",
+        "$1M ARR"
+      ]
+    },
+    {
+      "topic": "ARR growth rate expectations by funding stage",
+      "details": "Series A expects 200-300% annual growth, Series B expects 100-200%, Series C+ expects 50-100%",
+      "evidence": "Before $1m ARR, I love to see 5x+ annual growth. After $1m, 3x is good, and more is great",
+      "metrics_mentioned": [
+        "200-300% (Series A)",
+        "100-200% (Series B)",
+        "50-100% (Series C+)",
+        "5x+ growth",
+        "3x growth"
+      ]
+    },
+    {
+      "topic": "Consumer retention and engagement benchmarks",
+      "details": "Strong consumer products show >50% DAU/MAU ratio and >50% D30 retention, with organic growth of 20%+ MoM for transactional businesses",
+      "evidence": "For consumer, I focus on engagement and retention first and foremost. >50% DAU/MAU or >50% D30 retention is excellent",
+      "metrics_mentioned": [
+        ">50% DAU/MAU",
+        ">50% D30 retention",
+        "20% MoM organic growth"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Strategic patience in early stages prevents premature optimization",
+      "context": "Founders often focus too much on growth metrics before establishing retention and product-market fit",
+      "evidence": "It's a huge mistake to focus on the growth number before getting retention. You can often hit the 'great' number at an early stage by brute force because the numbers are so small",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Multiple paths to consumer success",
+      "description": "Consumer companies can succeed through different growth trajectories: fast out of the gate, step-function unlocks, or slow build to exponential growth",
+      "evidence": "From what we've seen, there are a few different paths to success in consumer... GREAT → GREAT... GOOD → GREAT... AVERAGE → GOOD → GREAT",
+      "stage": "general"
+    },
+    {
+      "pattern": "Growth quality over growth speed in scaling phase",
+      "description": "After initial traction, sustainable unit economics and retention become more important than pure growth rate",
+      "evidence": "The latter is indicative of having 'minimum viable durability' of your revenue, which will compound over a longer period",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Early-stage month-over-month growth percentages are largely meaningless due to small denominators",
+    "Some of the biggest winners took several years to really get going - early velocity isn't always predictive",
+    "No data is better than bad data when it comes to early traction metrics",
+    "Speed from $500K to $5M ARR is more predictive than speed from 0 to $1M ARR",
+    "Consumer businesses should delay monetization focus in favor of engagement and virality",
+    "Open-source businesses behave more like consumer products than traditional B2B in early stages"
+  ],
+  "actionable_takeaways": [
+    "Don't launch publicly until you're confident in your traction trajectory",
+    "Focus on retention and engagement metrics before optimizing for growth rates",
+    "Start measuring growth velocity from your general availability date, not beta launch",
+    "For B2B companies, aim to reach $1M ARR within 12 months of GA launch",
+    "For consumer products, prioritize DAU/MAU >50% and D30 retention >50% before revenue metrics",
+    "Track ARR components (new, retained, expansion, churn) not just top-line growth",
+    "Benchmark your growth against companies in your specific category and stage, not generic rules",
+    "If showing slow early growth, focus on proving minimum viable durability of revenue"
+  ],
+  "recommended_resources": [
+    {
+      "title": "T2D3 by Neeraj Agrawal",
+      "context": "Referenced framework for SaaS growth expectations (Triple, Triple, Double, Double, Double)"
+    },
+    {
+      "title": "The official SMB software benchmarking guide by Lightspeed Ventures",
+      "context": "Detailed benchmarks for small and medium business software companies"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__what-is-a-good-growth-rate",
+    "input_tokens": 6155,
+    "output_tokens": 2480,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

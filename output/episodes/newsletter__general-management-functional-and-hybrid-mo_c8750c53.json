@@ -1,0 +1,164 @@
+{
+  "episode_title": "General management, functional, and hybrid models: Which org design works best for top companies?",
+  "episode_date": "2024-06-25",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Rohini Pandhi (Product Leader at Mercury, former Square) and Mary Liu (Product Leader and Advisor)",
+    "expertise_areas": [
+      "organizational design",
+      "product management",
+      "company scaling",
+      "general management",
+      "functional structures"
+    ],
+    "background": "Rohini spent 7+ years at Square/Block leading product work and is now at Mercury. Mary has scaled product areas at Square, Shopify, Dropbox, and Facebook. Both have witnessed firsthand how reorgs transformed prominent companies."
+  },
+  "core_topics": [
+    "Organizational design models (GM vs functional vs hybrid)",
+    "When and why companies transition between org structures",
+    "Product-market fit considerations for org design",
+    "Business model impact on organizational structure",
+    "Talent retention and career ladder implications",
+    "Decision-making frameworks in different org models",
+    "Company stage and org structure alignment"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "GM vs Functional vs Hybrid Org Model Framework",
+      "description": "Three primary organizational models: GM (general managers own P&L for business units), Functional (organized by discipline with shared metrics), and Hybrid (combines elements of both)",
+      "application": "Choose based on company stage, product-revenue proximity, and customer journey criticality",
+      "evidence": "In practice, most companies operate in a hybrid model but skew toward the GM or functional mode. Depending on what is needed for specific products and teams to succeed, some parts of the company are GM-led, with P&L accountability, and some are function-led, with product success metrics.",
+      "source_attribution": "Rohini Pandhi and Mary Liu"
+    },
+    {
+      "name": "Product North Star to Revenue Proximity Test",
+      "description": "Framework for deciding org structure based on how directly product metrics translate to revenue impact",
+      "application": "The closer your North Star metric is to revenue, the more suited your organization is to a GM model",
+      "evidence": "For instance, many payments and commerce platforms (e.g. Block, Coinbase, Amazon) have a North Star metric of transaction volume, which directly drives their business topline. Since each of their product lines has an immediate impact on that P&L, those product groups can be easily aligned to GM responsibilities.",
+      "source_attribution": "Rohini Pandhi and Mary Liu"
+    },
+    {
+      "name": "Customer Journey Cohesion Framework",
+      "description": "Evaluating organizational structure based on how critical seamless customer journeys are to product growth",
+      "application": "Functional models optimize for product growth through cohesive customer journeys, especially critical for growth-stage companies",
+      "evidence": "When the customer journey is seamless, organic flywheels emerge. The core product's reach and distribution enables new products to be surfaced organically in user journeys. Those new products then increase core product stickiness and retention.",
+      "source_attribution": "Rohini Pandhi and Mary Liu"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Company stage determines optimal org structure timing - functional early, GM at scale with multiple proven products",
+      "reasoning": "Early companies need founder as GM role while finding PMF → Scale requires distributing GM responsibility → Multiple proven products with predictable outcomes enable GM transition",
+      "context": "Companies deciding when to transition from functional to GM models",
+      "evidence": "To scale the founder's role, companies consider GM models typically after they have multiple proven product groups, predictable business outcomes, and significant scale. For example, Block transitioned to the GM structure close to its IPO, when it had hundreds of millions in revenue, an extensive portfolio of product groups",
+      "applicability": "Growth-stage companies with multiple product lines and significant revenue scale"
+    },
+    {
+      "insight": "Org structure changes can unlock or constrain product innovation and speed",
+      "reasoning": "Wrong org structure creates bottlenecks → Jack Dorsey's experience shows structure can 'hold back' and 'slow down' companies → Right structure enables speed and skill development",
+      "context": "Block's transition from GM back to functional model",
+      "evidence": "The past organizational structure was holding us back, slowing us down, and weakening our skills. I want Square to be a leader in engineering and design again.",
+      "applicability": "Companies experiencing execution slowdowns or skill degradation"
+    },
+    {
+      "insight": "Product cohesion enables organic growth flywheels that are more defensible than cross-sell strategies",
+      "reasoning": "Seamless customer journey → Organic product discovery → Increased stickiness → More defensible position vs. requiring ad-like cross-sell",
+      "context": "Growth-stage companies trying to expand product portfolios",
+      "evidence": "Synergies across core product lines enabled the core platform to scale across customer segments and make it easier to organically attach apps and services in flow, instead of needing ad-like 'cross-sell' strategies",
+      "applicability": "Platform companies with multiple products serving similar customer needs"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "North Star metric alignment with org structure",
+      "details": "Companies with transaction volume as North Star (payments, commerce) suit GM models better, while engagement-focused companies (ad-based) work better functionally",
+      "evidence": "For instance, many payments and commerce platforms (e.g. Block, Coinbase, Amazon) have a North Star metric of transaction volume, which directly drives their business topline. Conversely, companies with product metrics that are a few levels removed from direct revenue impact often work better with functional structures.",
+      "metrics_mentioned": [
+        "transaction volume",
+        "user growth",
+        "engagement",
+        "ad impressions"
+      ]
+    },
+    {
+      "topic": "Organic growth flywheel activation through product cohesion",
+      "details": "Seamless customer journeys create organic flywheels where core products enable new product discovery and attachment",
+      "evidence": "When the customer journey is seamless, organic flywheels emerge. The core product's reach and distribution enables new products to be surfaced organically in user journeys. Those new products then increase core product stickiness and retention.",
+      "metrics_mentioned": [
+        "stickiness",
+        "retention"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Career ladder design must align with org structure to retain talent",
+      "context": "Different org models create different promotion paths and can limit or enable talent retention",
+      "evidence": "Within the GM structure, the promotional path for an ambitious senior leader is to wait for a GM position to open up. When the structure limits these leaders from 'leveling up,' the best they can do is find larger internal teams to lead or search for opportunities externally.",
+      "level": "director"
+    },
+    {
+      "lesson": "Hybrid structures provide the most career flexibility for retaining diverse talent types",
+      "context": "Companies wanting to retain both deep specialists and generalist leaders",
+      "evidence": "One of the biggest advantages to a hybrid structure is that it provides additional flexibility in career ladders so that a company can retain strong talent across the board.",
+      "level": "VP/executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Org Structure Evolution Pattern",
+      "description": "Companies typically start functional, swing to GM for growth, then often settle into a hybrid model that leans toward one approach",
+      "evidence": "Companies often start with a more functional mindset and then swing to the other side of the spectrum, installing GMs who can drive additional growth. While the perfect hybrid state of balance is almost impossible to achieve, most organizations aim to get the best of both worlds as they scale",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Champion/Task Force Hybrid Pattern",
+      "description": "Functional companies use GM-like champions to lead cross-functional priorities while maintaining functional reporting",
+      "evidence": "Leaders set company-level priorities and pull together a special task force, with a champion or captain for each priority to drive critical decisions. Those champions are GM-like.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Platform + Business Unit Separation Pattern",
+      "description": "Hybrid companies centralize shared services while keeping business units autonomous for customer-specific needs",
+      "evidence": "Platform groups build shared services and infrastructure, especially where there are data network effects (e.g. AI modeling, identity and security) to enable more intelligent and consistent application layers. GM-led business units build platforms and products unique to distinct customer segments",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Block moved from GM back to functional structure despite being at massive scale, reversing the typical pattern",
+    "Most 'successful' org structures are actually hybrid models that lean toward one approach rather than pure implementations",
+    "Airbnb reverted from GM back to functional after divesting from new business bets, showing org structure should follow strategy",
+    "Functional models can be better for talent fungibility and flexibility compared to GM models that require specialized domain expertise"
+  ],
+  "actionable_takeaways": [
+    "Assess your North Star metric's proximity to revenue - closer to revenue favors GM model",
+    "Evaluate how critical seamless customer journeys are to your growth - more critical favors functional model",
+    "Consider whether your business can support redundant teams across disciplines for GM model",
+    "Map out career advancement paths in your current structure to identify talent retention risks",
+    "Use decision frameworks like RACI, RAPID, or SPADE to enable faster decisions in functional structures",
+    "Consider champion/task force approaches to get GM-like speed in functional organizations",
+    "Audit whether your current org structure is holding back execution speed or skill development"
+  ],
+  "recommended_resources": [
+    {
+      "title": "RACI decision framework",
+      "context": "Mentioned as a way to delegate decisions in functional structures"
+    },
+    {
+      "title": "RAPID decision framework",
+      "context": "Mentioned as a way to delegate decisions in functional structures"
+    },
+    {
+      "title": "SPADE decision framework",
+      "context": "Mentioned as a way to delegate decisions in functional structures, originated at Square"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__general-management-functional-and-hybrid-mo_c8750c53",
+    "input_tokens": 4859,
+    "output_tokens": 2525,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

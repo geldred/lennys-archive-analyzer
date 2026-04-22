@@ -1,0 +1,210 @@
+{
+  "episode_title": "Vision, conviction, and hype: How to build 0 to 1 inside a company | Mihika Kapoor (Product at Figma)",
+  "episode_date": "2024-04-21",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Mihika Kapoor",
+    "role": "Product Manager at Figma",
+    "expertise_areas": [
+      "zero-to-one product development",
+      "vision crafting",
+      "building hype",
+      "internal entrepreneurship",
+      "user empathy",
+      "design-engineering PM hybrid"
+    ],
+    "background": "Design engineering PM hybrid at Figma, early PM on FigJam, currently spearheading development of a new product launching in June. Known as the go-to person for leading zero-to-one products at Figma. Previously founded Design Nation nonprofit and led products at Meta focused on commerce and creators."
+  },
+  "core_topics": [
+    "Creating compelling product visions",
+    "Building conviction and getting buy-in",
+    "Generating internal hype and momentum",
+    "Zero-to-one product development within large companies",
+    "Building entrepreneurial culture",
+    "User empathy and customer development",
+    "Team culture and leadership"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Pain Point → Solution → Proof Point Framework",
+      "description": "Structure for vision pitches that alternates between identifying user pain points, presenting solutions, and providing evidence/testimonials",
+      "application": "Used in internal product pitches to make visions compelling by grounding solutions in real user pain and demonstrating proof",
+      "evidence": "When I put together a vision with my team at Figma, it's all about not just your traditional, 'Okay, here are pain points. And then, here are solutions. And then, here is the timeline and costing.' But rather how can you bring all of those things together and how can a vision pitch effectively be pain point, solution, proof point, pain point solution proof point?",
+      "source_attribution": "Mihika Kapoor"
+    },
+    {
+      "name": "One-Way Doors vs Two-Way Doors",
+      "description": "Jeff Bezos framework distinguishing between irreversible decisions (one-way doors) and reversible decisions (two-way doors) in software",
+      "application": "Use to build conviction quickly since most software decisions are reversible, enabling faster decision-making and momentum",
+      "evidence": "I'm a huge proponent of Jeff Bezos's one-way doors, two-way doors framework. And I think that especially in a software company, most things are two-way doors. You can come back. And so, it's so important to have an opinion and use that opinion to anchor people around and have people react to.",
+      "source_attribution": "Jeff Bezos"
+    },
+    {
+      "name": "The Medici Effect",
+      "description": "Innovation occurs at the intersection when people from different disciplines and backgrounds collaborate",
+      "application": "Create cross-functional vision development where research, design, and engineering collaborate simultaneously rather than sequentially",
+      "evidence": "There's this book that I love called The Medici Effect, which basically talks about how when people come from different places and you have that confluence of ideas, that leads to innovation at the end of the day.",
+      "source_attribution": "Frans Johansson"
+    },
+    {
+      "name": "Keeper of the Flame",
+      "description": "The person leading a zero-to-one project must continuously nurture and protect the idea like maintaining a flame, preventing it from dying while helping it spread",
+      "application": "Take personal responsibility for maintaining momentum of new product ideas through ups and downs of development cycle",
+      "evidence": "I think about the person or the team or the group of people who are pushing a zero-to-one idea as being the Hestias or the keepers of the hearth. And it is your job to stoke the flames and the embers if they are at risk of dying out.",
+      "source_attribution": "Mihika Kapoor"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Vision is everything for navigating the messy zero-to-one journey",
+      "reasoning": "Product development is chaotic with extreme highs and lows. Without a singular compelling vision, setbacks feel discouraging rather than learning opportunities. Vision provides the anchor that makes any step feel like forward progress.",
+      "context": "Leading zero-to-one products through inevitable ups and downs of development",
+      "evidence": "My take is that vision is everything. It is really important to create a vision that you believe in, that your team believes in and that your company believes in. Because the reality of the product development cycle is that it's so messy, it's so chaotic.",
+      "applicability": "All zero-to-one products, especially in ambiguous early stages"
+    },
+    {
+      "insight": "Strong conviction enables momentum creation even when based on incomplete information",
+      "reasoning": "Teams need forward progress and direction. Having strong opinions creates something for people to react to and build upon, leading to better outcomes than starting from zero. Wrong opinions can be corrected, but no opinion provides no catalyst.",
+      "context": "Making product decisions with limited data or in early stages",
+      "evidence": "I think my take is that putting out an idea, even if it's totally wrong, is a much better catalyst for getting to a good solution because people are much more likely to react to an idea than to nothing.",
+      "applicability": "Early-stage products, ambiguous problem spaces, teams needing direction"
+    },
+    {
+      "insight": "Hype is essential for zero-to-one products to survive organizational dynamics",
+      "reasoning": "Different products need different levels of excitement to make it out the door. Bottom-up ideas especially need champions and momentum to overcome inertia and compete for resources against established priorities.",
+      "context": "Getting buy-in for new product ideas in large organizations",
+      "evidence": "When you are spearheading an idea or a product, it's really on you to have a pulse on how everyone else is feeling about that product. And different products need different levels of excitement to make it out the door.",
+      "applicability": "Zero-to-one products in large companies, bottom-up innovation initiatives"
+    },
+    {
+      "insight": "Your scope as a PM is the world, not just your current project",
+      "reasoning": "Limiting yourself to assigned projects constrains innovation. Understanding the broader company vision and user needs opens opportunities to propose and lead new initiatives that create more impact.",
+      "context": "PMs feeling constrained by their current project scope or lacking passion for assigned work",
+      "evidence": "My take is that your scope is the world. Nothing should ever perceive as being out of bounds.",
+      "applicability": "All PMs, especially those seeking more impact or feeling limited by current assignments"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Early dogfooding and staging processes for momentum building",
+      "details": "Figma uses multi-month staging periods where internal users provide feedback. This both improves the product and creates investment as people who give feedback feel they shaped the product.",
+      "evidence": "But the other benefit about putting something on staging early is that it makes people invested in your product. So if you think about why are betas so valuable and why are alphas so valuable, it's because when someone gives you feedback, and then the team in charge implements that change, you see that and you're like, 'I shaped that part of the product.'",
+      "metrics_mentioned": [
+        "multi-month staging periods"
+      ]
+    },
+    {
+      "topic": "Using large company forums for product visibility and feedback",
+      "details": "Leveraging events like Sales Kickoff, hackathons, and company all-hands to demo products even in rough states to generate momentum and learning opportunities",
+      "evidence": "It was so important to me that this product had some sort of a moment, or speaking of show, don't tell, a demo in the context of this keynote... a demo that wasn't meant to be a demo or that people weren't expecting does so much in terms of driving that sense of hype and helping people see what you yourself see in the future.",
+      "metrics_mentioned": [
+        "10 people in the company were using it outside of the team"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Lean into your strengths rather than trying to be a generalist PM",
+      "context": "Recognition that PM is traditionally a generalist role but individuals have spikes based on their background",
+      "evidence": "It's important to have two things. One is of course lean into your strengths. I think that PMing is traditionally a sort of generalist role and people fall into it in a number of ways... you might have different spikes and different strengths and leaning into those is really important.",
+      "level": "general"
+    },
+    {
+      "lesson": "Be explicit about your confidence levels when sharing opinions",
+      "context": "Balancing strong conviction with collaborative decision-making to avoid alienating team members",
+      "evidence": "I'll do this thing where I'll be like, 'Oh, I think we should do this, but I feel like medium confidence on it.' So if you feel stronger like, 'I defer to you,' and always being very, very, very explicit about like, 'I feel really strongly about this,' or, 'This is my hypothesis,' or, 'I do not have an opinion here. I defer to you.'",
+      "level": "manager"
+    },
+    {
+      "lesson": "Create culture of bidirectional direct feedback by asking for feedback first",
+      "context": "Building trust and psychological safety for honest communication on teams",
+      "evidence": "The way that I try and create this culture of constant direct communication, constant feedback is if you have feedback to give someone else, I think you can start by asking, 'Hey, do you have feedback from me?' And kind of taking the feedback first so then that person feels like, 'Okay, maybe I have my way of seeing this situation.'",
+      "level": "manager"
+    },
+    {
+      "lesson": "Understand individual team member motivations rather than treating team as average",
+      "context": "Managing diverse teams with different preferences for involvement in product decisions",
+      "evidence": "Understanding motivations is, in my opinion, one of the keys to running a team successfully and driving an idea forward... different people want to be involved in the kind of product visioning phase to a different extent.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Internal Hackathons as Innovation Engine",
+      "description": "Companies pause normal work for week-long hackathons where employees can pursue any idea, leading to major product features and new products",
+      "evidence": "We have this concept called Maker Week, which is our internal hackathon, where the entire company goes on pause for a week... some of our most monumental launches have come out of hackathons and have come out of bottoms up projects.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Bottoms-Up Innovation Culture",
+      "description": "Encouraging employees to identify and pursue new opportunities independently, with company values supporting entrepreneurial behavior rather than treating it as distraction",
+      "evidence": "Figma has this huge run with it culture, where run with it is also one of our core values, and it's really encouraged that people can just sprint off in a direction that is seen not as a distraction, but rather a manifestation of the company's values.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Cross-Functional Vision Development",
+      "description": "Breaking down traditional sequential handoffs between research, design, and engineering to create unified vision documents collaboratively",
+      "evidence": "I think a common occurrence is to have the research readout, followed by the design crit, followed by the product review. And that's fine, that works in a lot of instances, but then you have every team member thinking that their own deliverable is what they need to pour all their energy into. And what you actually want is for everyone to feel incredible ownership and incredible passion about this combined deliverable.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Prototype and design before getting green light",
+      "description": "At Figma, teams create detailed prototypes and designs during the vision phase rather than after project approval to create emotional pull",
+      "evidence": "I think that we lean heavily into designing and prototyping even before a project gets a green light... Figma is very much a see to believe and see to feel that emotional pull towards this is something worth investing in."
+    },
+    {
+      "principle": "Visual communication over words for vision sharing",
+      "description": "Using visual prototypes, mockups, and testimonials rather than traditional text-heavy presentations to communicate product vision",
+      "evidence": "I've found that words will only get you so far... simply describing a product idea in words is not as compelling as seeing a testimonial from a user on top of a prototype or a mock, and really feeling the pain points."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Optimism that borders on delusion is necessary for zero-to-one success",
+    "Strong conviction should be projected even when based on limited information, since people react better to opinions than to nothing",
+    "Your scope as a PM is the world, not just your assigned project",
+    "Hype and emotional connection are as important as logical business cases for getting products built",
+    "Company hackathons should be treated as serious innovation engines, not just fun diversions"
+  ],
+  "actionable_takeaways": [
+    "Structure product vision pitches as: pain point → solution → proof point sequences",
+    "Ask for feedback first before giving feedback to create psychological safety",
+    "Be explicit about confidence levels when sharing opinions ('I feel medium confidence on this')",
+    "Ask new team members directly: 'How much do you like being involved in product decisions?'",
+    "Put products on staging/internal testing early to build investment from feedback givers",
+    "Use company-wide forums (hackathons, all-hands) to demo and build momentum for new ideas",
+    "Make small changes to existing products to prototype new concepts (like swapping icons)",
+    "Have daily 1:1s with key collaborators when working on high-stakes projects",
+    "Never watch movie trailers if you plan to see the movie (manage expectations)",
+    "Host 'hot seat' games at team offsites - 2 minutes per person, ask anything"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Medici Effect by Frans Johansson",
+      "context": "Recommended by Mihika for understanding how innovation happens at intersections of different disciplines"
+    },
+    {
+      "title": "Creativity Inc. by Ed Catmull",
+      "context": "Recommended by Mihika for learning how to create processes around cultivating creativity, based on Pixar's founding story"
+    },
+    {
+      "title": "Strengths Finder personality test",
+      "context": "Used by Figma PM team and cited as the best personality test they've done for understanding team member strengths"
+    },
+    {
+      "title": "Harry Potter series",
+      "context": "Mihika is 'immediately skeptical of anyone who has not read Harry Potter' and suggests it may contribute to creativity"
+    },
+    {
+      "title": "Pachinko by Min Jin Lee",
+      "context": "Recommended by Mihika as 'incredibly beautiful and powerful' multi-generational Korean saga"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__mihika-kapoor",
+    "input_tokens": 26207,
+    "output_tokens": 3739,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

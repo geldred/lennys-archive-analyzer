@@ -1,0 +1,160 @@
+{
+  "episode_title": "All the ways to grow your product",
+  "episode_date": "2022-08-23",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product growth",
+      "consumer businesses",
+      "growth strategy",
+      "product management"
+    ],
+    "background": "Former Airbnb growth PM who now writes one of the top business newsletters and provides product advice to startups and scale-ups"
+  },
+  "core_topics": [
+    "Product growth frameworks",
+    "Channel partnerships",
+    "Geographic expansion",
+    "Growth engines and kickstarts",
+    "Mid-stage growth accelerants",
+    "Go-to-market sequences",
+    "Racecar Growth Framework"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Racecar Growth Framework",
+      "description": "A comprehensive framework with five components for startup growth: Kickstarts (7 ways to acquire early users), Growth engines (4 self-sustaining loops), Lubricants (4 optimizations), Turbo boosts (10 one-off spikes), plus mid-stage accelerants",
+      "application": "Use different components at different stages - kickstarts for early users, growth engines for sustainable growth, lubricants for optimization, turbo boosts for temporary spikes, and accelerants for mid-stage expansion",
+      "evidence": "there are five components that help a startup grow: Kickstarts—the seven ways to acquire your early users and get your engine rolling... Growth engines—the four self-sustaining growth loops that drive your growth... Lubricants—the four optimizations that make your growth engine run more efficiently... Turbo boosts—one-off growth spikes that quickly fade",
+      "source_attribution": "Reforge"
+    },
+    {
+      "name": "Mid-stage Growth Accelerants",
+      "description": "Two additional growth levers beyond traditional engines: channel partnerships (getting distribution through others) and geographic expansion (doing the same thing in more places)",
+      "application": "Deploy post-PMF but before growth engine is at full steam; treat channel partnerships as high-risk/high-reward opportunities",
+      "evidence": "there are two additional growth levers that we haven't covered, which I call mid-stage growth accelerants: Channel partnerships: Getting distribution through someone else, Geographic expansion: Doing the same thing in more places",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Startup Growth Gear Shifting",
+      "description": "Like getting a truck to move, startups must slowly progress through gears rather than jumping to high gear immediately to avoid burning out",
+      "application": "Start with small experiments and partnerships, gradually building to larger channels and broader distribution",
+      "evidence": "Launching a startup is not unlike getting a huge truck to move. Throw it into high gear from a standing start, and you're going to end up with a smoking engine and a burned-out transmission. The only way to take the resources you have and get something moving is to slowly move through the gears.",
+      "source_attribution": "Marc Randolph (Netflix co-founder)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Channel partnerships provide credibility and emotional wins that enable asking for more opportunities",
+      "reasoning": "Business development deals with established companies give unknown startups credibility that opens doors to additional partnerships and opportunities",
+      "context": "Early-stage startups trying to establish legitimacy and gain distribution",
+      "evidence": "the thing I like about BD, and I'd recommend to new startups today, is it's hard to get those deals but it's a huge emotional win and PR win when you do. To tell people you're an unknown startup but you're powering photo management or travel management for a big company, it gives you a lot of cred that then allows you to ask for other things.",
+      "applicability": "Early-stage startups seeking distribution and credibility"
+    },
+    {
+      "insight": "Geographic expansion effectiveness depends on having a steady flow of customers to experiment on",
+      "reasoning": "Netflix needed thousands of customers from partnerships to test and iterate their business model before finding the repeatable, scalable approach",
+      "context": "Companies that haven't yet found product-market fit but need scale to experiment",
+      "evidence": "We still hadn't found the repeatable, scalable business model. It still cost us more to fulfill orders than we collected from customers. We still hadn't found a way to make DVD rental by mail work effectively. That solution was years away. But by having a steady flow of thousands of customers to experiment on, we were on our way.",
+      "applicability": "Companies with location-based or market-specific products"
+    },
+    {
+      "insight": "Geographic expansion is a one-time major growth accelerant that should be timed carefully",
+      "reasoning": "It's one of the biggest growth levers available but can only be executed once, so timing is critical for maximum impact",
+      "context": "Post-PMF companies before their growth engine is at full capacity",
+      "evidence": "expanding geographically is one of the biggest growth accelerants you'll have, but it's also something you can really only do once. From what I've seen across the growth stories I've gathered, broad geo-expansion normally happens post-PMF but before the growth engine is at full steam.",
+      "applicability": "Location-based businesses with proven product-market fit"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Channel partnership impact measurement",
+      "details": "OpenTable's partnerships with major platforms (AOL, Citysearch, Yahoo, Metromix) accounted for a measurable but limited portion of bookings",
+      "evidence": "We leveraged partnerships to drive demand. We partnered with Citysearch, AOL Digital Cities, Yahoo, and Metromix... However, despite the breadth of partnerships, it only accounted for about 15% of our bookings. The rest came from OpenTable.com directly or our restaurants' websites.",
+      "metrics_mentioned": [
+        "15% of bookings from partnerships",
+        "85% from direct channels"
+      ]
+    },
+    {
+      "topic": "Newsletter growth metrics",
+      "details": "Lenny's Newsletter achieved significant milestones across multiple channels",
+      "evidence": "The newsletter crossed 200,000 total subscribers yesterday... The podcast is now at over 1,000 five-star reviews across Apple and Spotify, and over 450,000 total downloads... The Talent Collective made its 1,000th introduction between a candidate and a company",
+      "metrics_mentioned": [
+        "200,000 total subscribers",
+        "1,000 five-star reviews",
+        "450,000 total downloads",
+        "1,000 introductions"
+      ]
+    },
+    {
+      "topic": "Market activation strategy",
+      "details": "Rover used Google AdWords to enter new cities and tracked organic growth signals to inform expansion decisions",
+      "evidence": "We entered a city by just spending on Google AdWords. We had a concept of 'activated markets' and a target list of markets we were trying to activate. When we saw organic growth bubbling up in a new market, that informed where we would go next.",
+      "metrics_mentioned": [
+        "activated markets concept"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Treat high-risk/high-reward opportunities like channel partnerships with appropriate resource allocation",
+      "context": "Channel partnerships often fail or take too long when you need them most",
+      "evidence": "This lever is game-changing when you can pull it off but, in practice, normally goes nowhere, or takes far too long to make a dent when you most need it. My advice is to treat this like any high-risk/high-reward opportunity—put some resources into it, but don't expect it to work out.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Go-to-market sequence progression",
+      "description": "Companies follow predictable sequences from kickstarts through geographic expansion to mature growth engines, with specific patterns for different business models",
+      "evidence": "Instacart: Press + physical placement → Virality (WOM) → Geo-expansion → Virality (WOM) + Paid... Tinder: Go where target audience hangs out (college campuses) → Enlist influencers → Geo-expansion to new schools → Virality (WOM)",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Business development partnerships are often dismissed as a crutch for inferior products, but they provide crucial credibility for startups",
+    "Channel partnerships typically only account for a small percentage of total growth (15% in OpenTable's case) despite significant effort",
+    "Geographic expansion should happen post-PMF but before growth engines are at full capacity, not as a last resort"
+  ],
+  "actionable_takeaways": [
+    "Map your growth strategy using the Racecar Growth Framework's five components",
+    "Pursue channel partnerships as high-risk/high-reward opportunities with limited resource allocation",
+    "Time geographic expansion for post-PMF but pre-full growth engine optimization",
+    "Use partnerships with established companies to gain credibility that enables additional opportunities",
+    "Track organic growth signals in new markets to inform expansion priorities",
+    "Accept that most channel partnerships will account for <20% of total growth",
+    "Document and analyze your go-to-market sequence for pattern recognition"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Racecar Growth Framework",
+      "context": "Comprehensive framework for understanding all growth components"
+    },
+    {
+      "title": "From zero to 10,000 clients in two years using channel partners by Alex Rampell",
+      "context": "Deep dive on channel partnership execution"
+    },
+    {
+      "title": "Expanding your business internationally",
+      "context": "Previous Lenny's Newsletter post on international expansion timing and execution"
+    },
+    {
+      "title": "Marketplace city expansion strategy",
+      "context": "Previous Lenny's Newsletter post on choosing cities for expansion"
+    },
+    {
+      "title": "How to kickstart and scale a consumer business",
+      "context": "Six-part series covering the foundational growth components"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__all-the-ways-to-grow-your-product",
+    "input_tokens": 5998,
+    "output_tokens": 2506,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

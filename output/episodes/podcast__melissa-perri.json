@@ -1,0 +1,181 @@
+{
+  "episode_title": "How to create a winning product strategy | Melissa Perri",
+  "episode_date": "2022-07-28",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Melissa Perri",
+    "role": "CEO and founder of The Product Institute",
+    "expertise_areas": [
+      "product strategy",
+      "product management training",
+      "agile transformations",
+      "product operations",
+      "large enterprise product management"
+    ],
+    "background": "Author of foundational books 'Escaping the Build Trap' and 'Product Operations'. Has trained product managers at almost every Fortune 500 company and is a recognized authority on product management, particularly in large non-tech organizations undergoing digital transformations."
+  },
+  "core_topics": [
+    "Product Owner vs Product Manager roles",
+    "SAFe (Scaled Agile Framework) implementation challenges",
+    "Agile transformation in large enterprises",
+    "History and evolution of Scrum methodology",
+    "Career paths for product professionals",
+    "Digital transformation strategy",
+    "Product management at scale in non-tech companies"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Product Operating Model Framework",
+      "description": "A comprehensive approach to building product capabilities that includes product strategy, organizational design, product operations, and culture/incentives",
+      "application": "Used for digital transformations to ensure all elements needed for successful product management are in place, not just development processes",
+      "evidence": "When I've worked with companies on digital transformations, you want a development operating model... we break out how do you determine product strategy? Do you have a good product strategy? You look at your organizational design... Then we want to look at product operations... Then we got to look at our culture and incentives.",
+      "source_attribution": "Melissa Perri"
+    },
+    {
+      "name": "Value-Outcome Question Framework",
+      "description": "A simple but powerful question to align teams on outcomes rather than outputs: 'What do we hope will happen when we release this?'",
+      "application": "Ask this question when presenting work to leadership to shift focus from features to business impact and create measurable success criteria",
+      "evidence": "One simple question to get alignment on it... What do we hope will happen when we release this? What metrics are we going to change? How do we instrument it to make sure that's true?",
+      "source_attribution": "Melissa Perri"
+    },
+    {
+      "name": "Discovery-Delivery Balance Model",
+      "description": "The need to balance continuous product discovery (research, experimentation, validation) with delivery (building and shipping) rather than doing them sequentially",
+      "application": "Teams should allocate time for both discovery and delivery work in parallel, not just sprint-to-sprint feature delivery",
+      "evidence": "How all of that cycle works together where you're balancing discovery and delivery and feeding it in is really confusing in organizations.",
+      "source_attribution": "Melissa Perri"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product ownership emerged from development needs, not business strategy, creating a fundamental mismatch with true product management",
+      "reasoning": "The product owner role was created by software developers to help prioritize development work, not by product managers to drive business outcomes. This creates people focused on process rather than customer value and market success.",
+      "context": "Large enterprises adopting Scrum often mistake product ownership for complete product management",
+      "evidence": "This product owner role did not emerge from product management as we know it today. It was a way to help the developers prioritize what to work on.",
+      "applicability": "Large enterprises, especially non-tech companies adopting agile methodologies"
+    },
+    {
+      "insight": "SAFe creates organizational dysfunction by separating strategic and tactical product work into different roles and career paths",
+      "reasoning": "When product managers do strategy and product owners do tactics, it creates order-takers who never develop strategic skills, limiting their career growth and organizational effectiveness.",
+      "context": "Companies implementing SAFe often struggle with product owner career development and strategic alignment",
+      "evidence": "What I've seen that doesn't work here is that you're basically making these product owners order-takers. They are extremely tactical, and then when it's time to actually be more strategic... some organizations, that's not even the same business line, not even the same career path.",
+      "applicability": "Large organizations using SAFe or similar scaled agile frameworks"
+    },
+    {
+      "insight": "Digital transformation requires C-suite involvement in software strategy, not delegation to IT",
+      "reasoning": "Software strategy is becoming core business strategy. If executives delegate software decisions to IT, they miss innovation opportunities and competitive advantages.",
+      "context": "Companies treating software as a support function rather than a business enabler",
+      "evidence": "If you're not having those conversations when you're thinking of your long-term company strategy, you're behind... that is what every small high-growth startup is doing that's coming out to try to disrupt these big companies.",
+      "applicability": "Large traditional companies undergoing digital transformation"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Product owner role growth trends",
+      "details": "Product owner is the third-fastest growing role in tech, primarily in large non-tech enterprises adopting agile methodologies",
+      "evidence": "I saw something that was really surprising to me that the product owner role was the third-fastest growing role in tech",
+      "metrics_mentioned": [
+        "third-fastest growing role in tech"
+      ]
+    },
+    {
+      "topic": "Team scaling without product owners",
+      "details": "Major tech companies scale to massive sizes without product owner roles, using only product managers",
+      "evidence": "Google has no product owners as far as I know, Amazon, Microsoft, Netflix, no company you've heard of that's a tech company has a product owner. They're all product managers.",
+      "metrics_mentioned": [
+        "4,000 teams",
+        "tens of thousands of people"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Product owners should push for strategic work and question whether they're building the right things",
+      "context": "A product owner challenged leadership about working on the wrong things and got promoted",
+      "evidence": "She said, 'I don't think we should be working on this,' and they promoted her. They were like, 'Fantastic.' She took this leap of faith and went out there and started saying, 'This is more. We need to do more.'",
+      "level": "IC"
+    },
+    {
+      "lesson": "Digital transformation requires hiring experienced product leaders, not just training existing staff",
+      "context": "Successful transformations mix upskilling current employees with bringing in experienced product people",
+      "evidence": "Where I've seen transformations be the most successful in all these organizations is when you do that mix, you keep some of your people, but you also bring people in to learn.",
+      "level": "executive"
+    },
+    {
+      "lesson": "Leaders must be willing to reorganize roles and career paths to support product management",
+      "context": "Organizations struggle when they don't create clear product management career paths",
+      "evidence": "If you really want to transform though, the C-suite has to be like, 'Hey, we're going in this direction,' and just put it down because I've seen it run by a lot of middle managers",
+      "level": "executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Agile Industrial Complex",
+      "description": "The ecosystem of consultants, trainers, and certification bodies that profit from selling agile processes and certifications rather than focusing on outcomes",
+      "evidence": "The way they make their money is through consulting to teach you these processes and by having people be trained to get these certifications... They're selling certifications. Of course they want more and more people to adopt it.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Component-based team organization dysfunction",
+      "description": "When agile teams are organized around technical components rather than customer value, they create work to stay busy rather than focusing on valuable outcomes",
+      "evidence": "When a lot of organizations too I saw it reorganized into agile teams, they did it by component... They were finding work to do so people wouldn't get fired.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Training baseline before role assignment",
+      "description": "Train everyone on product management principles first, then let people self-select into appropriate roles based on their interests and aptitudes",
+      "evidence": "Once people figure out what the job's about, a lot of them opt out... We found other roles for them that were what they wanted to do",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Resume writing for product professionals",
+      "description": "Focus on business value and customer outcomes rather than process and ceremonies when describing product experience",
+      "evidence": "Do not talk about your agile cadences. Get Scrum out of there. Talk about what value you brought to the users and what metrics you moved, and that's how your resume should be laid out."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "I do not recommend using SAFe - companies that found success with it ended up ripping it up and making it something else",
+    "Product owner certifications (CSPO) are largely worthless - they represent a two-day class, not actual competency",
+    "No major tech company uses product owners - they all use product managers at every level",
+    "SAFe was a well-marketed solution that doesn't actually solve the core problem of building better products",
+    "The Agile Manifesto was written entirely by developers, not product managers, which explains the tactical focus",
+    "Many people opt out of product management once they understand what the job actually requires"
+  ],
+  "actionable_takeaways": [
+    "If you're a product owner, start asking 'What do we hope will happen when we release this?' to shift conversations toward outcomes",
+    "Product owners should push back on purely tactical work and ask to participate in customer research",
+    "Ask your manager directly about your career path to force the organization to think about product management progression",
+    "Strip back excessive user story writing and focus on understanding the value you're delivering",
+    "On your resume, describe your work from a value perspective, not a process perspective",
+    "If you can't do good product management in your organization, consider moving to a different division or company",
+    "Leaders should hire experienced product people to mentor those being upskilled, not just train everyone from scratch",
+    "Before adopting agile frameworks, ask if they serve your customers and business goals",
+    "Intersperse experienced product managers throughout the organization so people can learn from examples"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Product Thinking Podcast",
+      "context": "Melissa Perri's podcast that answers questions about SAFe, agile, and product management topics weekly"
+    },
+    {
+      "title": "Escaping the Build Trap",
+      "context": "Melissa Perri's foundational book on product management"
+    },
+    {
+      "title": "Product Operations",
+      "context": "Melissa Perri's book on supporting product management at scale"
+    },
+    {
+      "title": "Product Institute training",
+      "context": "Melissa's organization that provides product management training for large enterprises"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__melissa-perri",
+    "input_tokens": 23549,
+    "output_tokens": 2753,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

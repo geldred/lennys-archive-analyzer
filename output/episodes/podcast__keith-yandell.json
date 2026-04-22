@@ -1,0 +1,74 @@
+{
+  "episode_title": "Leading with empathy | Keith Yandell (DoorDash, Uber)",
+  "episode_date": "2023-02-09",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Keith Yandell",
+    "role": "BD and Corporate Development leader at DoorDash",
+    "expertise_areas": [
+      "leadership",
+      "business development",
+      "corporate development",
+      "legal",
+      "HR",
+      "marketing",
+      "customer support"
+    ],
+    "background": "Seven-year veteran at DoorDash who has uniquely led multiple diverse functions including legal, HR, marketing, customer support, and currently BD/corporate development. Previously led litigation at Uber. Known for cross-functional leadership and managing other notable leaders like Gokul Rajaram."
+  },
+  "core_topics": [
+    "founder persistence and drive",
+    "venture capital fundraising",
+    "leadership across multiple functions",
+    "empathy in leadership"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Founder vs Non-Founder Mindset",
+      "description": "The fundamental difference between founders and non-founders is the relentless drive to find a way forward regardless of obstacles",
+      "application": "When facing rejection or running out of runway, true founders don't give up - they keep pushing until they find a solution",
+      "evidence": "If you're really a founder, you just have to find a way. You have to keep going. There's no question.",
+      "source_attribution": "Tony Xu (DoorDash CEO) as explained by Keith Yandell"
+    }
+  ],
+  "product_strategy_insights": [],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Persistence in the face of universal rejection is what separates successful founders from others",
+      "context": "DoorDash was down to weeks of runway and had been rejected by everyone when Tony Xu's persistence ultimately saved the company",
+      "evidence": "Every business that you have heard of has gotten rejected by at least a handful of venture capitalists at one point or another. And so that drive to keep going if you believe in the business is critical, absolutely critical.",
+      "level": "founder"
+    },
+    {
+      "lesson": "In fundraising, you only need one yes, but you must persist through all the nos",
+      "context": "Advice for entrepreneurs facing rejection from investors",
+      "evidence": "That's the only advice I can give folks, is it only takes one yes. But you got to keep going.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Near-death experience as catalyst",
+      "description": "Companies can be weeks away from failure and still succeed if leadership maintains unwavering persistence",
+      "evidence": "We were weeks of runway situation and had been told no by everyone. And it was just Tony's drive, really, to keep going.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Every successful business has been rejected by multiple VCs - universal rejection doesn't indicate lack of viability"
+  ],
+  "actionable_takeaways": [
+    "If you're fundraising and getting rejections, remember it only takes one yes - keep going",
+    "When facing business-threatening challenges, focus on the founder mindset: there must be a way forward",
+    "Don't let VC rejections discourage you - even the most successful companies faced this"
+  ],
+  "recommended_resources": [],
+  "_meta": {
+    "custom_id": "podcast__keith-yandell",
+    "input_tokens": 1953,
+    "output_tokens": 879,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

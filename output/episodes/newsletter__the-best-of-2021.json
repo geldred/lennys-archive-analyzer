@@ -1,0 +1,115 @@
+{
+  "episode_title": "The Best of 2021",
+  "episode_date": "2021-12-28",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "strategy",
+      "company building"
+    ],
+    "background": "Creator of Lenny's Newsletter, the #1 paid business newsletter on Substack, former growth PM at Airbnb, now advisor to startups and product teams"
+  },
+  "core_topics": [
+    "Newsletter year in review",
+    "Most popular product management content",
+    "Growth metrics and milestones",
+    "Community building",
+    "Content strategy retrospective"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Top 12 Product Management Topics",
+      "description": "A curated list of the most valuable product management topics based on reader engagement, covering North Star metrics, salary negotiation, positioning, growth, community building, hiring, and prioritization",
+      "application": "Use as a curriculum or checklist for essential product management knowledge areas",
+      "evidence": "The 12 most viewed posts of 2021: Choosing your North Star metric, The 10 commandments of salary negotiation, A quick-start guide to positioning, Content-driven growth, A founder's guide to community, Six rules of hiring for growth, What is product management, The top 5 things PMs should know about engineering, How behavioral science can boost your conversion rates, Picking a wedge, Prioritizing, GTM motions of 30 B2B SaaS companies",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Content-driven growth can be a primary growth strategy for B2B companies",
+      "reasoning": "Content-driven growth was one of the top 5 most viewed posts, indicating high demand and applicability for this strategy",
+      "context": "Companies looking for sustainable growth channels beyond paid acquisition",
+      "evidence": "Content-driven growth",
+      "applicability": "B2B SaaS companies and content-capable organizations"
+    },
+    {
+      "insight": "Positioning is a fundamental skill that product managers need to master early",
+      "reasoning": "A positioning guide was the 3rd most viewed post of the year, showing it's a critical knowledge gap",
+      "context": "Product managers struggling to communicate product value and differentiation",
+      "evidence": "A quick-start guide to positioning",
+      "applicability": "All product managers, especially those at early-stage companies"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Newsletter growth metrics and milestones",
+      "details": "Achieved #1 paid business newsletter on Substack, doubled subscriber base to 90,000, reached 1 million page views, published 110 total posts, grew Slack community to 6,500 members",
+      "evidence": "Hit #1 paid business newsletter on Substack, Crossed 90,000 subscribers (2x'd from the start of the year), Reached 1m page views, Published 58 posts (including 12 guest posts), plus 52 additional posts from the community itself—a total of 110 posts!, Grew to over 6,500 amazing members in our Slack community",
+      "metrics_mentioned": [
+        "90,000 subscribers",
+        "1 million page views",
+        "58 posts",
+        "110 total posts",
+        "6,500 community members"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Salary negotiation is a critical skill that professionals consistently need guidance on",
+      "context": "The salary negotiation post was the 2nd most viewed article of the year",
+      "evidence": "The 10 commandments of salary negotiation",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Community-driven content creation",
+      "description": "Building a thriving community that contributes content alongside the main author, creating 52 additional community posts beyond the core 58 editorial posts",
+      "evidence": "Published 58 posts (including 12 guest posts), plus 52 additional posts from the community itself—a total of 110 posts!",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Visual design elevates content quality and engagement",
+      "description": "Adding professional illustrations to enhance newsletter content",
+      "evidence": "Natalie for taking this newsletter up a few notches with her illustrations"
+    }
+  ],
+  "contrarian_or_surprising_views": [],
+  "actionable_takeaways": [
+    "Study the top 12 product management topics as a learning curriculum",
+    "Focus on North Star metrics as a foundational product strategy skill",
+    "Develop salary negotiation skills using established frameworks",
+    "Learn positioning as a core product management competency",
+    "Consider content-driven growth as a primary acquisition channel",
+    "Build community around your content to multiply output",
+    "Invest in professional design to elevate content quality"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Choosing your North Star metric",
+      "context": "Most viewed post of 2021, indicating high value for product teams"
+    },
+    {
+      "title": "The 10 commandments of salary negotiation",
+      "context": "Second most viewed post, essential for career advancement"
+    },
+    {
+      "title": "A quick-start guide to positioning",
+      "context": "Third most viewed post, fundamental for product strategy"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__the-best-of-2021",
+    "input_tokens": 2316,
+    "output_tokens": 1413,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

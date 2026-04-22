@@ -1,0 +1,206 @@
+{
+  "episode_title": "The ultimate guide to JTBD | Bob Moesta (co-creator of the framework)",
+  "episode_date": "2023-08-24",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Bob Moesta",
+    "role": "Co-founder and CEO of the Rewired Group",
+    "expertise_areas": [
+      "Jobs to Be Done framework",
+      "product development",
+      "innovation methodology",
+      "startup consulting",
+      "demand-side sales"
+    ],
+    "background": "Co-creator of the Jobs to Be Done framework with Clay Christensen. Started 8 companies, worked on 3,500+ products across industries. Has dyslexia but became a successful product strategist, author, and consultant helping Fortune 100 companies to startups."
+  },
+  "core_topics": [
+    "Jobs to Be Done framework fundamentals",
+    "Customer interviewing techniques",
+    "Product strategy and innovation",
+    "Understanding struggling moments and customer context",
+    "Forces of progress in customer behavior",
+    "Demand-side vs supply-side thinking",
+    "Sales process design"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Jobs to Be Done Framework",
+      "description": "People hire products to make progress in their life rather than buying them. Focus on the struggling moments, context, and desired outcomes that cause people to change behavior.",
+      "application": "Study customers who recently purchased to understand the context and outcome that drove their decision. Focus on what they 'fire' when they 'hire' your product.",
+      "evidence": "People hire products, they don't buy them, they hire them to make progress in their life.",
+      "source_attribution": "Bob Moesta and Clay Christensen"
+    },
+    {
+      "name": "Four Forces of Progress",
+      "description": "F1 (push from current situation) + F2 (pull toward new solution) must be greater than F3 (anxiety of new) + F4 (habit of present) for someone to switch products.",
+      "application": "Map these forces to understand what prevents or enables customer switching. Reduce friction (F3, F4) rather than just adding features (F2).",
+      "evidence": "If F1 and F2 are not greater than F3 and F4, they're not going to move, they're not going to do anything.",
+      "source_attribution": "Bob Moesta"
+    },
+    {
+      "name": "Context and Outcome Vector",
+      "description": "Customer value is determined not just by the outcome but by the context they're starting from. It's a vector of progress, not just pain and gain.",
+      "application": "Understand both where customers are starting (context) and where they want to go (outcome) to frame the true value proposition.",
+      "evidence": "It's not just about pain and gain, it's about context and outcomes. And so when you frame it that way, it becomes a vector, a vector of progress.",
+      "source_attribution": "Bob Moesta"
+    },
+    {
+      "name": "Demand-Side vs Supply-Side Competition",
+      "description": "True competition is revealed through customer jobs, not product categories. What customers actually hire competes with very different solutions.",
+      "application": "Study what customers would use if your product didn't exist. Map the competitive landscape from the customer's demand-side perspective.",
+      "evidence": "Snickers typically is a case where they missed the last meal... it competes with a protein drink, it competes with a Red Bull, a coffee. But a Milky Way... competes with things like a glass of wine, a brownie, and to be honest, a run.",
+      "source_attribution": "Bob Moesta"
+    },
+    {
+      "name": "Six Phases of Customer Journey",
+      "description": "Customers go through first thought, passive looking, active looking, deciding, first use, and ongoing use phases.",
+      "application": "Design different sales interactions for each phase rather than treating all prospects the same way.",
+      "evidence": "There's actually, I call them six phases. First thought, passive looking, active looking, deciding, first use, and then ongoing use.",
+      "source_attribution": "Bob Moesta"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "A kick-ass half is better than a half-ass whole",
+      "reasoning": "Products succeed by deeply solving specific jobs rather than trying to do everything. QuickBooks has half the features and double the price but succeeds because it meets customers where they are.",
+      "context": "Product teams often add features thinking more is better, but this creates complexity and anxiety for customers",
+      "evidence": "A kick-ass half is better than a half-ass hole... if you look at QuickBooks, QuickBooks has half the features and double the price.",
+      "applicability": "All product development, especially early-stage products trying to find product-market fit"
+    },
+    {
+      "insight": "Study struggling moments, not just customer wants",
+      "reasoning": "Struggling moments exist before products and reveal true innovation opportunities. Customer-stated wants often don't match actual purchase behavior.",
+      "context": "Most companies focus on what customers say they want rather than studying when they actually change behavior",
+      "evidence": "All of this starts with a struggling moment, not with a product... struggling moments and opportunities all exist before there's a product.",
+      "applicability": "New product development, product roadmap planning, innovation initiatives"
+    },
+    {
+      "insight": "Most products are hired for 3-5 conflicting jobs",
+      "reasoning": "Different customer segments hire the same product for different reasons that often conflict with each other. This creates positioning and feature conflicts.",
+      "context": "Companies try to serve all customers with one product positioning and feature set",
+      "evidence": "Most companies or most products are hired to do 3, 4, 5 different jobs and they're in conflict with each other. One person wants to go faster and one person wants to be more thorough.",
+      "applicability": "Product positioning, feature prioritization, market segmentation"
+    },
+    {
+      "insight": "Context makes the irrational rational",
+      "reasoning": "Customer behavior that seems irrational makes perfect sense when you understand the full context of their situation.",
+      "context": "Teams dismiss customer stories as anomalies when they don't fit expected patterns",
+      "evidence": "When you hear somebody's story and it seems irrational... what you realize is that the context makes the irrational rational.",
+      "applicability": "Customer research analysis, product design for edge cases, understanding user behavior"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Reducing friction increases sales more than adding features",
+      "details": "Bob increased condo sales 30% by including moving services and storage rather than improving the product itself",
+      "evidence": "I actually raised the price of the condo, included moving in two years of storage as part of the deal with the condo because it's the frictional coefficient and I increased sales over 30%.",
+      "metrics_mentioned": [
+        "30% increase in sales"
+      ]
+    },
+    {
+      "topic": "Segmenting sales process by customer journey phase",
+      "details": "Autobooks created different demos for passive looking, active looking, and deciding phases, resulting in faster sales cycles and higher conversion",
+      "evidence": "You'd think that it would make the sales process longer, it actually made the sales process almost half and at 4x basically conversion because now we meet them where they are.",
+      "metrics_mentioned": [
+        "4x conversion improvement",
+        "50% faster sales process"
+      ]
+    },
+    {
+      "topic": "Dining room table insight increased sales 22%",
+      "details": "Despite customers saying they didn't want dining rooms, including space for dining table increased condo sales because of emotional attachment",
+      "evidence": "I sacrificed the second bedroom suite to basically add that, and it increased sales 22%.",
+      "metrics_mentioned": [
+        "22% increase in sales"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "D students have an advantage in entrepreneurship over A students",
+      "context": "Bob's experience with dyslexia and learning challenges led to different problem-solving approaches",
+      "evidence": "Most A students don't start until they know the answer, most D students start because they don't know the answer... the A students have a disadvantage against the D students and entrepreneurship.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Ask how you can help rather than what you can get",
+      "context": "Bob's first meeting with Clay Christensen where he offered to help rather than asking for something",
+      "evidence": "I've been here a year and everybody's asked me for things, but nobody's ever asked to help me, and you're the first person.",
+      "level": "general"
+    },
+    {
+      "lesson": "Over 50% of job switches aren't about more money",
+      "context": "Research on why people change jobs reveals progress motives beyond compensation",
+      "evidence": "Over 50% of the people who got new jobs didn't get more money. It's a lie. It's about progress.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Start innovation with struggling moments, not roadmaps",
+      "description": "Instead of planning features 24 months out, focus on understanding struggling moments that can be solved multiple ways",
+      "evidence": "If I talk about the struggling moments that I'm trying to go after, all of a sudden I realize that the roadmap is now when I get to that struggling moment, there's multiple ways I can solve it.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Study customer churn to understand job failures",
+      "description": "Churned customers reveal when your product stops doing the job they hired it for, providing innovation insights",
+      "evidence": "I'd actually go and talk to people who churned. Because in churn... they're still making progress. We think it's bad for us, which it probably is, but in their mind it's like, 'Yeah, this was too hard and complicated.'",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design sales processes around how customers want to buy, not how you want to sell",
+      "description": "Map the sales process to customer buying phases rather than internal sales stages",
+      "evidence": "The whole book is instead of trying to base the sales process on how we want to sell, we need to actually design the sales process on how they want to buy."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "More features create anxiety rather than desire - reducing friction is often more effective than adding capabilities",
+    "Customer research should focus on people who already made a change, not people who want to change",
+    "Most successful founders intuitively think in Jobs to Be Done terms without knowing the framework",
+    "Supply and demand are not as connected as people think - struggling moments create demand, not products",
+    "You can study Jobs to Be Done for new products by interviewing users of competing solutions"
+  ],
+  "actionable_takeaways": [
+    "Interview 10-12 people who recently purchased your product about their story, not the product features",
+    "Ask 'What caused you to say today's the day I need to solve this?' rather than 'What do you like about our product?'",
+    "Map the four forces (push, pull, anxiety, habits) for your key customer segments",
+    "Study what customers would 'fire' when they 'hire' your product to understand true competition",
+    "Create different sales materials for passive looking, active looking, and deciding phases",
+    "Interview churned customers to understand when your product stopped doing the job",
+    "Look for 'irrational' customer behaviors as clues to important context you're missing",
+    "Choose what to suck at and ensure your trade-offs match customer trade-offs"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Demand Side Sales by Bob Moesta",
+      "context": "Bob's recommended starting point for understanding his approach to Jobs to Be Done methodology"
+    },
+    {
+      "title": "Never Split The Difference by Chris Voss",
+      "context": "Recommended by Bob for learning interview techniques to get customers talking about their real motivations"
+    },
+    {
+      "title": "Shape Up by Ryan Singer",
+      "context": "One of Bob's most recommended books for product development"
+    },
+    {
+      "title": "End of Average by Todd Rose",
+      "context": "Bob listens to this every year and has become friends with the author - focuses on understanding individual differences"
+    },
+    {
+      "title": "Competing Against Luck by Clay Christensen",
+      "context": "Co-authored with Bob's input, presents the theoretical framework for Jobs to Be Done"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__bob-moesta",
+    "input_tokens": 20176,
+    "output_tokens": 3103,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

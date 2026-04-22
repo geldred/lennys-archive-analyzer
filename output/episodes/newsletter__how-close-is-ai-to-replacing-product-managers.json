@@ -1,0 +1,159 @@
+{
+  "episode_title": "How close is AI to replacing product managers?",
+  "episode_date": "2024-07-09",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Mike Taylor",
+    "role": "Full-time prompt engineer and AI product builder at Brightpool",
+    "expertise_areas": [
+      "prompt engineering",
+      "AI product development",
+      "growth marketing",
+      "performance benchmarking"
+    ],
+    "background": "Co-authored O'Reilly book 'Prompt Engineering for Generative AI', previously built a 50-person marketing agency working with clients like Booking.com, Time Out, and Monzo, worked with over 200 startups as growth marketing agency owner"
+  },
+  "core_topics": [
+    "AI capabilities in product management tasks",
+    "Prompt engineering techniques for better AI performance",
+    "Benchmark methodology for measuring AI vs human performance",
+    "Product strategy development",
+    "Performance metrics definition",
+    "ROI estimation and business impact assessment",
+    "Future of AI in product management roles"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "AI vs Human Blind Testing Framework",
+      "description": "A methodology for fairly evaluating AI performance by comparing AI outputs against human responses without revealing which is which to evaluators",
+      "application": "Run blind polls on social media where voters choose the better response and guess which was AI-generated, similar to the Coke vs Pepsi challenge approach",
+      "evidence": "We ran this as a blind test because that's the only fair way to evaluate performance. Think of it like the Coke vs. Pepsi challenge: when Pepsi is in unmarked containers, people prefer the taste, but when people see the Coca-Cola brand on the can, they prefer that instead.",
+      "source_attribution": "Mike Taylor and Lenny Rachitsky"
+    },
+    {
+      "name": "Five-Step Prompt Engineering Process",
+      "description": "A systematic approach to creating effective prompts by analyzing human examples, iterating with AI, and extracting reusable instructions",
+      "application": "1) Find real human example 2) Copy task to ChatGPT 3) Iterate with 'make it more authentic' prompts 4) Extract instructions 5) Create template with role, instructions, and example",
+      "evidence": "Find a real-world example of a human doing the task... Copy and paste the task into ChatGPT... Make up a version of this but for a fake product, using the exact same structure... Make it sound more authentic... Write brief instructions for someone who hasn't seen this example to replicate its structure and style",
+      "source_attribution": "Mike Taylor"
+    },
+    {
+      "name": "PM Skills Categorization Framework",
+      "description": "A comprehensive framework that breaks product management work into three main categories with specific sub-skills to measure automation potential",
+      "application": "Categorize PM tasks into Shape the Product (strategy, goals, specs, discovery, roadmap, feedback), Ship the Product (QA, resources, unblocking, GTM, priorities), and Sync the People (meetings, communication, alignment, morale)",
+      "evidence": "Lenny once defined the job of a product manager as to 'deliver business impact by marshaling the resources of your team to identify and solve the most impactful customer problems.' He also defined a comprehensive framework for categorizing PM skills",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI is closer to replacing PM tasks than most people realize, but expert prompting is essential to unlock its capabilities",
+      "reasoning": "Most evaluations of AI underestimate its capabilities because they use basic prompts and older models. Proper prompt engineering can drive 30% accuracy improvements, and adding examples can boost performance 50-60%",
+      "context": "Common misconceptions about AI capabilities due to poor evaluation methodologies",
+      "evidence": "As a result, most people underestimate how close ChatGPT and other tools are to replacing the work of a human. Whenever you see the headline of an article or scientific paper that says 'ChatGPT can't do x,' it's usually because they didn't use the latest model and didn't make use of prompt engineering.",
+      "applicability": "All AI-assisted product management work"
+    },
+    {
+      "insight": "AI currently wins on comprehensiveness and structure, while humans win on creativity and strategic thinking",
+      "reasoning": "In blind tests, AI often beat humans on tactical execution (2 out of 3 tasks), but humans still excel at incorporating unexpected connections, personal insights, and true strategic vs tactical thinking",
+      "context": "Head-to-head comparison of AI vs human responses to PM tasks",
+      "evidence": "The overriding criticism of the AI version, B, was that it felt like a list of features, rather than a true strategy... Sometimes it's small details that humanize our work, as in solution A, which mentions a famous cricket player.",
+      "applicability": "Current state of AI tools for product management tasks"
+    },
+    {
+      "insight": "Equal performance between AI and humans is actually a win for AI due to cost and speed advantages",
+      "reasoning": "AI costs pennies and takes seconds to generate responses, while humans are orders of magnitude more expensive. Even tied results favor AI economically",
+      "context": "Economic evaluation of AI vs human productivity",
+      "evidence": "Whether equally good or bad, equal is a win for AI! Especially when you consider it will continue to get better from here, with every possibility that in 6 to 12 months AI could be edging out the average human across multiple PM tasks.",
+      "applicability": "Resource allocation decisions for PM teams"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI performance benchmarking methodology",
+      "details": "Used blind social media polls to evaluate AI vs human responses, achieving 55-86% preference rates for AI across different PM tasks",
+      "evidence": "The preferred solution was B, which was the AI version, with 55% of the votes... This was a big win for the AI, with a majority of people admitting it was the better answer despite suspecting it was done by the AI.",
+      "metrics_mentioned": [
+        "55% preference rate for AI strategy",
+        "68% preference for AI metrics definition",
+        "70-80% accuracy in identifying AI responses"
+      ]
+    },
+    {
+      "topic": "Prompt engineering performance improvements",
+      "details": "Advanced prompting techniques can drive significant improvements in AI output quality and human preference rates",
+      "evidence": "Language Models are Few-Shot Learners showed that prompting techniques could drive around a 30% improvement in accuracy on some tasks, and if you add multiple examples of the task being done correctly, you can get an overall 50% to 60% accuracy boost.",
+      "metrics_mentioned": [
+        "30% improvement in accuracy",
+        "50-60% accuracy boost with examples"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Product managers should focus on incorporating unique personal insights and niche knowledge to differentiate from AI",
+      "context": "Analysis of what made human responses more distinctive in head-to-head comparisons",
+      "evidence": "To make your work more noticeably human and less replaceable by AI, incorporating your niche interests and passions into your work seems like it would be a good strategy.",
+      "level": "general"
+    },
+    {
+      "lesson": "PMs should embrace AI as a tool for tactical execution while focusing on higher-value strategic work",
+      "context": "Recognition that AI excels at comprehensive, structured responses but lacks strategic depth",
+      "evidence": "AI costs pennies and takes seconds to answer, so can be scaled significantly, leaving human product managers to do higher-value work, or do the research necessary to get us past intern level.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI-Human Collaboration Model",
+      "description": "Organizations should position AI as a complement to human PMs rather than a replacement, using AI for tactical execution while humans focus on strategy and context",
+      "evidence": "In the future, when AI tools have been a fly-on-the-wall participant in every conversation across your business, can access all of your documents, and can fit all of that in its context window... they will likely become superhuman at estimating ROI in particular.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Chain-of-thought prompting for complex reasoning",
+      "description": "AI models perform better when given explicit instructions to think through problems step-by-step before providing final answers",
+      "evidence": "Start by listing assumptions and planning out your answer in a separate bullet point section labeled 'Thinking'... AI models (and humans) tend to give better answers when they spend some time planning the answer first"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI already beats humans at many PM tasks when properly prompted, contrary to common assumptions",
+    "People often prefer AI responses even when they correctly identify them as AI-generated",
+    "The biggest barrier to AI adoption in PM work is poor prompting technique, not model limitations",
+    "Most research claiming 'ChatGPT can't do X' is invalid due to using outdated models and basic prompts"
+  ],
+  "actionable_takeaways": [
+    "Use the five-step prompt engineering process to improve AI outputs: find human examples, iterate with ChatGPT, extract instructions, create templates",
+    "Always include a 'thinking' section in prompts to enable chain-of-thought reasoning",
+    "Add specific examples to prompts rather than just describing the desired output",
+    "Use role-playing prompts ('As a product manager for a major tech company...') to get culturally appropriate responses",
+    "Run blind tests to fairly evaluate AI performance without bias",
+    "Focus your human PM work on strategic thinking, creativity, and incorporating unique personal insights rather than tactical execution"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Prompt Engineering for Generative AI (O'Reilly book)",
+      "context": "Co-authored by Mike Taylor, provides comprehensive guide to advanced prompting techniques"
+    },
+    {
+      "title": "Exponent PM interview questions database",
+      "context": "Source of real human PM responses used as benchmarks in the evaluation, described as 'fantastic PM interview questions database'"
+    },
+    {
+      "title": "OpenAI Playground",
+      "context": "Recommended tool for advanced prompting with custom system prompts rather than using standard ChatGPT interface"
+    },
+    {
+      "title": "LMSYS Chatbot Arena",
+      "context": "Referenced as inspiration for improved evaluation methodology for future AI vs human comparisons"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-close-is-ai-to-replacing-product-managers",
+    "input_tokens": 11669,
+    "output_tokens": 2587,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

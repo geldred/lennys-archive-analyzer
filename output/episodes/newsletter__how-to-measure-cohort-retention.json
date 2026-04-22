@@ -1,0 +1,162 @@
+{
+  "episode_title": "How to measure cohort retention",
+  "episode_date": "2022-08-30",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Olga Berezovsky",
+    "role": "Data Analyst and Author of Data Analysis Journal newsletter",
+    "expertise_areas": [
+      "data analysis",
+      "product analytics",
+      "retention measurement",
+      "SQL",
+      "business intelligence"
+    ],
+    "background": "10+ year tenure as an analyst with experience at Change.org (where her squad grew petition starters per day by 450%) and MyFitnessPal. Author of the Data Analysis Journal newsletter specializing in product analytics and data science."
+  },
+  "core_topics": [
+    "cohort retention measurement",
+    "defining active users",
+    "retention calculation methodologies",
+    "SQL implementation for retention",
+    "data visualization techniques",
+    "product analytics tools vs custom SQL",
+    "user segmentation for retention analysis"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Five-Step Retention Measurement Framework",
+      "description": "A systematic approach to measuring cohort retention: (1) Define 'active', (2) Differentiate users from customers, (3) Pick retention type, (4) Choose reporting method, (5) Visualize data",
+      "application": "Use this sequential framework to ensure accurate and meaningful retention measurement across different product types",
+      "evidence": "Step 1. Define 'active' ... Step 2. Differentiate users from customers ... Step 3. Pick your retention type ... Step 4. Reporting retention from BI applications vs. SQL ... Step 5. Visualizing retention",
+      "source_attribution": "Olga Berezovsky"
+    },
+    {
+      "name": "X-day vs Unbounded Retention Decision Framework",
+      "description": "X-day measures users returning on a specific day; unbounded measures users returning on or after a specific day. Choose based on user behavior patterns and business model",
+      "application": "Use X-day for regular usage patterns and SaaS with time-bound trials; use unbounded for chaotic engagement patterns and long-term behavior measurement",
+      "evidence": "If your users use the product regularly (e.g. logging foods every morning, recording exercise, or listening to a podcast daily), use X-day retention. If you don't expect users to come back on an average daily/weekly/monthly basis, and the user engagement pattern is more chaotic, then use the unbounded method.",
+      "source_attribution": "Olga Berezovsky"
+    },
+    {
+      "name": "Main User Action Definition for Active Users",
+      "description": "Define 'active' based on the core value-generating action rather than broad metrics like visits or logins",
+      "application": "Use the main user action (e.g., item view, search, log exercise, transaction) as the activity event for cleanest retention measurement",
+      "evidence": "I'd recommend using the main user action as the activity event... It ignores all the 'noise' events, like visits, screen views, and logins, and tailors the activity event to only the main transaction or event that you expect a user most commonly does.",
+      "source_attribution": "Olga Berezovsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Retention is an output metric that should be monitored but not used as the primary goal for A/B testing",
+      "reasoning": "Retention includes many components beyond just user activity, so increases in activity don't necessarily translate to retention changes. Since retention is composed of multiple elements, it's too complex to serve as a direct experimentation target.",
+      "context": "Product teams evaluating experiments against retention and wondering why activity increases don't improve retention",
+      "evidence": "Too often I have seen how product analytics teams evaluate experimentation against retention and wonder why the increase in user activity doesn't lead to a change in retention. Because the activity is only one of the components of retention. Retention (like revenue) is the output metric. You should monitor it but not strictly utilize it as a goal for testing or campaigning.",
+      "applicability": "All product types conducting A/B tests and experimentation"
+    },
+    {
+      "insight": "Blended retention reporting that mixes free and paid users can be misleading and hide true user behavior",
+      "reasoning": "Paid users typically use products more frequently than free users, so combining them masks the actual activity patterns of free users and obscures conversion opportunities.",
+      "context": "SaaS companies reporting single retention metrics across user segments",
+      "evidence": "Often a mistake I see SaaS companies make is reporting one 'blended' retention, with a mix of free and paid users. This can be misleading, because users who pay for the product are likely to use it way more than free users. So the true activity of free users (and your 'pool of opportunity' to convert) will be hidden.",
+      "applicability": "SaaS and freemium business models with distinct user tiers"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Impact of retention monitoring on growth metrics",
+      "details": "At Change.org, monitoring Day 7 and Day 30 retention of petition starters led to growing petition starters per day by 450%, which generated more signatures and helped reach 450M+ active users",
+      "evidence": "at Change.org, I was part of the Petition Starters squad, and by monitoring and slicing the Day 7 and Day 30 retention of users who started petitions, we grew 'petition starters per day' (our KPI) by 450%. Each new petition generated new signatures, which helped us grow to over 450 million active users.",
+      "metrics_mentioned": [
+        "450% growth in petition starters per day",
+        "450 million active users",
+        "Day 7 retention",
+        "Day 30 retention"
+      ]
+    },
+    {
+      "topic": "Retention calculation methodology differences",
+      "details": "X-day and unbounded retention can produce significantly different results - X-day is more conservative and returns lower percentages, while unbounded captures users returning on or after the target day",
+      "evidence": "Both are correct, yet both will return completely different retention data",
+      "metrics_mentioned": [
+        "Day 14 retention",
+        "Month 6 retention"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Building accurate retention reporting is a long-term investment that requires iterative refinement",
+      "context": "10+ years of experience working on retention reporting across multiple companies",
+      "evidence": "In my experience, it takes up to six months to nail accurate retention reporting. On every team I was a part of over my 10+ year tenure as an analyst, I would continually work on our retention reporting.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Product analytics teams must remain flexible to accommodate changing executive preferences and definitions",
+      "context": "Working with different executives who have varying retention measurement preferences",
+      "evidence": "Additionally, every new executive who comes in pushes for their own definition and reporting format. Therefore, product analytics should be flexible with the dashboards and data sources to adopt whatever new retention meaning is requested",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Foundation-First Analytics Architecture",
+      "description": "Build foundational Sessions/Users/Activity tables first before creating downstream KPI views, rather than trying to directly calculate complex metrics",
+      "evidence": "Usually, some work needs to be done to the underlying tables to bring the data to the appropriate format and structure to work with retention... First, you work on creating Sessions or Users or an Activity table that serves as a foundation for calculating your KPIs later.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "User Segmentation Maturity Correlation",
+      "description": "The ability to create precise user cohorts directly correlates with analytical domain maturity and enables advanced product experimentation",
+      "evidence": "your ability to create multiple user cohorts is linearly correlated with how well your analytics is set up... Having these groups cleanly and precisely cohorted also speaks to the maturity of the analytical domain.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Color-coding for cohort visualization readability",
+      "description": "Apply color scales to cohort charts to make retention patterns interpretable, as cohorts are difficult to read without visual differentiation",
+      "evidence": "For cohorted charts, it's recommended to apply a color scale (click on conditional formatting, choose a color scale, then pick a color option). Without color-coding, cohorts are difficult to read."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Most companies incorrectly use visits or sessions to define 'active users' when they should use main user actions",
+    "Product analytics tools may not be sufficient for SaaS retention measurement due to missing payment data",
+    "Retention should not be used as a primary metric for A/B testing despite its importance",
+    "It takes up to six months to build accurate retention reporting, much longer than most teams expect"
+  ],
+  "actionable_takeaways": [
+    "Define 'active users' based on your main user action (e.g., transaction, core feature usage) rather than visits or logins",
+    "Separate retention reporting for free vs. paid users instead of using blended metrics",
+    "Choose X-day retention for regular usage patterns and time-bound business models; choose unbounded retention for chaotic engagement patterns",
+    "Build foundational data tables (Sessions, Users, Activity) before attempting to calculate retention metrics",
+    "Use cohort visualization with color-coding to make retention patterns readable",
+    "Validate retention data by checking that unbounded retention inversely correlates with churn rates",
+    "Start with SQL-based retention calculation for flexibility before relying on product analytics tools",
+    "Create retention reports segmented by user behavior groups (active, churned, inactive, reactivated users)"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Data Analysis Journal newsletter by Olga Berezovsky",
+      "context": "Weekly newsletter about product analytics and data science, recommended for learning more about analyzing user behavior and product metrics"
+    },
+    {
+      "title": "Christoph Janz's cohort analysis template (Excel)",
+      "context": "Quick template for cohorted retention graphs - can plug in new customers and activity dates to get retention calculations"
+    },
+    {
+      "title": "Everything You Need to Know About Retention (Rates) from ChartMogul",
+      "context": "Further study resource for retention measurement"
+    },
+    {
+      "title": "Lecture 6: Growth by Alex Schultz, VP of Analytics, Meta",
+      "context": "Educational resource on growth and retention"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-measure-cohort-retention",
+    "input_tokens": 7637,
+    "output_tokens": 2593,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

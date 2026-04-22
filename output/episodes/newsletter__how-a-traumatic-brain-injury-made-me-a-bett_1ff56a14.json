@@ -1,0 +1,175 @@
+{
+  "episode_title": "How a traumatic brain injury made me a better PM—and person",
+  "episode_date": "2023-06-06",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Amol Avasare",
+    "role": "B2B Growth PM at MasterClass",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "health and wellness",
+      "energy management"
+    ],
+    "background": "Former investment banker, chief of staff, and founder who suffered a traumatic brain injury in 2022 and spent nearly a year on disability leave. Now runs B2B growth at MasterClass and writes the Time to Ship newsletter."
+  },
+  "core_topics": [
+    "traumatic brain injury recovery",
+    "energy management for product managers",
+    "autonomic nervous system and stress management",
+    "meditation and mindfulness practices",
+    "work-life balance and prioritization",
+    "physical health optimization",
+    "emotional regulation techniques"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Autonomic Nervous System Framework",
+      "description": "Understanding the sympathetic (fight-or-flight) and parasympathetic (rest-and-digest) nervous systems and how they affect stress, energy, and performance",
+      "application": "Use techniques like deep breathing, meditation, and structured breaks to activate the parasympathetic system and reduce chronic stress",
+      "evidence": "The ANS regulates a range of involuntary processes throughout our bodies. Examples include heart rate, blood flow, digestion, and our internal threat response. There are two parts to the ANS: Sympathetic nervous system: The 'fight or flight' response... Parasympathetic nervous system: The 'rest and digest' response",
+      "source_attribution": "Medical/physiological concept applied by Amol Avasare"
+    },
+    {
+      "name": "Energy Curve Mapping",
+      "description": "A systematic approach to understanding and optimizing energy levels throughout the day and week",
+      "application": "Track energy fluctuations daily and weekly, identify energy killers, then restructure calendar and activities accordingly",
+      "evidence": "One simple exercise here is to map out your working energy levels. For one week, at the end of each day draw a curve of how your energy levels fluctuated over the course of that day. Make note of anything that preceded increases or decreases in energy.",
+      "source_attribution": "Amol Avasare"
+    },
+    {
+      "name": "P0/P1/P2 Daily Prioritization",
+      "description": "A three-tier priority system for daily task management that forces ruthless prioritization",
+      "application": "Limit to two P0 items per day (must complete), P1 items (try to complete), P2 items (stretch goals). If P2 tasks keep getting pushed, either cut them or elevate to P0",
+      "evidence": "I limit myself to two p0 items each day, which I absolutely must get done before clocking off. I try my best to get through the p1 items on any given day but will let them slip if I have to.",
+      "source_attribution": "Amol Avasare, referencing Blue Label Labs framework"
+    },
+    {
+      "name": "Working with Fears Exercise",
+      "description": "A three-step process for reducing anxiety around potential negative outcomes",
+      "application": "1) Write out your fear, 2) Estimate probability of it happening, 3) Plan concrete steps you'd take if it did happen",
+      "evidence": "1. Write out your fear 2. Estimate the probability of that fear happening 3. Run a thought experiment of the concrete steps you'd take to survive and navigate the situation if the fear does ends up playing out",
+      "source_attribution": "Similar to Tim Ferriss's fear setting, adapted by Amol Avasare"
+    },
+    {
+      "name": "Classical Conditioning for Relaxation Spaces",
+      "description": "Creating a dedicated physical space that triggers parasympathetic response through environmental association",
+      "application": "Set up a specific area with relaxing elements (cushions, music, scents) and consistently use it for calming activities to condition automatic relaxation response",
+      "evidence": "This tip stems from the classical conditioning principle of psychology, courtesy of Pavlov's well-known experiment... If you have a specific place you go to where you stimulate your rest-and-digest response, over time that response will begin to fire just by going to that space.",
+      "source_attribution": "Pavlov's classical conditioning principle, applied by Amol Avasare"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Constraining work hours can lead to better prioritization and team empowerment",
+      "reasoning": "Physical limitations forced shorter work days → raised the bar for what was worth investing time in → led to better prioritization and delegation to team members based on their interests and career goals",
+      "context": "Managing reduced capacity while maintaining productivity during TBI recovery",
+      "evidence": "Shorter hours raised the bar for what I considered worthy enough to invest my time in, which naturally led to better prioritization of my work... I also started giving my talented design and engineering counterparts more ownership of work that I ordinarily covered.",
+      "applicability": "Any PM feeling overwhelmed or teams that need better prioritization discipline"
+    },
+    {
+      "insight": "Energy management is as important as time management for sustained high performance",
+      "reasoning": "Traditional time management ignores the reality that our energy fluctuates → managing energy troughs and peaks enables more sustainable high performance → structured breaks and calendar optimization prevent energy crashes",
+      "context": "Returning to work with limited physical tolerance after brain injury",
+      "evidence": "The frame of viewing my calendar as a tool for energy management was a game changer. I had to systematically think through how to manage energy troughs and maintain the right levels of energy across the week.",
+      "applicability": "PMs and leaders who experience afternoon crashes, Sunday scaries, or end-of-week exhaustion"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Constraint-driven productivity improvement",
+      "details": "Working 2 hours less per day led to more effective prioritization and team empowerment, resulting in better team performance and satisfaction",
+      "evidence": "I've found that the changes to my schedule and prioritization tactics, combined with empowering the team around me, has made me a more effective operator. It's been a strong win-win, as I've given my body the space to recover while also improving our team's performance and satisfaction levels.",
+      "metrics_mentioned": [
+        "2 hours less work per day",
+        "90% recovered",
+        "nearly a year on disability"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Empowering team members by aligning their personal goals with additional responsibilities creates win-win outcomes",
+      "context": "Needing to delegate more while recovering from brain injury",
+      "evidence": "The key here was to work with each engineer and designer to understand their personal goals and what types of work excited them the most. For some, this included taking on more XFN comms to improve their leadership presence. For others, this involved having greater responsibility over data and analytics, or doing the work to help define our north-star vision.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Health should be prioritized over OKRs when facing serious personal challenges",
+      "context": "Returning to work while still recovering from TBI",
+      "evidence": "I had to prioritize my health and recovery over anything else (yes, that included my OKRs!).",
+      "level": "general"
+    },
+    {
+      "lesson": "Taking structured breaks throughout the workday improves performance and emotional regulation",
+      "context": "Managing reduced cognitive capacity and preventing symptom flare-ups",
+      "evidence": "I put two 30-minute 'DNS–Break' blocks on my calendar each day... I've found that I often go into these breaks feeling somewhat frenetic, with anxious energy, but generally leave being much more at peace and rocking 'no big deal' vibes.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Supportive Leave Policies and Team Coverage",
+      "description": "Organizations that provide exceptional support during health crises build deep employee loyalty and maintain productivity through effective coverage",
+      "evidence": "Side note: I'm immensely grateful to the MasterClass team for how much they went above and beyond in supporting me throughout my recovery!",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Environmental Design for Behavior Change",
+      "description": "Designing physical spaces with specific sensory elements to trigger desired psychological states",
+      "evidence": "I set up part of my room for this specific purpose with the following props: Futon to lie down on, Cushion and mat (zafu and zabuton) for meditation, Essential-oils diffuser for stimulating smell, Speaker to play calming music, Steel tongue drum if I want to actively play music"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Working fewer hours can make you more effective by forcing better prioritization",
+    "Meditation and deep breathing are practical business tools, not just wellness practices",
+    "Physical health optimization should be treated as a core professional skill",
+    "Quitting caffeine and alcohol can improve sustained energy and performance",
+    "Structured breaks should be treated as non-negotiable calendar blocks"
+  ],
+  "actionable_takeaways": [
+    "Map your energy levels for one week, then restructure your calendar to optimize for energy management",
+    "Add two 30-minute 'DNS-Break' blocks to your daily calendar for screen-free activities",
+    "Implement P0/P1/P2 daily prioritization with maximum 2 P0 items per day",
+    "Practice 2-to-1 breathing (exhale twice as long as inhale) before stressful meetings",
+    "Create a dedicated relaxation space in your home with consistent sensory elements",
+    "Try working 2 hours less per day for a week and see if it improves your prioritization",
+    "Schedule no more than 3 back-to-back meetings and switch some Zoom calls to phone calls",
+    "Practice the 'working with fears' exercise: write the fear, estimate probability, plan concrete steps",
+    "Take a weekly 'wide frame' perspective on your progress rather than daily assessment"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Matt Mochary's energy audit exercise",
+      "context": "Recommended by Amol for optimizing energy management"
+    },
+    {
+      "title": "Vipassana meditation practice",
+      "context": "Specific meditation technique that helped with emotional regulation during recovery"
+    },
+    {
+      "title": "Andrew Huberman's breathing techniques for stress reduction",
+      "context": "Referenced for tactical breathing methods to calm the nervous system"
+    },
+    {
+      "title": "Anti-inflammatory diet resources",
+      "context": "Recommended for brain health and reducing chronic inflammation"
+    },
+    {
+      "title": "Spirit Rock meditation center",
+      "context": "Where Amol attended silent Vipassana retreats during his recovery"
+    },
+    {
+      "title": "Time to Ship newsletter",
+      "context": "Amol's own newsletter covering latest product feature launches"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-a-traumatic-brain-injury-made-me-a-bett_1ff56a14",
+    "input_tokens": 10019,
+    "output_tokens": 2768,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

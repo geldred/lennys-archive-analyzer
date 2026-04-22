@@ -1,0 +1,169 @@
+{
+  "episode_title": "Building minimum lovable products, stories from WeWork and Airbnb, and thriving as a PM | Jiaona Zhang (Webflow, WeWork, Airbnb, Dropbox)",
+  "episode_date": "2023-07-02",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Jiaona Zhang",
+    "role": "Senior Vice President of Product at Webflow",
+    "expertise_areas": [
+      "Product Management",
+      "Product Strategy",
+      "Team Leadership",
+      "OKRs",
+      "Roadmapping",
+      "Career Development"
+    ],
+    "background": "Senior VP of Product at Webflow, lecturer at Stanford teaching PM, former senior director at WeWork, longtime product leader at Airbnb, and PM at Dropbox and Pocket Gems. Known for execution excellence and analytical approach."
+  },
+  "core_topics": [
+    "Minimum Lovable Product vs MVP",
+    "Common PM mistakes and career development",
+    "Product roadmapping and prioritization frameworks",
+    "OKRs and goal setting",
+    "Leadership lessons from WeWork experience",
+    "First 90 days as a product leader",
+    "Airbnb Plus case study and product strategy mistakes"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Minimum Lovable Product (MLP)",
+      "description": "An evolution of MVP that focuses on building products that users actually love, not just viable products, especially in competitive markets",
+      "application": "Better to do five things really well with high polish than 15 things at minimal viable level. Consider user alternatives and quality bar expectations.",
+      "evidence": "Minimal lovable products is the new MVP. The new minimal viable product... it's better to do five things instead of the 15 things in a really, really great way with a high degree of polish",
+      "source_attribution": "Jiaona Zhang"
+    },
+    {
+      "name": "Problem-First Thinking",
+      "description": "Starting with user problems rather than jumping to solutions, a fundamental shift from solution-first approaches",
+      "application": "Focus on understanding user problems deeply before considering any solutions. Avoid getting attached to specific implementations.",
+      "evidence": "We are not going to think at all about the thing that you want to build, but instead we're going to be focused on users and people in the real world and their problems",
+      "source_attribution": "Jiaona Zhang"
+    },
+    {
+      "name": "Roadmapping as Storytelling",
+      "description": "Roadmaps should tell a coherent story with themes rather than being spreadsheets of prioritized features",
+      "application": "Create themes and narrative around why certain areas are most important to invest in, then let teams figure out the tactical how",
+      "evidence": "You're telling a story. So what I want from you is I want themes, I want a story. Why are these things the biggest things to invest in these levers, the biggest ones to pull?",
+      "source_attribution": "Jiaona Zhang"
+    },
+    {
+      "name": "Trust as Social Capital Bank",
+      "description": "Building trust like depositing money in a bank account before you can spend social capital on pushing for changes",
+      "application": "Focus on building trust first through competence and reliability before pushing for significant changes or decisions",
+      "evidence": "Your trust as a bank. It's like you're putting money into your bank and then at some point you're going to take money out, you're going to use that social capital",
+      "source_attribution": "Jiaona Zhang"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Double down on your core strength rather than chasing competitors",
+      "reasoning": "Companies waste cycles building competitor features instead of investing in what makes users love them. Understanding your unique value proposition and continuously strengthening it yields better returns than spreading thin across multiple areas.",
+      "context": "Applied across Dropbox (simplicity), Airbnb (real homes), WeWork (inventory management), and Webflow (designer tool)",
+      "evidence": "It's about really understanding why people love you and not forgetting to invest deeply in that core concept and then building everything around that",
+      "applicability": "All product companies, especially those facing competitive pressure"
+    },
+    {
+      "insight": "Unit economics must work from the beginning, not at scale",
+      "reasoning": "Magical thinking about unit economics working 'when we get to scale' leads to unsustainable business models. Better to validate economic viability early than invest heavily in uneconomical approaches.",
+      "context": "Airbnb Plus failed because sending inspectors to every property was never going to be economically viable",
+      "evidence": "I think you actually need to really make sure that unit economics work quite at the beginning... I personally don't believe the unit economics ever would've really worked out",
+      "applicability": "Any product requiring significant operational costs or human intervention"
+    },
+    {
+      "insight": "Break ambitious visions into learning phases with clear go/no-go criteria",
+      "reasoning": "Big visions are important but must be coupled with thoughtful execution through smaller chunks with explicit learning goals and milestones to avoid sunk cost fallacy.",
+      "context": "Prevents situations like spending years on initiatives that should have been killed after quarters",
+      "evidence": "Hey, we are going to try X for six months, three months, whatever it is, and we're explicitly going to go learn these types of things",
+      "applicability": "Companies pursuing ambitious, unproven initiatives"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "OKR goal setting philosophy",
+      "details": "Focus on qualitative success criteria first, then metrics. Prefer ambitious goals that might be missed over safe goals that are always hit.",
+      "evidence": "What would make you say 'I really, really crushed it this past quarter'... I would rather have all the OKRs be red or yellow and we missed everything and we learned around why we missed it than everything to be green",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Become known for being excellent at one specific thing",
+      "context": "Early career advancement strategy - build reputation in a specific area to get more responsibility",
+      "evidence": "I think it's really important to become really good at and also known for something... People tend to flock and give responsibility to the people that are known for being excellent at something",
+      "level": "IC"
+    },
+    {
+      "lesson": "Ask for help even as a leader",
+      "context": "Leadership advice about overcoming the tendency to appear like you have all the answers",
+      "evidence": "If you don't ask for help, there's so many times where you're just going to be sitting there with your problems. Whatever you have in your mind is just not the global best thing",
+      "level": "manager"
+    },
+    {
+      "lesson": "Leadership requires deep empathy, especially during difficult times",
+      "context": "Learned during WeWork layoffs when having to manage team transitions while pregnant",
+      "evidence": "Leadership is so much about empathy and people as much as it's about understanding your market, your customers, and the strategy of your product",
+      "level": "director"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Avoid over-hiring ahead of proven milestones",
+      "description": "Don't hire based on ambitious projections; instead tie hiring to achieving specific gates and showing concrete results",
+      "evidence": "Being really thoughtful around how do we not over-hire... we got to get through these gates, we got to be able to show these types of results, and then we unlock hiring in X, Y, Z ways",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "First 90 days leader onboarding structure",
+      "description": "Systematic approach to building context quickly through structured conversations across functions and levels, while identifying strategic gaps",
+      "evidence": "I want to speak to all of these types of people at the company... across all the different functions and then think about where you're going to get the most amount of information",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Pixie dust selective enhancement",
+      "description": "Add delightful extras in strategic places rather than trying to perfect everything, creating lovable experiences within constraints",
+      "evidence": "You can't pixie dust everything... can you pick a few different areas where you're like, 'I'm going to scatter that pixie dust, I'm going to do a little bit more than what users are expecting'?"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "PMs have very little true authority and succeed through influence, not decision-making power",
+    "Red/yellow OKRs that teach you something are better than green OKRs that don't stretch the team",
+    "Minimal Lovable Product is the new MVP - viable isn't enough in competitive markets",
+    "Product leaders should ask for help openly rather than pretending to have all the answers"
+  ],
+  "actionable_takeaways": [
+    "Write roadmaps as story documents with themes, not spreadsheets with RICE scores",
+    "Start every product initiative by deeply understanding user problems before considering solutions",
+    "Calculate unit economics early and ensure they work at small scale, not just at theoretical scale",
+    "Build trust systematically before spending social capital on pushing for changes",
+    "Structure first 90 days with 40-50 strategic conversations across functions and levels",
+    "Set learning phases with explicit go/no-go criteria for ambitious initiatives",
+    "Choose 5 things to do really well rather than 15 things at minimal viable level",
+    "Become known for excellence in one specific area to gain more responsibility"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Design Sprint by Google",
+      "context": "Recommended by JZ as one of her most recommended business books"
+    },
+    {
+      "title": "Managing people book by Julie (specific title not mentioned)",
+      "context": "Recommended for learning how to be a good manager"
+    },
+    {
+      "title": "Brandon Sanderson fantasy books (Mistborn series, Wheel of Time completion)",
+      "context": "Personal reading recommendations, particularly 'Tress by the Emerald Sea'"
+    },
+    {
+      "title": "Reforge artifacts and templates",
+      "context": "Product development process templates and frameworks that JZ's team uses"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__jiaona-zhang",
+    "input_tokens": 20133,
+    "output_tokens": 2551,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

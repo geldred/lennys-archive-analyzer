@@ -1,0 +1,207 @@
+{
+  "episode_title": "EOY Review",
+  "episode_date": "2022-12-29",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Podcast Host and Newsletter Writer",
+    "expertise_areas": [
+      "Product Management",
+      "Growth",
+      "Content Creation",
+      "Podcast Production"
+    ],
+    "background": "Solo episode reviewing the top 10 most popular episodes from the first 6 months and 50 episodes of Lenny's Podcast, which reached 2 million downloads and became a top 10 technology podcast"
+  },
+  "core_topics": [
+    "Year-end podcast review",
+    "Product positioning frameworks",
+    "Analytics and instrumentation",
+    "Career growth and imposter syndrome",
+    "Interview techniques and leadership frameworks",
+    "Behavioral science and product design",
+    "Product-led growth strategies",
+    "SEO and organic growth",
+    "Product management fundamentals",
+    "Team dynamics and difficult conversations"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Competitive Positioning Framework",
+      "description": "5-step process: 1) Identify competitive alternatives (status quo + short list competitors), 2) Define differentiated capabilities, 3) Map capabilities to value themes, 4) Identify best-fit customers who care about that value, 5) Choose market category that makes value obvious",
+      "application": "Used to position products against both status quo and direct competitors, ensuring differentiated value propositions",
+      "evidence": "I actually think the first step in a good positioning exercise is to really understand what do we have to position against? So put another way, it's like saying, what do I have to beat in order to win a deal?",
+      "source_attribution": "April Dunford"
+    },
+    {
+      "name": "Three Bs of Behavioral Change",
+      "description": "Framework with three components: 1) Behavior - pick specific actions to change, 2) Barriers - reduce logistical and cognitive friction, 3) Benefits - increase immediate rewards due to present bias",
+      "application": "Applied to product features and user experience design to drive behavior change",
+      "evidence": "There are so many mistakes that humans make and we can call them biases, heuristics, our team uses psychologies. What are the psychologies that drive us? And so to tackle this, our team basically has created a model of behavior change we call the three Bs.",
+      "source_attribution": "Kristen Berman"
+    },
+    {
+      "name": "LNO Framework",
+      "description": "Task categorization system: L (Leverage) tasks give 10X-100X return, N (Neutral) tasks give 1:1 return, O (Overhead) tasks give less than you put in. Different engagement levels for each type.",
+      "application": "Used for prioritizing PM work - perfectionist approach for L tasks, efficient completion for N/O tasks",
+      "evidence": "all your tasks are not created equal. There are actually three type of tasks that you end up doing in such a role. So there are L tasks, which are leverage tasks... you get 10X or 100X in return in terms of impact.",
+      "source_attribution": "Shreyas Doshi"
+    },
+    {
+      "name": "PSHE Career Growth Framework",
+      "description": "Career progression model: Problem (P), Solution (S), How (H), Execution (E). Junior: given P,S,H - do E. Senior: given P,S - figure out H. More senior: given P - create S. Most senior: identify P.",
+      "application": "Used for evaluating and developing talent across all roles, not just product management",
+      "evidence": "It stands for problem, solution, how, execution, PSHE... if you're sort of a junior product manager, what happens? You get handed a problem, you get handed a solution, you get handed the how, go talk to this person, write this document, run this meeting, so on. And all you have to do is execute",
+      "source_attribution": "Shishir Mehrotra"
+    },
+    {
+      "name": "Eigenquestions Technique",
+      "description": "Interview method where candidates get unlimited questions initially, then are restricted to only 2 questions to force identification of the most critical questions that unlock decision-making",
+      "application": "Used in interviews to test analytical thinking and ability to identify core issues",
+      "evidence": "I have an interview question I ask, it's a very simple question and it's a coded Eigenquestions test... Turns out these scientists, they kind of hate talking to people and they're kind of annoyed by all your questions. And so they've decided that they will answer only two of your questions",
+      "source_attribution": "Shishir Mehrotra"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Status quo is the biggest competitor in B2B, accounting for 40% of lost deals",
+      "reasoning": "Companies often focus on direct competitors but ignore that customers frequently choose to do nothing rather than buy anything, making 'no decision' a major competitive threat",
+      "context": "B2B positioning and sales strategy",
+      "evidence": "in B2B we lose about 40% of our deals to, 'No decision,' which actually means we lost to the spreadsheet, we lost to pen and paper, we lost to interns",
+      "applicability": "B2B products and services of all types"
+    },
+    {
+      "insight": "Measurements without context are entertainment, not insights",
+      "reasoning": "Data points alone don't drive action - they need the 'why' context and segmentation to become actionable insights that change behavior",
+      "context": "Analytics and data-driven decision making",
+      "evidence": "Do not treat metric gathering as entertainment. It's not there for you to be like, oh, that's interesting, how novel, and then not act on it. So real news is information that changes what you do in the real world.",
+      "applicability": "Any product team using analytics and metrics"
+    },
+    {
+      "insight": "Product-led acquisition only works after nailing product-led retention",
+      "reasoning": "Users need to be habitually engaged before they can drive acquisition through referrals, content creation, or viral mechanisms",
+      "context": "Product-led growth strategy",
+      "evidence": "every single company has to first focus on being product led and retention, period. The only way that you will ever have any chance of acquisition being product led is if you nail your product led retention",
+      "applicability": "Companies considering product-led growth models"
+    },
+    {
+      "insight": "Small teams often outperform large teams on absolute metrics",
+      "reasoning": "Coordination overhead grows geometrically with team size, creating information flow friction and morale problems that offset the benefits of more people",
+      "context": "Team scaling and organizational design",
+      "evidence": "Within 60 days of each layoff, the CEO reported back to me, it's insane, I don't know how this happened, but the company's now operating better. I'm not talking on a relative scale. I'm talking on an absolute scale.",
+      "applicability": "Growing companies and teams at any stage"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "SEO resource allocation compared to paid advertising",
+      "details": "Companies that spend tens of millions on ads often under-invest in SEO despite getting equal traffic volume from organic search",
+      "evidence": "I think people under resource SEO a lot of times and over resource ads. So if you're Zillow, you're going to spend tens of millions of dollars on ads... Why would you not have a really great SEO team?",
+      "metrics_mentioned": [
+        "tens of millions in ad spend",
+        "equal traffic volume from SEO"
+      ]
+    },
+    {
+      "topic": "SEO authority thresholds for getting started",
+      "details": "Need minimum baseline traction before SEO becomes viable - requires existing non-SEO traffic and referring domains as authority signals",
+      "evidence": "the first signal I'll look at is what's your traffic? What's your current traffic? And your non SEO traffic is actually an authority signal... I'll want to see at least I would say 1,000 visits a day roughly for non SEO at least",
+      "metrics_mentioned": [
+        "1,000 visits per day",
+        "1,000 referring domains"
+      ]
+    },
+    {
+      "topic": "Analytics instrumentation best practices",
+      "details": "Instrument properties into events to enable segmentation and hypothesis testing, focus on insights that drive action rather than just observations",
+      "evidence": "The insight is instrumenting properties into an event so that you can segment who is doing what behavior and make some hypotheses on that observation, test that hypothesis and then you get some causal representation",
+      "metrics_mentioned": [
+        "power users do 4x more bookings"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Imposter syndrome is normal and correlates with periods of fastest growth",
+      "context": "Rising from designer to VP at Facebook over 7-8 years",
+      "evidence": "I would say that the first seven or eight years that I was at Facebook every single week I felt like an imposter... Being in an uncomfortable situation, being in a position where you feel like, hey, do I really know how to do this, I'm not prepared for it, kind of coincides with the fastest and most intense periods of growth",
+      "level": "general"
+    },
+    {
+      "lesson": "Ask for help and be vulnerable to accelerate learning and build connections",
+      "context": "Overcoming imposter syndrome and building support networks",
+      "evidence": "one of the things I've learned is it's okay to ask for help. It's okay to reach out to people... I found that some of the most meaningful conversations I had, whether with people at managers or whether with my own reports is when we can be much more open about what it is that we find hard",
+      "level": "general"
+    },
+    {
+      "lesson": "Four core competencies every product manager must master",
+      "context": "Foundational skills for contributing effectively to product teams",
+      "evidence": "In general, that means four things. First of all, they have to really get to know the users and customers. The second thing is they have to be an expert in the data... The third thing is... you have to learn the different parts of the business... The fourth area is you have to know the competitive landscape",
+      "level": "IC"
+    },
+    {
+      "lesson": "Prepare people for difficult conversations to reduce amygdala hijacking",
+      "context": "Having hard conversations including terminations",
+      "evidence": "Whenever I have a difficult conversation I start it off, hey, this is going to be a difficult conversation. I want you to take a few seconds and prepare yourself... What I found is that the way the amygdala gets triggered is often because of surprise.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Coordination overhead growth pattern",
+      "description": "As teams grow, coordination costs increase geometrically due to information flow requirements and morale management, often making smaller teams more productive",
+      "evidence": "every additional human you have in your organization causes extra overhead and geometrically so, because now that you have to keep all those people informed, give them all context, make them all feel heard",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Product innovation decline in large companies",
+      "description": "As companies scale, marketing, sales, and finance people get promoted over product people, leading product talent to leave for companies that value product innovation",
+      "evidence": "Steve Jobs shared his theory from 1995... as a company gets bigger, product historically became less important. The people in a company that would be celebrated were marketing people, salespeople, finance people... Good product people don't want to work there anymore and they leave",
+      "stage": "mature"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Specificity in behavior definition drives better product outcomes",
+      "description": "Define user behaviors with uncomfortable specificity (e.g., '2 workouts with 2 different instructors within 7 days') to enable proper psychology and barrier analysis",
+      "evidence": "we need to get uncomfortably specific. We say just really specific in the behavior. So example, if I'm Peloton PM and I'm working on the app, I would say something like within 7 days of somebody starting the app they do 2, 10 minute workouts with two different instructors"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Teams often perform better after layoffs on absolute metrics, not just relative ones",
+    "Most analytics efforts fail because they treat data gathering as entertainment rather than actionable insights",
+    "Present bias means you need immediate benefits, not just future value, to drive user behavior",
+    "Status quo (doing nothing) is often the biggest competitor, not direct product competitors",
+    "Same activities can be high-leverage or overhead tasks depending on context - treat them accordingly"
+  ],
+  "actionable_takeaways": [
+    "Before positioning, list what you're competing against including status quo, then map your unique capabilities to differentiated value",
+    "Categorize your tasks as L/N/O and apply different effort levels - perfectionist for L tasks, efficient completion for N/O tasks",
+    "Instrument events with properties to enable segmentation, not just counting occurrences",
+    "Start difficult conversations with 'This will be difficult, take a moment to prepare' to reduce emotional hijacking",
+    "Define user behaviors with uncomfortable specificity to identify the right psychological levers",
+    "Focus SEO efforts only after reaching ~1000 daily non-SEO visits and 1000 referring domains",
+    "Ask two eigenquestions: What are the 1-2 questions that would unlock your decision-making on any problem?",
+    "Master four PM fundamentals: users/customers, data expertise, business knowledge, competitive landscape"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Making of a Manager by Julie Zhou",
+      "context": "Mentioned as Julie's bestselling book on management"
+    },
+    {
+      "title": "SimilarWeb (free tool)",
+      "context": "Recommended by Ethan Smith for analyzing competitor traffic and market sizing for SEO"
+    },
+    {
+      "title": "Ahrefs or Semrush",
+      "context": "Recommended by Ethan Smith for analyzing referring domains and SEO authority"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__eoy-review",
+    "input_tokens": 15388,
+    "output_tokens": 3501,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

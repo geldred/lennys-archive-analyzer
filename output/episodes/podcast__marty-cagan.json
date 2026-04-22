@@ -1,0 +1,65 @@
+{
+  "episode_title": "The nature of product | Marty Cagan, Silicon Valley Product Group",
+  "episode_date": "2022-08-21",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Marty Cagan",
+    "role": "Founder of Silicon Valley Product Group",
+    "expertise_areas": [
+      "product management",
+      "product leadership",
+      "product strategy",
+      "team coaching"
+    ],
+    "background": "Author of influential books 'Empowered' and 'Inspired', former VP of Product at Netscape and Senior VP at eBay, founder of Silicon Valley Product Group with over 20 years of experience coaching product teams"
+  },
+  "core_topics": [
+    "problem vs solution focus in product development",
+    "competitive differentiation",
+    "product team coaching"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Problem-Solution Time Allocation Framework",
+      "description": "A framework for how product teams should balance their time between understanding problems versus developing solutions",
+      "application": "Spend minimal time validating the problem exists, maximize time creating the winning solution that beats competitors",
+      "evidence": "Look, be careful. If you need to spend a little time on the problem, fine, but don't spend a lot of time because you need to save as much time as possible to come up with the winning solution.",
+      "source_attribution": "Marty Cagan"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Customers buy solutions, not problems - competitive advantage comes from superior execution",
+      "reasoning": "Many products solve customer problems, but customers choose based on which solution is best. The differentiator is execution quality, not problem identification.",
+      "context": "Product teams often over-invest in problem discovery when they should focus on solution differentiation",
+      "evidence": "People don't buy the problem, they buy your solution. Obviously they don't buy it if it's not solving something they care about, but there are many products that are solving what they care about. The real question is, do you solve it better than everybody else so that they buy you?",
+      "applicability": "All product stages where competitive alternatives exist"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Coach teams to optimize time allocation toward solution development over problem validation",
+      "context": "Product coaching and team guidance on resource allocation",
+      "evidence": "So this is more like the coaching I give the teams. I tell them, 'Look, be careful. If you need to spend a little time on the problem, fine, but don't spend a lot of time because you need to save as much time as possible to come up with the winning solution.'",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Don't spend much time on problem validation - most effort should go to creating superior solutions"
+  ],
+  "actionable_takeaways": [
+    "Audit your product team's time allocation between problem discovery and solution development",
+    "Focus coaching conversations on solution differentiation rather than problem validation",
+    "Challenge teams who spend excessive time on customer interviews and problem research"
+  ],
+  "recommended_resources": [],
+  "_meta": {
+    "custom_id": "podcast__marty-cagan",
+    "input_tokens": 1603,
+    "output_tokens": 812,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

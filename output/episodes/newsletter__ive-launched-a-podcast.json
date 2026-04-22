@@ -1,0 +1,67 @@
+{
+  "episode_title": "I've launched a podcast!",
+  "episode_date": "2022-06-07",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "career development",
+      "company building"
+    ],
+    "background": "Former growth PM at Airbnb, writes Lenny's Newsletter for product leaders, launching podcast to interview world-class product leaders and growth experts"
+  },
+  "core_topics": [
+    "podcast launch announcement",
+    "upcoming guest lineup",
+    "content strategy for podcast vs newsletter",
+    "career and product management focus"
+  ],
+  "frameworks_and_mental_models": [],
+  "product_strategy_insights": [
+    {
+      "insight": "Practical, actionable content performs better than theoretical pontification",
+      "reasoning": "Lenny emphasizes that the podcast will focus on 'real, practical stuff' rather than theory, mirroring the newsletter's success formula",
+      "context": "Differentiating podcast content strategy from existing market offerings",
+      "evidence": "This won't be about theory or pontification—like the newsletter, it'll always be focused on real, practical stuff.",
+      "applicability": "Content creators and educational product builders"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Leverage audience input for important product decisions",
+      "context": "Lenny wanted a creative podcast name but listened to his audience's preference for simplicity",
+      "evidence": "FWIW, I tried to call it something more creative, but y'all convinced me to go with the obvious choice 😛",
+      "level": "general"
+    },
+    {
+      "lesson": "Mix well-known experts with under-the-radar talent for content diversity",
+      "context": "Planning podcast guest strategy to balance familiar faces with hidden gems",
+      "evidence": "Over time, the lineup will be a mixture of people you already know and love along with people who are under-the-radar but amazing.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [],
+  "actionable_takeaways": [
+    "Subscribe to the podcast on preferred platform to catch weekly episodes",
+    "Email podcast@lennyrachitsky.com to suggest guests or provide feedback",
+    "Join Lenny's Talent Collective for hiring or job opportunities"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Making of a Manager by Julie Zhuo",
+      "context": "Mentioned as background for first podcast guest Julie Zhuo, former VP of Design at Facebook"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__ive-launched-a-podcast",
+    "input_tokens": 2944,
+    "output_tokens": 710,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "episode_title": "What is good free-to-paid conversion",
+  "episode_date": "2023-08-01",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product strategy",
+      "growth",
+      "PLG",
+      "conversion optimization",
+      "B2B SaaS benchmarking"
+    ],
+    "background": "Former growth PM at Airbnb, now runs popular product newsletter and advises companies on product-led growth. Partnered with Kyle Poyar from OpenView Ventures and Pendo to conduct comprehensive product benchmarking survey of 1,000+ products."
+  },
+  "core_topics": [
+    "Free-to-paid conversion benchmarks",
+    "Freemium vs free trial strategies",
+    "Product-led sales approaches",
+    "Onboarding and activation optimization",
+    "Pricing and packaging strategies",
+    "B2B SaaS growth metrics"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Free-to-Paid Conversion Cohort Analysis",
+      "description": "Measuring the percentage of new accounts who begin paying within their first 6 months on a cohort basis",
+      "application": "Track conversion rates by looking at specific cohorts over time rather than blended rates to determine if you're improving sequentially",
+      "evidence": "Free-to-paid conversion = [new accounts who begin paying within their first 6 months] / [total new accounts created during the measurement window]. The best practice is to measure free-to-paid conversion on a cohort basis",
+      "source_attribution": "Lenny Rachitsky and Kyle Poyar research"
+    },
+    {
+      "name": "Product-Led Sales Integration",
+      "description": "Combining self-service product experiences with targeted sales outreach based on user behavior and qualification signals",
+      "application": "Use product data to identify high-intent users and deploy sales-assist based on specific triggers like multi-player use, usage patterns, use case, and user role",
+      "evidence": "Gone are the days when it was self-service or sales. Today, the new frontier is combining product-led growth (PLG) and sales for efficient growth",
+      "source_attribution": "Kyle Poyar and Zapier case study"
+    },
+    {
+      "name": "Reverse Trial Strategy",
+      "description": "Give new users access to premium features first, then downgrade to free version if they don't upgrade, rather than starting with limited features",
+      "application": "Start users with full premium access for a limited time, then move them to freemium model to maintain long-term relationship",
+      "evidence": "Reverse trials are a relatively new phenomenon—only 5% of respondents had one. The early data shows that there's a solid conversion benefit. Reverse-trial businesses convert at twice the rate of classic freemium while maintaining a similar sign-up rate",
+      "source_attribution": "Elena Verna and Airtable case study"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Free trial products achieve significantly higher conversion rates than freemium products due to attracting more purchase-ready users",
+      "reasoning": "Free trials create time pressure and require users to wait until they're serious about the product before signing up, resulting in higher intent users who are more ready for sales involvement",
+      "context": "Companies choosing between freemium and free trial go-to-market strategies",
+      "evidence": "Products that offer a free trial have higher conversion rates on average—GOOD is 8%-12% conversion, and 15%-25% is GREAT. Sign-up rates for free-trial products are materially lower than for freemium products (5% vs. 9%, respectively)",
+      "applicability": "B2B SaaS products considering their free offering strategy"
+    },
+    {
+      "insight": "Developer-focused products face inherently lower conversion rates compared to other customer segments",
+      "reasoning": "Developers are a tough audience to sell to, requiring different approaches and expectations for conversion performance",
+      "context": "Setting realistic conversion rate expectations based on target customer type",
+      "evidence": "It's a truism that developers are a tough crowd to sell to—and the data supports that intuition. The median conversion rate for developer-focused companies was 5%; this was half that of companies that do not sell to developers",
+      "applicability": "Developer tool companies and products targeting technical audiences"
+    },
+    {
+      "insight": "Higher product activation directly correlates with higher free-to-paid conversion rates",
+      "reasoning": "Users who find success with the free product are more likely to see value in upgrading to paid features",
+      "context": "Optimizing the user journey from signup to conversion",
+      "evidence": "Higher product activation coincides with higher free-to-paid conversion. Finding success with the free product opens the door for monetization conversations in the future",
+      "applicability": "All PLG and freemium products focusing on user onboarding"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Free-to-paid conversion rate benchmarks by product type",
+      "details": "Comprehensive benchmarks based on 1,000+ product survey: Freemium self-serve (3-5% good, 6-8% great), Freemium sales-assist (5-7% good, 10-15% great), Free trial (8-12% good, 15-25% great)",
+      "evidence": "On average, 3%-5% is a GOOD conversion rate for a freemium self-serve product, and 6%-8% is GREAT. For a freemium product with a sales-assist motion, 5%-7% is a GOOD conversion and 10%-15% is GREAT",
+      "metrics_mentioned": [
+        "3-5%",
+        "6-8%",
+        "5-7%",
+        "10-15%",
+        "8-12%",
+        "15-25%"
+      ]
+    },
+    {
+      "topic": "Sales outreach impact on conversion rates",
+      "details": "Companies with sales reaching out to more than half of sign-ups see significantly higher conversion rates, with free trial products being twice as likely to use this approach",
+      "evidence": "Nearly half of free-trial companies (44%) have sales reach out directly to more than half of free-trial sign-ups. This is double the rate of freemium SaaS (24%)",
+      "metrics_mentioned": [
+        "44%",
+        "24%"
+      ]
+    },
+    {
+      "topic": "First-day retention critical for activation",
+      "details": "The majority of new users never return after the first day, making the initial experience crucial for conversion",
+      "evidence": "I'll typically find that 40%-60% of new users never return to the product after the first day",
+      "metrics_mentioned": [
+        "40-60%"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Replace vanity metrics with metrics that align teams on valuable outcomes",
+      "context": "Marketing teams optimizing for sign-ups that don't convert to revenue",
+      "evidence": "I recommend that you replace sign-ups as a core marketing KPI with activated sign-ups, which creates a stronger alignment between marketing and product",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Product-Led Sales Qualification System",
+      "description": "Use product usage data to identify and qualify accounts for sales outreach based on specific behavioral signals",
+      "evidence": "There were ultimately four signals to product-qualify an account: Multi-player use, Usage patterns, Use case, Role",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Conversion-Focused Team Alignment",
+      "description": "Structure teams around conversion outcomes rather than individual departmental metrics to optimize the full user journey",
+      "evidence": "Remember that conversion is a team effort. It starts with attracting high-intent users, flows through to delivering real value in the product, and ends with personalized assistance from sales",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Avoid blank slate onboarding experiences",
+      "description": "Pre-populate user dashboards with relevant templates and examples to reduce friction and demonstrate value immediately",
+      "evidence": "Once a new user lands in the Miro dashboard, there's no blank slate. The app comes pre-populated with recommended Miro boards, including templates sourced from the Miroverse community"
+    },
+    {
+      "principle": "Design pricing around team use cases rather than individual users",
+      "description": "Structure pricing and packaging to encourage multi-user adoption within organizations",
+      "evidence": "Design pricing around team or higher-value use cases, not individuals. Ideally, all of your plans should have the option of being used with multiple users in an organization"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Some companies make it too easy to try their product, leading to low-quality sign-ups that don't convert",
+    "Reverse trials (starting with premium then downgrading) can achieve twice the conversion rate of traditional freemium",
+    "Sales involvement improves not just conversion but also post-purchase retention rates"
+  ],
+  "actionable_takeaways": [
+    "Measure free-to-paid conversion on a cohort basis with 6-month windows rather than blended rates",
+    "Implement product-qualified lead scoring based on multi-player use, usage patterns, use case, and user role",
+    "Replace sign-ups as a marketing KPI with activated sign-ups to better align marketing and product teams",
+    "Pre-populate new user experiences with templates and examples rather than blank slates",
+    "Consider implementing reverse trials for 14 days of premium access before downgrading to free",
+    "Focus on attracting higher-intent sign-ups through product-led marketing and educational content",
+    "Quantify feature value through willingness-to-pay surveys for pricing optimization"
+  ],
+  "recommended_resources": [
+    {
+      "title": "2023 Product Benchmarks Report",
+      "context": "Comprehensive report with full survey data on free-to-paid conversion rates and product benchmarks"
+    },
+    {
+      "title": "Growth Unhinged newsletter by Kyle Poyar",
+      "context": "Partner newsletter focused on product-led growth and sales strategies"
+    },
+    {
+      "title": "Lenny's activation guide with Yuriy Timen",
+      "context": "Referenced for improving activation rates which correlate with conversion"
+    },
+    {
+      "title": "Elena Verna's reverse trial guide on Amplitude blog",
+      "context": "Deep dive into reverse trial strategy and implementation"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__what-is-good-free-to-paid-conversion",
+    "input_tokens": 5785,
+    "output_tokens": 2610,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

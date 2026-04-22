@@ -1,0 +1,170 @@
+{
+  "episode_title": "How to run SEO experiments",
+  "episode_date": "2020-12-15",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Brian Ta",
+    "role": "SEO lead at AngelList, former SEO at Airbnb and Strava",
+    "expertise_areas": [
+      "SEO",
+      "growth experimentation",
+      "organic traffic optimization",
+      "product analytics"
+    ],
+    "background": "Led SEO efforts at five different companies including Airbnb, Strava, and AngelList. Previously authored a popular post about 'Winning at SEO' for Lenny's Newsletter. Expert in scaling SEO experimentation frameworks."
+  },
+  "core_topics": [
+    "SEO experimentation frameworks",
+    "Page-level bucketing vs user-level bucketing",
+    "Building custom experimentation systems",
+    "Measuring organic traffic impact",
+    "Title tag optimization experiments",
+    "Content experimentation for SEO",
+    "SEO experiment limitations and requirements"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Page-Level Experimentation Framework",
+      "description": "A system that buckets experiments at the page level rather than user level, ensuring Google gets a consistent experience when crawling pages",
+      "application": "Used for testing on-page SEO changes like title tags, meta descriptions, and content modifications where you need Google to see consistent versions of pages",
+      "evidence": "When you're running an SEO experiment you're testing on the page level. Thus, you need to have an experimentation system that can do your bucketing on the page level... Because every time Google visits the site, it'll count as a different user and get re-assigned to treatment or control.",
+      "source_attribution": "Brian Ta, adapted from Pinterest's approach"
+    },
+    {
+      "name": "Difference-in-Difference Analysis for SEO",
+      "description": "A statistical method to measure SEO experiment impact by comparing expected traffic changes in control vs treatment groups, accounting for baseline traffic imbalances",
+      "application": "Compare the expected change in traffic if you hadn't run the experiment against the difference that you see now that you've made the change",
+      "evidence": "Since you bucketed your control and treatment randomly, you could end up with one bucket receiving more traffic than the other... By measuring the difference in difference, you're accounting for the imbalance in traffic and measuring the impact independent of the raw traffic count.",
+      "source_attribution": "Brian Ta"
+    },
+    {
+      "name": "5,000 Daily Organic Visitor Threshold",
+      "description": "A minimum traffic requirement for running reliable SEO experiments to distinguish real impact from noise",
+      "application": "Used as a pre-requisite check before investing in SEO experimentation infrastructure",
+      "evidence": "As a general rule, you'll want at least 5,000 organic visitors a day to the page type that you want to run the experiment on.",
+      "source_attribution": "Brian Ta"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "SEO experimentation should only be pursued by companies already in the optimization phase, not those still building foundational SEO",
+      "reasoning": "Most startups are in the 'build' phase where they lack basic SEO fundamentals. Building experimentation frameworks diverts resources from more impactful foundational work. Only companies with established SEO performance should invest in optimization experiments.",
+      "context": "Companies considering whether to build SEO experimentation capabilities",
+      "evidence": "My recommendation to 95% of startups is that it's not worth your time to create. These experimentation frameworks are generally useful... When you're actually in the optimization part of your SEO strategy. Most companies/websites aren't even close to this part yet.",
+      "applicability": "Companies with established SEO programs and thousands of pages already driving significant organic traffic"
+    },
+    {
+      "insight": "Organic traffic is the only reliable success metric for SEO experiments",
+      "reasoning": "Other metrics like keyword rankings, average rankings, and SERP clicks are too noisy, sampled, or unreliable for experimental analysis. Organic traffic is the ultimate outcome that all other SEO metrics drive toward.",
+      "context": "Determining what to measure in SEO experiments",
+      "evidence": "Your single source of truth is incoming organic traffic. Anything else is unreliable. If more people are coming into your site through organic traffic, then your experiment was a success.",
+      "applicability": "All SEO experiments regardless of company size or stage"
+    },
+    {
+      "insight": "Content experiments consistently drive the highest SEO impact",
+      "reasoning": "There's a strong correlation between unique, high-quality content and organic traffic. Adding more relevant content provides more opportunities for keyword ranking and user value.",
+      "context": "Prioritizing which types of SEO experiments to run",
+      "evidence": "Content always drives more traffic... Every time we added more content to our Airbnb landing pages, it always led to more incoming traffic. The most impactful single experiment we ever ran at Strava increased the amount of traffic to our pages by 20%, and the only thing that we did was add more routes to our 'Where to run in {city} pages.'",
+      "applicability": "Companies with programmatically generated pages that can leverage existing structured content"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Title tag optimization impact",
+      "details": "Systematic title tag experiments across thousands of pages, testing different structures and content approaches",
+      "evidence": "In aggregate, title tag experiments led to a 15-20% increase in traffic at Airbnb. Being able to continuously run title tag experiments is one of the top reasons to invest in creating an SEO framework.",
+      "metrics_mentioned": [
+        "15-20% traffic increase"
+      ]
+    },
+    {
+      "topic": "Content addition experiments",
+      "details": "Adding more structured content to existing pages, such as additional routes to location-based pages",
+      "evidence": "The most impactful single experiment we ever ran at Strava increased the amount of traffic to our pages by 20%, and the only thing that we did was add more routes to our 'Where to run in {city} pages.'",
+      "metrics_mentioned": [
+        "20% traffic increase"
+      ]
+    },
+    {
+      "topic": "Meta description optimization",
+      "details": "Optimizing meta descriptions to improve click-through rates from search engine result pages",
+      "evidence": "In aggregate, meta description experimentation led to a 6% increase in traffic at Airbnb. While meta descriptions don't have a direct impact on your ranking, it does have an effect on your CTR on the search engine result pages.",
+      "metrics_mentioned": [
+        "6% traffic increase"
+      ]
+    },
+    {
+      "topic": "Minimum traffic requirements for SEO experiments",
+      "details": "Traffic threshold needed to distinguish experimental signal from noise in SEO testing",
+      "evidence": "As a general rule, you'll want at least 5,000 organic visitors a day to the page type that you want to run the experiment on.",
+      "metrics_mentioned": [
+        "5,000 daily organic visitors"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on foundational work before optimization when building SEO programs",
+      "context": "Experience scaling SEO at multiple companies and seeing startups waste time on premature optimization",
+      "evidence": "Most of the startups I talk to are just starting to spin up their SEO strategy. They don't know what type of pages they're going to create, they don't know if their current pages are built correctly, they lack internal linking, they don't have half-decent title tags...Experimentation frameworks are meant to be used for you to learn and optimize, and if your SEO product isn't in a space to optimize, you're just slowing yourself down.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Build custom solutions when no existing tools meet your specific needs",
+      "context": "Realizing that major experimentation platforms don't support page-level bucketing needed for SEO",
+      "evidence": "As far as I'm aware, bucketing by the page-level isn't possible on any of the major experimentation platforms, such as Optimizely. So you can't really hack this together with existing solutions.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Cross-company knowledge sharing for specialized problems",
+      "description": "Companies with similar technical challenges sharing approaches and learnings, as seen with Pinterest and Airbnb SEO teams",
+      "evidence": "Airbnb's experimentation framework is heavily borrowed from Pinterest, with our data scientists and engineers walking over to the Pinterest office for knowledge sharing.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Data science partnership for complex measurement problems",
+      "description": "Partnering with top data science talent for challenging measurement problems that can't be solved with standard frameworks",
+      "evidence": "Our solution at Airbnb was to get the best data scientist in the entire company to do a manual analysis for us... it was pretty expensive (engineering-wise) for us to do, and has limited uses.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "95% of startups shouldn't build SEO experimentation frameworks - focus on foundational SEO first",
+    "Only measure organic traffic in SEO experiments - ignore keyword rankings, search console data, and other 'obvious' SEO metrics",
+    "SEO experiments require page-level bucketing, not user-level bucketing like traditional A/B tests",
+    "Internal linking experiments are too complex for most companies to measure properly"
+  ],
+  "actionable_takeaways": [
+    "Before building SEO experiments, ensure you have at least 5,000 daily organic visitors to the page type you want to test",
+    "Build page-level bucketing capability by taking a hash of canonical URLs for treatment/control assignment",
+    "Set up accurate organic traffic tracking beyond Google Analytics - use your own visitors table with referral data",
+    "Run SEO experiments for 2-4 weeks minimum to allow Google to discover and adjust to changes",
+    "Focus on title tag experiments first as they consistently drive 15-20% traffic increases",
+    "Exclude bot traffic from analysis by filtering out known bot user agents (Googlebot, Bingbot, etc.)",
+    "Test adding structured content to pages - leverage existing data like tags, reviews, or location information",
+    "Run experiments on all device types simultaneously to ensure consistent Googlebot experience"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Jeff Chang's Growth Blog - SEO Basics",
+      "context": "Recommended by Brian Ta as an extremely simple version of an SEO experimentation framework that may be the best option to roll something out quickly"
+    },
+    {
+      "title": "Airbnb SEO Data Scientist Blog - Experimentation Measurement for SEO",
+      "context": "Written by Brian de Luna, the data scientist on Airbnb's SEO team, providing detailed technical implementation"
+    },
+    {
+      "title": "Pinterest Engineering Blog - Demystifying SEO with Experiments",
+      "context": "The original blog post about Pinterest's SEO experimentation framework that heavily influenced Airbnb's approach"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-run-seo-experiments",
+    "input_tokens": 7964,
+    "output_tokens": 2718,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

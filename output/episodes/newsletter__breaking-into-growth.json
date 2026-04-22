@@ -1,0 +1,136 @@
+{
+  "episode_title": "Breaking into growth",
+  "episode_date": "2021-11-02",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "experimentation",
+      "career development"
+    ],
+    "background": "Former Airbnb growth PM who made the transition from generalist to growth PM four years into his career, now runs a newsletter and teaches product management"
+  },
+  "core_topics": [
+    "Transitioning from generalist PM to growth PM",
+    "Growth experimentation and A/B testing",
+    "Growth strategy and frameworks",
+    "Performance marketing and SEO",
+    "Virality and conversion optimization",
+    "Practical learning and skill development",
+    "Career development in product management"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Ask-Learn-Do Framework",
+      "description": "A three-step approach to making career transitions: explicitly ask for what you want, learn the necessary skills, and demonstrate competence by doing the work",
+      "application": "Used to transition from any PM role to a growth-focused role by first communicating intent, then building skills, then proving capability",
+      "evidence": "My approach to making this transition was simple—and I would suggest the same approach to you: 1. Ask 2. Learn 3. Do",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Baader-Meinhof Phenomenon",
+      "description": "Using frequency illusion to your advantage by repeatedly communicating your career goals to ensure opportunities are top-of-mind for your manager",
+      "application": "Keep telling your manager about your growth interests so when opportunities arise, they think of you first",
+      "evidence": "Use the Baader-Meinhof phenomenon to your advantage. And don't just ask once. Keep telling them.",
+      "source_attribution": "General psychological concept applied by Lenny"
+    },
+    {
+      "name": "Do The Job You Want Principle",
+      "description": "Demonstrate capability for a desired role by actually performing aspects of that work before officially transitioning",
+      "application": "Find ways to do growth work within your current role to prove you can be successful before making the formal transition",
+      "evidence": "As someone smart said, 'Do the job you want.' Demonstrate to yourself, and others, that you can do this work and be successful.",
+      "source_attribution": "Referenced by Lenny, original source unspecified"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The difference between regular PM and growth PM roles isn't as significant as commonly perceived",
+      "reasoning": "Most PMs are already responsible for driving business growth in some capacity, making the transition more about specialization than fundamental role change",
+      "context": "Addressing misconceptions about growth PM roles for those considering the transition",
+      "evidence": "Though the difference between a regular PM and a 'growth PM' isn't as big as you may think—most PMs are responsible for driving business growth one way or another",
+      "applicability": "All PM levels considering specialization in growth"
+    },
+    {
+      "insight": "Growth specialization pays long-term career dividends",
+      "reasoning": "Deepening growth skills creates valuable expertise that compounds over time and opens more opportunities",
+      "context": "Lenny's personal experience transitioning to growth at Airbnb",
+      "evidence": "I had a feeling that growth work would be super-interesting and that deepening those skills would pay off, so I made an effort to make the move. I'm really happy I did.",
+      "applicability": "Mid-career PMs looking to specialize and build differentiated skills"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Growth learning curriculum structure",
+      "details": "Systematic approach covering experimentation, growth strategy, SEO, performance marketing, virality, conversion optimization, and data/SQL skills",
+      "evidence": "Here's a lesson plan to get you started (maybe find a buddy and explore one topic a week)",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Practical growth skill demonstration",
+      "details": "Specific tactical exercises including designing experiments, identifying growth engines, running ads, and analyzing SEO health",
+      "evidence": "Design and run a handful of experiments. Identify your company's primary growth engine. Run a Facebook ad and an AdWords ad. Analyze your company's SEO health.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Explicit communication of career goals is essential for advancement",
+      "context": "Manager relationship and internal mobility at companies",
+      "evidence": "This step alone was the primary reason I got the chance. My manager knew it was important to me, so when an opportunity arose (about six months later), they helped me grab it.",
+      "level": "general"
+    },
+    {
+      "lesson": "Collaborative career planning with managers accelerates transitions",
+      "context": "Working with your manager to identify skills gaps and create development plans",
+      "evidence": "Ask them to work together on a plan to get you there. I suggest starting by identifying the skills you'll need to be successful in the role and then putting together a plan to build them while in your current role.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "The difference between regular PM and growth PM roles isn't as significant as people think",
+    "Simply asking your manager repeatedly for what you want is often the primary driver of career transitions"
+  ],
+  "actionable_takeaways": [
+    "Tell your manager explicitly that you want to transition to growth and ask what you need to do to get there",
+    "Work with your manager to identify required skills and create a development plan",
+    "Follow the structured learning curriculum covering experimentation, growth strategy, SEO, performance marketing, virality, and conversion optimization",
+    "Design and run actual experiments using the provided template",
+    "Run Facebook and AdWords ads to get hands-on experience",
+    "Analyze your company's SEO health using tools like Ahrefs",
+    "Ask existing growth PMs if you can help with their projects to gain experience",
+    "Take specific courses: Reforge Experimentation + Testing, Reforge Growth Series, Codecademy SQL, Stanford Statistics"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Reforge Experimentation + Testing course",
+      "context": "Recommended by Lenny as part of experimentation learning track"
+    },
+    {
+      "title": "Reforge Growth Series",
+      "context": "Recommended by Lenny as part of growth strategy learning track"
+    },
+    {
+      "title": "Netflix's A/B testing blog posts",
+      "context": "Recommended for learning experimentation basics and statistical concepts"
+    },
+    {
+      "title": "Codecademy Learn SQL course",
+      "context": "Recommended for building data analysis skills essential for growth work"
+    },
+    {
+      "title": "Experiment template document",
+      "context": "Lenny provides a Google Doc template to help design and run experiments"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__breaking-into-growth",
+    "input_tokens": 5186,
+    "output_tokens": 1799,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

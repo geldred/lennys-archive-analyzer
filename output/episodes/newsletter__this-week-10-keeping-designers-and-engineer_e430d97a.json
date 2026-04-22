@@ -1,0 +1,135 @@
+{
+  "episode_title": "This Week #10: Keeping designers and engineers excited about metrics + Transitioning from DS to PM",
+  "episode_date": "2020-01-14",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lex Roman",
+    "role": "Design and growth expert",
+    "expertise_areas": [
+      "growth design",
+      "design and data",
+      "experimentation",
+      "UX metrics"
+    ],
+    "background": "Design expert who has consistently put out content about design and growth, design and data, and design and experiments. Guest contributor for the first question about keeping designers and engineers excited about metrics."
+  },
+  "core_topics": [
+    "Cross-functional team alignment",
+    "Metrics-driven design and engineering",
+    "Career transition from data science to product management",
+    "Internal mobility programs",
+    "Team collaboration and prioritization"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Four-Step Team Metrics Alignment Framework",
+      "description": "A systematic approach to get cross-functional teams aligned around outcomes through four key activities: define metrics together, review metrics together, prioritize together, and reflect on releases together",
+      "application": "Used by product managers to create unified cross-functional teams focused on shared outcomes rather than individual discipline preferences",
+      "evidence": "There are four changes I would make to help shift your entire team towards a unified outcome: 1. Define metrics together 2. Review metrics together 3. Prioritize together 4. Reflect on releases together",
+      "source_attribution": "Lex Roman"
+    },
+    {
+      "name": "Quarterly Goal Setting Working Session",
+      "description": "A structured session format for teams to collectively review past performance, understand company goals, and define next quarter priorities with three phases: review last quarter, review company overall goals, and define next quarter",
+      "application": "Used to engage designers and engineers in goal setting by making them participants rather than recipients of predetermined metrics",
+      "evidence": "When you define quarterly goals, invite your whole team to participate. Use the time to reflect on how you did last quarter and consider where to focus this quarter",
+      "source_attribution": "Lex Roman"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Cross-functional team tension often stems from differences in perspectives, but this can be resolved through collaborative goal-setting and shared accountability",
+      "reasoning": "When teams from different disciplines work together, their diverse skills create value but also tension. The solution is not to minimize differences but to create shared understanding through collaborative processes.",
+      "context": "Product managers struggling to align designers and engineers around metrics and outcomes",
+      "evidence": "They want to create cross-functional teams to leverage a diverse set of skills and perspectives and yet when they bring folks together from various disciplines, those differences often create tension",
+      "applicability": "Any product team with cross-functional collaboration challenges"
+    },
+    {
+      "insight": "Internal transfer programs are the best path into product management from other disciplines",
+      "reasoning": "Internal transfers provide support, reduce risk, and leverage existing company knowledge while allowing for skill development in a familiar environment.",
+      "context": "Career transitions from technical roles like data science to product management",
+      "evidence": "If your goal is to break into Product Management, an internal transfer program is by far THE BEST way to do it... without question this path is the easiest, the least risky, and provides you with the most support",
+      "applicability": "Professionals in technical roles (DS, engineering, design) looking to transition to PM"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Team metrics accessibility and engagement",
+      "details": "Designers and engineers need easy access to metrics they're accountable for and regular education on how to interpret them. This includes showing dashboards, explaining connections to goals, and celebrating wins together.",
+      "evidence": "One thing I see quite often is that designers and engineers do not have easy access to the metrics they are being held accountable for. Either, they don't have access at all, or they have access but don't really know what to look for",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Connecting individual work to business impact",
+      "details": "Teams become more engaged with metrics when they can see direct connections between their work and measurable outcomes through regular impact reviews and experiment results",
+      "evidence": "It's also really powerful when you can connect the dots from their work to their impact. Show a recent experiment or release and explain how the work created change (or didn't)",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Level reduction during role transitions is normal and expected when changing disciplines",
+      "context": "Data scientists transitioning to product management roles internally",
+      "evidence": "it's very normal to move down a level when making this transition. And it makes sense – you're doing a whole new job. However, normally you move down just one level",
+      "level": "general"
+    },
+    {
+      "lesson": "Data science backgrounds provide hard skills advantage but require soft skills development for PM roles",
+      "context": "Leveraging technical background while developing PM-specific capabilities",
+      "evidence": "having a DS background is both a superpower and a liability. As a DS, you're probably strong at many of the hard skills (e.g. driving impact, prioritization, execution, strategy), but less experienced with the weird soft-skills of the PM role (e.g. influence, product taste, keeping a team you aren't managing happy and productive)",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Support ticket feedback integration",
+      "description": "Setting up automatic feeds of product-related support tickets in Slack to keep the entire team informed of customer feedback and sentiment using existing workflow",
+      "evidence": "Support tickets are a gold mine of customer feedback and sentiment. Set up an automatic feed of product-related tickets in Slack to keep the entire team in the loop using an existing workflow",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Collaborative prioritization with impact justification",
+      "description": "All team members, including designers, should be able to explain why they want to prioritize something, provide evidence for impact, and define success criteria",
+      "evidence": "Say a designer wants to work on a navigation redesign - ask them how the navigation is doing today. Ask them how they would measure success for the business, or for the user. Ask them to make a case"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Don't hesitate to 'waste people's time' in goal-setting sessions - it's actually the most valuable time to spend together",
+    "Internal PM transfers are definitively better than external transitions despite potential level reduction"
+  ],
+  "actionable_takeaways": [
+    "Invite your entire cross-functional team to participate in quarterly goal-setting sessions",
+    "Create regular metrics review sessions where you show dashboards and explain connections to team goals",
+    "Challenge team members to justify their project priorities with business impact evidence",
+    "Document success criteria before releases and review performance together afterward",
+    "Set up automatic feeds of product-related support tickets in team communication channels",
+    "If transitioning to PM internally, identify your weakest PM skills and create a development plan",
+    "Work with your manager to understand leveling expectations and promotion criteria for PM transitions"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Growth Loops framework",
+      "context": "Recommended by Lex Roman for breaking down metrics into contributing factors during goal-setting sessions"
+    },
+    {
+      "title": "HEART framework",
+      "context": "Recommended by Lex Roman for breaking down metrics into contributing factors during goal-setting sessions"
+    },
+    {
+      "title": "North Star framework",
+      "context": "Recommended by Lex Roman for breaking down metrics into contributing factors during goal-setting sessions"
+    },
+    {
+      "title": "How to get into product management post",
+      "context": "Recommended by Lenny for identifying PM skills gaps and development resources when transitioning from other roles"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__this-week-10-keeping-designers-and-engineer_e430d97a",
+    "input_tokens": 4610,
+    "output_tokens": 1967,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

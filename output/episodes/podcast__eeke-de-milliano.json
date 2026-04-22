@@ -1,0 +1,194 @@
+{
+  "episode_title": "How to foster innovation and big thinking",
+  "episode_date": "2023-02-02",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Eeke de Milliano",
+    "role": "Head of Product at Retool",
+    "expertise_areas": [
+      "product management",
+      "innovation strategy",
+      "company culture",
+      "process design",
+      "customer development",
+      "product-led growth"
+    ],
+    "background": "Former longtime PM at Stripe (one of their first PMs), helped build foundational products like Stripe Checkout, Connect, Radar, and Chargeback Protection. Started as Stripe's first account executive before transitioning to product. Now leads product at Retool where she launched three major products in one year."
+  },
+  "core_topics": [
+    "fostering innovation and big thinking in organizations",
+    "optimal process levels by company stage",
+    "building product talent portfolios",
+    "Stripe's culture and operating principles",
+    "customer-centric product development",
+    "balancing product-led and sales-led growth",
+    "launching multiple products simultaneously"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "70/20/10 Investment Portfolio",
+      "description": "Resource allocation framework for product teams: 70% on core product (including maintenance), 20% on strategic initiatives that aren't core but necessary, 10% on experimental bets",
+      "application": "Use to balance team focus between maintaining existing products, strategic imperatives, and innovation",
+      "evidence": "70% of your building time should really be going to your core product, that has product market fit. 20% of your time should be going to strategic initiatives that aren't core, but they're strategic to the company. And then, 10% of your time should be going towards bets.",
+      "source_attribution": "Eeke de Milliano"
+    },
+    {
+      "name": "Build for Your Best User, Not Your Worst User",
+      "description": "Product development philosophy focusing on designing for users who will understand and use the product well, rather than optimizing for edge cases or potential abuse",
+      "application": "In early product development, design onboarding and core flows for users who will immediately understand the value proposition",
+      "evidence": "I think it's actually really easy to get stuck, or to focus on, 'What if there's abuse of this product?' Or think about all the ways in which the product won't be used well. And then you end up sort of shaping the product in these really weird funky ways to make up for that.",
+      "source_attribution": "Eeke de Milliano"
+    },
+    {
+      "name": "Build the Scooter, Not the Axle",
+      "description": "MVP approach that focuses on creating a complete, simple solution rather than components of a complex future solution",
+      "application": "Instead of building just wheels and axles toward a car, build a complete scooter first, then bicycle, then motorcycle, then car",
+      "evidence": "If you're trying to build the minimum viable product for a car, don't build just the wheels and the axle, build the scooter first. And then from there, you build the bicycle, and the motorcycle, and then the car.",
+      "source_attribution": "Ryan (Retool's head of design)"
+    },
+    {
+      "name": "Trapdoor vs. Two-Way Door Decisions",
+      "description": "Decision-making framework that categorizes choices based on reversibility to determine appropriate rigor level",
+      "application": "Spend more time on irreversible decisions (like titles) and move quickly on reversible ones (like pricing)",
+      "evidence": "We would always sort of kick around a lot was just the idea of, 'Is it a trapdoor decision?' Which I think is an Amazon concept... 'If you make this decision, is it one door, or is it two doors? Can you come back from this decision?'",
+      "source_attribution": "Amazon (popularized at Stripe)"
+    },
+    {
+      "name": "Minimum Viable Process (MVP)",
+      "description": "Process design philosophy that provides templates and standards while explicitly allowing exceptions for high performers",
+      "application": "Create process templates but include escape hatches and explicitly tell people they can break the rules if it doesn't serve their needs",
+      "evidence": "I've started referring to this as the MVP, the minimum viable process... I've started writing this at the top of templates now. It's like, 'If this doesn't work for what you're trying to explain, don't use it. But just know that this is the minimum viable thing.'",
+      "source_attribution": "Eeke de Milliano"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Innovation requires accepting failure as a necessary cost, not something to be eliminated",
+      "reasoning": "Leaders want innovation benefits but aren't willing to accept that big swings inevitably include failures. Fear of failure prevents teams from taking creative risks.",
+      "context": "Why most teams end up working on incremental improvements despite no one wanting to work on boring stuff",
+      "evidence": "I think leaders want the upside of innovation, but they're not really willing to deal with the cost of innovation. Which is like, 'Look, if you're going to swing big, you will invariably stumble sometimes.'",
+      "applicability": "All companies seeking to maintain innovation culture as they scale"
+    },
+    {
+      "insight": "Process inherently reduces variance, bringing high performers down to average while lifting low performers up",
+      "reasoning": "Process is designed to standardize outcomes, which by definition constrains the highest performers who don't need standardization to excel",
+      "context": "The fundamental tension companies face when introducing process as they scale",
+      "evidence": "Process, by definition, is variance reducing. You're introducing it, because you worry that the variance in your org is too high... while you are reducing the standard and bringing folks up to the average, you're also bringing other folks down to the average.",
+      "applicability": "All companies deciding when and how much process to introduce"
+    },
+    {
+      "insight": "Companies building for developers can delay hiring PMs because engineers are their own customers",
+      "reasoning": "When the people building the product are also the target users, there's less need for intermediary product managers to translate customer needs",
+      "context": "Why Stripe and Retool were successful without PMs initially but needed them as customer base expanded",
+      "evidence": "Both in the Stripe case and the Retool case, the thing that both of these companies have in common is, you're building for developers. The people who are building the product are the customers in a lot of ways.",
+      "applicability": "Developer-focused companies considering when to hire first product managers"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Balancing product-led and sales-led growth motions",
+      "details": "Teams with one growth model always want the other. Success requires tight integration between product and sales teams, with clear communication mechanisms in both directions.",
+      "evidence": "Teams that have one always want the other. Whenever I talk to candidates, I feel like you can always tell what their company has, because they'll be asking a lot of questions about the opposite.",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Customer feedback loops through Slack channels",
+      "details": "Retool maintains hundreds of Slack channels with customers for direct, real-time feedback during product testing and development",
+      "evidence": "We use Slack very heavily to talk to our customers and interact with them. So at this point, I think we have hundreds of Slack channels with customers.",
+      "metrics_mentioned": [
+        "hundreds of Slack channels"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Sales experience provides valuable foundation for product management through customer exposure",
+      "context": "Eeke's transition from first account executive at Stripe to product management",
+      "evidence": "To this day, when people ask me, 'Hey, what's your advice for going into product management?' I'm like, 'Well, you should go get a sales job. I think it's pretty valuable.'",
+      "level": "IC"
+    },
+    {
+      "lesson": "Managers must be willing to 'break the org' for exceptional performers",
+      "context": "Providing high performers with exceptions to standard processes requires organizational air cover",
+      "evidence": "Claire, who used to be the COO of Stripe, would always say, 'Are you willing to break the org for this person?' And I always thought that was a really nice framing.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Build complementary talent portfolios rather than hiring in your own image",
+      "context": "Creating balanced product teams with diverse skillsets rather than similar backgrounds",
+      "evidence": "I think it's really tempting as a manager, to build a team in your image, because you understand their skillsets and you value those skillsets... But the best product teams, in my mind, have really figured out how to balance the talent portfolio.",
+      "level": "director"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Separate innovation teams from core product operations",
+      "description": "Run new product initiatives as independent startups within the company to maintain speed and focus",
+      "evidence": "We were really deliberate about keeping these teams separate from the rest of the org, especially early on... we wanted the team to be able to move really, really quickly. And we didn't want it to get bogged down in, what are just the realities of running a product that has product market fit.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Crazy Ideas documentation and follow-through",
+      "description": "Annual process where leadership solicits 'crazy ideas' from the organization and explicitly tracks implementation",
+      "evidence": "David will send out a blank doc to the org and it's titled Crazy Ideas... every year that we send out the doc, we look at the doc from the past year, and we're like, 'Okay, did we do anything on this list?' And consistently, we do anywhere between three to eight things on the list.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Charter-Goals-Roadmap documentation hierarchy",
+      "description": "Three-tiered planning structure where every level of organization has mission/vision/strategy (charter), success metrics (goals), and execution plan (roadmap)",
+      "evidence": "Those documents, to me, are the charter. So, 'What is your mission, your vision and your strategy?' The goals, 'What are you aiming to do and how are you going to measure success?' And then the roadmap, 'What is the thing that you're shipping?'",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Writing quality directly correlates with thinking quality",
+      "description": "Strong writing culture forces clearer thinking and better decision-making across the organization",
+      "evidence": "I very strongly believe this. I don't think you can be a good writer, unless you're a clear thinker. And if you couldn't write well, I think it was actually pretty hard to be successful at Stripe."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Pricing is not actually a trapdoor decision - it's easy to grandfather existing users and change pricing for future customers",
+    "Companies should hire fewer PMs when building for developers since engineers understand their own customers",
+    "Process should explicitly include escape hatches for high performers rather than enforcing universal standards",
+    "Launch multiple major products simultaneously if teams are properly structured as independent units"
+  ],
+  "actionable_takeaways": [
+    "Add a 'Think Bigger' section to team planning docs asking what they'd do with 20% more resources",
+    "Create annual 'Crazy Ideas' documents and track which ideas get implemented year-over-year",
+    "Replace 'postmortem' language with 'retrospective' to normalize learning from failures",
+    "Build Slack channels with key customers for direct, real-time feedback during development",
+    "Write 'minimum viable process' at the top of templates with explicit permission to break the rules",
+    "Conduct talent portfolio audits every six months to identify team strengths and hiring gaps",
+    "Start innovation projects with 1-2 person teams before adding resources",
+    "Use your own product extensively (dogfooding) to understand customer experience"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Bird by Bird: Instructions on Writing and Life by Anne Lamott",
+      "context": "Recommended by Eeke for improving writing skills, which she believes are essential for product managers"
+    },
+    {
+      "title": "Scaling People by Claire Hughes Johnson",
+      "context": "Upcoming book by former Stripe COO that Eeke helped ghost write and still uses management tactics from"
+    },
+    {
+      "title": "EconTalk podcast by Russ Roberts",
+      "context": "Favorite podcast mentioned by Eeke for its curiosity-driven agenda"
+    },
+    {
+      "title": "Lex Fridman podcast",
+      "context": "Another favorite podcast praised for being curiosity-driven rather than agenda-driven"
+    },
+    {
+      "title": "Rewind app",
+      "context": "Favorite new product that records computer activity and makes it searchable"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__eeke-de-milliano",
+    "input_tokens": 21473,
+    "output_tokens": 3225,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

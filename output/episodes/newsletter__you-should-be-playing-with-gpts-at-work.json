@@ -1,0 +1,156 @@
+{
+  "episode_title": "You should be playing with GPTs at work",
+  "episode_date": "2024-02-20",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "AI tools",
+      "company building"
+    ],
+    "background": "Former Airbnb growth PM who now writes a popular newsletter for product leaders, conducts interviews with industry experts, and provides product strategy advice"
+  },
+  "core_topics": [
+    "Custom GPTs for workplace productivity",
+    "AI adoption in product development",
+    "Specific use cases for GPTs across functions",
+    "How to create and deploy custom GPTs",
+    "AI's impact on work and productivity",
+    "Practical AI implementation strategies"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "GPT Onboarding Framework",
+      "description": "Approach GPT setup like onboarding a person by providing comprehensive context through documents, roadmaps, company values, and career ladders",
+      "application": "Upload relevant company documents to give GPTs specific context needed to perform their designated tasks effectively",
+      "evidence": "Think of it like onboarding a person—what context would you want them to have to do their job well?",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "AI Productivity Multiplier Pattern",
+      "description": "Custom GPTs can create exponential productivity gains by automating repetitive tasks while maintaining quality and consistency",
+      "application": "Identify tasks that require context but are repetitive, then create specialized GPTs trained on your specific data and processes",
+      "evidence": "We have a GPT that is trained on all of our writing, brand guidelines, and product nomenclature... This means anyone on our team can write well, whether they're a product manager, designer, or engineer.",
+      "source_attribution": "Diego Zaks, VP of design at Ramp"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI tools are moving from toy to essential business infrastructure faster than most realize",
+      "reasoning": "Multiple data points show AI creating massive productivity gains, with Italy's coding productivity dropping 50% when ChatGPT was banned, and companies like Duolingo seeing 25% developer velocity increases. The economic impact is projected at $15.7 trillion by 2030.",
+      "context": "Companies are beginning to see real separation in market valuations based on AI adoption",
+      "evidence": "As Chris Dixon put it, 'The next big thing will start out looking like a toy.'",
+      "applicability": "All companies regardless of size or industry need to start experimenting with AI tools now"
+    },
+    {
+      "insight": "Custom GPTs can serve as institutional knowledge repositories that reduce dependency on specific team members",
+      "reasoning": "By training GPTs on company-specific documentation, processes, and historical decisions, teams can create accessible knowledge bases that don't require human intervention",
+      "context": "Teams often struggle with knowledge silos and dependencies on specific individuals",
+      "evidence": "We built a GPT that indexes all of our user research decks, and then people can ask questions [about past research findings]. It'll answer the questions and link to the decks.",
+      "applicability": "Particularly valuable for growing teams where knowledge transfer and documentation are challenges"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI impact on developer productivity",
+      "details": "Multiple companies reporting significant productivity gains from AI coding tools",
+      "evidence": "Duolingo reported a 25% increase in developer velocity when using GitHub Copilot, and Shopify has already written over a million lines of code with Copilot",
+      "metrics_mentioned": [
+        "25% increase in developer velocity",
+        "50% productivity drop when ChatGPT banned",
+        "1 million+ lines of code written"
+      ]
+    },
+    {
+      "topic": "Translation cost optimization through GPTs",
+      "details": "Custom GPTs can dramatically reduce translation and localization costs while improving output quality",
+      "evidence": "We have a GPT writing SEO-optimized e-commerce product info copy in five local languages simultaneously. So far, we've seen a 95% price drop and ~5-10x productivity gain compared to the previous manual process.",
+      "metrics_mentioned": [
+        "95% price drop",
+        "5-10x productivity gain"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Leaders should personally experiment with AI tools to understand their potential impact",
+      "context": "Many leaders dismiss AI as a fad without hands-on experience",
+      "evidence": "It's become clear to me that everyone should be playing with GPTs (custom versions of ChatGPT) right now. It's easy to think AI tools are a fad, too complicated, or unlikely to have real impact on your job. But you're wrong.",
+      "level": "general"
+    },
+    {
+      "lesson": "Custom GPTs can help leaders scale their decision-making and reduce meeting overhead",
+      "context": "Leaders often become bottlenecks in growing organizations",
+      "evidence": "I have made myself a clone [GPT] bot that is trained on how I like to write project proposals, PRDs, roadmaps, and more... This saves me countless hours of middle management.",
+      "level": "executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI-First Documentation Strategy",
+      "description": "Companies are using AI to automatically generate and maintain documentation that was previously neglected due to human aversion to the task",
+      "evidence": "[I] created a tool for my data engineers which almost completely off-loaded the work they absolutely hated to do (and thus saved for last/never): documentation.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Custom GPT as Internal Service Provider",
+      "description": "Teams create specialized GPTs that serve other internal teams, reducing cross-functional dependencies and wait times",
+      "evidence": "When a team is frequently working with a vendor with complicated support... we make a GPT for that vendor. We upload all of the vendor documentation and API docs... Now when the team has a support question, they first ask the GPT the question.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Context-Driven AI Training",
+      "description": "The quality of AI output is directly proportional to the quality and specificity of context provided through training documents and guidelines",
+      "evidence": "The more you give it, the better it does. Think of it like onboarding a person—what context would you want them to have to do their job well?"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Everyone should be experimenting with GPTs now rather than waiting to see how AI develops",
+    "Custom GPTs can often provide better support than vendor customer service teams",
+    "AI tools have moved beyond the 'toy' phase and are already creating significant business value",
+    "The $20/month ChatGPT Plus subscription is very high ROI and companies should pay for it"
+  ],
+  "actionable_takeaways": [
+    "Get a ChatGPT Plus account and have your company pay for the $20/month subscription",
+    "Pick one use case from the 20 examples and try building your own custom GPT this week",
+    "Upload your company's brand guidelines, roadmaps, and key documents to train a custom GPT",
+    "Create a GPT trained on your writing style to help scale your communication",
+    "Build a GPT that indexes your user research or customer feedback to make insights more accessible",
+    "Set up a GPT with your vendor documentation to reduce support ticket wait times",
+    "Use GPTs to automate documentation tasks that your team typically avoids",
+    "Train a GPT on your customer personas to help with product decision-making"
+  ],
+  "recommended_resources": [
+    {
+      "title": "OpenAI's guide to creating GPTs",
+      "context": "Basic step-by-step instructions for building custom GPTs"
+    },
+    {
+      "title": "Logan Kilpatrick YouTube tutorial",
+      "context": "Watch the OpenAI head of developer relations build a custom GPT step-by-step live"
+    },
+    {
+      "title": "ChatPRD by Claire Vo",
+      "context": "Public GPT that acts as an on-demand CPO for drafting PRDs and coaching PMs"
+    },
+    {
+      "title": "Zapier GPT integration guide",
+      "context": "How to add Zapier powers to GPTs to enable them to take actions"
+    },
+    {
+      "title": "Strategy Sage GPT by Lenny",
+      "context": "Example GPT trained on business strategy frameworks from top thinkers"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__you-should-be-playing-with-gpts-at-work",
+    "input_tokens": 7840,
+    "output_tokens": 2168,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "episode_title": "Growth ideas",
+  "episode_date": "2023-03-14",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth strategy",
+      "startup scaling",
+      "product-led growth"
+    ],
+    "background": "Product advisor and newsletter author who previously worked on growth at Airbnb, now helps product leaders with frameworks and tactical advice through his newsletter and podcast"
+  },
+  "core_topics": [
+    "top-of-funnel growth tactics",
+    "conversion and activation optimization",
+    "monetization strategies",
+    "retention improvement",
+    "team velocity optimization"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "How Might We Ideation Framework",
+      "description": "A collaborative approach to generating growth ideas by framing challenges as 'How might we...' questions",
+      "application": "Get your team together and go through idea lists with this mindset to spark creative solutions",
+      "evidence": "My advice is to get your team together and go through this list with the mindset of \"How might we…?\"",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Growth Equation Framework",
+      "description": "Understanding growth as the sum of new users plus resurrected users minus churned users",
+      "application": "Focus on resurrecting churned users as an alternative to just acquiring new ones",
+      "evidence": "Invest in resurrecting churned users (i.e. growth = new users + resurrected users - churned users)",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Sometimes you need to add steps to improve conversion, not remove them",
+      "reasoning": "Conventional wisdom suggests removing steps always improves conversion, but adding the right step can provide necessary guidance or build commitment",
+      "context": "Optimizing conversion funnels and user onboarding flows",
+      "evidence": "Add a step to the flow (e.g. example from Twilio)",
+      "applicability": "Products with complex onboarding or decision-making processes"
+    },
+    {
+      "insight": "Quality over quantity in user acquisition prevents retention problems",
+      "reasoning": "Acquiring low-intent users creates downstream retention issues that hurt overall growth metrics",
+      "context": "Balancing growth acquisition with user quality",
+      "evidence": "Stop acquiring low-intent/quality users",
+      "applicability": "Companies focused on sustainable growth rather than vanity metrics"
+    },
+    {
+      "insight": "Solving additional or more painful problems drives retention more than feature optimization",
+      "reasoning": "Users stay when products become more essential to their workflow, not just easier to use",
+      "context": "Product development prioritization for retention",
+      "evidence": "Solve one additional problem for your user. Solve a more painful problem for your user",
+      "applicability": "Products looking to increase user stickiness and reduce churn"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Activation rate optimization",
+      "details": "Focus on increasing the percentage of new users reaching activation milestones rather than just acquiring more users",
+      "evidence": "Increase the percentage of new users getting to your activation milestone",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Virality coefficient improvement",
+      "details": "Systematic approach to making products more viral through built-in sharing mechanisms",
+      "evidence": "Increase your product's virality",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Expansion revenue focus",
+      "details": "Prioritizing revenue growth from existing customers over new customer acquisition",
+      "evidence": "Double down on expansion revenue vs. acquiring new customers",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Accountability through single ownership drives results",
+      "context": "Teams struggling with unclear ownership and slow progress on goals",
+      "evidence": "Put one person's ass on the line (i.e. a DRI) for each goal/outcome",
+      "level": "manager"
+    },
+    {
+      "lesson": "Removing underperformers is necessary for team velocity",
+      "context": "Teams being held back by low performers",
+      "evidence": "Let go of underperformers",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Focus narrowing for velocity",
+      "description": "Improving team performance by reducing scope rather than adding resources",
+      "evidence": "Narrow your team's focus by taking one thing off their plate (e.g. a goal, a project)",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Manual scaling before automation",
+      "description": "Using high-touch approaches to validate value before building scalable solutions",
+      "evidence": "Manually onboard new users, to make sure they see your value. Schedule one-on-one Zoom onboarding with new users",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Single call-to-action focus",
+      "description": "Remove competing options to drive conversion on the primary desired action",
+      "evidence": "Have just a single CTA—remove any other options"
+    },
+    {
+      "principle": "Copy reduction for clarity",
+      "description": "Aggressive editing of interface copy to reduce cognitive load",
+      "evidence": "Cut 50% of your copy"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Adding steps to a conversion flow can improve it rather than hurt it",
+    "Letting users pause or snooze subscriptions instead of canceling can improve retention",
+    "Doing something controversial can be an effective growth tactic",
+    "Manual onboarding should be used even at scale for high-value actions"
+  ],
+  "actionable_takeaways": [
+    "Run a 'How might we' session with your team using this growth ideas list",
+    "Identify one blocker slowing your team down and unblock it this week",
+    "Ask customer support and sales about the top thing blocking users",
+    "Remove one distracting element from your conversion flow",
+    "Schedule no-meeting days (like 'No-meeting Friday') to improve team velocity",
+    "Ask engineers what slows down their daily work and fix one thing",
+    "Cancel one standing meeting and handle it asynchronously instead",
+    "Add smart defaults to reduce user decision-making in your flow"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Where great roadmap ideas come from",
+      "context": "Referenced as further reading for product ideation approaches"
+    },
+    {
+      "title": "Common ways to increase activation",
+      "context": "Linked as deeper dive into activation rate optimization tactics"
+    },
+    {
+      "title": "How to increase your retention",
+      "context": "Additional resource for retention improvement strategies"
+    },
+    {
+      "title": "Increase your team's velocity",
+      "context": "Further reading on team performance optimization"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__growth-ideas",
+    "model": "claude-4-sonnet-20250514"
+  }
+}

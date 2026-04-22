@@ -1,0 +1,189 @@
+{
+  "episode_title": "How to successfully launch on Product Hunt (when it's right for your startup)",
+  "episode_date": "2024-03-05",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Leo Bosuener",
+    "role": "Founder at Social Growth Labs",
+    "expertise_areas": [
+      "Product Hunt strategy",
+      "startup marketing",
+      "product launches",
+      "growth marketing"
+    ],
+    "background": "Founder of Social Growth Labs who has helped over 60 startups hit #1 on Product Hunt and over 100 startups hit the top 3. Works under the radar without major social media presence but has proven track record with portfolio companies including Arcade, Daydream, and Mage."
+  },
+  "core_topics": [
+    "Product Hunt launch strategy",
+    "Startup marketing and growth",
+    "Product positioning and messaging",
+    "Community building and audience development",
+    "Launch timing and optimization",
+    "Conversion-focused marketing",
+    "Platform algorithm understanding"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "30-Day Audience Warm-Up Framework",
+      "description": "A systematic approach to preparing your network 30 days before Product Hunt launch through account creation, community engagement, and strategic seeding",
+      "application": "Start building buzz 30 days in advance by having supporters create PH accounts, engaging with maker community, focusing on high-value users, and leveraging global time zones",
+      "evidence": "Start building buzz 30 days in advance of your planned launch. This isn't just about letting your close circle know—it's about strategically seeding your launch with people who can amplify your reach.",
+      "source_attribution": "Leo Bosuener"
+    },
+    {
+      "name": "Time Zone Optimization Strategy",
+      "description": "Using global time zones to maintain steady engagement throughout the 24-hour launch period rather than getting all votes at once",
+      "application": "Plan at least three major pushes throughout the day - 12:01 AM PT launch, 7 AM PT when US users come online, and 2 PM PT to maintain afternoon momentum",
+      "evidence": "Spreading your votes throughout the day is crucial, as is launching at 12:01 a.m. Pacific Time. Product Hunt's algorithm favors products that maintain a steady stream of engagement.",
+      "source_attribution": "Leo Bosuener"
+    },
+    {
+      "name": "Day-of-Week Strategic Selection",
+      "description": "Choosing launch day based on your primary objective rather than random selection",
+      "application": "Monday/Friday for higher ranking with lower competition, Tuesday-Thursday for maximum traffic, Saturday/Sunday for best chance at #1 spot",
+      "evidence": "Picking the right day of the week to launch according to your objectives is a crucial part of successful campaign planning, and one that often gets overlooked by startups.",
+      "source_attribution": "Leo Bosuener"
+    },
+    {
+      "name": "Conversion-First Goal Setting",
+      "description": "Prioritizing business metrics over vanity metrics when setting Product Hunt launch objectives",
+      "application": "Set conversion goals focusing on website visits, new signups, and trial conversions rather than just ranking position",
+      "evidence": "It's great to aim for the top spot on Product Hunt, but what actually matters are your business KPIs: website visits, new signups, and trial conversions to paid.",
+      "source_attribution": "Leo Bosuener"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product Hunt is not universally beneficial - 70% of founders who approach agencies aren't ready to launch",
+      "reasoning": "Many founders expect unrealistic outcomes without proper preparation. The platform requires 50-120 hours of preparation and may not be the best ROI compared to paid ads for sustained growth.",
+      "context": "Founders often see Product Hunt as a golden ticket expecting instant fame, traffic spikes, and VC attention",
+      "evidence": "Every week our agency receives a dozen requests from founders looking for help launching on Product Hunt, and we convince 70% of them that they aren't ready.",
+      "applicability": "Early-stage startups considering their marketing channel priorities"
+    },
+    {
+      "insight": "B2C products significantly outperform B2B products on Product Hunt in terms of signups",
+      "reasoning": "B2C has broader target market and more natural fit with Product Hunt's tech enthusiast audience",
+      "context": "Startups deciding whether Product Hunt aligns with their user acquisition strategy",
+      "evidence": "The average B2B startup might get 50 to 300 signups and consider it a great success, whereas B2C productivity tools can get 500 to 1,500 signups on average.",
+      "applicability": "B2B vs B2C products evaluating Product Hunt as a channel"
+    },
+    {
+      "insight": "Algorithm quality beats quantity - engagement from established users matters more than vote count",
+      "reasoning": "Product Hunt's algorithm weighs factors like upvoter quality, engagement velocity, and community interaction rather than raw vote numbers",
+      "context": "Startups trying to game the system with vote manipulation",
+      "evidence": "It's a common misconception that the product with the most upvotes automatically gets the top spot. In reality, Product Hunt's algorithm considers a variety of factors, including the velocity of upvotes, the engagement on your product page (comments and replies), and even the diversity of the upvoters' geographic areas.",
+      "applicability": "Any product launching on Product Hunt"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Product Hunt conversion benchmarks and success metrics",
+      "details": "Twinr received 1,000 signups on launch day and continued getting 150 signups daily. Air saw 5x web traffic increase, 8x single-day account creation, and 10x workspace creation increase.",
+      "evidence": "Twinr received 1,000 signups on launch day and has continued to get 150 signups per day since. Wide-appeal B2C launches such as newsletters or productivity tools can result in upward of 3,000 signups.",
+      "metrics_mentioned": [
+        "1,000 signups on launch day",
+        "150 signups per day sustained",
+        "3,000 signups for B2C launches",
+        "5x web traffic increase",
+        "8x account creation",
+        "10x workspace creation",
+        "50-300 signups for B2B",
+        "500-1,500 signups for B2C"
+      ]
+    },
+    {
+      "topic": "Launch preparation time investment requirements",
+      "details": "Successful Product Hunt launches require 50-120 hours of preparation time, with professional agency help reducing this to around 10 hours for the startup team.",
+      "evidence": "On average, startups that do well on PH invest 50 to 120 hours preparing for launch. When working with Leo's team, the launch preparations will take on average around 10 hours, versus 50 to 120 hours when managing the campaign entirely in-house.",
+      "metrics_mentioned": [
+        "50-120 hours preparation time",
+        "10 hours with agency help"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on business impact over vanity metrics when launching products",
+      "context": "Many founders get caught up in ranking position rather than conversion goals",
+      "evidence": "It's great to aim for the top spot on Product Hunt, but what actually matters are your business KPIs: website visits, new signups, and trial conversions to paid. These are the metrics that will truly drive your growth.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Sometimes the best strategic decision is not to launch at all",
+      "context": "Agencies turn away 70% of founders because they're not ready, showing the importance of honest assessment",
+      "evidence": "Every week our agency receives a dozen requests from founders looking for help launching on Product Hunt, and we convince 70% of them that they aren't ready.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Community-first marketing approach",
+      "description": "Building genuine relationships within the Product Hunt maker community before needing their support, creating reciprocal value exchange",
+      "evidence": "If you are active on Product Hunt in the weeks leading up to your launch and support other makers throughout their launches with meaningful feedback and comments, they are often more than happy to reciprocate the favor and support your launch in turn.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Global coordination for product launches",
+      "description": "Orchestrating launch activities across multiple time zones and channels to maintain steady momentum rather than single-moment spikes",
+      "evidence": "Schedule up to 10 email blasts throughout the day (by time zone if possible, to make sure people are awake). This ensures that your network is engaged and ready to support you at the right time.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Show the actual product UI in marketing materials",
+      "description": "Product Hunt community specifically wants to see what the product looks like rather than abstract concepts",
+      "evidence": "To be even more explicit: Show the UI. The PH community wants to know what your product looks like!"
+    },
+    {
+      "principle": "Embed captions directly in product screenshots",
+      "description": "Include explanatory text within images so viewers immediately understand the value proposition being demonstrated",
+      "evidence": "We always recommend embedding captions within the image itself so the audience knows exactly what they are seeing in the product screenshot."
+    },
+    {
+      "principle": "Prioritize clarity over grandeur in taglines",
+      "description": "Avoid making taglines sound impressive at the expense of being clear about what the product actually does",
+      "evidence": "A common failure mode is trying to make a tagline seem grander but in the process losing clarity (e.g. 'An AI platform to turbocharge...'). Make sure it's both compelling and clear."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Most founders should NOT launch on Product Hunt - 70% aren't ready",
+    "Having a well-known hunter is not necessary for success",
+    "Winning Product of the Week/Month isn't significantly more valuable than Product of the Day",
+    "More upvotes doesn't automatically equal higher ranking",
+    "Launching on weekends gives you the best chance at #1 spot despite lower traffic",
+    "Simple Loom product walkthrough videos often work better than expensive polished videos"
+  ],
+  "actionable_takeaways": [
+    "Start preparing 30 days before launch by having supporters create Product Hunt accounts",
+    "Choose launch day based on your primary goal: Monday/Friday for ranking, Tuesday-Thursday for traffic, weekends for #1 spot",
+    "Plan three major outreach pushes: 12:01 AM PT, 7 AM PT, and 2 PM PT",
+    "Create taglines with action verbs that clearly state the value proposition",
+    "Embed captions directly in product screenshots",
+    "Focus on getting meaningful comments and reviews, not just upvotes",
+    "Add a live Product Hunt badge to your website on launch day",
+    "Segment email lists by time zone for global launch coordination",
+    "Engage with the maker community weeks before your own launch",
+    "Set conversion goals rather than just ranking goals"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Product Hunt launch preparation templates",
+      "context": "Templates provided by Leo Bosuener for engaging networks and creating launch day timelines"
+    },
+    {
+      "title": "Product Wars 2 monitoring tool",
+      "context": "Tool for monitoring Product Hunt launch performance in real-time"
+    },
+    {
+      "title": "Product Hunt badge embed",
+      "context": "Recommended by Rajiv Ayyangar for showing live upvotes on company website"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-successfully-launch-on-product-hunt-_bf84c299",
+    "input_tokens": 8325,
+    "output_tokens": 2895,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

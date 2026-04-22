@@ -1,0 +1,176 @@
+{
+  "episode_title": "Demand driving supply: The little-understood growth loop behind a surprising number of iconic billion-dollar companies",
+  "episode_date": "2021-09-14",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Brian Rothenberg",
+    "role": "Partner at Defy VC, former VP of Growth at Eventbrite",
+    "expertise_areas": [
+      "marketplace growth",
+      "viral loops",
+      "customer acquisition",
+      "growth experimentation"
+    ],
+    "background": "15 years starting, growing, and investing in marketplaces. Founded two marketplace startups, led customer acquisition at TaskRabbit, scaled Eventbrite to IPO as VP of Growth, now Partner at Defy VC"
+  },
+  "core_topics": [
+    "Demand-driving-supply growth loops",
+    "Marketplace viral mechanics",
+    "Growth experimentation and measurement",
+    "User conversion optimization",
+    "Branding and positioning in growth loops",
+    "Data analysis for growth loops",
+    "Segmentation and targeting strategies"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Demand-Driving-Supply Growth Loop",
+      "description": "A viral loop where demand-side users (customers/buyers) convert to become supply-side users (sellers/providers), creating organic growth",
+      "application": "Identify if it's happening naturally (0.5-5% conversion rates), then optimize through better branding, positioning, and targeted messaging at key touchpoints",
+      "evidence": "At Eventbrite's IPO, this viral loop was important enough to be listed as the first of four key components of our GTM strategy... 34% of creators reported first learning of Eventbrite by attending events produced by other Eventbrite creators",
+      "source_attribution": "Brian Rothenberg"
+    },
+    {
+      "name": "Low-Latency Cohort Analysis",
+      "description": "Looking at sets of users who take the key demand-side action in a given period and tracking how they convert to supply-side across short time intervals",
+      "application": "Use as leading indicators for growth loop optimization by tracking conversion rates over days, weeks, or months depending on product frequency",
+      "evidence": "To see if we were making progress, we'd look at low-latency cohorts as a leading indicator that we were on the right path as we rolled out improvements or tests",
+      "source_attribution": "Brian Rothenberg"
+    },
+    {
+      "name": "Three-Part Conversion Framework",
+      "description": "For demand-to-supply conversion, users need to: 1) Know who you are, 2) Know what you do and how you help them, 3) Keep you top-of-mind when that need arises",
+      "application": "Focus on high-traffic pages and contextually relevant parts of your product to improve branding and positioning",
+      "evidence": "Optimizing for demand-to-supply conversion requires a few basic things. Potential users who may convert to supply need to: Know who you are, Know what you do and how you help them, Keep you top-of-mind when that need arises",
+      "source_attribution": "Brian Rothenberg"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Only lean into demand-to-supply conversion if it's already happening organically",
+      "reasoning": "Forcing this behavior from a cold start is unlikely to work. The loop needs to emerge naturally first before you can optimize it",
+      "context": "Companies trying to create viral growth loops in marketplaces",
+      "evidence": "my number one piece of advice is to first see if it's already happening. Only lean into it if you're already seeing this behavior, rather than trying to force it from a cold start",
+      "applicability": "All marketplace and platform businesses considering viral growth strategies"
+    },
+    {
+      "insight": "Cross-category usage often drives the 'aha' moment for demand-to-supply conversion",
+      "reasoning": "When buyers experience the breadth of a platform across different categories, they better understand that they too can sell 'almost anything' on the platform",
+      "context": "Horizontal marketplaces with multiple product categories",
+      "evidence": "Another insight I've heard from multiple more horizontal marketplaces is how cross-category usage often drives the aha moment of 'Oh, I can sell almost anything on this platform!'",
+      "applicability": "Horizontal marketplaces like Etsy, eBay, Amazon marketplace"
+    },
+    {
+      "insight": "Demand-to-supply loops become more powerful at scale, not in early stages",
+      "reasoning": "Small conversion rates (0.5-5%) only materially impact growth when applied to hundreds of thousands or millions of demand-side users",
+      "context": "Early-stage companies wondering when to invest in this growth loop",
+      "evidence": "Because the conversion rate tends to be small, this loop is often more apparent and becomes a more powerful lever as the demand side of your business increases in scale",
+      "applicability": "Marketplaces and platforms transitioning from early stage to scale-up phase"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Demand-to-supply conversion rates",
+      "details": "Typical conversion rates range from 0.5% to 5% of demand-side users converting to supply-side, with rare cases of double-digit rates like Aalto's 11%",
+      "evidence": "I've heard a pretty broad range, from roughly 0.5% to around 5% of users, starting as demand-side users and then converting to supply-side users",
+      "metrics_mentioned": [
+        "0.5-5% conversion rate",
+        "11% conversion rate at Aalto",
+        "1% at early Square",
+        "36% word of mouth awareness",
+        "34% learned via attending events"
+      ]
+    },
+    {
+      "topic": "Eventbrite growth loop impact",
+      "details": "Through sustained iteration, Eventbrite more than tripled their demand-to-supply conversion rate, unlocking material organic growth",
+      "evidence": "At Eventbrite, through sustained iteration we more than tripled our demand-to-supply conversion rate, and in doing so were able to unlock material organic growth for the business",
+      "metrics_mentioned": [
+        "3x improvement in conversion rate"
+      ]
+    },
+    {
+      "topic": "Square's early viral mechanics",
+      "details": "Approximately 1% of people who bought through Square reader later became Square merchants, creating a powerful viral distribution mechanism",
+      "evidence": "former Square COO Keith Rabois once shared that in the early days, approximately 1% of people who bought through the Square reader (demand side) later became Square merchants (supply side)",
+      "metrics_mentioned": [
+        "1% buyer-to-merchant conversion",
+        "$120 billion valuation"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on high-impact, high-traffic areas first when optimizing growth loops",
+      "context": "Leading growth teams with limited resources and many potential experiments",
+      "evidence": "I recommend starting with the higher-traffic and/or most contextually relevant parts of your product where your branding and positioning can be improved",
+      "level": "manager"
+    },
+    {
+      "lesson": "Use qualitative research to inform quantitative experiments",
+      "context": "Understanding why users convert and why they don't before building solutions",
+      "evidence": "we spoke with 20 users who had converted and we tried to understand the reasons they switched over, as well as the barriers they faced along the way. From those interviews, we were able to formulate hypotheses to set the stage for future testing",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Investor-Identified Growth Opportunities",
+      "description": "Experienced investors can spot growth patterns during diligence that founding teams might miss, becoming valuable strategic advisors",
+      "evidence": "Eventbrite's Series A investor and board member Roelof Botha from Sequoia Capital first saw this growth opportunity in his diligence process",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Growth Team Priority Setting",
+      "description": "Successful growth teams identify and prioritize their highest-leverage opportunities through data analysis and modeling",
+      "evidence": "After I joined as Eventbrite's first head of growth, our initial growth team chose to prioritize this as our top area for experimentation",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Progressive branding integration",
+      "description": "When adding branding to previously white-labeled experiences, do so slowly over time to avoid customer overreaction",
+      "evidence": "When trying to go from minimal to more branding, increase your logo size, or add in key messages and calls to action, do so slowly over time. These changes tend to not be as big of a deal as people think, but they'd likely overreact if you were to make them all at once"
+    },
+    {
+      "principle": "Contextual conversion messaging",
+      "description": "Use high-traffic pages and natural user flows to introduce supply-side opportunities with relevant, contextual messaging",
+      "evidence": "immediately after a person completed their ticket purchase, we used part of the page to message that the platform could be used 'to organize events of all kinds! Eventbrite makes it easy to create an event page and manage who's coming.'"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Even printed tickets can be used as growth loop touchpoints (Eventbrite used paper tickets to promote event creation)",
+    "White-labeling desires from supply-side users are at odds with growth loop optimization",
+    "Small conversion rates (0.5%) can still be meaningful if the overall demand volume is large enough",
+    "Pop-ups can be effective for growth loops when used with social proof (Airbnb's Gustaf Alstromer example)"
+  ],
+  "actionable_takeaways": [
+    "Analyze your data to see what percentage of supply-side users first interacted as demand-side users",
+    "Survey customers asking 'Where did you first learn about us?' to identify organic conversion patterns",
+    "Look at buyer-to-seller conversion rates across different time periods (first month, second month, etc.)",
+    "Create cohort-based views to see if conversion patterns are consistent across user groups",
+    "Interview users who have converted to understand their reasons and barriers",
+    "Focus branding and positioning improvements on your highest-traffic pages first",
+    "Add clear supply-side CTAs to your main navigation and headers",
+    "Use post-purchase or post-interaction pages to introduce supply-side opportunities",
+    "Create programmatic emails triggered when users hit conversion 'aha' moments",
+    "Personalize conversion messaging using the exact words converted users used to describe value"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Cold Start Problem by Andrew Chen",
+      "context": "Lenny's book recommendation for understanding network effects and marketplace dynamics"
+    },
+    {
+      "title": "Magical growth loops by Lenny Rachitsky",
+      "context": "Referenced as containing examples of demand-driving-supply loops including the Lyft example"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__demand-driving-supply-the-little-understood_2dfce12f",
+    "input_tokens": 8792,
+    "output_tokens": 2711,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

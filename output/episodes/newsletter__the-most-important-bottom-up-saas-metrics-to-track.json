@@ -1,0 +1,159 @@
+{
+  "episode_title": "The most important bottom-up SaaS metrics to track",
+  "episode_date": "2020-10-20",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "SaaS metrics",
+      "product growth",
+      "data analysis",
+      "startup strategy"
+    ],
+    "background": "Former Airbnb growth PM who now writes a newsletter for product leaders, synthesizing insights from founder networks and conducting primary research"
+  },
+  "core_topics": [
+    "Bottom-up SaaS metrics prioritization",
+    "Pre-revenue vs post-revenue tracking",
+    "Retention and virality measurement",
+    "Tools and visualization for metrics dashboards",
+    "Growth funnel optimization",
+    "Customer acquisition and monetization"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three-stage SaaS metrics framework",
+      "description": "Divides metrics tracking into pre-revenue, post-revenue, and additional metrics buckets with priority ordering",
+      "application": "Start with highest priority metrics in each stage and add more over time as the company matures",
+      "evidence": "Below are the most important metrics ranked in priority order, divided into three buckets: pre-revenue, post-revenue, and additional metrics to track. You don't need to track all of these immediately — pick a few to start with and add more over time.",
+      "source_attribution": "Lenny Rachitsky synthesis from founder research"
+    },
+    {
+      "name": "L7/L30 retention metric",
+      "description": "Measures number of days that users are active per week/month to understand engagement depth",
+      "application": "Track as a pre-revenue retention metric to understand user stickiness before monetization",
+      "evidence": "L7/L30 retention: Number of days that users are active per week/month",
+      "source_attribution": "Andreessen Horowitz (a16z)"
+    },
+    {
+      "name": "Virality factor measurement",
+      "description": "Tracks percentage of new users who came from invites to measure organic growth within organizations",
+      "application": "Monitor invite rate, invite conversion rate, and overall virality factor to optimize bottom-up adoption",
+      "evidence": "Invite rate: % of new users who sent at least one invite in the first X days, Invite conversion rate: % of users who receive an invite that sign-up in the next X days, Virality factor: % of new users who have come from an invite",
+      "source_attribution": "Lenny Rachitsky synthesis"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Retention should be the top priority metric for pre-revenue bottom-up SaaS companies",
+      "reasoning": "Bottom-up SaaS depends on organic adoption within organizations, which requires strong user retention before monetization can be effective. Without retention, virality and growth efforts are wasted.",
+      "context": "Early-stage bottom-up SaaS startups before they have revenue",
+      "evidence": "Pre-revenue: 1. Retention - User retention: % of new users who are still active 3-6 months later, Logo retention: % of new companies who are still active 3-6 months later",
+      "applicability": "Early-stage bottom-up SaaS companies in pre-revenue phase"
+    },
+    {
+      "insight": "Virality within organizations is more important than top-of-funnel growth for bottom-up SaaS",
+      "reasoning": "Bottom-up SaaS succeeds by spreading organically within companies through user invites and referrals, making internal virality metrics higher priority than external acquisition",
+      "context": "Bottom-up SaaS growth strategy prioritization",
+      "evidence": "2. Virality within an organization [ranked higher than] 3. Top-of-funnel growth",
+      "applicability": "Bottom-up SaaS companies at any stage"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Google Sheets as primary metrics tracking tool",
+      "details": "Most SaaS founders use Google Sheets for metrics tracking, followed by Profitwell and Google Data Studio",
+      "evidence": "Surprisingly (though not that surprisingly) Google Sheets was by far the most used tool, followed by Profitwell and Google Data Studio (sitting on top of Google Sheets).",
+      "metrics_mentioned": [
+        "MRR",
+        "ARR",
+        "DAU/MAU",
+        "retention rates",
+        "conversion rates"
+      ]
+    },
+    {
+      "topic": "Net Dollar Retention timing",
+      "details": "Measure cohort MRR retention at 12-month intervals for meaningful expansion revenue tracking",
+      "evidence": "Net Dollar Retention: MRR of each cohort at 12 months",
+      "metrics_mentioned": [
+        "12 months",
+        "MRR cohorts"
+      ]
+    },
+    {
+      "topic": "Quick ratio for SaaS health",
+      "details": "Formula measuring the balance between growing and contracting revenue streams",
+      "evidence": "Quick ratio: (New MRR + Expansion MRR) / (Contraction MRR + Churned MRR)",
+      "metrics_mentioned": [
+        "New MRR",
+        "Expansion MRR",
+        "Contraction MRR",
+        "Churned MRR"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Founders should start metrics tracking simple and expand over time rather than trying to track everything immediately",
+      "context": "Common founder mistake of over-engineering metrics from the start",
+      "evidence": "You don't need to track all of these immediately — pick a few to start with and add more over time.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Metrics evolution by company stage",
+      "description": "Early companies should focus on engagement and retention metrics before layering on revenue and monetization metrics",
+      "evidence": "Below are the most important metrics ranked in priority order, divided into three buckets: pre-revenue, post-revenue, and additional metrics to track.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Dashboard visualization should prioritize clarity over complexity",
+      "description": "Simple Google Sheets dashboards often work better than complex BI tools for early-stage tracking",
+      "evidence": "Google Sheets was by far the most used tool, followed by Profitwell and Google Data Studio"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Google Sheets is more effective than sophisticated BI tools for early-stage SaaS metrics tracking",
+    "Virality within organizations should be prioritized over top-of-funnel growth for bottom-up SaaS",
+    "Logo retention is as important as user retention for early-stage measurement"
+  ],
+  "actionable_takeaways": [
+    "Start with retention metrics as your #1 priority before revenue metrics",
+    "Track invite rate and conversion rate to optimize internal virality",
+    "Use Google Sheets initially rather than investing in complex analytics tools",
+    "Measure both user retention and logo retention for complete picture",
+    "Set up L7/L30 tracking to understand engagement depth",
+    "Focus on 3-6 month retention windows for meaningful insights",
+    "Calculate Net Dollar Retention at 12-month intervals",
+    "Track company adoption by measuring users per domain name"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Redpoint SaaS Startup Key Metrics Template",
+      "context": "Recommended for later-stage or sales-driven SaaS companies"
+    },
+    {
+      "title": "How David Sacks built the first bottom-up playbook for enterprise",
+      "context": "Further study resource for understanding bottom-up SaaS strategy"
+    },
+    {
+      "title": "Open startups by Baremetrics",
+      "context": "Examples of how companies visualize and share their metrics publicly"
+    },
+    {
+      "title": "Power user curve L30/L7 by a16z",
+      "context": "Framework for measuring user engagement depth"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__the-most-important-bottom-up-saas-metrics-to-track",
+    "input_tokens": 5349,
+    "output_tokens": 2028,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

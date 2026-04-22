@@ -1,0 +1,152 @@
+{
+  "episode_title": "An AI glossary",
+  "episode_date": "2025-06-24",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "AI product strategy",
+      "technology education"
+    ],
+    "background": "Product advisor and newsletter author who synthesizes complex technical concepts for product leaders, with experience as a growth PM at Airbnb and extensive network in the AI/product space"
+  },
+  "core_topics": [
+    "AI terminology and definitions",
+    "Machine learning fundamentals",
+    "Large language models (LLMs)",
+    "AI product development techniques",
+    "Model training and optimization",
+    "AI agents and generative AI",
+    "Practical AI implementation"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "AI Agent Spectrum Framework",
+      "description": "A framework for evaluating how 'agentic' an AI system is based on five behavioral characteristics",
+      "application": "Used to assess and design AI systems that can act autonomously and take real-world actions",
+      "evidence": "it's best to think of the term 'agent' as a spectrum, where AI systems become 'agentic' the more of the following behaviors they exhibit: 1. Acts proactively, 2. Makes its own plan, 3. Takes real-world action, 4. Draws on live data, 5. Creates its own feedback loop",
+      "source_attribution": "Referenced from guest post on AI agents"
+    },
+    {
+      "name": "AI Training Pipeline Framework",
+      "description": "A comprehensive framework showing the relationship between pre-training, fine-tuning, RLHF, prompt engineering, and RAG",
+      "application": "Understanding how different AI optimization techniques work together to create useful AI products",
+      "evidence": "Pre-training: Teaches the model general knowledge (and language), Fine-tuning: Specializes the model for specific tasks, RLHF: Aligns the model with human preferences, Prompt engineering: The skills of crafting better inputs to guide the model toward the most useful outputs, RAG: A technique that retrieves additional relevant information from external sources at run-time",
+      "source_attribution": "Lenny Rachitsky synthesized framework"
+    },
+    {
+      "name": "Evals as Unit Tests Framework",
+      "description": "Treating AI evaluations like software testing - structured ways to measure AI system performance",
+      "application": "Creating systematic measurements for AI product quality and performance",
+      "evidence": "Evals are basically unit tests or benchmarks for your AI product. They run your model through predefined inputs and compare its responses against expected outputs. This helps you quantify progress, catch regressions, and guide you toward improvements",
+      "source_attribution": "Synthesized from product leader insights"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Evals are the most critical yet overlooked skill for building successful AI products",
+      "reasoning": "Without systematic evaluation, AI products lack measurable quality controls and improvement mechanisms",
+      "context": "AI product development where traditional software testing approaches don't directly apply",
+      "evidence": "Evals are often described by top product leaders as the most critical, yet overlooked, skill for building successful AI products",
+      "applicability": "All AI product development, especially enterprise and production systems"
+    },
+    {
+      "insight": "RAG is essential for preventing hallucinations and providing accurate, contextual AI responses",
+      "reasoning": "AI models trained on static data need access to real-time, specific information to provide accurate answers",
+      "context": "Building AI products that need to answer questions about current or company-specific information",
+      "evidence": "One common source of 'hallucinations' is when you don't give the model the context it needs to answer your question through RAG",
+      "applicability": "Enterprise AI applications, customer service bots, knowledge management systems"
+    },
+    {
+      "insight": "Prompt engineering quality dramatically affects AI product performance",
+      "reasoning": "Like human communication, the way questions are phrased determines response quality and usefulness",
+      "context": "Designing AI products where user experience depends on AI response quality",
+      "evidence": "Like when you're talking to a person, the way you phrase your question can lead to dramatically different responses. The same AI model will give very different responses based on how you craft your prompt",
+      "applicability": "All conversational AI products and AI-powered features"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI model training costs and scale",
+      "details": "State-of-the-art model training requires massive resources and investment",
+      "evidence": "Training state-of-the-art models can take weeks or months, require processing terabytes of data, and cost hundreds of millions of dollars",
+      "metrics_mentioned": [
+        "hundreds of millions of dollars",
+        "terabytes of data",
+        "weeks or months"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Building AI products requires understanding the full technical stack, not just surface-level features",
+      "context": "Product leaders need to understand AI fundamentals to make informed product decisions",
+      "evidence": "You're probably hearing a lot of AI jargon, and you probably sort of know what some of it means . . . but not really",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI-first product development approach",
+      "description": "Companies are adopting 'vibe coding' and AI-assisted development to build products faster",
+      "evidence": "Vibe coding has come to mean building apps using AI tools like Cursor, Windsurf, Bolt, Lovable, v0, or Replit, by describing what you want in plain English (i.e. prompts) rather than writing code",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "AI product design should consider the spectrum of AI capabilities rather than binary classifications",
+      "description": "Design AI features based on how autonomous and capable you want the system to be",
+      "evidence": "it's best to think of the term 'agent' as a spectrum, where AI systems become 'agentic' the more of the following behaviors they exhibit"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Next-token prediction alone can generate novel insights and super-intelligent AI systems",
+    "Synthetic data can be just as effective as real data for training AI models",
+    "Self-supervised learning can work without human-labeled data by creating its own labels"
+  ],
+  "actionable_takeaways": [
+    "Implement RAG (retrieval-augmented generation) to reduce AI hallucinations by giving models access to current, relevant context",
+    "Create structured evals to measure your AI product's performance on specific tasks like correctness, safety, and helpfulness",
+    "Use fine-tuning to specialize AI models for your specific use case and brand voice",
+    "Apply prompt engineering techniques to improve AI response quality in your products",
+    "Consider the AI agent spectrum when designing autonomous features - decide which of the 5 agentic behaviors you want",
+    "Explore MCP (model context protocol) for integrating AI with external tools and systems",
+    "Use synthetic data generation when real data is limited or sensitive"
+  ],
+  "recommended_resources": [
+    {
+      "title": "How AI Works (Every.to primer)",
+      "context": "Recommended as a good primer on how LLMs actually work"
+    },
+    {
+      "title": "Andrej Karpathy's LLM deep dive video",
+      "context": "Popular technical deep dive into how large language models work"
+    },
+    {
+      "title": "Financial Times transformer explanation",
+      "context": "Called 'the best explanation of transformers' for understanding the core AI architecture"
+    },
+    {
+      "title": "Beyond vibe checks: A PM's complete guide to evals (Aman Khan guest post)",
+      "context": "Teaches how to craft evaluations for AI products"
+    },
+    {
+      "title": "Building effective agents guide (Anthropic)",
+      "context": "Great guide for understanding how to build effective AI agents"
+    },
+    {
+      "title": "Reduce hallucinations guide (Anthropic)",
+      "context": "Proven strategies for mitigating AI hallucination risks"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__an-ai-glossary",
+    "input_tokens": 6486,
+    "output_tokens": 2088,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "episode_title": "From ChatGPT to Instagram to Uber: The quiet architect behind the world's most popular products | Peter Deng",
+  "episode_date": "2025-06-22",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Peter Deng",
+    "role": "General Partner at Felicis (formerly VP of Product at OpenAI)",
+    "expertise_areas": [
+      "product management",
+      "product strategy",
+      "team building",
+      "AI products",
+      "growth",
+      "company scaling"
+    ],
+    "background": "Former VP of Product at OpenAI (ChatGPT, Enterprise, voice, memory, custom GPTs), first Head of Product at Instagram, Head of Rider product at Uber, 4th PM at Facebook (Newsfeed, Messenger), CPO at Airtable. Known for building products from zero to billions of users across multiple iconic companies."
+  },
+  "core_topics": [
+    "AI and AGI outlook",
+    "Building products from zero to scale",
+    "Product manager archetypes and hiring",
+    "Management and team building",
+    "Data flywheels and AI startup strategy",
+    "Product craft vs business impact",
+    "Growth teams and measurement"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Five PM Archetypes Framework",
+      "description": "Five distinct types of product managers: Consumer PM (half designer, obsessed with craft), Growth PM (half data scientist, skeptical/test-driven), Business/GM PM (half MBA, business model focused), Platform PM (builds tools for others), Research/AI PM (half researcher, deeply technical)",
+      "application": "Use for hiring to build balanced teams with different superpowers, ensuring you have the right mix of perspectives and skills",
+      "evidence": "I think there are five different types of product managers... These are the five that I've found to be most enduring and actually the most different.",
+      "source_attribution": "Peter Deng, developed at Uber"
+    },
+    {
+      "name": "IDEO Design Thinking Framework",
+      "description": "Five stages: empathize, define, ideate, prototype, test. Emphasizes starting with deep empathy for users' pain points before moving to solutions",
+      "application": "Use empathize and define stages to ensure you truly feel customer pain before building solutions",
+      "evidence": "The first thing is empathizing. You've got to really feel the pain of your customers. It's not just about theoretically understanding what the problems are.",
+      "source_attribution": "IDEO, emphasized by Peter Deng"
+    },
+    {
+      "name": "Systems Thinking for Scale",
+      "description": "When scaling from 1-100, you must think chess moves ahead and build systems that enable sustainable speed, sometimes going slow to go fast",
+      "application": "During hypergrowth phase, invest time in building scalable systems and architecture rather than just shipping features",
+      "evidence": "You have to plan your chess moves out in advance. You have to really think before you act and build systems that are going to let you go sustainably faster.",
+      "source_attribution": "Peter Deng"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Sometimes your product doesn't matter - the core value proposition may not be in the digital interface",
+      "reasoning": "At Uber, despite being a tech company with a mobile app, the real product was price and ETA, not the pixels on screen. Customers care about the holistic experience and outcomes, not just the UI/UX.",
+      "context": "Learning from leading Uber's rider product team and realizing business fundamentals trump product polish",
+      "evidence": "Sometimes your product actually doesn't matter... really, the price and the ETA at Uber was the product.",
+      "applicability": "B2B products, marketplace businesses, operationally-heavy companies where core value is delivered outside the digital product"
+    },
+    {
+      "insight": "Most valuable tech companies didn't start with technological breakthroughs but with elbow grease and execution",
+      "reasoning": "Facebook was essentially a database of human connections, Uber connected existing GPS and cars with human needs. Success came from operational excellence and understanding human behavior, not inventing new technology.",
+      "context": "Reflecting on patterns across Facebook, Instagram, and Uber's success",
+      "evidence": "So many of the tech companies that are most valuable today didn't really start with any technological breakthrough... Facebook for example, just put in the hard work, the elbow grease.",
+      "applicability": "Early-stage companies, founders deciding between building breakthrough tech vs. excellent execution on existing tech"
+    },
+    {
+      "insight": "AI companies need proprietary data flywheels and workflow integration, not just good models",
+      "reasoning": "As foundational models commoditize, defensibility comes from unique data that improves the product over time and seamless integration into users' existing workflows.",
+      "context": "Advising AI startups and seeing patterns from OpenAI experience",
+      "evidence": "For them, having the right data, and that right data flywheel's is so important... it's the workflow. So, it's the ergonomics of how does it actually integrate into people's lives?",
+      "applicability": "AI startups, companies building on top of LLMs, B2B SaaS with AI features"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Building growth teams as instrumentation forcing function",
+      "details": "Growth teams force rigorous measurement and questioning of product assumptions. They uncover gaps in logging and analytics while being outcome-driven.",
+      "evidence": "When you build a growth team and you hire the right growth leader... they start asking all the right questions because when the archetype of person who is a growth PM will be like, 'Well, wait. Why is this happening?'",
+      "metrics_mentioned": [
+        "retention",
+        "cohorted retention",
+        "user growth"
+      ]
+    },
+    {
+      "topic": "Retention as the key product metric",
+      "details": "Retention, specifically cohorted retention that asymptotes, is more important than volume metrics or user acquisition numbers",
+      "evidence": "Retention is the key indicator in any product that you build, it's not the number of users, not the volume, it's actually retention and cohorted retention.",
+      "metrics_mentioned": [
+        "retention graphs",
+        "cohorted retention"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Six months hiring test: if you're still telling them what to do, you hired wrong",
+      "context": "Developed as a hiring and management philosophy across multiple companies",
+      "evidence": "In six months, if I'm telling you what to do, I've hired the wrong person.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Growth mindset is the most important hiring criteria",
+      "context": "Learning from management mistakes and conducting final interviews focused solely on this trait",
+      "evidence": "The area that I look for most is growth mindset... if you don't have growth mindset, and you're not open to feedback, and you're not open to learning, then that's the meta blocker.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Optimize career for learning opportunities over stability",
+      "context": "Career decisions like leaving Google for early Facebook, jumping between roles every 2.5 years",
+      "evidence": "I've always optimized for learning in my career... I've just figured out that I want to go to the place where I can learn the most.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Portfolio approach to resource allocation during scaling",
+      "description": "Balance between immediate execution and building systems for scale, similar to Google's 70-20-10 but adapted to company stage",
+      "evidence": "It's not a binary switch. It's actually a ramp rate... you have to think about this in a portfolio approach.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Avengers team composition strategy",
+      "description": "Deliberately hire people with different superpowers and perspectives to create healthy tension and cover all necessary skills",
+      "evidence": "The teams that I've helped build are... The most successful ones are a team of Avengers that are just very different, have very different superpowers.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Obsess over details while knowing which details don't matter",
+      "description": "Balance deep craft and attention to product details with business perspective on what actually drives user value",
+      "evidence": "It's really important to obsess over the details of craft... while simultaneously having the perspective and wisdom of which details don't actually matter."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AGI won't solve everything - it's necessary but not sufficient, requiring significant builder effort to make useful",
+    "The best tech companies often started without technological breakthroughs, succeeding through execution and understanding human needs",
+    "Sometimes your product (the digital interface) doesn't matter as much as operational excellence",
+    "Education will change more than people think due to AI, rewiring how young minds think and ask questions"
+  ],
+  "actionable_takeaways": [
+    "Build a growth team early (1-10 stage) to force rigorous measurement and uncover instrumentation gaps",
+    "Hire using the 'six months test' - if you'd still be telling them what to do in six months, don't hire",
+    "Ask growth mindset interview question: describe your biggest mistake and how it changed how you work",
+    "Create team composition with different PM archetypes for healthy tension and balanced perspectives",
+    "For AI startups: focus on proprietary data flywheels and workflow integration, not just model quality",
+    "Use 'say you'll do it, say you're doing it, say you did it' for better communication and alignment",
+    "Dogfood your product extensively - feel the same pain your customers feel",
+    "Optimize career decisions for learning opportunities over stability or compensation"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Sapiens by Yuval Noah Harari",
+      "context": "Essential for product people to understand human nature and behavior when building products for people"
+    },
+    {
+      "title": "The Design of Everyday Things by Don Norman",
+      "context": "Classic that helps understand physical product design principles that apply to digital products"
+    },
+    {
+      "title": "The Silk Roads by Peter Frankopan",
+      "context": "Currently reading - provides different perspectives on world history, valuable for seeing things from different viewpoints"
+    },
+    {
+      "title": "Granola",
+      "context": "AI note-taking product that Peter uses for organizing thoughts and brainstorming during commutes"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__peter-deng",
+    "input_tokens": 33140,
+    "output_tokens": 2624,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

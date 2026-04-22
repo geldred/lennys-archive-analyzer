@@ -1,0 +1,193 @@
+{
+  "episode_title": "Lessons on building product sense, navigating AI, optimizing the first mile, and making it through the messy middle | Scott Belsky (Adobe, Behance)",
+  "episode_date": "2023-05-18",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Scott Belsky",
+    "role": "Chief Strategy Officer and Executive Vice President of Design and Emerging Products at Adobe",
+    "expertise_areas": [
+      "product strategy",
+      "design",
+      "entrepreneurship",
+      "AI/emerging tech",
+      "angel investing",
+      "company building"
+    ],
+    "background": "Former founder of Behance (sold to Adobe), former CPO at Adobe, author of 'The Messy Middle', angel investor in Pinterest, Uber, Airtable, Warby Parker and others. Product legend with deep experience in consumer products and creative tools."
+  },
+  "core_topics": [
+    "Building product sense and empathy",
+    "First mile optimization and onboarding",
+    "AI's impact on product development",
+    "Navigating the messy middle of ventures",
+    "Consumer product strategy",
+    "Design-driven product development",
+    "Startup evaluation and angel investing"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "First Mile Psychology Framework",
+      "description": "In the first 30 seconds of using a new product, users are lazy, vain, and selfish - they want quick success, to look good, and minimal learning curve",
+      "application": "Focus product development on eliminating friction in onboarding, orientation, and defaults rather than advanced features",
+      "evidence": "In the first 30 seconds of using a new product, you are lazy, vain, and selfish. You want to get it done super quickly. You want to look good to your colleagues or to your friends. You want to feel successful very quickly by engaging in this product.",
+      "source_attribution": "Scott Belsky"
+    },
+    {
+      "name": "Conviction Test for Persistence",
+      "description": "When deciding whether to continue or quit a struggling venture, ask: 'Knowing all you know now, do you have more or less conviction in the problem and solution than when you started?'",
+      "application": "If conviction has increased despite setbacks, persist through the messy middle. If conviction has decreased, consider pivoting or quitting.",
+      "evidence": "How much conviction do you have in the solution you're building? Now knowing all you know, do you have more or less conviction in the problem and the solution you're building?",
+      "source_attribution": "Scott Belsky"
+    },
+    {
+      "name": "Three Questions Product Review",
+      "description": "Every screen and product experience should answer: How did I get here? What do I do now? What do I do next?",
+      "application": "Use these three questions to evaluate product clarity and navigation in design reviews",
+      "evidence": "Those are the three questions I always ask when I'm doing product reviews. It's like, 'How did I get here? What do I do now? And what do I do next?'",
+      "source_attribution": "Scott Belsky"
+    },
+    {
+      "name": "Half Rule for Feature Reduction",
+      "description": "Do half the features you plan, offer half the options, focus on half the market - optimize for the problems you want to have",
+      "application": "Ruthlessly cut features to focus users on core actions that drive key metrics",
+      "evidence": "Only do the things that prevent people from getting to the point where they care enough to ask you for anything... optimize for the problems you want to have",
+      "source_attribution": "Scott Belsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Empathy for customer problems trumps passion for solutions",
+      "reasoning": "Teams become passionate about their solution ideas but fail to develop deep understanding of customer suffering. Empathy reveals the actual solution while passion can lead you 30 degrees off target.",
+      "context": "Common product development mistake where teams fall in love with their ideas rather than customer problems",
+      "evidence": "The biggest mistakes that teams make is they become very passionate about a solution to a problem they're trying to solve as opposed to do everything they can to develop empathy for the customer that's suffering the problem.",
+      "applicability": "All product teams, especially early-stage startups defining product-market fit"
+    },
+    {
+      "insight": "People don't talk about products doing what they expected - they talk about what they didn't expect",
+      "reasoning": "Word-of-mouth and virality come from surprise and delight, not meeting expectations. Products need unexpected moments to drive conversations.",
+      "context": "Product-led growth and building products that people talk about",
+      "evidence": "People don't talk about a product doing exactly what they expected it to do. They talk about a product doing what they didn't expect.",
+      "applicability": "Consumer products and any product seeking organic growth through word-of-mouth"
+    },
+    {
+      "insight": "First mile optimization becomes more important as you scale, not less",
+      "reasoning": "Early customers are forgiving and willing; later customers are more skeptical and less tolerant of friction. Each new cohort requires reimagining the onboarding.",
+      "context": "Companies often assume onboarding becomes less important as they mature",
+      "evidence": "The new customers you have in the early stages of your product are typically more willing and forgiving customers... now you're engaging more of those pragmatist customers, those later stage customers who are initially more skeptical, less forgiving, less willing to deal with your friction.",
+      "applicability": "Scaling products moving from early adopters to mainstream markets"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Core metric focus through feature reduction",
+      "details": "At Behance, killing features like Tip Exchange and groups led to increased project publishing (the core metric). Reducing options forces users toward key actions.",
+      "evidence": "When we decided to kill the Tip Exchange... suddenly, the publishing of projects in the portfolio went up... if you make the whole product about one thing, everyone does that.",
+      "metrics_mentioned": [
+        "project publishing velocity increased 10X when features were removed"
+      ]
+    },
+    {
+      "topic": "First mile as primary growth lever",
+      "details": "Most teams spend final mile of development time on first mile of customer experience. Getting more customers through top of funnel is key to world-class product teams.",
+      "evidence": "Most teams spend the final mile of their time building the product, considering the first mile of the customer's experience using the product. If you can just get more customers through that top of funnel, you are a world-class product team.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Breaking down artificial boundaries between functions leads to better products",
+      "context": "Scott's success as CPO came from overseeing design, product, and engineering together rather than having artificial separation",
+      "evidence": "I felt like these boundaries between these functions are at best artificial, at worst really constraining... if you have an aligned team that gets that and makes decisions accordingly, I think you can ship better experiences.",
+      "level": "executive"
+    },
+    {
+      "lesson": "Bring design upstream into strategy and customer research",
+      "context": "Scott's career 'cheat code' was empowering design throughout the entire product development process",
+      "evidence": "One of my obsessions has been bringing design earlier into the process of product development... that's probably been the cheat code of my career as a product leader, has just been disproportionately empowering design throughout the process.",
+      "level": "director"
+    },
+    {
+      "lesson": "Writing forces thinking and creates long-term value",
+      "context": "Scott started Implications newsletter to force himself to understand AI developments",
+      "evidence": "There was no better way to do that than to have to write about it, and promise my readers I'll get a monthly thing out there... sometimes you capture these little glimpses and things or sketches, and they become relevant years later.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Resource constraint drives resourcefulness muscle",
+      "description": "Current economic environment forces teams to refactor and optimize rather than throw money at problems, building stronger long-term capabilities",
+      "evidence": "If resources are carbs, resourcefulness is like muscle. It stays with you. It makes you stronger, and it helps you have a better intuition and better performance over time.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Collapsed stack organization structure",
+      "description": "AI enables flatter organizations where people can do more cross-functional work without intermediaries, similar to small team advantages",
+      "evidence": "We're entering the era where we collapse the stack in every organization where instead of having to go to someone for anything, you can kind of do more things yourself.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Progress merchandising during messy middle",
+      "description": "Leaders must actively communicate progress to teams who can't see the full picture, like driving cross-country with blacked out windows",
+      "evidence": "We're driving our teams across country as product leaders with the windows blacked out in the backseat... If they don't receive the narrative, they will go stir-crazy.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Golden gut develops through context and experience",
+      "description": "Experienced designers develop intuition for micro-decisions like when to remove features, reduce cognitive load, or create presumptuous defaults",
+      "evidence": "The golden gut is when you're designing an experience and a flow... those sorts of little micro-decisions that we make in the process of building products, that's the golden gut."
+    },
+    {
+      "principle": "Shoulder-to-shoulder customer observation builds empathy",
+      "description": "Understanding customer context - their other meetings, distractions, competing priorities - provides crucial data for product decisions",
+      "evidence": "The most humbling moments for me as a product leader have always been shoulder to shoulder to customers... you have to understand the context in which they're using your product."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI will lead to hiring more people, not fewer, because human ingenuity per person increases",
+    "Consumer products should optimize for unexpected experiences over meeting expectations to drive word-of-mouth",
+    "Most CPO roles fail because they don't oversee engineering and design together",
+    "Killing features often increases core metric performance more than adding features",
+    "The best companies are built during resource-constrained periods, not abundant ones"
+  ],
+  "actionable_takeaways": [
+    "Ask customers about their conviction in the problem/solution to decide whether to persist or pivot",
+    "Spend time shoulder-to-shoulder with customers in their actual work environment",
+    "Apply the three-question test to every product screen: How did I get here? What do I do now? What do I do next?",
+    "When adding features, consider what you can remove or replace instead",
+    "Start playing with AI tools immediately to build familiarity and discover possibilities",
+    "Create micro-goals and milestones to short-circuit reward systems during difficult periods",
+    "Bring designers into strategy discussions and customer research, not just execution",
+    "Write regularly to force yourself to think through complex topics"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Build by Tony Fadell",
+      "context": "Scott's top book recommendation for product builders - 'chock-full of wisdom' from someone who built both atoms and bits"
+    },
+    {
+      "title": "Queue app (Q-U-E-U-E)",
+      "context": "Scott's recent favorite product discovery - helps manage content across streaming platforms and see friends' queues"
+    },
+    {
+      "title": "Tome",
+      "context": "AI tool Scott invested in that creates presentation drafts from narratives - 'like handing work to an intern'"
+    },
+    {
+      "title": "Implications newsletter (implications.com)",
+      "context": "Scott's monthly newsletter exploring AI implications - forces him to stay current and think deeply about trends"
+    },
+    {
+      "title": "Cosmos documentary series on Netflix",
+      "context": "Scott's favorite recent viewing - documentaries about black holes and edge of our understanding of space"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__scott-belsky",
+    "input_tokens": 17005,
+    "output_tokens": 3009,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

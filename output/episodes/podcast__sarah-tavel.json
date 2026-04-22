@@ -1,0 +1,192 @@
+{
+  "episode_title": "The hierarchy of engagement | Sarah Tavel (Benchmark, Greylock, Pinterest)",
+  "episode_date": "2023-12-27",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Sarah Tavel",
+    "role": "Partner at Benchmark",
+    "expertise_areas": [
+      "consumer products",
+      "marketplace strategy",
+      "product management",
+      "venture capital",
+      "growth"
+    ],
+    "background": "Former first product manager at Pinterest where she led the discovery team. Now partner at Benchmark focusing on consumer and marketplace startups. Previously at Greylock Partners. Developed influential frameworks for consumer engagement and marketplace strategy."
+  },
+  "core_topics": [
+    "Hierarchy of Engagement framework for consumer products",
+    "Hierarchy of Marketplaces framework",
+    "Product-market fit and retention strategies",
+    "Marketplace tipping points and dominance",
+    "Focus vs. scale in early-stage companies",
+    "Consumer product growth loops and network effects",
+    "Market dynamics and timing"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Hierarchy of Engagement",
+      "description": "A three-level framework for building successful consumer products: Level 1 (core action/engagement), Level 2 (retention through product improvement), Level 3 (self-perpetuating growth through network effects and loops)",
+      "application": "Help consumer founders focus on the right metrics and priorities at each stage of product development",
+      "evidence": "When I made the transition from Pinterest...I started to feel this and it became like a pebble in my shoe. I started just to go through that process...and that's where I came up with this hierarchy.",
+      "source_attribution": "Sarah Tavel"
+    },
+    {
+      "name": "Hierarchy of Marketplaces",
+      "description": "Three-level framework for marketplace success: Level 1 (focus on constrained market/thimble), Level 2 (tip the market through saturation), Level 3 (dominate through expansion)",
+      "application": "Guide marketplace founders to build sustainable competitive advantages by working backwards from dominance goal",
+      "evidence": "When you're building a marketplace, you actually have to start from the goal and work backwards from there...you have to tip your market, and that's the only scalable way to do that",
+      "source_attribution": "Sarah Tavel"
+    },
+    {
+      "name": "Happy GMV vs. Vanity GMV",
+      "description": "Focus on GMV that creates genuinely satisfied customers who retain, rather than total transaction volume",
+      "application": "Measure marketplace health by customer satisfaction and retention within transactions, not just total volume",
+      "evidence": "customers don't care how big you are, they don't care how many transactions you've accumulated. What they care about is when they have a transaction with you, how happy do you make them?",
+      "source_attribution": "Sarah Tavel"
+    },
+    {
+      "name": "Current vs. Ocean Market Theory",
+      "description": "Look for markets with momentum and change dynamics (currents) rather than just large static markets (oceans)",
+      "application": "Identify market opportunities where external forces create tailwinds for startup success",
+      "evidence": "I think that the most interesting markets, you have to think of them like currents where...you can have a plank of wood that you've put on the river and it's going to pull you forward",
+      "source_attribution": "Sarah Tavel"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Core action identification is critical for consumer product success",
+      "reasoning": "Without clarity on the one action that indicates true engagement, teams can't focus optimization efforts and may optimize for conflicting metrics",
+      "context": "Pinterest struggled early on measuring multiple actions (follows, likes, pins, time on site) without clear priority",
+      "evidence": "We would do these experiments and you would get all this different data where some things would go up, some things would go down. What were we optimizing for?",
+      "applicability": "All consumer products, especially social and engagement-driven apps"
+    },
+    {
+      "insight": "Products must get better with usage to drive retention",
+      "reasoning": "Users need mounting benefits and switching costs to prevent churn; the core action should feed into improving the user's future experience",
+      "context": "Level 2 of engagement hierarchy - moving from activation to retention",
+      "evidence": "the product should get better the more you use it, and you'll have more to lose by leaving it",
+      "applicability": "Consumer products seeking to build long-term user retention"
+    },
+    {
+      "insight": "Anonymity prevents mounting loss and accruing benefits",
+      "reasoning": "Without persistent identity, users can't build up value in the product or face switching costs when leaving",
+      "context": "Products like Secret that rely on pure anonymity struggle with retention",
+      "evidence": "you'd use a product and you can delete, and then come back three months later, and because of the anonymity aspect of it, your experience isn't any different",
+      "applicability": "Social products considering anonymity vs. persistent identity features"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Weekly cohort analysis for retention measurement",
+      "details": "Track weekly cohorts of new users and measure both overall retention and retention for users completing the core action",
+      "evidence": "I can't tell you how many times I suggest to a founder to track cohorts and that's a new thing",
+      "metrics_mentioned": [
+        "weekly active users",
+        "core action completion rate",
+        "cohort retention curves"
+      ]
+    },
+    {
+      "topic": "Growth loops vs happiness loops in marketplaces",
+      "details": "Growth loops drive new user acquisition, happiness loops ensure quality by rewarding good suppliers and churning poor ones",
+      "evidence": "you're trying to then make sure that, as you grow, you have a natural mechanism in your marketplace to reward the suppliers that you want to reward and to churn out the ones that you don't",
+      "metrics_mentioned": [
+        "search ranking algorithms",
+        "supplier rating systems"
+      ]
+    },
+    {
+      "topic": "TikTok's paid acquisition strategy",
+      "details": "TikTok spent over $1 billion on user acquisition after achieving product-market fit",
+      "evidence": "There's one example that we have so far, which is TikTok, of spending more than $1 billion",
+      "metrics_mentioned": [
+        "$1 billion in user acquisition spend"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus is critical for startup success with limited resources",
+      "context": "Founders often try to tackle too many opportunities simultaneously, spreading resources thin",
+      "evidence": "I can't emphasize enough how important focus is when you're building these companies. It's so hard.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Intellectual honesty about metrics prevents self-deception",
+      "context": "Many founders get attached to vanity metrics rather than measuring what truly matters",
+      "evidence": "the true intellectual honesty and the intellectual rigor of, 'What's really working in my business? What's not working?'",
+      "level": "founder"
+    },
+    {
+      "lesson": "Every strength has a corresponding weakness",
+      "context": "Understanding trade-offs in organizational design and personal strengths",
+      "evidence": "every strength has a corresponding weakness, and vice versa, and there's so much wisdom there",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Constrained focus before expansion",
+      "description": "Start with a very focused market segment (thimble) and achieve dominance before expanding to adjacent markets",
+      "evidence": "focus that ambition like a laser beam on a small market, the thimble. And what you do is like you're getting that thimble...really, really hot, then it expands from there",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Marketplace tipping point recognition",
+      "description": "Identify when supplier-side participants start actively promoting your platform to their customers",
+      "evidence": "suppliers would reach out to REKKI and be like, 'Hey, here's a CSV of all of our customers. Can you reach out to them and onboard them to REKKI'",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Blitzscaling only after proving unit economics",
+      "description": "Aggressive geographic/category expansion should only happen after achieving tipping point in initial market",
+      "evidence": "this is really the place where you are, as aggressively as possible...trying to grow into as much possible market opportunity as you possibly can",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "New user experience must lead to core action",
+      "description": "Onboarding should focus entirely on getting users to understand and complete the core action",
+      "evidence": "part of it is how do you measure the success of your NUX, of the activation? To me, it is are you taking those new users and helping them understand the mental model of your product well enough that they start completing the core action",
+      "level": "product design"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Market size is less important than market dynamics and momentum",
+    "Small, underestimated markets are often better opportunities than large obvious ones",
+    "GMV is a vanity metric for marketplaces - focus on happy GMV instead",
+    "Some churn on the supply side of marketplaces is healthy and necessary",
+    "Anonymity is generally harmful to product retention despite seeming user-friendly"
+  ],
+  "actionable_takeaways": [
+    "Define your product's core action by analyzing which actions correlate most with week-over-week retention",
+    "Set up weekly cohort tracking to measure both overall retention and core action completion",
+    "For marketplaces, start with a geographically or categorically constrained market you can dominate",
+    "Build product features that use the core action to improve future user experiences",
+    "Identify and maximize growth loops where users naturally bring other users to your platform",
+    "Use Sean Ellis's question: 'How disappointed would you be if this product disappeared?' with 40%+ saying 'very disappointed' as a PMF signal",
+    "Look for markets with strong 'currents' of change rather than just large static markets"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Pachinko",
+      "context": "Recommended by Sarah as one of the best fictional books she's read recently"
+    },
+    {
+      "title": "The Five Temptations of a CEO",
+      "context": "Recommended to founders as a fast, insightful read despite seeming like 'grocery store aisle' books"
+    },
+    {
+      "title": "The Five Dysfunctions of a Team",
+      "context": "Recommended alongside Five Temptations as practical leadership reading"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__sarah-tavel",
+    "input_tokens": 28213,
+    "output_tokens": 2693,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

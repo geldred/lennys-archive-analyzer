@@ -1,0 +1,144 @@
+{
+  "episode_title": "The most common pitfalls of new product managers",
+  "episode_date": "2021-12-07",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "product strategy",
+      "growth",
+      "team leadership"
+    ],
+    "background": "Former Airbnb growth PM who now advises product teams and writes one of the most popular product management newsletters"
+  },
+  "core_topics": [
+    "New product manager pitfalls",
+    "Product leadership styles",
+    "Team coordination vs. product ownership",
+    "Strategy vs. execution balance",
+    "PM as shit umbrella concept"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "The Five PM Pitfalls Framework",
+      "description": "A categorization of the most common failure modes for new product managers: The Coordinator, The Dictator, The Dreamer, The Feature Factory, and The Busted Umbrella",
+      "application": "New PMs can assess themselves against these five archetypes to identify which pitfall they might be falling into and course-correct",
+      "evidence": "Being a new product manager is a lot like being a new President. You're thrust into power, entrusted to lead people (many of whom you've barely met) to achieve ambitious goals, with limited authority",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Shit Umbrella Concept",
+      "description": "The idea that PMs should shield their teams from unnecessary requests, distractions, and organizational noise to keep makers focused",
+      "application": "PMs should filter requests, push back on low-value asks, and encourage stakeholders to go through them rather than directly to team members",
+      "evidence": "And finally, there's a reason PMs are often called 'shit umbrellas.' It's their job to shield their teams from stupid shit. Like time-sucking questions, unnecessary drama, and the whims of execs",
+      "source_attribution": "Common PM terminology"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product managers should have strong opinions and points of view, not just coordinate others' work",
+      "reasoning": "PMs are hired to bring their own perspective and help shape the product for optimal business impact, not just execute others' ideas",
+      "context": "New PMs often fall into the coordinator trap by avoiding expressing opinions",
+      "evidence": "You are a product manager. Not a project manager. You weren't hired to just coordinate other people's work. You were hired to bring your own point of view",
+      "applicability": "All product managers, especially new ones transitioning from other roles"
+    },
+    {
+      "insight": "Shipping features is not success - impact on business metrics is what matters",
+      "reasoning": "Without strategy, teams become feature factories that move fast but don't go anywhere meaningful",
+      "context": "Teams that equate velocity with success and lack clear strategy",
+      "evidence": "Shipping isn't success. Success is shipping work that (1) has meaningful impact on the business, (2) has high ROI relative to other opportunities, and (3) moves you closer to achieving your strategy",
+      "applicability": "Teams at risk of becoming feature factories, especially those without clear strategy"
+    },
+    {
+      "insight": "New PMs should prioritize execution support over strategy work initially",
+      "reasoning": "Teams need immediate execution help more than grand strategy, and PMs must earn the right to do higher-level work",
+      "context": "New PMs who want to focus primarily on strategy and vision work",
+      "evidence": "Your first responsibility as a PM (especially as a new PM) is to help your team execute, today. To ship, to hit dates, to make sure everyone knows what they should be working on",
+      "applicability": "New product managers in their first 6-12 months"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Focus on business metrics over feature shipping metrics",
+      "details": "Success should be measured by meaningful business impact and ROI, not by number of features shipped or deadlines met",
+      "evidence": "Your KPIs are all about features shipped, not business metrics",
+      "metrics_mentioned": [
+        "business metrics",
+        "ROI",
+        "features shipped"
+      ]
+    },
+    {
+      "topic": "Strategy work time allocation",
+      "details": "New PMs should spend no more than 10% of their time on strategy or vision work initially",
+      "evidence": "You spend more than 10% of your time on strategy or vision work",
+      "metrics_mentioned": [
+        "10%"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Lead through influence and collaboration, not authority or micromanagement",
+      "context": "PMs transitioning from engineering or ops roles or fresh MBA graduates who expect to run the show",
+      "evidence": "Think of yourself more as a team captain than as the CEO. Lead not through force but through trust, collaboration, and influence",
+      "level": "manager"
+    },
+    {
+      "lesson": "Always develop a point of view, even if you don't always share it",
+      "context": "New PMs who are afraid to express opinions or lack confidence in their perspective",
+      "evidence": "Strive to always have a point of view. You don't need to always share it with others or get your way, but by forcing yourself to always come with a perspective, you'll start to develop a POV and the confidence to share it",
+      "level": "IC"
+    },
+    {
+      "lesson": "Protect your team's focus and flow by filtering external requests",
+      "context": "Teams being constantly interrupted by stakeholders and other departments",
+      "evidence": "Help your makers (e.g. engineers, designers, etc.) stay focused and in flow. Unfurl your shit umbrella",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "PM as team shield and filter",
+      "description": "Product managers serve as a protective layer between their execution teams and organizational noise, filtering requests and managing stakeholder communication",
+      "evidence": "Encourage people outside your team to contact you with questions before going to your team directly. And encourage your teammates to direct questions to you",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "New PMs should spend less than 10% of their time on strategy work initially",
+    "Being a 'mini-CEO' is the wrong mental model for product managers",
+    "Coordination without strong opinions is a PM anti-pattern"
+  ],
+  "actionable_takeaways": [
+    "Always form a point of view on product decisions before meetings, even if you don't share it",
+    "Ask your teammates directly where they'd rather you spend time: execution support or strategy work",
+    "Write out and publicize your product strategy to avoid becoming a feature factory",
+    "Encourage stakeholders to route requests through you rather than directly to team members",
+    "Leave space for feedback and input when presenting roadmaps and strategies",
+    "Push back on low-value requests to protect your team's focus time"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Top 12 Product Management Mistakes by Marty Cagan",
+      "context": "Recommended for further study on PM pitfalls"
+    },
+    {
+      "title": "Good Product Manager/Bad Product Manager by Ben Horowitz",
+      "context": "Classic article on PM best practices recommended for further reading"
+    },
+    {
+      "title": "Good Product Managers, Great Product Managers by Shreyas Doshi",
+      "context": "Twitter thread on PM excellence recommended for additional perspective"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__the-most-common-pitfalls-of-new-product-managers",
+    "input_tokens": 4376,
+    "output_tokens": 1921,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

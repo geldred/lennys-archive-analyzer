@@ -1,0 +1,116 @@
+{
+  "episode_title": "How to know if you're doing a good job as a product manager",
+  "episode_date": "2021-06-29",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "career development",
+      "performance evaluation"
+    ],
+    "background": "Former Airbnb growth PM who experienced impostor syndrome early in his career and has since developed frameworks for evaluating PM performance"
+  },
+  "core_topics": [
+    "PM performance evaluation",
+    "Business impact delivery",
+    "Individual contributor assessment",
+    "Stakeholder management",
+    "Career development for product managers"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "The Three-Question PM Performance Framework",
+      "description": "A simple evaluation framework for IC product managers based on three prioritized questions about team impact, personal contribution, and stakeholder perception",
+      "application": "Use these three questions in priority order to self-assess or evaluate PM performance: 1) Is your team delivering business impact? 2) Are you personally contributing to the team's success? 3) Do stakeholders regard you highly?",
+      "evidence": "To answer your question very practically, although the PM role varies widely by company, you can evaluate an IC product manager's performance with three simple questions (in priority order): 1. Is your team delivering business impact? 2. Are you personally contributing to the team's success? 3. Do stakeholders regard you highly?",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "The 80-10-10 Stakeholder Approval Rule",
+      "description": "A guideline for optimal stakeholder perception where 80% of people love you, 5-10% feel uneasy, and occasionally a few people disagree strongly",
+      "application": "Balance being liked with pushing back on bad ideas. If 100% of people love you, you may not be pushing hard enough. Aim for broad approval while maintaining your product judgment.",
+      "evidence": "I'd aim for 80% of people loving you, 5-10% feeling uneasy, and (occasionally) a few people being like WTF. People don't need to be happy or agree with you all the time, but in general leaders and teammates need to feel good about how you're operating and leading",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Team impact is the highest priority metric for PM performance, trumping individual execution and stakeholder approval",
+      "reasoning": "Even if you execute perfectly and everyone loves you, if your team isn't delivering meaningful business impact, you won't succeed as a PM. The PM's primary job is to provide leverage to deliver more business impact.",
+      "context": "Evaluating overall PM performance and prioritizing what matters most",
+      "evidence": "You could be executing like a boss and everyone in the company adores you, but if your team isn't delivering meaningful impact to the business, you won't get very far",
+      "applicability": "All IC product managers across companies and stages"
+    },
+    {
+      "insight": "PMs must contribute to 'what' is built, not just 'how' it's built, especially as they become more senior",
+      "reasoning": "Companies expect more than coordination and execution from PMs. Individual strategic contributions become increasingly important for career advancement and performance evaluation.",
+      "context": "Distinguishing between project management and product management responsibilities",
+      "evidence": "Your company is expecting more from you than simply coordinating, note-taking, and communicating. The more senior you get, the more important this component of your performance becomes",
+      "applicability": "All PM levels, with increasing importance for senior roles"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Business impact can take multiple forms beyond direct growth metrics",
+      "details": "Impact includes accelerating company growth, making internal teams more efficient, helping sales close more deals, making important customers happier, and launching important products",
+      "evidence": "Impact can be a lot of things, however: 1. Accelerating the company's growth 2. Making internal teams more efficient 3. Helping the sales team close more deals 4. Making important customers happier 5. Launching an important product",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Impostor syndrome is common in PM roles, but performance can be objectively evaluated through structured frameworks",
+      "context": "Lenny's personal experience of uncertainty and fear of being 'found out' early in his PM career",
+      "evidence": "There was a period a few years into my PM career when I was certain that if I made a single mistake, people would see how little I knew and everything would come tumbling down. I've since learned that this was classic impostor syndrome",
+      "level": "IC"
+    },
+    {
+      "lesson": "Perception and relationships matter significantly in the PM role, unlike CEO roles where results are the only thing that matters",
+      "context": "Learning from shipping impactful features that leaders disapproved of, which hurt performance reviews",
+      "evidence": "Unlike a CEO, for whom results are all that ultimately matters, successful product managers need the approval of their teammates and company leaders in order to do well in their careers",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "PM success requires balancing multiple stakeholder perspectives while maintaining product judgment",
+      "description": "PMs need broad stakeholder approval to be effective, but must also push back on bad ideas and make difficult decisions",
+      "evidence": "You don't need 100% of people to love you, and part of your job is pushing back on bad ideas. To be honest, if 100% of people love you, you may not be pushing hard enough",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "If 100% of people love you as a PM, you may not be pushing hard enough",
+    "Stakeholder perception matters more for PMs than for CEOs, where results are ultimately all that matters"
+  ],
+  "actionable_takeaways": [
+    "Use the three-question framework to regularly self-assess your PM performance in priority order",
+    "When in doubt, focus on finding ways to deliver more business impact",
+    "Ensure you're contributing to product strategy and vision, not just coordination and execution",
+    "Aim for 80% stakeholder approval while maintaining willingness to push back on bad ideas",
+    "Track whether engineers want to be on your team and leaders want to give you more scope"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Ten jobs of a product manager",
+      "context": "Referenced as further study for understanding PM responsibilities"
+    },
+    {
+      "title": "14 habits of highly effective product managers",
+      "context": "Referenced as further study but noted as too many things to keep in mind day-to-day"
+    },
+    {
+      "title": "The Power of Product Thinking by Julie Zhou",
+      "context": "Recommended reading for the week"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-know-if-youre-doing-a-good-job-as-a-_3c87561d",
+    "input_tokens": 4687,
+    "output_tokens": 1773,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

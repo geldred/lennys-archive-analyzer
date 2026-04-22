@@ -1,0 +1,125 @@
+{
+  "episode_title": "This Week #2: Tackling the chicken-and-egg problem, building a growth team from scratch, and addressing overlap with PM peers",
+  "episode_date": "2019-09-24",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "marketplace strategy",
+      "organizational design"
+    ],
+    "background": "Former growth PM at Airbnb, now runs popular product newsletter and advises companies on product and growth strategy"
+  },
+  "core_topics": [
+    "Marketplace cold start problems",
+    "Product manager vs program manager role clarity",
+    "Building growth teams from scratch",
+    "Organizational role overlap resolution",
+    "Growth strategy fundamentals"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Five Cold Start Problem Solutions",
+      "description": "Five tactical approaches to solve chicken-and-egg problems in marketplaces: single-player mode, paying one or both sides, employees as early supply, focusing on one market, and focusing on one niche",
+      "application": "Used to bootstrap supply and demand in new marketplace products by making the product useful before network effects kick in",
+      "evidence": "Single-player mode: Make your product immediately useful to one side of the marketplace, which seeds that side and then draws in the other side. Examples: OpenTable handling reservations for restaurants before getting into guest discovery — bootstrapping supply",
+      "source_attribution": "Lenny Rachitsky synthesized from conversations with folks at about a dozen marketplace companies"
+    },
+    {
+      "name": "Three Role Distinction Framework",
+      "description": "Distinguishes between Project Manager (project success), Product Manager (product success), and Program Manager (program success) based on scope and responsibilities",
+      "application": "Used to clarify overlapping roles and responsibilities in product organizations",
+      "evidence": "Product Manager: Responsible for product success. Examples of products include the Substack website, the Google Maps mobile app, and the Slack onboarding flow. Success means these products drive business impact.",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "In most marketplace cold start situations, you'll be supply constrained from the start",
+      "reasoning": "You need something to sell before customers will engage with your platform, making supply the initial bottleneck",
+      "context": "New marketplace products struggling with chicken-and-egg problems",
+      "evidence": "In most cases you'll be supply constrained from the start (you need something to sell after all), thus most of the solutions focus on growing supply.",
+      "applicability": "Marketplace and two-sided platform products"
+    },
+    {
+      "insight": "Role clarity issues rarely get fixed organically and require active intervention",
+      "reasoning": "Power dynamics, tenure, and organizational inertia prevent natural resolution of role overlap",
+      "context": "Product managers dealing with overlapping responsibilities with other roles",
+      "evidence": "The worst thing you can do is nothing — these kinds of things rarely get fixed organically.",
+      "applicability": "Any organization with role ambiguity or overlap"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Early stage growth focus prioritization",
+      "details": "In early stages, focus on 2x-10x growth opportunities rather than incremental conversion improvements unless the product is designed for viral loops",
+      "evidence": "Early on, focus on the things that can give you 2x - 10x growth. Unless your product is designed to grow through viral loops, a % increase in conversion in the early days isn't going to have the best ROI.",
+      "metrics_mentioned": [
+        "2x-10x growth"
+      ]
+    },
+    {
+      "topic": "Top of funnel growth emphasis",
+      "details": "Once retention is healthy, biggest growth wins typically come from top of funnel activities including referrals, performance marketing, SEO, and landing page optimization",
+      "evidence": "In most cases, once you're retention is healthy, your biggest growth wins will come from the top of the funnel. You should put a significant portion of your budget and resources there.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Address role overlap directly with the person first before escalating to management",
+      "context": "Managing tension with colleagues who have overlapping responsibilities",
+      "evidence": "First, try to work it out the person directly — If at all possible, talk to the person about this one-on-one first. I bet you they are feeling the same frustration.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Differentiate between historical roles and ideal roles when resolving organizational issues",
+      "context": "Clarifying role responsibilities in established organizations",
+      "evidence": "Differentiate between historical roles vs. ideal roles — Encourage everyone to take a step back from what the world is today and to think about what the ideal roles and responsibilities for each role should be.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Universal Growth Responsibility",
+      "description": "Everyone in a company should feel responsible for helping it grow, not just the dedicated growth team",
+      "evidence": "Everyone in a company should feel responsible for helping it grow — from the CX team to the IT team to the product team. Though it's extremely valuable to have a dedicated growth team (you should have one), don't ever think you can delegate growth to just that one group.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Don't wait for perfect role definitions - act on biggest issues first rather than spending months working out all details",
+    "Incremental conversion improvements aren't the best ROI in early days unless product is designed for viral loops"
+  ],
+  "actionable_takeaways": [
+    "If building a marketplace, implement single-player mode to make your product useful to one side before network effects",
+    "Address role overlap by talking one-on-one with the colleague first before involving managers",
+    "Focus early growth efforts on 2x-10x opportunities rather than incremental improvements",
+    "Read the three specific essays mentioned to learn how to build a growth team",
+    "Put significant budget and resources toward top-of-funnel once retention is healthy"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Building a Growth Team from Zero to Fifty by Brian Balfour",
+      "context": "Recommended for learning how to build a growth team from scratch"
+    },
+    {
+      "title": "How to build a growth team – lessons from Uber, Hubspot, and others by Andrew Chen",
+      "context": "Recommended for learning how to build a growth team from scratch"
+    },
+    {
+      "title": "How Do You Choose the Best Growth Team Model?",
+      "context": "Recommended for learning how to build a growth team from scratch"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__this-week-2-tackling-the-chicken-and-egg-pr_910f2ed1",
+    "input_tokens": 3491,
+    "output_tokens": 1728,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

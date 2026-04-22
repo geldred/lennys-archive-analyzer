@@ -1,0 +1,214 @@
+{
+  "episode_title": "The ultimate guide to performance marketing | Timothy Davis (Shopify)",
+  "episode_date": "2024-07-28",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Timothy Davis",
+    "role": "Performance Marketing Lead at Shopify",
+    "expertise_areas": [
+      "performance marketing",
+      "paid growth",
+      "digital advertising",
+      "data analysis",
+      "team building"
+    ],
+    "background": "Timothy has led performance marketing for Shopify for 2.5 years and previously consulted for companies like Pinterest, LinkedIn, Redfin, and Eventbrite. Known for dramatically improving performance marketing results when taking over from agencies, often within a month."
+  },
+  "core_topics": [
+    "Performance marketing fundamentals and platform strategy",
+    "When to start investing in paid growth and scaling decisions",
+    "Team building and hiring for performance marketing",
+    "Attribution, incrementality testing, and measurement",
+    "Creative strategy and platform-specific optimization",
+    "Data analysis frameworks and reporting methodologies",
+    "Agency vs in-house decision making"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Signs of Life Testing",
+      "description": "A framework for testing new advertising platforms with minimal budget to detect if there's potential before scaling investment",
+      "application": "Start with small budget tests using 1% lookalike audiences based on existing customer data, then incrementally expand to 2-4%, 5-7%, and 8%+ segments",
+      "evidence": "You can always do a very, very small test. You can just put a little money into a platform, see if there's a sign of life. If there is, then you can pull back and say, 'Okay, we have signs of life. Now let's build a campaign around that.'",
+      "source_attribution": "Timothy Davis and his current director at Shopify"
+    },
+    {
+      "name": "Signal vs Noise Data Framework",
+      "description": "A method for focusing on actionable metrics rather than getting overwhelmed by all available data points in advertising platforms",
+      "application": "When hiring, test candidates by throwing multiple data points at them and see if they can identify what matters based on campaign goals - conversions, awareness, or consideration",
+      "evidence": "There is so much noise going on in those accounts. They give you everything, which is great... But you can have someone that's 'Oh, but look at the reach, look at the frequency, look at the CPMs, look at the CPC'... Hold on, that's a lot of noise you just said. So what is the signal and what is the noise?",
+      "source_attribution": "Inspired by Nate Silver's book 'The Signal and the Noise'"
+    },
+    {
+      "name": "Forward Thinking, Backwards Planning",
+      "description": "Strategic planning approach where you define the end goal first, then work backwards to create actionable milestones",
+      "application": "Define where you want to be (e.g., on all platforms), then backwards plan the steps: start with search (content + keywords), add creative capability, then expand to other platforms incrementally",
+      "evidence": "I'm always forward thinking, backwards planning. Just as you're going through it, 'Where do you want to be and ultimately how do you think you're going to get there?'",
+      "source_attribution": "Timothy Davis"
+    },
+    {
+      "name": "True Competition Metric",
+      "description": "A method for identifying genuine competitive threats in paid search by analyzing position above rate and impression share data",
+      "application": "Use auction insights data to create four new metrics that show how often competitors rank above you in auctions you're available for, rather than relying on ego-based impression share metrics",
+      "evidence": "This is what he calls the true competition metric... Using this type of lens is an effective way to identify genuine threats... This will actually identify a true threat, as opposed to making an assumption based on personalization",
+      "source_attribution": "Jacob Brown from PPC Hero"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Paid advertising is essential for every company due to platform algorithm changes favoring paid content",
+      "reasoning": "Google now shows AI results and paid ads in top positions, requiring extensive scrolling to reach organic results. Meta has become pay-to-play where promoted posts are necessary for visibility. Even organic strategies now require paid components.",
+      "context": "The changing landscape of search engines and social media platforms",
+      "evidence": "Hot take, paid is for everyone. If you look at the way each platform is doing, Google, you have to scroll pretty far down to get to an organic listing. Meta, it's almost a pay for play now.",
+      "applicability": "All companies regardless of business model or stage"
+    },
+    {
+      "insight": "Start performance marketing where your users already are, then amplify with paid spend",
+      "reasoning": "Existing user behavior and traffic sources indicate platform fit. If users are already finding you organically on a platform, paid investment can 'turn that knob up to 11' with higher probability of success.",
+      "context": "Determining platform priority for paid advertising investment",
+      "evidence": "Always look at the data that's available to you within your analytics platforms and say, 'Users are already finding us here. How can we turn that knob up to 11?' And you can do that with paid.",
+      "applicability": "Companies with existing web traffic and analytics data"
+    },
+    {
+      "insight": "Don't invest heavily in performance marketing before achieving product-market fit",
+      "reasoning": "Poor conversion rates due to operational issues (like wrong currency support) or product gaps will create negative user experiences that damage future conversion potential, even after problems are fixed.",
+      "context": "Early-stage companies considering paid growth investment",
+      "evidence": "All you're going to do is really annoy the users... One bad experience and I'm just never giving you my business... some users will hold you accountable to that.",
+      "applicability": "Pre-PMF startups and companies expanding to new markets"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Platform prioritization for paid growth",
+      "details": "Always start with Google Search (user-driven), then Meta (Facebook/Instagram), then YouTube if video creative is available. LinkedIn only for high-LTV B2B products due to 3x higher costs.",
+      "evidence": "Always Google Search. I'm always going to say, start with Google search... If you don't have the right creative for Facebook, it's going to be really hard to convert",
+      "metrics_mentioned": [
+        "3x higher costs for LinkedIn",
+        "12% impression increase from improving quality score"
+      ]
+    },
+    {
+      "topic": "Quality score optimization for improved performance",
+      "details": "Focus on ad relevance, expected click-through rate, and landing page experience. Removing one poor-performing ad can dramatically improve account-level performance.",
+      "evidence": "Just turning this one ad off and removing it from the account, this one ad could dramatically improve your performance... I'm a firm believer in that there's an account level quality score",
+      "metrics_mentioned": [
+        "12% increase in impressions",
+        "$7 CPC for poor ads",
+        "Quality scores of 9 with high CPC indicate investigation needed"
+      ]
+    },
+    {
+      "topic": "Lookalike audience targeting strategy",
+      "details": "Build lookalike audiences starting with 1% (most similar), then 2-4%, 5-7%, and 8%+ segments. The 8%+ segment typically doesn't work but worth testing.",
+      "evidence": "What I tend to do is build ad sets, one at 1% because we know that one's going to be highly correlated to what we're looking for. Then a two to four, and then a five to seven, and then an eight plus. More times than not, the eight plus does not work",
+      "metrics_mentioned": [
+        "1% lookalike audience",
+        "2-4% segment",
+        "5-7% segment",
+        "8%+ segment"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Hire smart people and get out of their way, but maintain regular check-ins",
+      "context": "Managing performance marketing teams and preventing burnout",
+      "evidence": "I'm a firm believer in hiring smart people and then getting out of their way. But each week having one-on-ones with them, just spot checking things",
+      "level": "manager"
+    },
+    {
+      "lesson": "Use capacity planning to determine when to hire, not when people are already overwhelmed",
+      "context": "Building and scaling performance marketing teams",
+      "evidence": "We, every month, my current manager, Dean, created this calculator that we look at that says, 'How much time are you spending in meetings?' ... If you have any PTO coming up, put that in there",
+      "level": "director"
+    },
+    {
+      "lesson": "Accelerate new hire impact by giving clear expectations and responsibility early",
+      "context": "Onboarding new team members in performance marketing",
+      "evidence": "I want to try and make that 45 days, if not 30... giving them responsibility early on for something... When you're clear in what is expected of them, like, 'You are expected to do this when and you already know how to do it. Great.'",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Agency-to-In-house Transition Planning",
+      "description": "Start with agency or consultant, establish spend milestones for when to hire internally, maintain relationship for specialized areas",
+      "evidence": "Create that milestone of, 'Hey, when we're spending 50K a month, I need to hire somebody full time to take this over.' And just have that conversation with your agency and your consultant",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Ops Cadence for Team Accountability",
+      "description": "Create spreadsheet-based operational cadence defining what activities happen weekly, bi-weekly, and monthly across all performance marketing functions",
+      "evidence": "It's just a spreadsheet... those buckets I was talking about a finance, performance structure, keywords, so on and so forth... And then within that we say how often we're doing it",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Red/Green Capacity Management",
+      "description": "Use quarterly capacity calculation to determine if team members have more work days than available days, using this to make hiring decisions",
+      "evidence": "How many quarters has it been that way? Okay, it's only this quarter... All right, next quarter, it's red again. All right, now maybe we need to start having the conversation",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Start with emotion in video advertising",
+      "description": "Video ads should create emotional connections through comedy, happiness, or other feelings to improve memorability and conversion",
+      "evidence": "The thing with YouTube is I always say, start with emotion. If you can have an emotional connection with the user, is going to be way more impactful and way more powerful than anything else"
+    },
+    {
+      "principle": "Platform-specific creative adaptation",
+      "description": "Each platform requires different creative approaches based on user mindset and behavior - don't just copy creative across platforms",
+      "evidence": "Each platform is different. The user behavior is different... what is currently working on one platform and apply it to another because it is a different user experience"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Every company should be doing paid search regardless of business model",
+    "Attribution is inherently biased and doesn't answer whether users would have converted anyway without ads",
+    "Focus on showing ads to the right person frequently rather than maximizing impression share",
+    "LinkedIn is 3x more expensive but worth it for high-LTV B2B products",
+    "Agencies often fail because they use playbook approaches rather than deep, account-specific optimization",
+    "Video creative is significantly undervalued and outperforming other formats"
+  ],
+  "actionable_takeaways": [
+    "Check Google Analytics to see where users are already finding you organically, then run small paid tests on those platforms",
+    "Start with Google Search for any business, regardless of industry",
+    "Use your existing customer list to create 1% lookalike audiences for initial testing",
+    "Set up operational cadence spreadsheet defining weekly, bi-weekly, and monthly optimization activities",
+    "Contact platform reps (Google, Meta, LinkedIn) to get competitive benchmarking data for your industry",
+    "Create quarterly capacity planning to determine when to hire rather than waiting for team burnout",
+    "Focus on ad relevance, click-through rate, and landing page experience to improve quality scores",
+    "Test different landing pages and user experiences to improve conversion rates",
+    "Give new hires clear responsibilities and ownership of campaigns within first 30 days"
+  ],
+  "recommended_resources": [
+    {
+      "title": "PPC Hero website and Jacob Brown's articles",
+      "context": "Recommended by Timothy for advanced Google Ads optimization techniques, specifically the 'true competition metric' methodology"
+    },
+    {
+      "title": "The Signal and the Noise by Nate Silver",
+      "context": "Inspired Timothy's 'signal vs noise' framework for data analysis in performance marketing"
+    },
+    {
+      "title": "The First 90 Days",
+      "context": "Referenced for understanding new hire impact timelines and how to accelerate them"
+    },
+    {
+      "title": "Daily Stoic",
+      "context": "Timothy's most recommended book that he reads daily"
+    },
+    {
+      "title": "Great By Choice",
+      "context": "One of Timothy's top recommended books for business strategy"
+    },
+    {
+      "title": "Deep Work",
+      "context": "Recommended by Timothy for focus and productivity"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__timothy-davis",
+    "input_tokens": 26919,
+    "output_tokens": 3351,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

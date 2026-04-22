@@ -1,0 +1,202 @@
+{
+  "episode_title": "Hard-won lessons building 0 to 1 inside Atlassian | Tanguy Crusson (Head of Jira Product Discovery)",
+  "episode_date": "2024-06-16",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Tanguy Crusson",
+    "role": "Head of Jira Product Discovery at Atlassian",
+    "expertise_areas": [
+      "zero-to-one product development",
+      "internal incubation",
+      "product management",
+      "startup within large company"
+    ],
+    "background": "10+ years at Atlassian working on bootstrapping new products including HipChat, Stride, Statuspage integration, and Jira Product Discovery. Former world-ranked freediver (#4 worldwide). Led Jira Product Discovery from idea to one of Atlassian's fastest-growing products."
+  },
+  "core_topics": [
+    "Building zero-to-one products within large companies",
+    "Internal incubation programs and Point A structure",
+    "Lessons from failed products (HipChat, Stride)",
+    "Acquisition integration challenges",
+    "Product validation and lighthouse user methodology",
+    "Managing stakeholder expectations in early-stage products",
+    "Creating scarcity and autonomy for internal startups"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Point A Incubation Framework",
+      "description": "Four-stage internal incubation program: Wonder (prove problem/market), Explore (validate solutions), Make (alpha/beta), Impact (real business)",
+      "application": "Creates clear gates and vocabulary for moving new products through validation stages with founder-level visibility",
+      "evidence": "We had four stages called Wonder, Explore, Make and Impact... everyone at Atlassian knew these four stages",
+      "source_attribution": "Atlassian/Tanguy Crusson"
+    },
+    {
+      "name": "Lighthouse Users Program",
+      "description": "Progressive customer validation: 10 users (prove problem/solution fit), 100 users (test variations), 1000 users (achieve self-service)",
+      "application": "Allows teams to focus on depth over breadth, avoiding vanity metrics while building strong product foundations",
+      "evidence": "The first stage is we work with 10 and we prove that the problems that they had are the things that we solved",
+      "source_attribution": "Tanguy Crusson"
+    },
+    {
+      "name": "Safety Funnel",
+      "description": "Intentionally limiting exposure to prevent bad experiences from spreading too widely before product is ready",
+      "application": "Put hard stops to limit number of people who have bad experiences until you can prove it's amazing",
+      "evidence": "You basically put a hard stop and you limit the number of people who had bad experiences",
+      "source_attribution": "Reforge"
+    },
+    {
+      "name": "Incubate, Iterate, Integrate",
+      "description": "Three-stage approach: build away from main product, iterate until right, then integrate back into platform",
+      "application": "Allows innovation without breaking existing customer experience, as demonstrated by Instagram's evolution",
+      "evidence": "Instagram was a feed that was chronological... they started to experiment with a popular tab that was on the side",
+      "source_attribution": "Noah Weiss"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Create scarcity to emulate startup hunger within large companies",
+      "reasoning": "Large companies tend to over-invest in new bets, which slows them down. Startups benefit from being forced to move fast due to resource constraints.",
+      "context": "Building new products within resource-rich large organizations",
+      "evidence": "Startups have the benefit of starving. And so you need to create scarcity... remind everyone things are going to fail, let's not drag the rest of the company into it",
+      "applicability": "Large companies launching new products or internal incubations"
+    },
+    {
+      "insight": "Don't eat your own bullshit - validate assumptions that made you successful",
+      "reasoning": "Success creates assumptions about what works, but those assumptions may not apply to new markets or customer segments.",
+      "context": "Expanding successful products into adjacent markets",
+      "evidence": "The founders keep telling us what took us here won't take us there... go back and try to explain why you are successful today",
+      "applicability": "Companies expanding beyond their core successful products"
+    },
+    {
+      "insight": "Break rules without breaking trust by spending accumulated social capital",
+      "reasoning": "New products need to operate differently than established ones, requiring rule-breaking that must be balanced with organizational trust.",
+      "context": "Operating innovative projects within established organizational processes",
+      "evidence": "I've got a bunch of chips... I decided on this bet, 'You know what, I'm going to go all in'",
+      "applicability": "Senior practitioners leading innovation initiatives within large orgs"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Avoid vanity metrics for early-stage products",
+      "details": "Traditional metrics like MAU are inappropriate for early-stage products that should focus on depth with few customers rather than breadth",
+      "evidence": "For a long time at Atlassian, we were treating everything a little bit equally... monthly active users is the way that you... looked at success",
+      "metrics_mentioned": [
+        "monthly active users",
+        "CSAT"
+      ]
+    },
+    {
+      "topic": "Success scale expectations for large companies",
+      "details": "Large companies need much bigger outcomes - $100M business is 'a good start' rather than a home run",
+      "evidence": "A $100 million business is a good start basically. In most companies out there, $100 million business is a home run. For us, it's not like that",
+      "metrics_mentioned": [
+        "$100 million business"
+      ]
+    },
+    {
+      "topic": "Product Discovery traction metrics",
+      "details": "Jira Product Discovery achieved 8,000 customers within a year of GA launch, becoming one of Atlassian's fastest-growing products",
+      "evidence": "we launched a year ago. Fast-forward to today, we've got 8,000 customers, amazing CSAT, great traction",
+      "metrics_mentioned": [
+        "8,000 customers",
+        "CSAT"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Keep it about the work during moments of self-doubt",
+      "context": "Dealing with imposter syndrome and feeling undervalued in your career",
+      "evidence": "Whenever that happens... what I do is I remind myself, 'Keep it about the work,' because as long as you make it about the work there's always work to be done",
+      "level": "general"
+    },
+    {
+      "lesson": "Have courage to change environments that don't support your growth",
+      "context": "Working in environments that don't allow you to do your best work",
+      "evidence": "be careful for yourself as well and make sure that you're doing this in an environment that's ready to welcome it... don't feel like you're trapped",
+      "level": "general"
+    },
+    {
+      "lesson": "Spend social capital strategically on high-conviction bets",
+      "context": "Leading innovative projects that require breaking established rules",
+      "evidence": "Since I joined my class, I've been accumulating chips... I decided on this bet, 'You know what, I'm going to go all in'",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Internal Incubation Program Structure",
+      "description": "Formal program with defined stages, dedicated resources, psychological safety, and founder-level visibility",
+      "evidence": "Out of it came Point A, which was an internal incubator program that was meant to fix that... innovation is like a muscle",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Acquisition Integration Challenges",
+      "description": "Cultural shock occurs when startups join large companies due to loss of autonomy, new processes, and organizational silos",
+      "evidence": "imagine you're a startup... all of a sudden you stop owning all the decisions... There are decisions that are made above your head",
+      "stage": "mature"
+    },
+    {
+      "pattern": "Weekly Communication Cadence",
+      "description": "Consistent weekly updates with demos, customer stories, and progress to maintain organizational momentum and support",
+      "evidence": "weekly you send a tweet-sized update... Every week when we were at the stage where we were trying to get the first version out to customers it was a weekly demo",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Don't compromise existing customer experience for innovation",
+      "description": "Create separate spaces for experimentation that don't disrupt established user workflows",
+      "evidence": "how can we innovate in a way that doesn't fuck up existing customers? Jira, 120,000 customers... We can't just go in there, start experimenting, breaking a whole bunch of shit",
+      "level": "IC"
+    },
+    {
+      "principle": "Visual and snappy UX for product managers",
+      "description": "Product managers need visual, fast interfaces they can proudly present to stakeholders, different from developer-focused tools",
+      "evidence": "Our audience is product managers. They have no patience for spinners, things need to be visual... It needs to be snappy, it needs to get out of the way",
+      "level": "IC"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Position new internal bets as likely to fail to create healthy distance from organizational processes",
+    "Breaking company rules is necessary for innovation, but must be balanced with trust management",
+    "Small customer base (10-100) is more valuable than large user numbers for early product validation",
+    "Competitive analysis should be largely ignored during early product development",
+    "Never do a rewrite - even in successful companies this consistently fails",
+    "Acquisitions are primarily about people integration, not technology or product vision"
+  ],
+  "actionable_takeaways": [
+    "Create a weekly communication cadence with demos and customer snippets to maintain organizational momentum",
+    "Validate distribution assumptions early - put an ad in newsletter before building to test demand",
+    "Use contractor teams to circumvent organizational processes that slow down innovation",
+    "Recruit 10 lighthouse customers by name and have entire team regularly interact with them",
+    "Define clear stage gates (Wonder/Explore/Make/Impact) with specific success criteria",
+    "Position early bets as experiments likely to fail to reduce organizational interference",
+    "Build customer feedback loops with video snippets, not just research reports",
+    "Treat acquisitions as hiring exercises rather than pure business purchases"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Who: A Method for Hiring",
+      "context": "Recommended by Scott Farquhar for improving interviewing skills, particularly for understanding who will be good team members"
+    },
+    {
+      "title": "Hakim's Odyssey",
+      "context": "Story of Syrian refugee that provides personal perspective on refugee experience beyond statistics"
+    },
+    {
+      "title": "Vivre avec la Terre (To Live with the Earth)",
+      "context": "French book about sustainable agricultural systems using small parcels with diverse species (may not be translated)"
+    },
+    {
+      "title": "Noah Weiss article on 'Incubate, Iterate, Integrate'",
+      "context": "Framework for innovating within successful products using examples from Instagram, Twitter, and Foursquare"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__tanguy-crusson",
+    "input_tokens": 31137,
+    "output_tokens": 2838,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

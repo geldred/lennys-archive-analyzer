@@ -1,0 +1,197 @@
+{
+  "episode_title": "The engineering mindset | Will Larson (Carta, Stripe, Uber, Calm, Digg)",
+  "episode_date": "2024-01-07",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Will Larson",
+    "role": "CTO at Carta",
+    "expertise_areas": [
+      "engineering leadership",
+      "systems thinking",
+      "engineering strategy",
+      "technical writing",
+      "organizational design"
+    ],
+    "background": "CTO at Carta, former engineering leader at Stripe, Uber, and Calm. Author of 'An Elegant Puzzle' and 'Staff Engineer', with upcoming book 'The Engineering Executive's Primer'. Prolific technical writer at lethain.com."
+  },
+  "core_topics": [
+    "Engineering leadership in changing market conditions",
+    "Systems thinking and mental models",
+    "Engineering strategy development",
+    "Writing and content creation for engineers",
+    "Engineering productivity and measurement",
+    "Product-engineering collaboration",
+    "Company values and organizational design"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Systems Thinking with Stocks and Flows",
+      "description": "Model complex systems using stocks (things that accumulate) and flows (movement between stocks). Build models to understand how systems evolve over time.",
+      "application": "Apply to hiring pipelines, incident management, or any complex organizational process. Map out stocks and flows, then compare the model to reality to identify gaps.",
+      "evidence": "Systems thinking is basically you try to think about stocks and flows. So stocks are things that accumulate and flows are kind of the movement from a stock to another thing.",
+      "source_attribution": "Donella Meadows in 'Thinking In Systems'"
+    },
+    {
+      "name": "Engineering Strategy Framework",
+      "description": "Based on Richard Rumelt's definition: diagnosis (current status quo), guiding policies (how to address issues), and actions (implementation). Focus on constraints and decision-making clarity.",
+      "application": "Write down your current engineering strategy, even if informal. Use boring but effective constraints like 'we only use tools we have today' to focus energy on problems the company values.",
+      "evidence": "Good strategy is so boring. It's hard to talk about. For example, on the engineering side of thing, a common strategy that's really good but very boring is we only use the tools we have today.",
+      "source_attribution": "Richard Rumelt from 'Good Strategy, Bad Strategy'"
+    },
+    {
+      "name": "Three Rules for Company Values",
+      "description": "Good values must be: 1) Honest (you actually do what you claim), 2) Applicable (you can figure out how to apply them to work), 3) Reversible (you can imagine the opposite being true).",
+      "application": "Test each proposed company value against these three criteria. Eliminate values that fail any test, especially identity values like 'we care about customers' that everyone would claim.",
+      "evidence": "Any value can be honest or there's no universally honest values... The second one is applicability. You have to have value that you can actually figure out how to apply to your work... Three is I think the last thing for a good value is this idea of reversibility.",
+      "source_attribution": "Will Larson"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Engineers should be treated as peers, not coddled, to unlock their potential for senior leadership roles",
+      "reasoning": "When companies over-protect engineers from 'real problems' to retain them, it prevents engineers from growing into senior roles and limits their contribution. Market changes now allow for more accountability.",
+      "context": "Shift from ZIRP era where retention was paramount to current market where companies can hold engineers more accountable",
+      "evidence": "I think that we often treat engineers a little bit like children instead of giving them the responsibilities and ability to actually thrive as adults... we can actually treat engineers like our peers and put them into really senior leadership roles",
+      "applicability": "All companies, but especially relevant in current market conditions with reduced engineering leverage"
+    },
+    {
+      "insight": "Product-engineering conflicts usually stem from misaligned incentives or misunderstood needs, not fundamental disagreements",
+      "reasoning": "Before trying to solve conflicts, deeply understand what each party actually cares about. Often there's a compromise solution that gives everyone what they want without taking more time.",
+      "context": "Common EM-PM relationship challenges around timelines, technical decisions, and feature priorities",
+      "evidence": "my experience is if you really deeply understand what everyone wants, there's usually a compromised solution that gives everyone exactly what they want. That doesn't take more time.",
+      "applicability": "Any product-engineering collaboration, particularly valuable for middle management"
+    },
+    {
+      "insight": "Engineering measurement should focus on business alignment and meaningful deliverables rather than perfect metrics",
+      "reasoning": "Perfect engineering metrics don't exist, but refusing to measure anything makes leaders appear incompetent. Start with imperfect metrics and educate stakeholders about their limitations.",
+      "context": "Board and executive pressure to demonstrate engineering productivity and ROI",
+      "evidence": "you just have to get comfortable measuring something that's not perfect, but you can actually measure and reporting on it... Metrics are about educating the people consuming the metrics about the reality",
+      "applicability": "Engineering leaders at all levels, especially those reporting to non-technical stakeholders"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "DORA Metrics for Engineering Diagnosis",
+      "details": "Use lead time, incident remediation time, failure rate, and deployment frequency as diagnostic tools to identify improvement areas, not as performance evaluation metrics",
+      "evidence": "these are really good diagnosis metrics... But your deployments being slow doesn't make you a good company or a bad company, it just tells you where you should focus on improving",
+      "metrics_mentioned": [
+        "lead time",
+        "incident remediation time",
+        "failure rate",
+        "deployment frequency"
+      ]
+    },
+    {
+      "topic": "Engineering Benchmarking by Funding",
+      "details": "Benchmark R&D spending against similar companies by funding stage to get defensible but not insightful answers for board concerns",
+      "evidence": "You get a data set from your venture capital funds or whatnot, and you figure out, 'Okay. How much should we be spending in R&D? How much should we be spending in engineering?'",
+      "metrics_mentioned": [
+        "R&D spend percentage",
+        "engineering headcount ratios"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Write about what energizes you, not what you think people want, to sustain long-term content creation",
+      "context": "16 years of consistent writing while maintaining demanding engineering leadership roles",
+      "evidence": "I feel really strongly that you can write a lot more if you write what you want to write... Writing the stuff that's energizing and just giving up on the stuff that's not energizing, that's how I write a lot",
+      "level": "general"
+    },
+    {
+      "lesson": "Align EM-PM performance ratings to eliminate incentive misalignment",
+      "context": "Solving the common problem of engineering managers and product managers having conflicting objectives",
+      "evidence": "EM/PM pairs are peers and they generally have the same performance rating... the incentives are shared now, which isn't perfect. It's still hard to balance them, but at least they understand the incentives are shared",
+      "level": "manager"
+    },
+    {
+      "lesson": "Most decisions people stress about won't matter in six months",
+      "context": "Managing decision paralysis and over-optimization in leadership roles",
+      "evidence": "Will anyone remember what we decided in six months? Because I think people stress out about a lot of decisions, but I increasingly believe most decisions people stress out about just aren't that important",
+      "level": "general"
+    },
+    {
+      "lesson": "Early career challenges become the foundation for later success",
+      "context": "Learning from the Digg V4 disaster and becoming a manager at 2.5 years into career",
+      "evidence": "I became a manager two and a half years into my career... wasn't qualified and no one would've given me that job, but I was the only one dumb enough to take it... I learned so much and I really the kernel that turned into my entire career",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Standard Kit Strategy",
+      "description": "Constrain technology choices to a standard set of tools to focus engineering energy on business problems rather than tool evaluation and maintenance",
+      "evidence": "at Carta, when I joined one of the engineers, Eric Vogel wrote the standard kit and that is our strategy of the tools we use... it focuses people's energy on the problems that we value as a company",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Shared Performance Rating for Cross-Functional Partners",
+      "description": "Give engineering managers and product managers the same performance rating to align incentives and encourage true partnership",
+      "evidence": "Our chief product officer, Vrushali and I spend a fair amount of time calibrating together and making sure... on average that is what's happening. And I think people know that's what's happening",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Engineering Strategy Documentation",
+      "description": "Write down existing engineering strategies to enable improvement and debugging, even if they seem obvious or boring",
+      "evidence": "The first rule of strategy is that if you write it down, then you can improve it. If it's not written down, it's hard to say if this PM is just not a good PM or if they're trying to apply the strategy that they've misunderstood",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Reality-First Model Validation",
+      "description": "When systems thinking models conflict with reality, reality is always right. Use the conflict to learn and improve the model, then act on it.",
+      "evidence": "Reality is never wrong. Your model is always wrong if it's in conflict with reality. But that conflict, that gap is really interesting and that's where you can learn",
+      "application": "Applied in incident management analysis where over-measurement without improvement was the real problem"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Engineers have been coddled too much during ZIRP era, preventing them from taking on senior leadership responsibilities",
+    "Perfect engineering metrics don't exist, but you should measure something imperfect rather than nothing",
+    "Most company values are useless identity statements rather than decision-making frameworks",
+    "Complete rewrites almost never work out, but can provide valuable learning experiences",
+    "Writing consistently for 16 years while maintaining demanding jobs is possible by focusing only on energizing topics"
+  ],
+  "actionable_takeaways": [
+    "Map your hiring pipeline as stocks and flows to identify bottlenecks systematically",
+    "Write down your current engineering strategy, even if informal, to enable improvement",
+    "Test company values against three criteria: honest, applicable, and reversible",
+    "Align EM-PM performance ratings to eliminate incentive conflicts",
+    "Start measuring engineering productivity with imperfect metrics rather than measuring nothing",
+    "Use DORA metrics for diagnosis, not performance evaluation",
+    "Focus writing on topics that energize you rather than what you think audiences want",
+    "Apply the six-month test to decisions: will anyone remember this choice in six months?"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Thinking In Systems by Donella Meadows",
+      "context": "Recommended by Will as essential for systems thinking and strategy work"
+    },
+    {
+      "title": "Good Strategy, Bad Strategy by Richard Rumelt",
+      "context": "Will's top recommendation for understanding strategy, calls Rumelt 'a phenomenal thinker'"
+    },
+    {
+      "title": "Don't Think of an Elephant by George Lakoff",
+      "context": "Changed how Will communicates, focuses on framing in conversations"
+    },
+    {
+      "title": "Accelerate by Nicole Forsgren, Gene Kim",
+      "context": "Most influential book in software engineering leadership, source of DORA metrics"
+    },
+    {
+      "title": "Technology Strategy Patterns by Evan Hewitt",
+      "context": "Recommended for engineering strategy development"
+    },
+    {
+      "title": "The Value Flywheel Effect by Anderson, McCann and O'Reilly",
+      "context": "Recommended for engineering strategy work"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__will-larson",
+    "input_tokens": 21052,
+    "output_tokens": 3049,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

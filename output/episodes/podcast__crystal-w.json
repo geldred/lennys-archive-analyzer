@@ -1,0 +1,197 @@
+{
+  "episode_title": "How to scrappily hire for, measure, and unlock growth",
+  "episode_date": "2022-07-31",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Crystal Widjaja",
+    "role": "Chief Product Officer at Kumu, formerly Head of Growth at Gojek",
+    "expertise_areas": [
+      "growth",
+      "product management",
+      "data analytics",
+      "consumer products",
+      "Southeast Asian markets",
+      "fraud and risk management"
+    ],
+    "background": "Started as investment banker, cold-called her way into Gojek in early days, built data/fraud/growth teams from scratch. Led growth at Gojek (now GoTo) through scaling to 170M+ users across Southeast Asia. Currently CPO at Kumu, a social super app in Philippines."
+  },
+  "core_topics": [
+    "Scrappy growth tactics and experimentation",
+    "Setting up and hiring for growth teams",
+    "Data instrumentation and analytics best practices",
+    "Southeast Asian market dynamics and super apps",
+    "Retention benchmarks and conversion optimization",
+    "Growth strategy frameworks and mental models",
+    "Career transitions from finance to tech"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Physics-Based Growth Framework",
+      "description": "A two-step process: 1) Define constraints (market, product, model, channels) - the 'physics' of your business 2) Identify loops and quantitative inputs that fit within these physics without changing too many variables",
+      "application": "Start with current reality and constraints, then optimize one lever at a time rather than betting on multiple variables changing simultaneously",
+      "evidence": "Step one is, what are the physics? Step two is when you think about loops and growth funnels and the quantitative inputs to each loop, does that fit into these physics or do you have to change four or five different things?",
+      "source_attribution": "Crystal Widjaja"
+    },
+    {
+      "name": "Sandbox Mental Model for Specificity",
+      "description": "Making requests more specific by adding constraints, similar to 'think of everything orange' vs 'think of everything orange in a construction site'",
+      "application": "Don't just focus on retention - be specific about what type of retention for which users in what context",
+      "evidence": "So there is this mental model that I use from made to stick where they'll tell you like, 'Lenny, think of everything in the world that is orange.' And you're like, 'An orange. What else?' And then if you change that structure with sandbox to think of everything orange that's in a construction site, then you really start to realize and grasp at concrete concepts",
+      "source_attribution": "Made to Stick methodology, applied by Crystal Widjaja"
+    },
+    {
+      "name": "News vs Entertainment Analytics",
+      "description": "Real analytics should be like 'news' - information that changes what you do. If you don't change behavior based on data, you're treating analytics as entertainment",
+      "application": "Only track and analyze data that will lead to actionable insights and behavioral changes",
+      "evidence": "Do not treat metric gathering as entertainment. It's not there for you to be like, 'Oh, that's interesting, how novel,' and then not act on it. So real news is information that changes what you do in the real world.",
+      "source_attribution": "Crystal Widjaja"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Super apps succeed in Southeast Asia due to device constraints and cultural trust in conglomerates",
+      "reasoning": "Unlike the US where users have ample phone storage and prefer specialized apps, Southeast Asian users often have full phones and must choose between deleting family photos or apps. Additionally, there's cultural acceptance of conglomerates owning multiple services.",
+      "context": "Explaining why super apps like Gojek thrive in SEA but struggle in the US",
+      "evidence": "Everyone has a phone, but you may not even have a computer in the entire household. And so when your phone is full, are you going to delete a photo of your kid or are you going to delete this app? You're probably going to delete the app.",
+      "applicability": "Companies expanding internationally, particularly from developed to emerging markets"
+    },
+    {
+      "insight": "Focus on the step before conversion rather than retention directly",
+      "reasoning": "Users make decisions based on preceding events. Understanding what happens right before they convert helps you optimize the actual decision-making moment rather than the outcome.",
+      "context": "Optimizing conversion and retention rates",
+      "evidence": "It's usually the step right before conversion. So if they aren't sure why the user opens the app or they aren't sure why the user got to this checkout page, it's often some copy or the path has been ineffective in some way.",
+      "applicability": "Any product with conversion funnels or user journeys"
+    },
+    {
+      "insight": "Create temporary solutions for temporary problems rather than permanent ones",
+      "reasoning": "When users cite temporary issues as cancellation reasons, offering pause/snooze options prevents permanent churn from temporary situations.",
+      "context": "Subscription services dealing with churn",
+      "evidence": "When we looked at the cancellation reasons and we saw that their number one reason was, I still have too much fear, we actually decided, well, let's just add a pause button then. Because canceling the subscription is a permanent solution to having too much fear.",
+      "applicability": "Subscription products, services with temporary usage patterns"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Retention benchmarks for free vs paid products",
+      "details": "Free products should achieve 60% week-1 retention that flattens, paid products should achieve 20-30%. For early startups with friends/family, aim for 80%+ since it only goes down from there",
+      "evidence": "If it's a free product, 60%. It has to be at least 60%. If it's a free product, we go over a week. If it's a paid product, I usually look at that more as maybe 20 to 30%.",
+      "metrics_mentioned": [
+        "60% week-1 retention for free products",
+        "20-30% for paid products",
+        "80% for friends/family stage"
+      ]
+    },
+    {
+      "topic": "Driver incentivization for cross-selling",
+      "details": "Used drivers as salespeople for GoPay wallet adoption by checking if customers had used the service, then incentivizing drivers to sell them on topping up their digital wallet during the ride",
+      "evidence": "If you get them to give you cash and we deposit it into their virtual wallet, we'll give you extra money. You wouldn't believe how great of a salesperson someone can be when you were literally trapped in a car with them going somewhere.",
+      "metrics_mentioned": [
+        "60% of acquisition from this tactic"
+      ]
+    },
+    {
+      "topic": "Small sample size experimentation",
+      "details": "Can run meaningful experiments with as few as 30 users - the trends remain the same, only precision improves with larger samples",
+      "evidence": "Even if you have a sample size of 30, the data you get back, generally, does not change but its precision will. So mathematically speaking, you're going to get the same level of trends, but the precision at which you understand those trends will become more deep if you have more data.",
+      "metrics_mentioned": [
+        "30 users minimum for experiments"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Cold outreach can work when you offer genuine value and commitment",
+      "context": "Crystal got her job at Gojek by cold emailing HR with a commitment to move to Indonesia",
+      "evidence": "I literally emailed someone after Googling HR at Gojek and said, 'I'm willing to move to Indonesia, take a bet on me.' And they actually did.",
+      "level": "general"
+    },
+    {
+      "lesson": "Hire for statistical thinking over experience in growth roles",
+      "context": "Building growth teams at scale requires people who understand sampling, selection bias, and can avoid measurement errors",
+      "evidence": "You have to have someone who knows how to run the numbers. If you're looking at ratios of conversion rates, but you don't realize that this ratio is of a much smaller base size, you're going to make the wrong decision.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Take calculated risks when you have little to lose",
+      "context": "Joining early-stage Gojek in Indonesia as a young professional",
+      "evidence": "Honestly, it's probably a lot of luck. But also at that age I realized I have very little to lose.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Embedded Growth Team Structure",
+      "description": "Rather than separate growth teams, embed growth PMs into existing product teams to fill gaps and connect dots while core team focuses on core features",
+      "evidence": "Eventually we embedded our growth, I would say product managers at the time, into these teams and they ended up synthesizing what growth was as a full-time role. Eventually becoming PMs who own specific parts of the product stack.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Massive Offline Hiring Events",
+      "description": "Rent stadiums and do mass hiring events to rapidly scale supply side - works in markets where traditional recruiting doesn't reach target demographic",
+      "evidence": "We ended up renting a stadium to just hire 60,000 drivers in a couple of weeks. So I think looking back, it was certainly a risk.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "WhatsApp-Based Testing",
+      "description": "Use existing communication tools like WhatsApp to create manual testing groups before building features",
+      "evidence": "Why don't we just add them to a WhatsApp group? We'll add a hundred drivers randomly to a WhatsApp group. We'll tell them, 'Every time you are on a ride with a customer, try to sell them this pitch.'",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Tie unfamiliar products to familiar mental models",
+      "description": "When introducing new concepts, connect them to things users already understand to improve adoption",
+      "evidence": "Before that, one thing that we did was to actually take someone's virtual account number and put it onto a picture of a credit card. You know what a credit card is, that's familiar to you. A lot of people didn't know what a digital wallet was."
+    },
+    {
+      "principle": "Create artificial friction to identify intent",
+      "description": "For social products where conversion isn't transactional, add friction like questionnaires to identify users who really want specific outcomes",
+      "evidence": "So we almost create this artificial friction to help differentiate how deeply a user wants something or needs something. And if the user doesn't fill out that questionnaire, maybe they're actually looking for something else."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "You can run meaningful experiments with as few as 30 users",
+    "Don't track your KPIs - track user journeys and experiences instead",
+    "Growth teams should be embedded in product teams, not separate",
+    "Copy changes are often the highest leverage growth optimization",
+    "Measurements do not equal insights - you need context and actionability"
+  ],
+  "actionable_takeaways": [
+    "Add pause/snooze buttons to subscription cancellation flows to prevent permanent solutions to temporary problems",
+    "Track event properties (context) not just event counts in your analytics",
+    "Test new features with manual processes (WhatsApp groups, manual backend changes) before building",
+    "Use familiar mental models (credit card UI for digital wallets) when introducing unfamiliar concepts",
+    "Hire growth people who understand statistics over those with just growth experience",
+    "Look for the longest, most painful user conversion paths and optimize those first",
+    "Start growth experiments by defining your business physics (market, product, model, channels) first"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Reforge Data for PMs program",
+      "context": "Crystal co-created this program and recommends it for learning proper data instrumentation"
+    },
+    {
+      "title": "Made to Stick methodology",
+      "context": "Source of the sandbox mental model for creating specific, actionable requests"
+    },
+    {
+      "title": "Google Data Studio",
+      "context": "Recommended free analytics tool for early-stage startups"
+    },
+    {
+      "title": "CleverTap",
+      "context": "Recommended over Mixpanel for mobile event tracking with CRM components"
+    },
+    {
+      "title": "Eppo",
+      "context": "Recommended experimentation platform for automating decision-making flows"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__crystal-w",
+    "input_tokens": 16146,
+    "output_tokens": 3118,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "episode_title": "Hiring your early team",
+  "episode_date": "2023-10-03",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Various B2B startup founders and executives",
+    "expertise_areas": [
+      "B2B startup building",
+      "early-stage hiring",
+      "sales leadership",
+      "product management",
+      "company building"
+    ],
+    "background": "30+ founders and executives from successful B2B companies including Notion, Databricks, Airtable, Ramp, Canva, Linear, Figma, and others, sharing insights on hiring strategies for early-stage startups"
+  },
+  "core_topics": [
+    "Early-stage hiring priorities and sequencing",
+    "Recruiting channels for startup employees",
+    "Founder-led sales transition timing",
+    "First salesperson hiring criteria",
+    "Startup talent acquisition strategies",
+    "Early team composition and roles",
+    "Sales hiring milestones and ARR thresholds"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "The Sales Learning Curve",
+      "description": "Framework showing that salespeople have different roles across three phases of startup maturity - early phase requires product-minded experimenters, not process executors",
+      "application": "Use to determine what type of salesperson to hire based on company stage and needs",
+      "evidence": "An article I recommend all the time is Mark Leslie's 'The Sales Learning Curve' in HBR. It teaches you that the job of a salesperson is different in a startup in three different phases across the maturity. In the beginning, you really are looking for a product person that's all about generating insights.",
+      "source_attribution": "Mark Leslie from Harvard Business Review, referenced by Tomer London"
+    },
+    {
+      "name": "Hungry Senior AE Model",
+      "description": "Hiring somewhat experienced early-career salespeople who can help 'break through the snow' rather than execute repeatable processes",
+      "application": "For first sales hires, prioritize AEs with 2-5 years experience who are entrepreneurial and can handle ambiguity",
+      "evidence": "Be very mindful when you're bringing on early go-to-market/sales hires of the difference between someone you're bringing on who helps you break through the snow and figure out new things, versus someone who's there to just do a repeatable process.",
+      "source_attribution": "Anonymous founder interviewed by Lenny"
+    },
+    {
+      "name": "Four-Channel Recruitment Strategy",
+      "description": "Systematic approach to finding early employees through: 1) Friends/former colleagues, 2) Cold outreach, 3) Job boards, 4) Employee networks",
+      "application": "Diversify recruiting efforts across all four channels rather than relying solely on personal network",
+      "evidence": "Their answers all fell into four channels: Channel 1: Friends and former colleagues, Channel 2: Cold outreach, Channel 3: Job boards, Channel 4: Friends and former colleagues of your employees",
+      "source_attribution": "Lenny Rachitsky's synthesis of founder interviews"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Customer success/support should be prioritized as an early hire to create magical user experiences",
+      "reasoning": "Early-stage startups can differentiate through exceptional support response times that large companies can't match, creating a competitive moat while gathering product insights",
+      "context": "When founding teams have sufficient technical capability but need to scale customer relationships",
+      "evidence": "There's something really magical when you write in to a startup and they fix your issue within a few hours. It's something you'd never, ever expect from a big company, and it was one way for us to differentiate.",
+      "applicability": "B2B startups with technical founding teams serving other businesses"
+    },
+    {
+      "insight": "Subject-matter experts are crucial early hires for complex regulatory markets",
+      "reasoning": "Founders may have technical skills but lack domain expertise in regulated industries, making expert validation essential for product-market fit",
+      "context": "Startups building in compliance, security, or other regulated verticals",
+      "evidence": "We could build, but we wanted the check on are we building the right thing, given our background wasn't in the space. The worst case would have been promising to get a company 'secure and compliant' and then failing to do so!",
+      "applicability": "B2B startups in healthcare, fintech, security, compliance, and other regulated industries"
+    },
+    {
+      "insight": "Product problems require product hires, not just technical solutions",
+      "reasoning": "When the core challenge is user experience rather than algorithmic complexity, bringing in product expertise early can be more valuable than additional engineering capacity",
+      "context": "When founders identify UX as the primary barrier to adoption rather than technical limitations",
+      "evidence": "I believed the fact that security products weren't fit for developers was a product problem, not a tech problem, needing breakthroughs more in the UX world than tech algorithms.",
+      "applicability": "B2B startups where adoption is limited by usability rather than technical capabilities"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "$300-500k ARR threshold for first salesperson",
+      "details": "Most successful B2B startups hired their first full-time salesperson between $300-500k ARR, with some waiting until $1M+ and others starting earlier",
+      "evidence": "This is where nearly every founder I spoke with brought in a full-time salesperson. Don't consider marketing or sales until you get to a million in ARR.",
+      "metrics_mentioned": [
+        "$300-500k ARR",
+        "$1M ARR",
+        "$200k ARR",
+        "$2-3M ARR",
+        "$10-15M ARR",
+        "$120M ARR"
+      ]
+    },
+    {
+      "topic": "Two-thirds of companies hire engineers as employee #1",
+      "details": "Engineering remains the dominant first hire across B2B startups, with 100% of companies hiring at least one engineer in their first three employees",
+      "evidence": "Developers, developers, developers, developers. Over two-thirds of the companies hired an engineer as employee #1. Not a big surprise.",
+      "metrics_mentioned": [
+        "66%+ first hires are engineers",
+        "100% hire engineer in first 3"
+      ]
+    },
+    {
+      "topic": "40% of companies hire designers in first three hires",
+      "details": "Despite designers representing only 10% of individual early hires, over 40% of successful B2B companies prioritized design talent early",
+      "evidence": "Although only 10% of hires were designers, and this isn't shown in the pie chart above, over 40% of companies hired a designer in their first three hires, or had a designer co-founder.",
+      "metrics_mentioned": [
+        "40% hire designer in first 3",
+        "10% of total early hires"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Founders must do sales themselves before delegating to understand customer psychology and pricing",
+      "context": "Transition from founder-led sales to hiring first salesperson",
+      "evidence": "The main thing you get from doing sales yourself is that you have a very good sense of how customers think about the product, the pros and cons of your product in the market versus competition. It's actually very hard to scale sales if you haven't done that yourself.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Building strong leadership teams early allows founders to focus on innovation rather than management",
+      "context": "Decision between direct management vs. building leadership layer",
+      "evidence": "In general, I intentionally took the path of building a strong leadership team early on. It was always a very hands-on leadership team, who initially spent most of their time as ICs but were also building teams and practices... I perceive myself as a better leader and innovator than I am a manager.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Early recruiters should be treated as strategic generalists, not just hiring specialists",
+      "context": "Hiring recruiters earlier than typical for startup stage",
+      "evidence": "That turned out to be a fantastic choice, as Kenny has turned out to be an amazing generalist and quickly became chief operating officer for us.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Love Bombing for Candidate Closing",
+      "description": "Going above and beyond during the offer process by having entire interview panels surprise candidates with personalized enthusiasm",
+      "evidence": "We see the actual offer stage as a big place you can stand out. We do a Zoom to surprise the candidate with everyone from their interview panel to share why they're excited about the candidate potentially joining.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "De-risk Through Early Specialist Hires",
+      "description": "When founding team has strong technical capabilities, hire to de-risk business areas outside core competency rather than adding more engineers",
+      "evidence": "Having four founders who could stretch across the business helped a lot here. Each of us could write code, handle customer success, write product specs, and work across the stack.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Network-Leveraged Hiring Advantage",
+      "description": "Multi-time founders and those with strong networks (e.g. Y Combinator) have significant hiring advantages through existing relationships",
+      "evidence": "Unsurprisingly, hiring friends and former colleagues was by far the biggest channel. This also in part explains why multi-time founders, and anyone with a large network (e.g. Y Combinator), have an advantage",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design capability should be prioritized early despite low individual hire percentages",
+      "description": "While designers represent small percentage of early hires, nearly half of successful companies ensure design capability in first three employees",
+      "evidence": "Although only 10% of hires were designers, and this isn't shown in the pie chart above, over 40% of companies hired a designer in their first three hires, or had a designer co-founder."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Recruiters are surprisingly valuable early hires - mentioned by Linear, Figma, Ramp, and Coda as critical team members",
+    "Product-led growth often fails without human sales touch - Databricks saw revenue flatline when they eliminated sales interactions",
+    "Customer success/support is more valuable than additional engineering for many early-stage B2B companies",
+    "Some successful companies (Notion, Canva) delayed sales hiring far longer than conventional wisdom suggests ($10M+ ARR)",
+    "Subject-matter experts can be more valuable than additional engineers for regulated industry startups"
+  ],
+  "actionable_takeaways": [
+    "Start recruiting through cold outreach on LinkedIn and GitHub - it's the second most common successful channel",
+    "Post roles on AngelList and other job boards - surprisingly effective for early-stage hiring",
+    "Invest 50-100 hours in each critical hire - successful hiring requires significant time commitment",
+    "Hire a sales coach/consultant before your first full-time salesperson to learn fundamentals",
+    "Wait until $300-500k ARR before hiring your first salesperson, but start looking at $200k",
+    "For first sales hire, prioritize 'hungry senior AEs' over very senior enterprise reps or junior SDRs",
+    "Create 'love bomb' offer experiences with entire interview panels sharing excitement",
+    "Tap your early employees' networks as a fourth recruiting channel",
+    "If you have strong technical founding team, consider hiring customer success, compliance expert, or recruiter before additional engineers"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Founding Sales by Pete Kazanjy",
+      "context": "Recommended by Lenny as his favorite founder sales book for tactical sales advice"
+    },
+    {
+      "title": "The Sales Learning Curve by Mark Leslie (HBR)",
+      "context": "Recommended by Tomer London of Gusto as essential reading for understanding different salesperson roles across startup phases"
+    },
+    {
+      "title": "Lenny's Job Board",
+      "context": "Mentioned as resource for finding quality startup jobs and talent"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__hiring-your-early-team",
+    "input_tokens": 13421,
+    "output_tokens": 2996,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

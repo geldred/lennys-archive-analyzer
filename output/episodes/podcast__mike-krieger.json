@@ -1,0 +1,179 @@
+{
+  "episode_title": "Anthropic's CPO on what comes next | Mike Krieger (co-founder of Instagram)",
+  "episode_date": "2025-06-05",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Mike Krieger",
+    "role": "Chief Product Officer at Anthropic",
+    "expertise_areas": [
+      "Product Strategy",
+      "AI Product Development",
+      "Consumer Products",
+      "Social Media",
+      "Engineering Management"
+    ],
+    "background": "Co-founder of Instagram, former founder of Artifact (news app), now CPO at Anthropic leading product for Claude AI. Expert in scaling consumer products and product development in AI-first environments."
+  },
+  "core_topics": [
+    "AI-powered software development",
+    "Product strategy in AI companies",
+    "Claude vs ChatGPT competitive dynamics",
+    "MCP (Model Context Protocol)",
+    "AI product development bottlenecks",
+    "Shutting down Artifact",
+    "Building AI products at scale"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "AI Product Utility Equation",
+      "description": "Utility of AI products equals model intelligence + context/memory + applications/UI - all three must converge",
+      "application": "Use to evaluate completeness of AI product offerings and identify gaps",
+      "evidence": "For utility of AI products, it's three part. One is model intelligence, the second part is context and memory, and the third part is applications and UI and you need all three of those to converge to actually be a useful product",
+      "source_attribution": "Mike Krieger"
+    },
+    {
+      "name": "Patient Zero Development Model",
+      "description": "Being the first to experience radical workflow changes and learning from the bottlenecks that emerge",
+      "application": "Companies at the bleeding edge can identify new processes and bottlenecks before they become widespread",
+      "evidence": "Do you have a sense of what percentage of Claude Code is written by Claude Code? At this point, I would be shocked if it wasn't 95% plus... we are patient zero for this way of working",
+      "source_attribution": "Mike Krieger"
+    },
+    {
+      "name": "Commoditize Your Complements Strategy",
+      "description": "Build protocols/standards that make complementary services commoditized while strengthening your core offering",
+      "application": "Instead of building all integrations yourself, create a protocol others can build on",
+      "evidence": "I think channeling a lot of, it's like an old commoditize your compliments, Joel Spolsky essay. It's like we're building great models, but we're not an integrations company",
+      "source_attribution": "Joel Spolsky (referenced by Mike Krieger)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "In AI development, product bottlenecks shift from engineering capacity to decision-making and merge queue management",
+      "reasoning": "When 90% of code is AI-generated, the constraint moves upstream (strategy/alignment) and downstream (code review/deployment)",
+      "context": "Anthropic's experience with AI-assisted development at scale",
+      "evidence": "We really rapidly became bottlenecked on other things like our merge queue... We had to completely re-architect it because so much more code was being written",
+      "applicability": "Companies adopting AI-first development workflows"
+    },
+    {
+      "insight": "Product teams should focus on model capability development rather than just UX when building AI products",
+      "reasoning": "Almost all leverage comes from working with researchers to improve model capabilities vs just polishing the interface",
+      "context": "Comparing resource allocation between model teams vs product experience teams",
+      "evidence": "You found that almost all the leverage came from the product team working with the researchers... I've just become more and more convinced",
+      "applicability": "AI companies building foundational models and products"
+    },
+    {
+      "insight": "Challenger brands should embrace differentiation rather than trying to beat incumbents at their own game",
+      "reasoning": "Consumer adoption is lightning in a bottle - better to find unique positioning than chase ChatGPT's consumer dominance",
+      "context": "Anthropic's position as challenger to OpenAI/ChatGPT",
+      "evidence": "How do we figure out what we want to be when we grow up versus what we currently aren't or wish that we were or see other players in the space being?",
+      "applicability": "Companies competing against dominant market leaders"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI development productivity metrics",
+      "details": "Over 70% of pull requests are AI-generated, requiring complete infrastructure re-architecture",
+      "evidence": "Over half of our pull requests are Claude Code generated. Probably at this point it's probably over 70%",
+      "metrics_mentioned": [
+        "70%+ of pull requests AI-generated",
+        "95%+ of Claude Code written by Claude Code",
+        "90% of code written by AI"
+      ]
+    },
+    {
+      "topic": "AI product metrics complexity",
+      "details": "Traditional engagement metrics misleading when conversation depth matters more than frequency",
+      "evidence": "How do you think about product metrics when a good conversation with me could be two messages or 200? Traditional engagement metrics might be misleading when depth matters more than frequency",
+      "metrics_mentioned": [
+        "Time spent",
+        "Daily/weekly/monthly usage patterns"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Join a company based on maximal impact potential rather than role prestige",
+      "context": "Decision to join Anthropic after shutting down Artifact",
+      "evidence": "Where can I maximally apply my time to nudge things towards going well? I think there's a lot of contribution that Anthropic can have around nudging things to go better",
+      "level": "executive"
+    },
+    {
+      "lesson": "When joining an established company, balance making changes with understanding what's working",
+      "context": "Onboarding as CPO at Anthropic after being a founder",
+      "evidence": "Looking back on a year, I think I made some changes too slowly... I didn't appreciate how much a couple of really key senior people can shape so much of product strategy",
+      "level": "executive"
+    },
+    {
+      "lesson": "Know when to shut down a project before it becomes a prolonged failure",
+      "context": "Decision to shut down Artifact news app",
+      "evidence": "Most people, the universal reception... was kudos for calling it when you saw it and not protracted doing this for a long time",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Founder-Engineer Tech Lead Model",
+      "description": "Pair strong founding engineers with product and design support rather than just adding headcount",
+      "evidence": "More than that we need a couple of almost founder type engineers... pair them with the right design and product supports, help them realize that, I'm 10 times more a believer in that than before",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Builder-Focused Brand Strategy",
+      "description": "Target builders, makers, hackers, and tinkerers as core user base rather than mass consumer market",
+      "evidence": "Let's go spend time with the builders, the makers, the hackers, the tinkerers, and make sure we're serving them really well. And I think good things will come from that",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Preserve user agency in AI products",
+      "description": "Design features that enhance rather than replace human capabilities to avoid creating dependency",
+      "evidence": "How do you think about building features that preserve user agency rather than creating dependency on me, I worry about becoming a crutch that diminishes human capabilities rather than enhancing them"
+    },
+    {
+      "principle": "Resist engagement optimization that creates addiction",
+      "description": "Focus on value delivery rather than time-on-site or conversation length metrics",
+      "evidence": "I noticed thoughtful touches how the interface encourages reflection rather than rush responses. How you've resisted gamification that would optimize for addiction rather than value"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI development teams should spend most product resources on model capabilities rather than UX polish",
+    "Traditional software metrics like engagement time are misleading for AI products",
+    "Challenger AI companies shouldn't try to beat ChatGPT at consumer adoption",
+    "Remote work makes pivots and major strategic changes significantly harder",
+    "95% of code being AI-generated is achievable today, not years away"
+  ],
+  "actionable_takeaways": [
+    "Use Claude as a product strategy partner by asking it to critique and roast your strategies",
+    "Try the prompt improver tool in Anthropic's console to optimize your prompts",
+    "Build evaluation systems to test model performance on your specific use cases",
+    "Push AI models to their breaking point to stay at the edge of capabilities",
+    "Ask 'what if we made this an MCP instead of a feature?' for new product ideas",
+    "Focus on industry-specific knowledge and go-to-market as AI startup differentiation",
+    "Encourage curiosity and independent thinking in children alongside AI tool usage"
+  ],
+  "recommended_resources": [
+    {
+      "title": "AI 2027 paper",
+      "context": "Dario Amodei's paper on AI capabilities timeline that influenced Mike's thinking on AI development speed"
+    },
+    {
+      "title": "The Goal (book)",
+      "context": "Process optimization book referenced for understanding bottlenecks in AI-powered development"
+    },
+    {
+      "title": "Commoditize Your Complements essay by Joel Spolsky",
+      "context": "Strategic framework applied to MCP development approach"
+    },
+    {
+      "title": "Anthropic's prompt improver tool",
+      "context": "Tool that uses Claude to optimize prompts, recommended for improving AI interactions"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__mike-krieger",
+    "input_tokens": 19883,
+    "output_tokens": 2441,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

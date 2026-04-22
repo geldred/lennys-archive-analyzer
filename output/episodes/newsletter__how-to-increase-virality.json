@@ -1,0 +1,150 @@
+{
+  "episode_title": "How to increase virality",
+  "episode_date": "2021-02-02",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "virality",
+      "customer acquisition"
+    ],
+    "background": "Former Airbnb growth PM who now writes extensively about product strategy, growth tactics, and company building through his popular newsletter"
+  },
+  "core_topics": [
+    "Viral growth mechanics and K-factor optimization",
+    "Four core growth engines (virality, performance marketing, content, sales)",
+    "Seven types of virality across word-of-mouth, invitation, and experiential categories",
+    "Six strategies for increasing user sharing behavior",
+    "When to prioritize virality vs other growth channels",
+    "Conversion rate optimization for viral funnels",
+    "User engagement tactics to fuel viral growth"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Four Core Growth Engines Framework",
+      "description": "A classification system that identifies virality, performance marketing, content, and sales as the four primary growth engines, with most companies finding success by focusing on just one",
+      "application": "Use product characteristics to determine which growth engine to prioritize: virality for products better with friends, performance marketing for direct revenue generation, content for user-generated public content, sales for high-value products requiring hand-holding",
+      "evidence": "most companies find the vast majority of their growth from just one of those four growth engines, and until you've scaled your core engine, time spent optimizing a secondary or tertiary engine is rarely time well spent",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "K-factor Formula for Virality Measurement",
+      "description": "Mathematical framework for measuring viral growth: K = i * c, where i = number of invites sent by each customer and c = percent conversion of each invite",
+      "application": "Track and optimize the two key variables of viral growth - invitation rate and conversion rate - to increase overall viral coefficient",
+      "evidence": "k = i * c. Note, there's one additional implicit variable in this formula: the number of active users. Your active users are the fuel for the viral growth engine",
+      "source_attribution": "Standard marketing framework"
+    },
+    {
+      "name": "Seven Types of Virality Classification",
+      "description": "Comprehensive taxonomy breaking virality into word-of-mouth (offline/online), invitation (social/incentivized/utility), and experiential (passive/active) categories",
+      "application": "Identify which type of virality best fits your product to focus optimization efforts on the most natural viral mechanics",
+      "evidence": "Any mechanic that gets your existing users to bring in new users is a form of virality. There are three forms of virality, with 2-3 versions of each, for a total of seven types of virality",
+      "source_attribution": "Lenny Rachitsky synthesis"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Virality should only be pursued if it's your primary growth engine, not as a secondary optimization",
+      "reasoning": "Most successful companies derive the majority of their growth from a single engine. Spreading efforts across multiple engines before scaling the primary one leads to suboptimal results.",
+      "context": "Early-stage companies deciding where to focus their limited growth resources",
+      "evidence": "You should only invest in virality if you are confident that virality will be your primary growth engine for your product. As opposed to (1) performance marketing, (2) content, or (3) sales",
+      "applicability": "Early-stage startups and companies looking to optimize their growth strategy focus"
+    },
+    {
+      "insight": "Products naturally suited for virality share three key characteristics: better with others, inherently shareable, or remarkable",
+      "reasoning": "Viral growth works best when it aligns with the product's natural use patterns rather than being forced through artificial mechanics",
+      "context": "Evaluating whether a product should pursue viral growth as its primary strategy",
+      "evidence": "Virality is a natural fit for your product if: Your product is better with friends or colleagues (e.g. Snapchat, Slack), The product is innately fun or rewarding to share (e.g. travel photos, homes for sale, incidents nearby), Your product is remarkable — something worth remarking about",
+      "applicability": "Product managers evaluating growth channel fit for consumer and collaboration products"
+    },
+    {
+      "insight": "Viral growth has three optimization levers: sharing rate, conversion rate, and engaged user base",
+      "reasoning": "The K-factor formula reveals that viral growth depends on how often users share, how many recipients convert, and how many active users are generating shares",
+      "context": "Optimizing an existing viral growth engine for better performance",
+      "evidence": "you have three levers at your disposal: 1. Increasing sharing rate: More word-of-mouth, invitations, or experiential serendipity 2. Increasing conversion rate: Getting new users through your funnel at a higher rate 3. Increasing engaged users: Getting more users, and re-engage existing users",
+      "applicability": "Growth teams working on products with established viral mechanics"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "K-factor measurement and optimization",
+      "details": "Viral growth measured by K-factor formula where each user must generate more than one additional user for exponential growth. Formula includes invites sent per customer, conversion rate, and implicit variable of active user base",
+      "evidence": "i = number of invites sent by each customer, c = percent conversion of each invite, k = i * c",
+      "metrics_mentioned": [
+        "K-factor",
+        "invitation rate",
+        "conversion rate",
+        "active users"
+      ]
+    },
+    {
+      "topic": "Six distinct strategies for increasing user sharing behavior",
+      "details": "Comprehensive framework covering organic word-of-mouth, incentivized sharing, network effects, multi-player requirements, shareable content generation, and experiential serendipity",
+      "evidence": "In order to get your users to share your product more often, I've found six distinct strategies: 1. Nurture organic word-of-mouth 2. Incentivize word-of-mouth and inviting 3. Make the product better when more friends or colleagues use it 4. Make the product *only* useful when using it with friends or colleagues 5. Generate content that users want to share with friends 6. Increase experiential serendipity",
+      "metrics_mentioned": [
+        "sharing rate",
+        "word-of-mouth mentions",
+        "invitation sends"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on scaling one growth engine before optimizing others",
+      "context": "Common mistake of trying to optimize multiple growth channels simultaneously in early-stage companies",
+      "evidence": "until you've scaled your core engine, time spent optimizing a secondary or tertiary engine is rarely time well spent",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Growth Engine Specialization",
+      "description": "Successful companies typically derive the vast majority of their growth from a single, well-optimized growth engine rather than spreading efforts across multiple channels",
+      "evidence": "most companies find the vast majority of their growth from just one of those four growth engines",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design for remarkable experiences to drive organic word-of-mouth",
+      "description": "Word-of-mouth virality is primarily driven by creating experiences worth remarking about, requiring focus on exceptional user experiences",
+      "evidence": "Word-of-mouth is primarily driven by remarkable experiences (an experience worth remarking about), so start there"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Virality should only be pursued if it's your primary growth engine - most companies waste time optimizing secondary viral mechanics",
+    "There are seven distinct types of virality, not just the commonly understood 'invite friends' model",
+    "Products that are 'only' useful with others (like Calendly, Zoom) represent a distinct and powerful form of virality"
+  ],
+  "actionable_takeaways": [
+    "Evaluate your product against the four growth engine criteria to determine if virality should be your primary focus",
+    "Identify which of the seven types of virality best fits your product's natural usage patterns",
+    "Implement the six sharing optimization strategies: nurture word-of-mouth, add incentives, improve multi-player experience, create shareable content, increase experiential serendipity",
+    "Measure and optimize your K-factor by tracking invitation rates and conversion rates",
+    "Focus on creating remarkable experiences that users naturally want to talk about",
+    "Add sharing mechanics like contact list imports, smart friend suggestions, and prominent incentive displays"
+  ],
+  "recommended_resources": [
+    {
+      "title": "A Customer Acquisition Playbook for Consumer Startups (First Round)",
+      "context": "Referenced by Lenny as foundational reading on the four growth engines framework"
+    },
+    {
+      "title": "The Racecar Growth Framework (Reforge)",
+      "context": "Co-authored by Lenny, provides deeper dive into growth engine concepts"
+    },
+    {
+      "title": "The Five Types of Virality (Greylock)",
+      "context": "Additional resource for understanding different viral mechanics"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-increase-virality",
+    "input_tokens": 7852,
+    "output_tokens": 2325,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

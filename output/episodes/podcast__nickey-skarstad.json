@@ -1,0 +1,212 @@
+{
+  "episode_title": "Nickey Skarstad (Airbnb, Etsy, Shopify, Duolingo) on translating vision into goals, operationalizing product quality, second-order decisions, brainstorming, influence, and much more",
+  "episode_date": "2022-07-18",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Nickey Skarstad",
+    "role": "Director of Product Management at Duolingo",
+    "expertise_areas": [
+      "Product Strategy",
+      "Marketplace Product Management",
+      "Product Quality",
+      "Vision to Execution",
+      "Remote Product Leadership"
+    ],
+    "background": "12 years in tech, 10 in product roles. Started as forum moderator at Etsy, became Director of Product. Worked on Airbnb Experiences finding product-market fit, then VP Product at The Wing, brief stint at Shopify, now at Duolingo working on 0-1 products."
+  },
+  "core_topics": [
+    "Translating vision into actionable goals",
+    "Operationalizing product quality",
+    "Second-order decision making",
+    "Remote product leadership",
+    "Product review processes",
+    "Strategy frameworks and execution"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Vision-Mission-Strategy-Objectives Pyramid",
+      "description": "A hierarchical framework starting with long-term vision at top, then mission and strategy, then specific objectives/OKRs at the bottom",
+      "application": "Start with 10-year vision, work down through mission and strategy to quarterly OKRs, getting more concrete at each level",
+      "evidence": "So if you just think about a pyramid shape, at the top is vision. Below it is mission and strategy, and then objectives... as you go down the pyramid, you get clearer and basically you bring things down to your moment in time more clearly.",
+      "source_attribution": "Common strategic planning framework, popularized in various business contexts"
+    },
+    {
+      "name": "One-Way vs Two-Way Door Decisions",
+      "description": "Categorizing decisions based on whether they can be easily reversed (two-way door) or are permanent/hard to change (one-way door)",
+      "application": "Spend significant time deliberating one-way door decisions with team input; let teams move quickly on two-way door decisions",
+      "evidence": "If your team is making a really critical long-term decision that's going to be limiting to a lot of the future things that you could want or need to do, that is a one way door decision... If it is a two-way door decision, it's not going to make a huge impact, you can change it later if you need to, let your team cruise on those things.",
+      "source_attribution": "Jeff Bezos/Amazon framework"
+    },
+    {
+      "name": "Quality Balancing Metrics",
+      "description": "Using quality metrics that balance or conflict with growth metrics to ensure sustainable growth",
+      "application": "Pick quality metrics as north star alongside growth metrics - like review rates for experiences or first sale in 7 days for sellers",
+      "evidence": "We had this balancing metric, which was basically using the review rate as sort our end all, be all top line goal... really thinking about how can you pick some good quality metrics that might actually balance or conflate with growth metrics",
+      "source_attribution": "Nickey Skarstad's experience at Airbnb and Etsy"
+    },
+    {
+      "name": "Second-Order Thinking Framework",
+      "description": "Thinking beyond immediate decisions to understand how today's decisions will affect tomorrow's decisions and system-wide impacts",
+      "application": "Before making decisions, map out cascading effects through your ecosystem; build first principles that account for long-term implications",
+      "evidence": "The decisions you make today will affect tomorrow's decisions and your ability to build on your decisions that you made today... forcing yourself and your team to think in that way is just a really good thinking exercise because it will save you time and it will save you money",
+      "source_attribution": "Systems thinking principles, operationalized by Nickey Skarstad"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product quality obsession requires operational discipline, not just aspirational metrics",
+      "reasoning": "Airbnb's legendary quality came from operational coaching, dogfooding, and using review rates as the primary goal rather than just growth metrics",
+      "context": "Building sustainable marketplace products where quality directly impacts long-term success",
+      "evidence": "Airbnb does not ship product if it is not good... part of it was actually operational, which was just making sure that hosts who weren't meeting those specific rigorous standards. There was a lot of coaching and education that was happening.",
+      "applicability": "Marketplace products, consumer-facing products where quality directly impacts retention"
+    },
+    {
+      "insight": "Strategy work fails when done in isolation - bring the team along the journey",
+      "reasoning": "Teams that don't participate in strategy creation lack buy-in and alignment, making execution much harder",
+      "context": "Director-level leaders trying to set team direction and get execution",
+      "evidence": "I've seen a lot of director level people through my career who will try to work on strategy in a vacuum alone. They'll write a document and they'll be like, 'Okay, team. Here's what we're doing. Here's our strategy.' And it never goes well.",
+      "applicability": "Any product team, especially important for director+ level strategy setting"
+    },
+    {
+      "insight": "Adding friction can improve quality outcomes more than removing friction",
+      "reasoning": "At Etsy, slowing down seller onboarding with more friction actually led to faster first sales by ensuring better quality listings",
+      "context": "Optimizing for long-term success metrics rather than just conversion funnels",
+      "evidence": "We actually put more friction in the onboarding flow to help to start to solve for that. So we actually slowed you down. We made you be more thoughtful about what you were listing. And by doing that, we actually helped you get to a first sale faster.",
+      "applicability": "Onboarding flows, marketplace supply quality, any situation where short-term conversion conflicts with long-term success"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "First sale velocity as a quality metric",
+      "details": "At Etsy, measuring sellers getting their first sale within 7 days became a key quality indicator that balanced against pure shop creation numbers",
+      "evidence": "We actually put more friction in the onboarding flow... we actually helped you get to a first sale faster. And so that was another good example of a quality metric that we used, which was, I think it was first sale in seven days.",
+      "metrics_mentioned": [
+        "first sale in 7 days",
+        "shop creation rates"
+      ]
+    },
+    {
+      "topic": "Review rate as primary growth metric",
+      "details": "At Airbnb Experiences, review rate was the north star metric rather than bookings, ensuring quality experiences that led to sustainable growth",
+      "evidence": "We had this balancing metric, which was basically using the review rate as sort our end all, be all top line goal... the most important thing was that the actual customer experience was great.",
+      "metrics_mentioned": [
+        "review rate",
+        "5-star experience percentage"
+      ]
+    },
+    {
+      "topic": "New supply quality measurement",
+      "details": "Only counting listings that achieve at least one booking as successful new supply, filtering out low-quality inventory",
+      "evidence": "At Airbnb when I was working on supply growth, our main goal for the supply growth team was similar... new listings that got their first booking. We only counted listings that had one booking as new supply.",
+      "metrics_mentioned": [
+        "new listings with first booking",
+        "supply growth"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Use calendar energy analysis to evaluate role fit",
+      "context": "Realizing the Shopify platform role wasn't a good fit and needed to make a change",
+      "evidence": "I went through my calendar and I changed the colors of all of the meetings on my calendar to red, yellow, and green after I had the meeting... when I looked back at the last few weeks, it was almost all red and yellow.",
+      "level": "director"
+    },
+    {
+      "lesson": "Empathy and listening are more effective than authority for decision-making",
+      "context": "Learning from FBI negotiation tactics about getting buy-in rather than demanding compliance",
+      "evidence": "His whole approach is empathy, and it's repeating things back to you, making people feel heard, making sure that you're hearing why they maybe don't like your strategy... you can help guide people on the right path. Or you realize you're wrong.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Having to lay off a team you just hired is a formative leadership experience",
+      "context": "COVID impact on a co-working startup led to building then dismantling a team",
+      "evidence": "I actually spent a year hiring a team and then had to lay them off, which was a great lesson in leadership. I'm not going to lie. I learned a lot about how to lead in that experience.",
+      "level": "director"
+    },
+    {
+      "lesson": "Understanding what gives you energy is crucial for career decisions",
+      "context": "Learning to prioritize roles and work that energize rather than drain",
+      "evidence": "As I've advanced through my career, have learned a lot about what gives me Nickey Skarstad energy and have been really prioritizing that, especially in a post-COVID world.",
+      "level": "director"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "GM Structure for New Business Lines",
+      "description": "Give new product lines their own general manager who controls all functions (product, ops, marketing) rather than having them report through functional silos",
+      "evidence": "When I was at Airbnb, because experiences was this new pretty nascent business opportunity, it had a GM structure... it gave the leader of that business a ton of autonomy to really figure out what does this business need to be successful?",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Functional Organization for Core Products",
+      "description": "Have product, engineering, and design report up through their respective functional leaders when building established products",
+      "evidence": "There's either the functional organization where everyone in the product team will report up through either a VP product, or a chief product officer... I think in bigger organizations that really works well, especially when you have orgs that need a lot of development in the function.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Building in Public with Community",
+      "description": "Involve passionate user community in prototyping and beta testing before shipping, especially for products with engaged communities",
+      "evidence": "Etsy was out there building in public... they were doing that because they had such a passionate, involved, engaged early community that they could not just ship things and have them land well if they did not involve their community early.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Cross-functional product reviews prevent siloed feedback",
+      "description": "Combine design reviews, technical reviews, and product reviews into shared moments rather than separate functional reviews",
+      "evidence": "Where I've seen them fail is when they happen at the function level, and they're not done or shared as a team... finding ways to make sure that those parts of your process are shared across each function, and you attend them and prepare for them as a team, I think really helps a lot of that.",
+      "context": "Designing effective product review processes"
+    },
+    {
+      "principle": "Three-checkpoint review process",
+      "description": "Have review checkpoints at: 1) First principles/what you're solving, 2) Approach/what you're building, 3) Ready to ship",
+      "evidence": "Ideally in a perfect world, there's three check-in moments. There is the first principles check-in... Once you've aligned on that, then it's like, all right, what approach are we going to use?... And then it's like, all right, this is ready to ship.",
+      "context": "Structuring product development review gates"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Adding friction to onboarding can improve long-term success metrics",
+    "Strategy should not be democratic - get input but have clear decision maker",
+    "Remote work requires fundamentally different PM tools and processes, not just video calls",
+    "Platform product work may be energy-draining for consumer-focused PMs",
+    "Dogfooding should be constant, not occasional"
+  ],
+  "actionable_takeaways": [
+    "Color-code your calendar meetings after each one (red/yellow/green) to assess energy levels and role fit",
+    "Create vision through collaborative brainstorming sessions using Miro/FigJam with cross-functional teams",
+    "Add 'second-order effects' as a required section in product requirement templates",
+    "Use Loom to create quick video updates for strategy changes instead of waiting for meetings",
+    "Implement three review checkpoints: first principles, approach, and ready-to-ship",
+    "Choose quality metrics that balance against pure growth metrics as north stars",
+    "Use Slack huddles for quick 30-second audio conversations instead of scheduled meetings",
+    "Build first principles into product specs to align teams before design begins"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Thinking in Systems by Donella Meadows",
+      "context": "Recommended by Nickey as essential for understanding second-order thinking and system effects in product decisions"
+    },
+    {
+      "title": "Never Split the Difference by Chris Voss",
+      "context": "FBI negotiation tactics applied to getting team buy-in on product decisions through empathy and listening"
+    },
+    {
+      "title": "Superhuman email app",
+      "context": "Favorite productivity tool that becomes essential once you start using it"
+    },
+    {
+      "title": "Loom video recording tool",
+      "context": "Essential for creating quick async video updates to keep teams informed"
+    },
+    {
+      "title": "Anne Helen Petersen (cultural journalist)",
+      "context": "Follow non-tech people to understand cultural zeitgeist, which helps with product marketing and building the right thing"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__nickey-skarstad",
+    "input_tokens": 19137,
+    "output_tokens": 3494,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

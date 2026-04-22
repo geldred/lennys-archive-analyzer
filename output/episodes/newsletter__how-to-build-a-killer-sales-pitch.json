@@ -1,0 +1,139 @@
+{
+  "episode_title": "How to build a killer sales pitch",
+  "episode_date": "2023-10-17",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "April Dunford",
+    "role": "Product positioning expert, author of Obviously Awesome and Sales Pitch",
+    "expertise_areas": [
+      "product positioning",
+      "sales pitch structure",
+      "B2B marketing",
+      "product marketing"
+    ],
+    "background": "Former IBM product marketing professional who developed positioning frameworks. Author of bestselling books 'Obviously Awesome' and 'Sales Pitch'. Has worked with over 200 B2B technology companies ranging from seed-stage startups to companies like Google and Epic Games."
+  },
+  "core_topics": [
+    "B2B sales pitch structure",
+    "Customer purchase decision psychology",
+    "Product positioning in sales",
+    "Market insight and competitive positioning",
+    "B2B buyer journey challenges",
+    "Sales and marketing alignment",
+    "Feature walkthrough vs. value-based selling"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Two-Part Sales Pitch Structure",
+      "description": "A sales pitch framework composed of 'the setup' (market insight, alternatives, perfect world) and 'the follow-through' (differentiated value demonstration). The setup gives customers a way to think about the entire market and aligns them with your point of view before demonstrating differentiated value.",
+      "application": "Replace feature walkthroughs with structured conversations that help buyers understand market alternatives and why your differentiated value matters",
+      "evidence": "The pitch structure is composed of two main parts: the setup and the follow-through. The setup is where we give customers a way to think about the entire market and get them aligned with our point of view. The follow-through is focused on our differentiated value and how we deliver that.",
+      "source_attribution": "April Dunford, evolved from IBM pitch structure and The Challenger Sale"
+    },
+    {
+      "name": "The Setup Framework (Insight-Alternatives-Perfect World)",
+      "description": "Three-step framework for opening sales conversations: 1) Share your unique market insight, 2) Discuss pros/cons of alternative approaches, 3) Define what a perfect solution would look like based on the alternatives analysis",
+      "application": "Use this to cure customer indecision by teaching them about the entire market, not just your product. If prospects agree with your 'perfect world' definition, the sale becomes about proving you can deliver those capabilities.",
+      "evidence": "The setup comprises three components: insight, alternatives, and 'the perfect world.' This step is the cure for customer indecision. Here we are teaching customers about the entire market, not just our stuff.",
+      "source_attribution": "April Dunford"
+    },
+    {
+      "name": "Market Insight as Differentiation",
+      "description": "Your unique point of view on the market becomes the foundation for differentiation. Rather than starting with problems or trends (which competitors can also claim), start with an insight that underpins why your differentiated value matters.",
+      "application": "Identify what customers need to know to understand why your differentiated value is important. This becomes your opening insight that frames the entire conversation.",
+      "evidence": "Insight is the key to a great sales pitch. Our insight underpins our point of view on the market. I like to think of it this way—what does a customer need to know in order to understand why our differentiated value is important?",
+      "source_attribution": "April Dunford"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "B2B buyers are more worried about making the wrong decision than missing out on benefits",
+      "reasoning": "Analysis of 2 million sales calls shows 40-60% of B2B purchases result in 'no decision' not because buyers prefer status quo, but because they can't confidently make a decision. High stakes mean bad decisions could harm both company and buyer personally.",
+      "context": "B2B software purchases where buyers face complex options, multiple stakeholders, and potential career consequences from poor choices",
+      "evidence": "In Matthew Dixon and Ted McKenna's new book, The JOLT Effect, they analyzed over 2 million sales calls looking for patterns... One of their key findings was that 40% to 60% of B2B purchase processes result in 'no decision.' And in the majority of the cases, the company didn't decide to stick with the status quo because they decided it was better than other options. They failed to buy because they couldn't figure out how to confidently make a decision.",
+      "applicability": "B2B software companies, particularly those selling to enterprise customers with complex buying processes"
+    },
+    {
+      "insight": "Feature walkthroughs fail because they don't help prospects understand why to choose you over alternatives",
+      "reasoning": "Traditional feature demos show what you can do but don't differentiate from competitors or help buyers make confident decisions. They leave it to customers to determine feature importance and uniqueness.",
+      "context": "Common sales approach where reps log into product and show as many features as possible without context",
+      "evidence": "Many of the B2B companies I work with use a pitch structure that is essentially a feature walkthrough... There is little talk about which features are unique to the product and which are common to every solution on the market. It is left to the customer to determine why the features matter.",
+      "applicability": "Any B2B technology company currently using feature walkthrough sales approaches"
+    },
+    {
+      "insight": "Positioning alternative approaches (not just competitors) helps buyers make confident decisions",
+      "reasoning": "By teaching customers about entire market approaches and their trade-offs, you build credibility and help solve their decision-making paralysis while positioning your solution as the logical choice.",
+      "context": "B2B sales conversations where buyers are overwhelmed by options and unclear about trade-offs",
+      "evidence": "In this step, we look at alternative approaches to the problem and the advantages and disadvantages of each. In general, we aren't picking on individual products but rather the approaches to the job... This step is the cure for customer indecision. Here we are teaching customers about the entire market, not just our stuff.",
+      "applicability": "B2B companies with complex competitive landscapes where buyers struggle to differentiate options"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "No decision rate impact on B2B sales",
+      "details": "Research shows that 40-60% of B2B purchase processes result in no decision, representing massive lost opportunity that's addressable through better sales pitch structure",
+      "evidence": "One of their key findings was that 40% to 60% of B2B purchase processes result in 'no decision.'",
+      "metrics_mentioned": [
+        "40-60% no decision rate",
+        "2 million sales calls analyzed"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Cross-functional collaboration on positioning and sales pitch development produces better results",
+      "context": "Marketing and product teams often create positioning that dies when it transitions to sales teams",
+      "evidence": "I'm a big believer in cross-functional teams working on positioning together. We get much better results when we have product, sales, and marketing in the room, each contributing what they understand about the product, customers, and the market.",
+      "level": "VP/executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Sales-Marketing-Product alignment through structured pitch development",
+      "description": "Using a structured sales pitch framework as a vehicle to align sales, marketing, and product teams around consistent messaging across the entire buyer journey",
+      "evidence": "Having a good sales pitch structure gives us a starting point for the teams to collaborate and create a story that is more consistent across the buyer's entire journey.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Buying B2B software is harder than selling it",
+    "The real competition isn't other products, it's the buyer's 'no decision'",
+    "Feature walkthroughs are counterproductive for complex B2B sales",
+    "You should actively position and explain your competitors' approaches, not ignore them"
+  ],
+  "actionable_takeaways": [
+    "Replace feature walkthrough demos with the two-part pitch structure (setup + follow-through)",
+    "Start sales conversations with your unique market insight, not generic problems or trends",
+    "Map out alternative approaches to your customer's problem and their pros/cons",
+    "Define your 'perfect world' solution based on the gaps in alternative approaches",
+    "Use the setup phase as a conversation with discovery questions, not a one-way presentation",
+    "If prospects don't agree with your 'perfect world' definition, disqualify them rather than continue",
+    "Bring sales, marketing, and product teams together to collaboratively build the sales pitch",
+    "Focus sales conversations on answering 'Why pick us versus the other approaches?' rather than showcasing all features"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Sales Pitch: How to Craft a Story to Stand Out and Win by April Dunford",
+      "context": "April's new book that provides detailed guidance on implementing the sales pitch structure described in the article"
+    },
+    {
+      "title": "Obviously Awesome by April Dunford",
+      "context": "April's first book on product positioning that provides the foundation for determining differentiated value used in sales pitches"
+    },
+    {
+      "title": "The JOLT Effect by Matthew Dixon and Ted McKenna",
+      "context": "Research-based book analyzing 2 million sales calls that revealed the 40-60% no decision rate in B2B purchases"
+    },
+    {
+      "title": "The Challenger Sale",
+      "context": "Influenced IBM's pitch structure that April adapted for startups"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-build-a-killer-sales-pitch",
+    "input_tokens": 6324,
+    "output_tokens": 2355,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

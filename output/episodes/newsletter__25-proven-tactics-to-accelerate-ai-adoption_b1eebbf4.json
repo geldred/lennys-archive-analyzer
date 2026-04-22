@@ -1,0 +1,167 @@
+{
+  "episode_title": "25 proven tactics to accelerate AI adoption at your company",
+  "episode_date": "2025-08-05",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Peter Yang",
+    "role": "Product operator and creator",
+    "expertise_areas": [
+      "AI adoption",
+      "Product operations",
+      "Creator economy"
+    ],
+    "background": "Longtime product operator who has been investigating, sharing, and applying AI best practices for years. Creates content via newsletter and YouTube channel focused on AI implementation strategies."
+  },
+  "core_topics": [
+    "AI adoption strategies",
+    "Organizational change management",
+    "Employee training and enablement",
+    "Internal AI tool development",
+    "Performance measurement and tracking",
+    "Procurement and tool approval processes"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "5-Step AI Adoption Framework",
+      "description": "A systematic approach to driving AI adoption across organizations through specific steps: explain the how, track and reward adoption, cut the red tape, turn enthusiasts into teachers, and prioritize high-impact tasks",
+      "application": "Companies implement all five steps sequentially to move from vague AI mandates to concrete adoption with measurable business impact",
+      "evidence": "After interviewing leaders at the 6 AI-forward companies below, I've identified 5 recurring steps that companies can take to supercharge AI adoption: 1. Explain the how 2. Track and reward adoption 3. Cut the red tape 4. Turn enthusiasts into teachers 5. Prioritize the high-impact tasks",
+      "source_attribution": "Peter Yang, synthesized from interviews with 6 AI-forward companies"
+    },
+    {
+      "name": "AI Product Rigor Framework",
+      "description": "Four critical questions to validate AI products beyond flashy demos: What customer problem are you solving? Can AI solve it better than non-AI solutions? What ground-truth dataset and evaluations do you have? How have you prepared for the model to fail?",
+      "application": "Teams should answer these four questions clearly when presenting AI products to ensure rigorous evaluation over theatrical presentations",
+      "evidence": "When you share your AI product, you should clearly answer four questions: What customer problem are you solving? Can AI solve it better than non-AI solutions? What ground-truth dataset and evaluations do you have? How have you prepared for the model to fail?",
+      "source_attribution": "Peter Yang"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The biggest barrier to AI adoption is organizational change, not technology",
+      "reasoning": "Despite AI tools being widely available, only 8% of workers use AI daily, while companies that solve the organizational challenges see dramatic results. The problem isn't capability but implementation and change management.",
+      "context": "Companies struggling with AI adoption despite having access to powerful AI tools",
+      "evidence": "The biggest barrier to AI adoption isn't technology; it's organizational change. At many companies, employees are struggling with vague AI mandates, procurement bottlenecks, and lack of guidance on the highest-impact use cases to focus on first.",
+      "applicability": "All companies attempting to drive AI adoption across their workforce"
+    },
+    {
+      "insight": "Focus on high-volume, repetitive tasks first rather than trying to do everything at once",
+      "reasoning": "Most companies fail at AI adoption because they spread efforts too thin. Success comes from identifying the tasks that consume the most employee time and automating those systematically.",
+      "context": "Companies overwhelmed by the breadth of possible AI applications",
+      "evidence": "Most companies fail at AI adoption because they try to do everything at once. Instead, find the high-volume and repetitive tasks that are taking up the most employee time and streamline those first with AI.",
+      "applicability": "Companies in early stages of AI adoption looking to prioritize use cases"
+    },
+    {
+      "insight": "Track both leading indicators (AI usage) and lagging indicators (business results) to drive adoption",
+      "reasoning": "People change behavior with the right incentives. By connecting AI usage metrics to actual business impact, companies create clear motivation for employees to adopt AI tools.",
+      "context": "Companies struggling to sustain AI adoption momentum after initial rollouts",
+      "evidence": "People will change their behavior with the right incentives. Tracking both the leading indicators (AI usage) and lagging indicators (business results) creates a link between AI adoption and the real impact on teams, businesses, and people's careers.",
+      "applicability": "Companies at any stage of AI adoption looking to improve measurement and accountability"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI adoption tracking and impact measurement",
+      "details": "Companies track AI power users (5+ actions per week), measure team-specific impact like time saved per role, use proxy metrics like merged pull requests for productivity, and implement daily habit challenges with streaks",
+      "evidence": "At Ramp, leadership shares the number of AI power users (5+ actions a week) for tools like Cursor, Claude Code, and ChatGPT. Zapier tracks that when targeted leads engage with marketing content, AI auto-packages that information for the account rep—leading to 10 hours saved per week per rep.",
+      "metrics_mentioned": [
+        "8% of U.S. workers use AI daily",
+        "10 hours saved per week per sales rep",
+        "20% year-over-year productivity improvement",
+        "100 courses in 12 years to 150 courses in 12 months",
+        "5+ AI actions per week for power users"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Make AI fluency part of performance reviews and promotion criteria",
+      "context": "Companies need systematic ways to incentivize and recognize AI adoption",
+      "evidence": "Shopify asks employees to rate colleagues on a 1-to-5 scale for how well they 'reflexively use AI tools for improving and amplifying work outputs.' Hilary at Whoop looks for examples of how employees improve others' AI fluency when reviewing promotions.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Lead by example in real-time rather than just mandating AI use",
+      "context": "Executives and managers driving AI adoption across their organizations",
+      "evidence": "When a PM brings a problem to Hilary Gridley, Whoop's Head of Product, she'll say, 'Want me to show you how I solve this with AI?' Then she shares her workflows live. At Roblox, I constantly share my favorite AI workflows in Slack and one-on-ones.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Champion AI tools even if you're not responsible for procurement",
+      "context": "Individual contributors wanting to drive AI adoption without formal authority",
+      "evidence": "As an employee, don't be afraid to champion your favorite AI tools even if you're not responsible for procurement.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI Learning Budget Allocation",
+      "description": "Companies provide dedicated budgets for employees to experiment with AI tools, courses, and subscriptions, incentivizing constant experimentation and learning",
+      "evidence": "Duolingo gave every employee $300 to try AI tools, courses, and subscriptions. This incentivizes constant experimentation.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "AI Enthusiasm Networks",
+      "description": "Companies systematically identify and leverage internal AI power users to teach and train other employees through dedicated channels and programs",
+      "evidence": "Every company has AI power users who are just itching to share what they've learned. Set up the right channels and resources for them to train everyone else.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Procurement Fast-Track for AI Tools",
+      "description": "Companies assign dedicated leads to expedite AI tool approvals and eliminate bureaucratic bottlenecks that slow adoption",
+      "evidence": "Zapier assigned a lead PM to own working with procurement, legal, and engineering to fast-track AI tool approvals and eliminate bottlenecks.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Rigorous evaluation over flashy demos for AI products",
+      "description": "Focus on data-driven validation and failure mode preparation rather than impressive but unsubstantiated AI demonstrations",
+      "evidence": "Instead of focusing on shiny demos, look for rigorous data and evaluations. I've seen too many PMs present flashy demos to executives only to stumble when asked about data and evaluations."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Most companies' employees are already using AI tools from personal accounts despite approval processes",
+    "AI adoption success is more about organizational change than technology capability",
+    "Helping others get better at AI should be part of promotion criteria",
+    "Companies should embrace internal employee enthusiasm for AI tools rather than restricting it"
+  ],
+  "actionable_takeaways": [
+    "Create an AI learning budget of $300 per employee for tool experimentation",
+    "Include AI adoption as a 1-5 rating in performance reviews",
+    "Set up an #AI-tips-and-workflows Slack channel for sharing",
+    "Host weekly AI demos and quarterly hackathons",
+    "Give employees dedicated time to experiment with AI tools",
+    "Assign a lead PM to fast-track AI tool approvals",
+    "Track AI power users (5+ actions per week) by team",
+    "Implement a 30-day AI challenge with bite-size daily tasks",
+    "Share AI workflows live during meetings to demonstrate value",
+    "Build AI personas loaded with user research for instant PM feedback"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Claude",
+      "context": "Listed as one of Peter's personal favorite AI tools for general use"
+    },
+    {
+      "title": "Cursor",
+      "context": "Recommended as a top AI tool for development work"
+    },
+    {
+      "title": "ChatGPT",
+      "context": "Listed among essential AI tools for workplace adoption"
+    },
+    {
+      "title": "Perplexity",
+      "context": "Mentioned as one of the AI tools Shopify provides access to"
+    },
+    {
+      "title": "Zapier AI workflows playbook",
+      "context": "Shared by Wade Foster after calling an all-hands-on-deck moment for AI adoption"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__25-proven-tactics-to-accelerate-ai-adoption_b1eebbf4",
+    "model": "claude-4-sonnet-20250514"
+  }
+}

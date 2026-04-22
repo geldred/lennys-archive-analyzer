@@ -1,0 +1,186 @@
+{
+  "episode_title": "Leaving big tech to build the #1 technology newsletter | Gergely Orosz (The Pragmatic Engineer)",
+  "episode_date": "2022-11-17",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Gergely Orosz",
+    "role": "Founder and writer of The Pragmatic Engineer newsletter",
+    "expertise_areas": [
+      "newsletter writing",
+      "software engineering",
+      "engineering management",
+      "tech industry analysis",
+      "career development"
+    ],
+    "background": "Former engineering manager at Uber, worked at Skype/Microsoft, Skyscanner. Built the #1 technology newsletter on Substack with 189k subscribers. Previously worked as software engineer across Europe and authored multiple books on software engineering."
+  },
+  "core_topics": [
+    "Transitioning from big tech to newsletter writing",
+    "Building and scaling a paid newsletter business",
+    "Writing discipline and productivity systems",
+    "Newsletter monetization and business models",
+    "Career pivots and entrepreneurship",
+    "Content creation strategies",
+    "Engineering management experience"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Jeff Atwood's Fame Formula",
+      "description": "A systematic approach to building online authority through consistent content creation",
+      "application": "Write a blog post, do this three times a week, do it for two years - and you'll be famous on the internet",
+      "evidence": "He said, there's three simple steps. One, write a blog post. Two, do this three times a week. Three, do it for two years. And I guarantee, if you do this, you're going to be famous.",
+      "source_attribution": "Jeff Atwood (Stack Overflow founder)"
+    },
+    {
+      "name": "Controllable vs Uncontrollable Goals Framework",
+      "description": "Distinguishing between goals you can control versus outcomes dependent on external factors",
+      "application": "Set goals based on your actions (write once a month) rather than outcomes (get 20k subscribers)",
+      "evidence": "One is people set this goal, I want to be promoted the next thing... And those are bad goals, because it's not in your control... A good goal for example is, I want to learn this new language in the next year",
+      "source_attribution": "Gergely Orosz"
+    },
+    {
+      "name": "The Fisherman Parable for Career Planning",
+      "description": "A mental model questioning whether complex career paths are necessary to achieve simple desired outcomes",
+      "application": "Before pursuing complex entrepreneurial paths, ask if you can achieve your desired lifestyle more directly",
+      "evidence": "You should fish not three hours, but you should fish five days a week... then you can actually buy an island, and you can just fish for three hours, you can sleep in on Saturdays and sleep on Sundays.",
+      "source_attribution": "Traditional parable"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Building authority requires years of consistent content creation before monetization",
+      "reasoning": "Success appears overnight but requires substantial invisible preparation. Gergely had 6 years of blogging, multiple books, and industry experience before his newsletter took off.",
+      "context": "Many people see newsletter success and think it's easy money, missing the years of groundwork",
+      "evidence": "What I didn't tell is that there was at least six years of accidental work behind this. I started a blog six years before",
+      "applicability": "Content creators, thought leaders, anyone building personal brand"
+    },
+    {
+      "insight": "Paid newsletters create recurring revenue but trap creators in indefinite content production",
+      "reasoning": "Unlike traditional businesses that can be sold, personal newsletters are tied to the creator and require continuous output to maintain revenue",
+      "context": "Comparing newsletter business models to traditional scalable businesses",
+      "evidence": "People are buying an annual plan every day, so that means at least a year you have to write something awesome... it's really tied to us",
+      "applicability": "Content creators, solo entrepreneurs considering subscription models"
+    },
+    {
+      "insight": "Following pull signals leads to unexpected opportunities",
+      "reasoning": "Rather than forcing predetermined paths, successful creators respond to organic interest and demand from their audience",
+      "context": "Gergely's transition from planned startup to newsletter happened by following reader interest",
+      "evidence": "I just felt this pull, of this huge interest of people caring about this... So I was able to double down on this pull",
+      "applicability": "Entrepreneurs, product builders, content creators"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Newsletter subscriber growth acceleration",
+      "details": "Growth accelerated significantly after Substack introduced recommendation features, growing from 50k to 189k subscribers in 6-7 months",
+      "evidence": "In the first about nine months of the newsletter, it got to 50,000 subscribers, and then the next five months, or six or seven months, it went up by another a hundred and something thousand subscribers",
+      "metrics_mentioned": [
+        "189,000 subscribers",
+        "80,000 new subscribers in 90 days",
+        "1,000 subscribers per day"
+      ]
+    },
+    {
+      "topic": "Revenue tracking by content performance",
+      "details": "Maintained spreadsheet tracking how much annual revenue increased per article to identify high-performing content",
+      "evidence": "I had a spreadsheet that I maintained for the first year of the publication, where I listed, for every article, how much did my annual revenue go up a week later",
+      "metrics_mentioned": [
+        "Annual revenue increases tracked weekly"
+      ]
+    },
+    {
+      "topic": "Initial paid conversion success",
+      "details": "Achieved 1,000 paid subscribers within six weeks of launch, demonstrating strong product-market fit",
+      "evidence": "And within six weeks, when I published my [first post] I had 1,000 paid subscribers",
+      "metrics_mentioned": [
+        "1,000 paid subscribers",
+        "100 subscribers first day"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Middle management can feel powerless without actual decision-making authority",
+      "context": "Experience as engineering manager at Uber where he couldn't control budget or compensation decisions",
+      "evidence": "I was a manager, but I was a middle manager. I didn't have too much authority. I didn't even have budget for my team. Someone was underpaid and I couldn't do anything",
+      "level": "manager"
+    },
+    {
+      "lesson": "Corporate layoffs reveal the transactional nature of employment relationships",
+      "context": "Uber layoffs in 2020 where good performers were let go based on team placement rather than performance",
+      "evidence": "I lost my sense of the trust in the system, that it'll take care of me, because I saw some of my colleagues who were really good professionals... they got let go because they were in the wrong team",
+      "level": "manager"
+    },
+    {
+      "lesson": "Building pedigree early in career creates credibility for future opportunities",
+      "context": "Strategic career moves from small companies to recognizable brands like Skype, Skyscanner, and Uber",
+      "evidence": "People would not pay nearly as much attention to me if I worked at Small Parts Limited... I made a subconscious point to try to work my way up",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "One-person business constraints and trade-offs",
+      "description": "Solo businesses provide maximum control and profit margins but limit scalability and exit options",
+      "evidence": "It's really tied to us. So however much or little my newsletter will make... you cannot really sell it like that and you cannot really walk away",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Pressure-driven productivity systems",
+      "description": "External commitments and deadlines drive consistent output better than self-imposed schedules",
+      "evidence": "If you want to write a book, the easiest way is go to a publisher and sign a contract, not because of the money... But it's the pressure",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Write educational content that isn't available elsewhere",
+      "description": "Focus on unique insights and perspectives rather than rehashing existing knowledge",
+      "evidence": "I chose topics that are not covered, because why would people pay for something that is out there already or well known?",
+      "application": "Research thoroughly, talk to industry experts, provide original analysis"
+    },
+    {
+      "principle": "Maintain high editorial standards through external feedback",
+      "description": "Use trusted reviewers and professional editors to maintain content quality",
+      "evidence": "I get some feedback from people who I trust often, not always, but I often do. And then there's an editing phase where I work with an editor",
+      "application": "Build network of subject matter experts for review, invest in professional editing"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Newsletter writing is more stressful and demanding than it appears - requires 50+ hours per week for quality output",
+    "Having thousands of paying subscribers feels like having thousands of micro-bosses rather than freedom",
+    "Taking time off from a paid newsletter is harder than corporate vacation because subscribers expect consistent value",
+    "The medium of long-form writing has less competition than video content due to creator migration to visual platforms",
+    "Middle management at big tech companies often provides less actual authority than the title suggests"
+  ],
+  "actionable_takeaways": [
+    "Start writing consistently on one topic for 6+ months before considering monetization",
+    "Create external pressure through public commitments or deadlines to maintain writing discipline",
+    "Use a simple Python script or browser extension to block distracting websites during writing sessions",
+    "Track which content performs best by measuring subscriber/revenue impact per post",
+    "Build industry credibility first through work experience before launching a newsletter",
+    "Set 20-minute focused writing timers to overcome procrastination and enter flow state",
+    "Follow audience pull signals rather than forcing predetermined content strategies",
+    "Work in a shared office space to combat loneliness of solo newsletter business"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Centered app",
+      "context": "Gergely recommends this focus app for maintaining concentration during writing sessions, with video accountability features"
+    },
+    {
+      "title": "Jeff Atwood's Coding Horror blog",
+      "context": "Referenced as inspiration for consistent blogging strategy and building authority through regular content creation"
+    },
+    {
+      "title": "Hacker News",
+      "context": "Primary platform for tech content discovery and validation - where many of Gergely's posts gained initial traction"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__gergely",
+    "input_tokens": 21444,
+    "output_tokens": 2615,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

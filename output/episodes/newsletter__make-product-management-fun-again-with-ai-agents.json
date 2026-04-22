@@ -1,0 +1,144 @@
+{
+  "episode_title": "Make product management fun again with AI agents",
+  "episode_date": "2025-04-29",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Tal Raviv",
+    "role": "AI productivity expert and former product manager",
+    "expertise_areas": [
+      "AI automation",
+      "product management",
+      "productivity optimization",
+      "AI agent implementation"
+    ],
+    "background": "Product management expert who previously wrote Lenny's 4th most popular guest post on 'working unfairly as a PM' and has created 63 free video tutorials on using AI agents at work. Runs AI build sprints for teams and specializes in making AI practical for product managers."
+  },
+  "core_topics": [
+    "AI agents for product management",
+    "Automating repetitive PM tasks",
+    "AI agent platform selection and implementation",
+    "Cost and security considerations for AI agents",
+    "Designing AI workflows with limited downside",
+    "Building AI agents with natural language prompts",
+    "Future evolution of AI agents"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "AI Agent Agentic Behavior Spectrum",
+      "description": "A framework for evaluating how 'agentic' an AI system is based on six key behaviors: acts proactively, makes a plan, leverages context, draws on live data, takes real-world action, and creates its own feedback loop",
+      "application": "Use this spectrum to evaluate different AI agent platforms and understand their capabilities across these six dimensions",
+      "evidence": "Think of the term 'agent' as a spectrum, where AI systems become 'agentic' the more of the following behaviors they exhibit: 1. Acts proactively, 2. Makes a plan, 3. Leverages context, 4. Draws on live data, 5. Takes real-world action, 6. Creates its own feedback loop",
+      "source_attribution": "Tal Raviv"
+    },
+    {
+      "name": "AI Agent Design Checklist",
+      "description": "A five-point framework for planning any AI agent: understand the task yourself, start smaller, keep downside low, provide enough context, stay close to raw customer signals",
+      "application": "Work through this checklist when planning any new AI agent to ensure success and avoid common pitfalls",
+      "evidence": "Below is a checklist for planning an agent, regardless of what platform we'll choose: ☑️ Do I understand this task? ☑️ Could I start even smaller? ☑️ Can I keep the downside low? ☑️ Am I giving enough context? ☑️ Am I staying close to raw customer signals?",
+      "source_attribution": "Tal Raviv"
+    },
+    {
+      "name": "Low Downside Design Pattern",
+      "description": "Design AI agents to provide all the upside while capping potential negative outcomes through specific constraints and safety mechanisms",
+      "application": "Instead of allowing agents to take direct action, have them create drafts, make recommendations, or send private messages for review",
+      "evidence": "Examples of keeping a low downside, with high benefit: 1. Instead of pinging a Slack channel → Send me a DM that I can copy-paste 2. Instead of sending an email → Create a draft and star the thread for my review 3. Instead of making a decision → Make a recommendation 4. Instead of modifying a document → Append suggestions at the bottom",
+      "source_attribution": "Tal Raviv"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product managers should use AI agents for repetitive tasks but maintain direct access to raw customer signals to preserve product intuition",
+      "reasoning": "Just as AI models perform better with more training data, PMs need exposure to raw customer feedback to maintain sharp product instincts. AI summaries can degrade customer intuition over time.",
+      "context": "The tension between efficiency gains from AI automation and the risk of losing touch with customer reality",
+      "evidence": "If I use AI to summarize everything, I'm gonna quickly degrade my customer intuition. In other words, product managers: AI isn't endangering your job, but letting AI read for you is.",
+      "applicability": "All product managers, especially those tempted to automate customer research and feedback analysis"
+    },
+    {
+      "insight": "AI agents should handle tasks that require basic judgment but not full PM expertise and intuition",
+      "reasoning": "The sweet spot for AI delegation is work that a smart junior intern could handle - tasks that need some decision-making but don't require deep product strategy or customer empathy",
+      "context": "Determining what PM work to delegate to AI agents versus keeping for human judgment",
+      "evidence": "Ask yourself: What ongoing work requires some judgment and writing abilities—but not your full expertise and intuition? Put another way, if my company assigned me a junior intern, what would I have them do?",
+      "applicability": "All product managers looking to optimize their task allocation between AI and human work"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI agent cost optimization strategies",
+      "details": "Two primary levers for reducing AI agent costs: choosing cheaper models or feeding less data. Prioritize getting functionality working first, then optimize costs only for high-frequency use cases",
+      "evidence": "When you're working with an AI step, there are two ways to reduce cost. You pick a cheaper model or you feed it less data. I typically recommend first getting the thing working with a good model and lots of data. If it's not that frequent of a use case, I just don't even bother with cost optimization.",
+      "metrics_mentioned": [
+        "$10 per run",
+        "100 times a day",
+        "thousands of dollars on AI platforms vs millions in payroll"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Start AI agent implementation with compassion and expect iteration, treating AI like a new team member who needs feedback",
+      "context": "Managing the relationship between humans and AI agents in the workplace",
+      "evidence": "Be forgiving and compassionate. This is good advice for AI as much as for people. If AI is acting weird in 2025, it's worth searching for bugs in our inputs.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Focus on reclaiming time for high-value PM work rather than trying to eliminate all mundane tasks at once",
+      "context": "Balancing AI automation with maintaining core PM skills and customer connection",
+      "evidence": "The most exciting part about AI is where we invest the time and energy we reclaim. We can immerse ourselves in customer problems, build deeper relationships with our teams, and enjoy creating.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI-First Process Design",
+      "description": "Design workflows that give AI agents appropriate permissions to view results and create feedback loops without human intervention",
+      "evidence": "Companies are more comfortable giving 'write access' than they are allowing apps to view company data. This may feel counterintuitive, but it makes sense that letting a third party 'create a contact in Salesforce' is a safer permission than 'view all my existing contacts.'",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Start with manual execution to understand the task before automating",
+      "description": "Manually perform a task 1-2 times to understand all the nuances and decision points before delegating to AI",
+      "evidence": "The best way to gain this clarity is to do the task once or twice. That way, you can provide examples of what success looks like."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI agents aren't the biggest security risk - companies are too casual about hiring employees with extensive permissions but overly strict about SaaS products with security best practices",
+    "The learning curve for AI agents, not hallucinations or costs, is the biggest barrier to adoption",
+    "PMs should avoid batch AI tasks and focus on continuous, trigger-based automation",
+    "Companies give write access more readily than read access, which seems counterintuitive but makes sense for security"
+  ],
+  "actionable_takeaways": [
+    "Build a customer call prep agent using Zapier Agents that researches external meeting participants and sends you a Slack DM",
+    "Use the AI Agent Builder Prompt with OpenAI o3 Deep Research or Perplexity to convert natural language goals into step-by-step platform instructions",
+    "Start with the worst part of your most dreaded repetitive task rather than trying to automate everything at once",
+    "Design agents to send you drafts or recommendations rather than taking direct action to minimize downside risk",
+    "Choose AI agent platforms your company already uses and trusts rather than introducing new tools",
+    "Run agents that only DM you privately during testing phase to avoid any public mistakes",
+    "Ask yourself 'What would I have a smart junior intern do?' to identify good AI agent candidates"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Zapier Agents",
+      "context": "Recommended by Tal as a practical starting platform for building AI automations with good integrations"
+    },
+    {
+      "title": "Tal Raviv's 63 free AI agent video tutorials",
+      "context": "Comprehensive resource for learning AI agent implementation at work"
+    },
+    {
+      "title": "OpenAI o3 Deep Research or Perplexity Deep Research",
+      "context": "Recommended LLM tools for using the AI Agent Builder Prompt due to web search and reasoning capabilities"
+    },
+    {
+      "title": "Lindy AI, Relay App, Gumloop, Cassidy AI, Relevance AI",
+      "context": "Alternative AI automation platforms mentioned as viable options alongside Zapier Agents"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__make-product-management-fun-again-with-ai-agents",
+    "input_tokens": 9022,
+    "output_tokens": 2383,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "episode_title": "How to drive word of mouth | Nilan Peiris (CPO of Wise)",
+  "episode_date": "2023-09-24",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Nilan Peiris",
+    "role": "Chief Product Officer at Wise",
+    "expertise_areas": [
+      "Product strategy",
+      "Word of mouth growth",
+      "Fintech",
+      "Cross-border payments",
+      "Growth metrics",
+      "International product development"
+    ],
+    "background": "CPO at Wise, leading product strategy for a $12B/month cross-border money transfer platform. Expert in building word-of-mouth driven growth systems, with experience scaling products across global markets and regulatory environments."
+  },
+  "core_topics": [
+    "Word of mouth measurement and optimization",
+    "Net Promoter Score as a growth metric",
+    "Product-led growth strategy",
+    "Cross-border fintech infrastructure",
+    "Global product team organization",
+    "Building 10x better products",
+    "Referral program optimization"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "10x Better Product Framework",
+      "description": "To drive word of mouth, you must give users an experience they didn't know was previously possible - not just incrementally better, but 10x better than existing solutions",
+      "application": "Instead of improving existing solutions incrementally, work backwards from the theoretical ideal to create breakthrough experiences",
+      "evidence": "You have to give them an experience they didn't know was previously possible. And when you are in that place of doing something that no one has ever done before, that's when you get it.",
+      "source_attribution": "Nilan Peiris"
+    },
+    {
+      "name": "NPS Doubling Pattern",
+      "description": "Customer referral rates double at each NPS tier: 6-7 doubles from 1-6, 8 doubles from 7, and 9-10 doubles again, creating exponential viral coefficient increases",
+      "application": "Focus on moving customers up NPS tiers rather than just improving conversion rates, as NPS improvements compound through viral growth",
+      "evidence": "When we've got people from sixes to this seven and eight group, they doubled the number of people they told. Eight to nine, they doubled again, and nine to 10, they doubled again.",
+      "source_attribution": "Nilan Peiris"
+    },
+    {
+      "name": "Three Pillars of Word of Mouth",
+      "description": "Focus on three core attributes that drive recommendations: price, speed, and ease of use. These emerge consistently from customer feedback and NPS comments",
+      "application": "Organize product strategy around these three pillars, measuring and improving each systematically",
+      "evidence": "customers kept telling us the same things, 'Make it faster, make it cheaper, make it easier to use.'",
+      "source_attribution": "Nilan Peiris"
+    },
+    {
+      "name": "Reality vs. Perception Gap in Product Marketing",
+      "description": "Customers may receive value but not perceive or understand it. Closing this gap between delivered value and perceived value drives sharing behavior",
+      "application": "Build product marketing into the product experience to help users understand the value they're receiving",
+      "evidence": "closing this delta between what you've done, and what's perceived to be done is what I call product marketing within the product",
+      "source_attribution": "Nilan Peiris"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Word of mouth requires moving beyond 'it works' to 'blow users' socks off' - most teams stop when the product works, but advocacy requires going much further",
+      "reasoning": "Using a product vs. recommending it are different thresholds. Recommendation requires exceptional experience that surprises users with previously impossible capabilities",
+      "context": "Building products that grow through word of mouth rather than paid acquisition",
+      "evidence": "most founders, and most teams kind of stop when it works... But to get to recommendation, you're going to blow your users' socks off",
+      "applicability": "Any product seeking to grow through word of mouth, especially in commoditized markets"
+    },
+    {
+      "insight": "You can't split test your way to love - conviction-based product development outperforms experiment-heavy approaches for breakthrough innovations",
+      "reasoning": "Engineering is expensive, and customers can tell you what matters through qualitative research. Building conviction enables bigger leaps than incremental testing",
+      "context": "Product development methodology for creating 10x better experiences",
+      "evidence": "You can't split test your way to love... this experiment led product management approach, where you throw a bunch of things on the wall... generally we don't advocate this",
+      "applicability": "Teams building differentiated products, especially where breakthrough innovation is needed"
+    },
+    {
+      "insight": "Focus on one unified priority list rather than separate customer and business objectives",
+      "reasoning": "When you align customer value with business value, prioritizing the hardest customer problems drives the strongest business outcomes through word of mouth growth",
+      "context": "Product prioritization and organizational alignment",
+      "evidence": "we just had one list, which is this list of things that you need to do to make customers happy, and it's prioritized by impact on the really hard things",
+      "applicability": "Product-led companies where customer satisfaction directly drives growth"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Word of mouth measurement methodology",
+      "details": "Combine attribution models with direct customer surveys integrated into the product flow to understand how customers discovered the product",
+      "evidence": "We ask customers, is the short answer... we sample, and ask customers a set of questions on this, and then overlay that onto the... What turns up in your web tracking as direct traffic",
+      "metrics_mentioned": [
+        "70% of new users discover Wise through word of mouth",
+        "1 million new users per quarter",
+        "16 million total customers"
+      ]
+    },
+    {
+      "topic": "NPS as a viral coefficient predictor",
+      "details": "NPS scores directly correlate with referral behavior, with dramatic increases at each tier. Moving NPS from 30% to 50% increases viral coefficient significantly",
+      "evidence": "when you model this through, the ROI on NPS increases is absolutely huge",
+      "metrics_mentioned": [
+        "Wise NPS: 70%",
+        "Banks NPS: -30",
+        "Higher than iPhone and Google search"
+      ]
+    },
+    {
+      "topic": "Referral program optimization through value visualization",
+      "details": "Created comparison graphs showing savings vs. traditional banks, resulting in 3x increase in sharing rates",
+      "evidence": "putting that there with this graph... that 3x'd the sharing rate",
+      "metrics_mentioned": [
+        "300% increase in sharing rate",
+        "70+ bank accounts monitored for pricing data"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Speed of recovery from setbacks defines success more than avoiding failures",
+      "context": "Leading in high-growth environments with constant challenges and rejections",
+      "evidence": "The thing that defines success is the speed at which you pick yourself up... if you lose four hours spinning around it, or you trying and figure out, 'Okay, this happened, how do I move forward?'",
+      "level": "executive"
+    },
+    {
+      "lesson": "Ask candidates what frustrates them most about their current role rather than why they want to join",
+      "context": "Interview technique to understand candidate limitations and fit",
+      "evidence": "what is it that most frustrates you about... Instead of why you're leaving, what frustrates you the most about where you're working right now?... you kind of get quite good at getting a sense of what is their limit",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Mission-driven customer advocacy",
+      "description": "Authentic company mission can turn customers into advocates who help solve business problems, as seen when Wise customers lobbied Singapore government for regulatory changes",
+      "evidence": "the magic was we got the customers not to complain to us, but to complain to the government... there was a proportion of the customer base that this resonated in",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Global-local product organization",
+      "description": "Global product teams own overall vision and KPIs while local/regional teams contribute to the same codebase and own local conversion rates and compliance",
+      "evidence": "you have local, regional teams that own the conversion rate, and the cost to do KYC for their market, and they contribute to the global product code base",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Cost allocation pricing model",
+      "description": "Allocate every cost back to the specific customer/transaction that generated it, then add margin. This enables lower prices for efficient customers while maintaining profitability",
+      "evidence": "every single bill we got, we allocated the cost back to the customer, or the transaction that generated it... if an Australian customer calls up asking, 'Where is my transfer?' That cost of that call gets allocated back to the AUD/GBP route",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Make the invisible visible through product design",
+      "description": "Users need to perceive and understand the value they're receiving. Design experiences that highlight benefits like instant transfers or cost savings",
+      "evidence": "when you get an instant transfer, there's like this wizzy animation at the end, and you kind of know the money's in the other person's account, ready to spend"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Word of mouth can be systematically engineered and measured, not just hoped for",
+    "NPS comments are more valuable than NPS scores for product development",
+    "You need 8-10x price advantage, not just marginal improvement, to generate advocacy",
+    "Building conviction through customer research is more effective than split testing everything",
+    "The hardest infrastructure problems often provide the biggest competitive advantages"
+  ],
+  "actionable_takeaways": [
+    "Start asking customers how they heard about your product in your signup flow",
+    "Implement NPS surveys and have the whole company read customer comments weekly",
+    "Focus on three key pillars that drive word of mouth for your specific product",
+    "Work backwards from the theoretical ideal experience rather than incrementally improving",
+    "Build product marketing into your product to help users understand value received",
+    "Allocate costs back to specific customer segments to enable better pricing",
+    "Create visual comparisons to help customers understand their savings/benefits"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Crime and Punishment by Dostoevsky",
+      "context": "Recommended by Nilan for insights into human condition and character development"
+    },
+    {
+      "title": "Midnight's Children by Salman Rushdie",
+      "context": "Recommended by Nilan as an example of masterful writing and storytelling"
+    },
+    {
+      "title": "Arc Browser",
+      "context": "Praised by Nilan for exceptional onboarding that teaches users a fundamentally different way to browse"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__nilan-peiris",
+    "input_tokens": 21556,
+    "output_tokens": 2724,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "episode_title": "Developing a growth model + marketplace growth strategy | Dan Hockenmaier (Faire, Thumbtack, Reforge)",
+  "episode_date": "2022-10-09",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Dan Hockenmaier",
+    "role": "Head of Strategy and Analytics at Faire",
+    "expertise_areas": [
+      "marketplace growth",
+      "growth modeling",
+      "strategy consulting",
+      "analytics",
+      "B2B marketplaces"
+    ],
+    "background": "Started at BCG and private equity, then joined Thumbtack when it had 30 people and helped 10x the business over 3+ years. Built strategy consulting firm Basis One that worked with top growth-stage marketplaces, which was acquired by Faire. Has built 20-30 growth models for various companies."
+  },
+  "core_topics": [
+    "Growth models and their construction",
+    "Marketplace growth strategy and metrics",
+    "Supply vs demand prioritization in marketplaces",
+    "Marketplace expansion strategies",
+    "Vertical vs horizontal marketplace decisions",
+    "B2B vs consumer marketplace dynamics",
+    "Future evolution of marketplace business models"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three-Component Growth Model Framework",
+      "description": "A systematic approach to modeling business growth using three core building blocks: acquisition channels (traffic, conversion rates), retention (activation and survival rates), and monetization (pricing and revenue per customer).",
+      "application": "Start with these three components for any business, then add complexity based on business model (transactional businesses need unit economics, marketplaces need supply-side modeling)",
+      "evidence": "So if you think about some of the basic building blocks and probably the simplest use case would be a SaaS business, there's really three components that you need to build for that. One is to understand your acquisition channels... Second would be retention... And then you have monetization.",
+      "source_attribution": "Dan Hockenmaier"
+    },
+    {
+      "name": "Gardener vs Construction Worker Marketplace Metaphor",
+      "description": "Marketplaces require a light touch like a gardener tending an ecosystem, while SaaS businesses can be built linearly like a construction worker. Marketplace changes have unpredictable second and third-order effects.",
+      "application": "When making changes to marketplace incentives or core mechanisms, tread lightly and be very careful, especially if something is already working",
+      "evidence": "If you think about running a marketplace, you're basically like a gardener. You have to have a very light touch... For a marketplace, you're like messing with this ecosystem that you don't actually really understand how it works.",
+      "source_attribution": "Dan Hockenmaier"
+    },
+    {
+      "name": "Dual-Sided ROI Equations",
+      "description": "A framework for evaluating marketplace balance by creating ROI models that account for the cost of acquiring both sides of the marketplace, rather than focusing on simple balance ratios.",
+      "application": "Calculate CAC for one side plus the proportional CAC for the required supply/demand to support that customer, then compare to LTV to determine payback periods",
+      "evidence": "If you have dual-sided ROI equations which are appropriately capturing this dynamic, actually I think you can somewhat ignore marketplace balance and just push your acquisition all the way out to the payback period that you're comfortable with on either side.",
+      "source_attribution": "Dan Hockenmaier"
+    },
+    {
+      "name": "Marketplace Evolution Framework (1.0 to Heavily Managed)",
+      "description": "Marketplaces evolve from basic demand aggregation (1.0) to managed marketplaces that generate trust, to heavily managed marketplaces that own parts of the value chain, with commission rates increasing at each stage.",
+      "application": "Identify which evolutionary stage your marketplace is at and determine whether to add more value chain components or stay focused on core marketplace functions",
+      "evidence": "Newer marketplaces are charging higher commissions and they're doing more work to justify those commissions... Marketplace 1.0, which is all they're doing is aggregating demand... Then you have a managed marketplace like Airbnb or Etsy, which did something really fundamental on top of that, which is generated trust.",
+      "source_attribution": "Dan Hockenmaier"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Retention is the most sensitive growth lever but should be improved through core product experience, not growth tactics",
+      "reasoning": "Retention affects everything downstream - referrals, content generation, contribution margin. Small retention improvements compound more than larger improvements in other areas. But retention reflects the entire product experience.",
+      "context": "When building growth models and deciding where to allocate product resources",
+      "evidence": "One of the immediate things that you see when you build these is that your growth is much more sensitive to customer retention than you can ever intuit... rarely should you go right to the source and send them more email or push notification... It's really actually about understanding what is the customer experience and what matters to them.",
+      "applicability": "All businesses, but especially important for marketplaces and subscription businesses"
+    },
+    {
+      "insight": "Focus on early user experience variability rather than trying to resurrect churned users",
+      "reasoning": "New users haven't formed strong opinions yet and have high potential for improvement. Churned users have already decided they don't want the product. Early experience improvements compound over time.",
+      "context": "When trying to improve retention metrics",
+      "evidence": "The experiments that have been most effective have been typically focused on very early life cycle... That pool of users is the group of people who has tried the product and decided they don't want to use it and so it's very hard to convince them otherwise.",
+      "applicability": "All products, especially those with onboarding flows"
+    },
+    {
+      "insight": "In marketplaces, demand is ultimately the only thing that matters because supply will follow strong demand",
+      "reasoning": "Suppliers will always say yes to profitable customers. Demand is the currency of marketplaces. Supply is important but should be framed in terms of customer benefit.",
+      "context": "When deciding whether to focus on supply or demand side of a marketplace",
+      "evidence": "I think ultimately demand is the only thing that matters. If you are successful at aggregating the demand in your industry, you will have the winning marketplace... you only should acquire supply to the extent you understand how it impacts demand.",
+      "applicability": "All marketplace businesses"
+    },
+    {
+      "insight": "Adjacent market expansion should prioritize capability fit over market size beyond a certain TAM threshold",
+      "reasoning": "Large markets are all big enough to dramatically impact the business if successful. The key constraint is execution capability, not market size.",
+      "context": "When mature marketplaces are deciding which adjacent markets to expand into",
+      "evidence": "Beyond a certain point, TAM or the size of the market actually matters very little because these are all big enough that they would dramatically inflect the curve of the business if you make them work. It's much more relevant to focus on... how adjacent is that to the business as a proxy for can we actually go get it?",
+      "applicability": "Growth-stage marketplaces with multiple expansion opportunities"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Four core marketplace metrics",
+      "details": "GMV/transactions as north star, unit economics understanding, liquidity measurement (reliability of marketplace experience), and share of wallet (depth vs breadth)",
+      "evidence": "Certainly you need to look at some measure of GMV or transactions... I think the second would be a deep understanding of unit economics... number one is liquidity... And then the last one I'll give is share of wallet.",
+      "metrics_mentioned": [
+        "GMV",
+        "unit economics",
+        "liquidity/wait time",
+        "share of wallet"
+      ]
+    },
+    {
+      "topic": "Liquidity as the most important marketplace metric",
+      "details": "Defined as how reliable the marketplace is - how often can consumers find what they want and suppliers make sales. Should be expressed in customer-relevant terms like wait time for Uber or conversion rates for commerce.",
+      "evidence": "The definition I would give is how reliable is the marketplace? If the consumer is looking for something or supplier is looking to sell something, how often can they do that thing that they're trying to do?... there's some magic moment around four or five minutes where it really clicks and is now just a much better service.",
+      "metrics_mentioned": [
+        "wait time",
+        "conversion rate",
+        "search success rate"
+      ]
+    },
+    {
+      "topic": "Payback period vs LTV:CAC for growth optimization",
+      "details": "Payback period is a better measure for paid marketing because it determines how quickly you can reinvest to acquire another customer, affecting growth velocity more than raw ratios.",
+      "evidence": "It makes it really clear why thinking about something like payback period is a much better measure of paid marketing performance than LTV to CAC because the speed at which you get enough money back to then go acquire another customer has much more bearing on how fast your business can grow.",
+      "metrics_mentioned": [
+        "payback period",
+        "LTV:CAC ratio"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "50% of a growth model's value comes from building it, not using it",
+      "context": "Learning from building growth models across 20-30 companies",
+      "evidence": "I think 50% of the value you get from it is simply building the model. It forces you to understand it and then you get this artifact which you can use to understand how to weigh different opportunities.",
+      "level": "general"
+    },
+    {
+      "lesson": "Partner with smart analysts or finance people when building growth models",
+      "context": "Practical advice for founders starting growth modeling work",
+      "evidence": "I think the best way to start this is to find a smart analyst or smart finance person often is the right type of person to partner with and just start building it.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Don't let go-to-market get too far ahead of product in marketplace expansion",
+      "context": "Common mistake when expanding marketplaces into new markets",
+      "evidence": "I've learned over and over and over that that's actually not the main thing. It's who can deliver an incredible end-to-end customer experience first... So the other big learning from expanding a marketplace is don't let go to market get too far ahead of product.",
+      "level": "VP/executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Growth model-driven resource allocation",
+      "description": "Use growth models to create common currency for comparing different team efforts during quarterly/annual planning, enabling better resource allocation decisions across product pods",
+      "evidence": "The most difficult thing about making that kind of effort is developing a common currency by which you can trade off their efforts... The growth model is the function that lets you do that.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Mini-models for individual teams",
+      "description": "While building one master marketplace model is difficult, each team should have their own model describing their piece of the business, especially teams managing tensions rather than funnels",
+      "evidence": "For each area of the business, so each product pod, each go to market team, they should have their own kind of mini model which describes the piece of the business they're working on.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Liquidity-first marketplace development",
+      "description": "Focus on achieving liquidity in constrained geography/category before expanding, as nothing else matters until you have a liquid marketplace",
+      "evidence": "Until you have a liquid marketplace, really nothing else matters. So this should be the primary thing you're focused on defining and then building towards, and this is why you hear a lot of advice to marketplaces to basically cut scope down to a specific geography or a specific category.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Express liquidity metrics in customer-relevant terms",
+      "description": "Define marketplace liquidity using dimensions that customers actually care about rather than internal operational metrics",
+      "evidence": "Ideally you want to express this metric in the form of a dimension or a type of product experience that a customer really cares about. So for Uber or Lyft, wait time is a classic example."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "People over-focus on supply in marketplaces when demand is ultimately what matters most",
+    "Unbundling/vertical marketplace opportunities are rarer than people think due to scale economics advantages",
+    "Resurrection/win-back campaigns are usually less effective than improving early user experience",
+    "TAM analysis becomes less important for large marketplace expansion decisions beyond a certain threshold",
+    "Growth models are not forecasting tools and shouldn't replace finance projections",
+    "B2B marketplaces face fewer opportunities than expected due to lower fragmentation in many industries"
+  ],
+  "actionable_takeaways": [
+    "Start building a growth model by identifying your three core components: acquisition channels, retention, and monetization",
+    "Partner with an analyst or finance person to build your growth model in a spreadsheet",
+    "Focus retention improvement efforts on early user experience rather than churned user resurrection",
+    "Define your marketplace's liquidity metric in terms customers care about (wait time, conversion rate, etc.)",
+    "Create dual-sided ROI equations that account for the cost of acquiring both sides of your marketplace",
+    "Use growth models during quarterly planning to create common currency for resource allocation decisions",
+    "When expanding marketplaces, prioritize adjacent opportunities over larger but less related markets",
+    "Before adding SaaS components to a marketplace, ensure you have strong core marketplace metrics",
+    "Look for variability in early user experience to identify retention improvement opportunities",
+    "Evaluate vertical marketplace opportunities based on order value, frequency, and network self-containment"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Reforge",
+      "context": "Dan's top recommendation for going deep on growth models: 'If you want to go really deep on this, my top recommendation would be to start with Reforge.'"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__dan-hockenmaier",
+    "input_tokens": 19936,
+    "output_tokens": 3418,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

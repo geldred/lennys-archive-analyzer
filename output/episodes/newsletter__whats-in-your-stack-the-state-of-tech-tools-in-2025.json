@@ -1,0 +1,179 @@
+{
+  "episode_title": "What's in your stack: The state of tech tools in 2025",
+  "episode_date": "2025-01-21",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "tech tools",
+      "startup strategy"
+    ],
+    "background": "Former Airbnb growth PM who now runs one of the most popular product newsletters with nearly 1M subscribers, conducting large-scale surveys and research on product and tech industry trends"
+  },
+  "core_topics": [
+    "tech tool stack analysis",
+    "AI adoption in the workplace",
+    "product management tools evolution",
+    "communication and collaboration tools",
+    "design and development tools trends",
+    "tool switching patterns and preferences",
+    "enterprise vs startup tool preferences"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Adjusted Most Valued (AMV) Metric",
+      "description": "A metric that accounts for both general tool popularity and the ratio of most valued to least valued rankings, penalizing tools that appear on both lists",
+      "application": "Used to identify truly valuable tools by adjusting for popularity bias and accounting for mixed sentiment",
+      "evidence": "We adjusted the ranking based on the ratio of general popularity to most valued and the ratio of most valued to least valued, penalizing tools ranked highly on both lists.",
+      "source_attribution": "Lenny Rachitsky and Noam Segal"
+    },
+    {
+      "name": "Three Meta Takeaways Framework",
+      "description": "Three key patterns driving tool adoption: bundling power with limitations, well-crafted products disrupting incumbents, and mix-and-match usage within categories",
+      "application": "Understanding how modern teams select and combine tools across their tech stack",
+      "evidence": "Three meta takeaways: bundling, craft, and mix-and-match... Bundling is powerful, but it can get you only so far... Well-crafted products are disrupting incumbents... People are mixing and matching different tools in the same space.",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "User experience now trumps feature completeness in tool selection",
+      "reasoning": "Teams are increasingly willing to sacrifice deep functionality for tools that are pleasant to use, evidenced by the rise of Linear, Notion, and Figma over more feature-rich alternatives",
+      "context": "Modern tech teams choosing between incumbent tools with more features vs newer alternatives with better UX",
+      "evidence": "when it comes to picking tools, user experience trumps features. Teams are increasingly willing to sacrifice deep functionality for tools that are actually pleasant to use. The days of 'but it has more features' are over.",
+      "applicability": "All product teams, especially those building B2B tools and workplace software"
+    },
+    {
+      "insight": "AI tools have become as essential as having a laptop",
+      "reasoning": "90% of respondents use ChatGPT regularly, making it more widely adopted than Gmail or Slack, representing the most significant shift in product team toolstacks in recent memory",
+      "context": "The rapid adoption of AI assistants across all roles in tech companies",
+      "evidence": "The most striking shift since 2022? AI tools have become as essential as having a laptop. A whopping 90% of respondents use ChatGPT regularly. This is the most significant shift in the product team tool stack in recent memory.",
+      "applicability": "All tech companies and product teams regardless of size or stage"
+    },
+    {
+      "insight": "Bundling creates lock-in but also creates vulnerability to well-crafted alternatives",
+      "reasoning": "Tools like Jira and Microsoft Teams dominate through bundling but simultaneously top the 'least valued' lists, creating opportunities for focused alternatives to find wedges",
+      "context": "Enterprise software strategy and competitive positioning",
+      "evidence": "Some of the most-used tools, like Jira, Microsoft Teams, and Google Slides, are all bundled within their respective corporate stacks... but we're seeing some of these products top the 'least valued' and 'most interested in switching from' lists",
+      "applicability": "Enterprise software companies and startups targeting incumbent solutions"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI tool adoption rates",
+      "details": "ChatGPT has 90% adoption rate, far exceeding other AI tools like Claude (35%) and Gemini (24%). Over 50% combine multiple AI assistants for specific use cases",
+      "evidence": "A whopping 90% of respondents use ChatGPT regularly... Only 35% use Claude, and 24% use Gemini... over 50% of participants combine AI assistants for specific use cases",
+      "metrics_mentioned": [
+        "90% ChatGPT adoption",
+        "35% Claude adoption",
+        "24% Gemini adoption",
+        "50% use multiple AI assistants"
+      ]
+    },
+    {
+      "topic": "Cursor's rapid growth trajectory",
+      "details": "Cursor, launched just two years ago, already has 17% overall adoption and 21% adoption among engineers, demonstrating fastest growth in development tools",
+      "evidence": "17% of respondents already use Cursor regularly (launched just two years ago!). 10% of all participants use v0 and Replit. 5% use Bolt... Cursor is rising at an astonishing pace",
+      "metrics_mentioned": [
+        "17% overall Cursor adoption",
+        "21% engineer adoption",
+        "launched 2 years ago"
+      ]
+    },
+    {
+      "topic": "Linear's insurgency against Jira",
+      "details": "Linear, founded in 2019, already used by 10% of participants despite Jira's 68% market share. Represents fastest-growing alternative to established project management tools",
+      "evidence": "Enter Linear: the fastest-growing alternative to Jira, founded in 2019 and already used by over 10% of participants (vs. receiving only 10 mentions in the last survey)",
+      "metrics_mentioned": [
+        "10% Linear adoption",
+        "68% Jira usage",
+        "founded 2019",
+        "only 10 mentions in previous survey"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Early adopters and startup employees drive tool innovation adoption",
+      "context": "Survey demographic showing 70% of respondents work in sub-1,000 employee companies",
+      "evidence": "If we define sub-1,000-employee companies as 'not enterprise,' about 70% of Lenny's community work in startups or midsize companies. You could say this is the early-adopter crowd.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Tool stack evolution based on company stage",
+      "description": "Smaller companies use flexible, craft-focused tools while enterprises rely on bundled solutions, creating switching costs but also dissatisfaction",
+      "evidence": "Microsoft Teams is mostly used by non-tech companies and has been adopted by most large U.S.-based enterprise companies. Conversely, Slack is predominantly used by startups up to midsize companies.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Slack as customer support for early-stage companies",
+      "description": "Early-stage companies use Slack's external shared channels for customer support instead of expensive dedicated tools like Zendesk",
+      "evidence": "Slack lets you create an external shared channel for each customer or design partner, where co-founders or early employees can engage with their customers directly.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Craft and user experience as competitive differentiation",
+      "description": "Well-crafted products with intuitive interfaces are successfully disrupting feature-rich incumbents",
+      "evidence": "Linear, Notion, Slack, and Figma are all praised for their user experience, fit to people's workflows, and focus on the perfect set of features. They're rising fast (or already winning) and topping respondents' wish lists to switch to them."
+    },
+    {
+      "principle": "Design tool democratization",
+      "description": "Tools like Canva are democratizing design for non-designers, allowing other roles to create visuals without involving design teams",
+      "evidence": "Product managers, marketers, and engineers are using it to create quick visuals without bothering their design teams."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "WhatsApp and Telegram are being used by 20% and 15% of respondents respectively for work communication despite never being designed as work tools",
+    "Notion is successfully competing as a CRM tool against specialized solutions like Salesforce and HubSpot",
+    "Slack simultaneously tops both 'most valued' and 'least valued' lists, showing tools can be essential yet frustrating",
+    "Presentation tools like Figma and Canva are successfully competing with traditional options like PowerPoint and Google Slides",
+    "Early-stage companies are using Slack for customer support instead of dedicated support tools"
+  ],
+  "actionable_takeaways": [
+    "Implement multiple AI assistants for different use cases rather than relying on just one",
+    "Evaluate Cursor and other AI-native development tools if you're an engineer or technical PM",
+    "Consider Linear as an alternative to Jira if your team finds Jira overly complex",
+    "Use Notion's flexibility to consolidate multiple tool needs (docs, project management, CRM)",
+    "Leverage Figma or Canva for presentations to get more creative freedom than traditional tools",
+    "Set up Slack external shared channels for customer communication in early-stage companies",
+    "Mix and match specialized tools within categories based on specific use cases rather than standardizing on one",
+    "Prioritize user experience over feature completeness when evaluating new tools",
+    "Consider Typeform over Google Forms for better user experience in surveys",
+    "Evaluate Posthog as an all-in-one alternative to multiple analytics tools"
+  ],
+  "recommended_resources": [
+    {
+      "title": "User Interviews",
+      "context": "Recommended for solving participant recruitment challenges in user research"
+    },
+    {
+      "title": "Linear",
+      "context": "Recommended as a modern alternative to Jira for project management"
+    },
+    {
+      "title": "Cursor",
+      "context": "Recommended for engineers looking for AI-native development environments"
+    },
+    {
+      "title": "Perplexity",
+      "context": "Recommended for deep research as an AI assistant that provides answers instead of links"
+    },
+    {
+      "title": "Posthog",
+      "context": "Recommended as an open-source, all-in-one analytics platform competing with established players"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__whats-in-your-stack-the-state-of-tech-tools-in-2025",
+    "input_tokens": 8466,
+    "output_tokens": 2653,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "episode_title": "Introducing Core 4: The best way to measure and improve your product velocity",
+  "episode_date": "2025-01-14",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Laura Tacho",
+    "role": "CTO at DX",
+    "expertise_areas": [
+      "developer productivity",
+      "engineering metrics",
+      "developer experience",
+      "distributed systems",
+      "engineering leadership"
+    ],
+    "background": "CTO at DX with background in developer tools and distributed systems, has taught over 1,000 tech leaders through her course on developer productivity metrics, and serves as an executive coach for engineering leaders. Co-author of the Core 4 framework alongside researchers from DORA, SPACE, and DevEx frameworks."
+  },
+  "core_topics": [
+    "Product velocity measurement",
+    "Core 4 framework",
+    "Developer productivity metrics",
+    "Engineering efficiency",
+    "Product-engineering alignment",
+    "ROI of productivity improvements",
+    "Benchmarking and continuous improvement"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Core 4 Framework",
+      "description": "A unified developer productivity framework with four dimensions: Speed (PR throughput), Quality (percentage of work without incidents), Impact (percentage of time on new capabilities), and Effectiveness (developer experience and satisfaction)",
+      "application": "Used as a balanced system of metrics to measure and improve product velocity, designed to hold each dimension in tension to avoid optimizing one at the expense of others",
+      "evidence": "The four dimensions of Core 4 are designed to hold each other in tension: we don't want to increase speed at the expense of developer experience, or spend more time on new features while quality takes a nosedive. These metrics are designed to be used together as a system to provide a balanced look at overall team performance.",
+      "source_attribution": "Co-authored by Laura Tacho and Abi Noda, in collaboration with Nicole Forsgren (DORA), Margaret-Anne Storey (SPACE), Michaela Greiler (DevEx), and other researchers"
+    },
+    {
+      "name": "Product Velocity Concept",
+      "description": "Product velocity is about both speed and direction - teams must move fast while being aligned on what to work on, otherwise competing priorities cause them to pull in different directions and actually slow down overall progress",
+      "application": "Focus on getting all team 'arrows pointing in the same direction' rather than just optimizing for individual speed metrics",
+      "evidence": "Product velocity is about speed and direction. When teams get too focused on 'moving fast' but don't have alignment on what to work on, they end up working on competing priorities and pulling in different directions. In those cases, trying to move faster can actually slow you down.",
+      "source_attribution": "Laura Tacho and Lenny's synthesis"
+    },
+    {
+      "name": "ROI Calculation for Developer Experience",
+      "description": "Framework to translate developer experience improvements into business impact using time and money calculations based on research showing 13 minutes saved per week per developer for each one-point DXI improvement",
+      "application": "Use to justify productivity investments by calculating equivalent full-time developer capacity or dollar savings from efficiency improvements",
+      "evidence": "Improving the Effectiveness score (DXI) by one point translates to saving 13 minutes per week per developer, equivalent to 10 hours annually. With this org's 150 engineers, improving the score by one point results in about 33 hours saved per week.",
+      "source_attribution": "DX research across 40,000 developers and 800 organizations"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product and engineering teams often disagree on what 'moving faster' means, leading to misalignment that actually slows down overall progress",
+      "reasoning": "Engineering focuses on development speed metrics while product focuses on hitting deadlines and customer value delivery, creating competing priorities that cause teams to pull in different directions",
+      "context": "Common organizational challenge where teams optimize for different metrics without shared understanding of velocity",
+      "evidence": "Unfortunately, if yours is like most companies, your product and engineering teams disagree about what 'moving faster' means. Engineering leaders might zero in on development speed metrics like deployment frequency or application build times. Meanwhile, product leaders are focused on hitting deadlines and delivering value to customers.",
+      "applicability": "Most software companies, especially those experiencing scaling challenges"
+    },
+    {
+      "insight": "Learning velocity is more important than pure execution speed - faster learning leads to winning in competitive markets",
+      "reasoning": "Executing quickly enables getting to market faster, which enables learning what customers need faster, creating a competitive advantage",
+      "context": "Competitive advantage in software markets",
+      "evidence": "'If we can learn faster than every other company, we're going to win,' Mark Zuckerberg said in a recent interview. That's what product velocity enables.",
+      "applicability": "All software companies, especially those in competitive markets"
+    },
+    {
+      "insight": "There should be healthy tension between feature projects and efficiency projects, but this tension becomes unhealthy when it creates misalignment",
+      "reasoning": "Individual projects may move faster but not lead to expected business outcomes when teams lack common language and tools to discuss tradeoffs",
+      "context": "Resource allocation decisions between new features and technical improvements",
+      "evidence": "There should always be a healthy tension between feature projects and efficiency projects, but this tension can become unhealthy when competing priorities create misalignment. When this happens, it's even possible for individual projects to move faster, but that effort does not lead to the outcomes expected by the business.",
+      "applicability": "All software development organizations making resource allocation decisions"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Core 4 Benchmark Data",
+      "details": "External benchmarks provided for Speed (PRs per engineer per week), Quality (% of work shipped without incidents), Impact (% time on new capabilities), and Effectiveness (developer experience score)",
+      "evidence": "Here are external benchmarks for the key metrics in the Core 4 framework... We recommend looking at 75th percentile values for comparison initially. Being a top-quartile performer is a solid goal for any development team.",
+      "metrics_mentioned": [
+        "75th percentile benchmarks available",
+        "PR throughput per engineer",
+        "Percentage of work without incidents",
+        "Percentage of time on new capabilities",
+        "Developer experience effectiveness scores"
+      ]
+    },
+    {
+      "topic": "ROI Quantification of Developer Experience",
+      "details": "Research shows improving developer experience by one point saves 13 minutes per week per developer, with specific calculations for team-level impact",
+      "evidence": "Improving the Effectiveness score (DXI) by one point translates to saving 13 minutes per week per developer, equivalent to 10 hours annually. With this org's 150 engineers, improving the score by one point results in about 33 hours saved per week.",
+      "metrics_mentioned": [
+        "13 minutes saved per week per developer per DXI point",
+        "10 hours annually per developer",
+        "33 hours saved per week for 150 engineers",
+        "$9,600 weekly salary equivalent",
+        "$500,000 annual savings potential"
+      ]
+    },
+    {
+      "topic": "PR Cycle Time Impact",
+      "details": "Case study showing 25% reduction target in PR cycle time leading to over 1,000 hours of saved waiting time per week for a 150-developer organization",
+      "evidence": "PR cycle time (the time from opening a PR to merging it) was about four hours. The time to first review was about 60 minutes. Reducing these times by 25% would eliminate over 1,000 hours of waiting time per week (150 devs * 5.4 PRs * 1.25 hours).",
+      "metrics_mentioned": [
+        "4 hours PR cycle time",
+        "60 minutes time to first review",
+        "25% reduction target",
+        "1,000+ hours saved per week",
+        "5.4 PRs per developer",
+        "$120,000 weekly cost of waiting time"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Engineering leaders should involve teams in decision-making processes and encourage them to triage their own productivity data",
+      "context": "Best practices for implementing productivity measurement frameworks",
+      "evidence": "Remember that your teams use these systems every day and know what needs to change. Involve them in the decision-making processes, and encourage teams to triage their own data.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Anonymous survey responses are critical for preserving trust when measuring developer productivity",
+      "context": "Data collection best practices for productivity measurement",
+      "evidence": "Important: responses must be anonymous to preserve trust, and this survey is designed for people who write code as part of their job.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Focus engineering teams on one project or priority at a time to maximize deep work effectiveness",
+      "context": "Managing engineering team focus and productivity",
+      "evidence": "Prioritize. Plan for engineers to focus on one project or priority at a time. 'Never half-ass two things. Whole-ass one thing.'",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Quarterly Velocity Assessment Rhythm",
+      "description": "Establish regular cadence of measuring Core 4 metrics quarterly to track progress and make data-informed decisions about productivity investments",
+      "evidence": "Once you've got a baseline, you can start to regularly re-run this survey to track your progress. We recommend a quarterly cadence to begin with.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Productivity Investment Justification Process",
+      "description": "Use quantified ROI calculations to compare efficiency projects with feature work, making productivity investments compete on equal footing with product features",
+      "evidence": "Instead of presenting these CI and release improvement projects as 'tech debt repayment' or 'workflow improvements' without clear goals and outcomes, you can use Core 4 to directly link efficiency projects back to core business impact metrics.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Cross-Functional Velocity Alignment",
+      "description": "Create shared language and metrics between product and engineering teams to align on what 'moving faster' means and avoid competing priorities",
+      "evidence": "Product and engineering want the same thing—to get more value to customers, faster—and should be moving in the same direction. But teams might not have the tools or common language to talk about tradeoffs and get on the same page.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Balanced Metric System Design",
+      "description": "Metrics should be designed to hold each other in tension rather than being optimized individually, preventing gaming and ensuring holistic improvement",
+      "evidence": "The four dimensions of Core 4 are designed to hold each other in tension: we don't want to increase speed at the expense of developer experience, or spend more time on new features while quality takes a nosedive."
+    },
+    {
+      "principle": "Qualitative and Quantitative Balance",
+      "description": "Combine quantitative measurements that show what is happening with qualitative insights that explain why, as understanding the 'why' is essential for making changes",
+      "evidence": "Another important design principle is that Core 4 balances qualitative and quantitative measurements. Quantitative measurements provide insight into what is happening, but qualitative insights tell us why. Ultimately, we need to understand the 'why' of a team's behavior in order to change it."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "PR throughput (pull requests per engineer) can be a valuable productivity metric when used properly as a system health metric alongside other metrics, despite being controversial",
+    "The Impact dimension metric (percentage of time on new capabilities) is unique in that more is not always better - too little maintenance hurts quality, but too much maintenance stifles innovation",
+    "Individual speed improvements can actually slow down overall organizational velocity when teams lack alignment on priorities and direction"
+  ],
+  "actionable_takeaways": [
+    "Send the Core 4 baseline survey template to your development team to establish current velocity metrics",
+    "Calculate your team's Core 4 scores using the provided formulas and compare against the 75th percentile benchmarks",
+    "Use the ROI calculation framework to quantify the business impact of developer experience improvements in terms of saved time and money",
+    "Implement no-meeting days or blocks to give developers dedicated deep work time",
+    "Audit and reduce recurring meetings that may be fragmenting developer focus time",
+    "Invest in build and test optimization with caching, parallelization, and improved test efficiency",
+    "Establish quarterly measurement cadence for Core 4 metrics to track progress over time",
+    "Share the Core 4 framework slide deck with leadership team to align on velocity measurement approach"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Core 4 baseline survey template",
+      "context": "Google Sheets template provided by Laura Tacho for collecting initial Core 4 metrics from development teams"
+    },
+    {
+      "title": "Core 4 presentation slide deck",
+      "context": "Summary slide deck about Core 4 framework design and usage for sharing with leadership teams"
+    },
+    {
+      "title": "Full benchmarking data from DX",
+      "context": "Comprehensive benchmark data including segments by company size, sector, and mobile engineers for Core 4 metrics comparison"
+    },
+    {
+      "title": "Laura Tacho's developer productivity metrics course",
+      "context": "Course that has taught over 1,000 tech leaders about measuring and improving developer productivity"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__introducing-core-4-the-best-way-to-measure-_858097ee",
+    "input_tokens": 6706,
+    "output_tokens": 3290,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

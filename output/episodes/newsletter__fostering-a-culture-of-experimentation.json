@@ -1,0 +1,150 @@
+{
+  "episode_title": "Fostering a culture of experimentation",
+  "episode_date": "2020-09-22",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Former Airbnb data scientists and product managers",
+    "expertise_areas": [
+      "data science",
+      "experimentation",
+      "product management",
+      "growth"
+    ],
+    "background": "Collection of insights from Riley Newman (Airbnb's 10th employee and early data scientist), Lindsay Pettingill (early data scientist), Rebecca Rosenfelt (early PM and DS), and other Airbnb veterans who built the company's experimentation culture"
+  },
+  "core_topics": [
+    "Building experimentation culture",
+    "Data science team organization",
+    "North-star metrics alignment",
+    "Experimentation tooling and infrastructure",
+    "Data-driven decision making",
+    "Embedding data scientists in product teams",
+    "Humanizing data for organizational buy-in"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Five Pillars of Experimentation Culture",
+      "description": "A framework for building strong experimentation culture consisting of: 1) Hiring data-minded people early, 2) Aligning around measurable north-star metric, 3) Embedding data scientists into teams, 4) Humanizing the data, 5) Building trusted experimentation tooling",
+      "application": "Companies should implement these five elements progressively to shift from opinion-based to fact-based decision making",
+      "evidence": "Whether your company is just starting out, or you're attempting to shift the culture of your existing organization, below are the five biggest things Airbnb got right in fostering a culture of experimentation",
+      "source_attribution": "Lenny Rachitsky synthesizing Airbnb's approach"
+    },
+    {
+      "name": "Data as Voice of Customers",
+      "description": "Framing data and experiments as the scalable way to hear from your community rather than cold, dehumanizing metrics",
+      "application": "Position data as customer feedback at scale to help non-data teams embrace experimentation",
+      "evidence": "We made a real effort to characterize data in a human light. I liked to frame data as the voice of our customers... Data is what allows you to hear from your community at scale.",
+      "source_attribution": "Riley Newman"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Intuitive user experience features can hurt key metrics when they lead users to suboptimal choices",
+      "reasoning": "Sort by price seems obviously good → But testing showed conversion plummeted → Because users focused on low-rated, unresponsive hosts → Leading to bad experiences and churn",
+      "context": "Airbnb's decision not to add a 'sort by price' filter despite seeming user-friendly",
+      "evidence": "It feels like an obvious user-experience win: let people sort any way they want! Well, it turns out every time a team attempted to add this feature, conversion plummeted. Why? Because travelers unknowingly end up focusing on listings that are unlikely to work out",
+      "applicability": "Marketplace and platform products where user choices affect match quality"
+    },
+    {
+      "insight": "A single quantifiable north-star metric enables experimentation culture by creating clear accountability",
+      "reasoning": "Without shared metrics → Teams optimize different things → Can't compare project impact → No clear prioritization → With north-star → Clear accountability → Need to understand what works → Embrace experiments",
+      "context": "Airbnb's shift from task-based OKRs to 'nights booked' as north-star",
+      "evidence": "Leaders were suddenly held accountable to measurable results that weren't as obvious for how to hit relative to simply completing tasks. They needed to know why some things worked and others didn't, so they began embracing experiments and analysis.",
+      "applicability": "Companies transitioning from output-based to outcome-based measurement"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "North-star metric alignment for experimentation",
+      "details": "Airbnb aligned around 'nights booked' as single quantifiable north-star, replacing task-based OKRs with measurable outcomes that required understanding what worked",
+      "evidence": "The CFO was experiencing a similar version of this problem, so we came up with the idea of establishing a north star metric: nights booked. We would use this as a common denominator for projects so we could align on where to prioritize investment.",
+      "metrics_mentioned": [
+        "nights booked"
+      ]
+    },
+    {
+      "topic": "Data science team scaling model",
+      "details": "Started with centralized model, transitioned to embedded DS in product teams at ~25 people, maintained central processes and tooling",
+      "evidence": "Initially, the Airbnb DS team was centralized and supported ad-hoc initiatives that needed data support. This worked well for a while, but once the DS team got big enough (~25 people), the model transitioned — data scientist began being embedded within product teams.",
+      "metrics_mentioned": [
+        "25 data scientists",
+        "200 data scientists and engineers",
+        "10th employee"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Hire data-focused people early to establish cultural foundation and relationships",
+      "context": "Riley Newman as Airbnb's 10th employee building relationships with future leaders",
+      "evidence": "As an early employee, I was able to build relationships with the people that would go on to lead all sides of Airbnb... This had long term implications for the culture of data at Airbnb. It fostered trust in data as a strategic asset",
+      "level": "founder"
+    },
+    {
+      "lesson": "Embedded data scientists should be partners in roadmap planning, not just consultants",
+      "context": "Transitioning from centralized to embedded data science model",
+      "evidence": "Data scientists were not just 'consulted' on product, but data itself became critical to decision-making. Data scientists sat next to PMs and along with the engineers and designers were a critical voice in roadmap planning.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Progressive data science organization model",
+      "description": "Start centralized for focus and standards, then embed in teams for partnership, while maintaining central processes and tooling for consistency",
+      "evidence": "Initially, the Airbnb DS team was centralized... once the DS team got big enough (~25 people), the model transitioned — data scientist began being embedded within product teams... The solution was to bring together data people from around an organization to centralize processes, tooling, and learnings",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Experiment roundup culture building",
+      "description": "Regular team sessions where members present experiments, audience votes on winners, creating humility about intuitive vs. actual results",
+      "evidence": "The growth team had one tradition where we did a roundup of experiment results across the team. Someone would get up and explain the experiment setup... and the audience would vote on which variant won. It shocked everyone that so often, the intuitive variant was not the winner.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Build simple experimentation tooling first, then evolve based on needs",
+      "description": "Don't overinvest in complex tooling early when systems are in flux, but ensure rapid access to experiment results",
+      "evidence": "When systems are still in flux, you don't want to overinvest in tooling that will become outdated immediately... However, it is essential to have a way to rapidly iterate, and that means quick access to experiment results data. So if you need to in the early days, build something simple and scrappy at first"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Not adding obvious UX features like 'sort by price' because they hurt conversion by leading users to poor choices",
+    "Being data-informed rather than data-driven - using data as input rather than blindly following what data says",
+    "Decentralizing data science teams can initially reduce trust and increase errors, requiring careful process centralization"
+  ],
+  "actionable_takeaways": [
+    "Hire a data-focused person early in your company's growth to build cultural foundation",
+    "Establish a single quantifiable north-star metric that teams can optimize experiments against",
+    "Embed data scientists directly into product teams rather than keeping them in a separate consultation model",
+    "Frame data and experiments as 'voice of customers at scale' to reduce resistance from other functions",
+    "Build simple experimentation tooling first, focus on quick access to results rather than complex features",
+    "Create regular experiment review sessions where teams share results and learnings",
+    "Invest in data infrastructure and single source of truth before scaling experimentation"
+  ],
+  "recommended_resources": [
+    {
+      "title": "4 Principles for Making Experimentation Count by Lindsay Pettingill",
+      "context": "Further reading on experimentation principles from Airbnb"
+    },
+    {
+      "title": "At Airbnb, Data Science Belongs Everywhere — Insights from Five Years of Hypergrowth by Riley Newman",
+      "context": "Deep dive into Airbnb's data science organization evolution"
+    },
+    {
+      "title": "An island of truth: practical data advice from Facebook and Airbnb by James Mayfield",
+      "context": "Guidance on building trusted data infrastructure foundations"
+    },
+    {
+      "title": "Experiments at Airbnb by Jan Overgoor",
+      "context": "Technical details of Airbnb's experimentation platform"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__fostering-a-culture-of-experimentation",
+    "input_tokens": 6240,
+    "output_tokens": 2362,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

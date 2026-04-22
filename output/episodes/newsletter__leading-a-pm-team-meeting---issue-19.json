@@ -1,0 +1,116 @@
+{
+  "episode_title": "Leading a PM team meeting - Issue 19",
+  "episode_date": "2020-03-24",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "team leadership",
+      "meeting facilitation",
+      "startup scaling"
+    ],
+    "background": "Former Airbnb growth PM who started a newsletter providing practical advice on product management, growth, and team leadership based on real-world experience"
+  },
+  "core_topics": [
+    "PM team meeting facilitation",
+    "Team alignment and communication",
+    "Meeting cadence optimization",
+    "Agenda management",
+    "Team culture building"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three Goals Framework for PM Team Meetings",
+      "description": "A framework that identifies three primary objectives for PM team meetings: Understanding (keeping everyone informed), Alignment (ensuring team cohesion), and Connection (strengthening relationships)",
+      "application": "Use these three goals as criteria when designing meeting structure and evaluating meeting effectiveness",
+      "evidence": "The three typical goals for this meeting: 1. Understanding: Make sure everyone feels like they know what's going on, inside, and outside the team. 2. Alignment: Make sure everyone on the team is aligned. 3. Connection: Tighten the bonds between everyone on your team.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Five-Step PM Team Meeting Framework",
+      "description": "A systematic approach to running effective PM team meetings with five key principles: validate necessity, clarify goals, optimize frequency, streamline agenda management, and inject fun",
+      "application": "Apply each of the five principles sequentially when establishing or improving PM team meetings",
+      "evidence": "My top five tips for leading effective PM team meetings: 1. Do you even need a PM team meeting? 2. Be crystal clear on the goal 3. Meet often enough, but not too often 4. Make it easy to find, and to add to, the meeting agenda 5. Make it fun",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "PM team meetings become more critical but also more challenging as teams scale from individual contributors to small teams",
+      "reasoning": "As teams grow, coordination complexity increases exponentially. The reader mentions feeling 'slowly out of sync' as they scaled from presumably fewer PMs to four PMs, indicating that informal coordination mechanisms break down at this scale",
+      "context": "Startup scaling from individual PM to small PM team of four people",
+      "evidence": "My startup has recently grown to four PMs and I feel us getting slowly out of sync since so much more is going on now.",
+      "applicability": "Early-stage startups scaling their PM function, teams of 3-8 PMs"
+    },
+    {
+      "insight": "Meeting frequency should be inversely correlated with team size to avoid redundancy",
+      "reasoning": "Larger teams have more complex information sharing needs but also more existing communication channels (like 1:1s), so frequent team meetings become redundant rather than additive",
+      "context": "Determining optimal meeting cadence for PM teams",
+      "evidence": "I'd suggest one to two times a month. The bigger the team, the less frequent. A weekly PM team meeting becomes redundant with your 1:1's.",
+      "applicability": "PM teams of any size, but especially relevant for teams larger than 6-8 people"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Always validate the necessity of recurring meetings before establishing them",
+      "context": "Many teams create meetings out of habit or perceived best practice rather than solving a specific problem",
+      "evidence": "Don't do this meeting just to do it. Make certain that adding (or continuing this meeting) is consistently worth everyone's time. What problem are you trying to solve? Actually write this out.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Explicit goal-setting and regular check-ins are essential for meeting effectiveness",
+      "context": "Meetings often drift from their original purpose without deliberate goal management",
+      "evidence": "Again, it's important that you have a clear goal for this meeting, and that you regularly check-in with yourself and your teammates on how you're doing.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Shared Agenda Documentation",
+      "description": "Create accessible, collaborative agenda documents that team members can contribute to throughout the week, linked directly in meeting invites",
+      "evidence": "Put the agenda for each meeting into a shared Google doc (or whatever document platform you prefer), and link to it in the invite. As new items come up throughout the week, add to this doc.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Scaled Agenda Management",
+      "description": "For small teams, allow direct agenda contribution; for larger teams, designate specific agenda owners to manage complexity",
+      "evidence": "If you're a small team, I would suggest letting anyone on the team directly add items to the agenda doc. If you're a large team (e.g bigger than say a dozen people), have someone be the point person for each meeting's agenda.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Balance structure with humanity in team meetings",
+      "description": "While maintaining clear agendas and goals, deliberately inject lightheartedness and personal connection to prevent meetings from becoming overly transactional",
+      "evidence": "PM team meetings tend to get super serious. Find ways to add a bit of joy and lightheartedness to the meetings."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Weekly PM team meetings are redundant with 1:1s and should be avoided",
+    "Meeting frequency should decrease as team size increases (opposite of what many assume)",
+    "No laptops allowed in PM team meetings"
+  ],
+  "actionable_takeaways": [
+    "Write out the specific problem your PM team meeting is trying to solve before scheduling it",
+    "Create a shared Google doc for meeting agendas and link it in the meeting invite",
+    "Implement a 'no laptops' policy for PM team meetings",
+    "Schedule PM team meetings 1-2 times per month maximum",
+    "Add one fun element to each meeting (sharing personal updates, guest speakers, book club, etc.)",
+    "Use the three-goal framework to evaluate if your meetings are achieving Understanding, Alignment, and Connection"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Rotterdam Philharmonic Orchestra adapting to new reality",
+      "context": "Recommended by Lenny as inspiration during turbulent times, with a warning that 'you may tear up'"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__leading-a-pm-team-meeting---issue-19",
+    "input_tokens": 2712,
+    "output_tokens": 1710,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

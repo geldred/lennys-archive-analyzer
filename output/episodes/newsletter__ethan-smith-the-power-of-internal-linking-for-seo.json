@@ -1,0 +1,146 @@
+{
+  "episode_title": "The power of internal linking for SEO",
+  "episode_date": "2024-08-06",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Ethan Smith",
+    "role": "Co-founder of Graphite, SEO expert",
+    "expertise_areas": [
+      "SEO",
+      "programmatic SEO",
+      "content strategy",
+      "growth design",
+      "internal linking"
+    ],
+    "background": "SEO guru who has worked with hugely successful companies like MasterClass, Medium, and Upwork. Co-founded Graphite, a boutique growth agency specializing in programmatic SEO, content strategy, and growth design."
+  },
+  "core_topics": [
+    "Internal linking strategy",
+    "SEO fundamentals and types",
+    "Technical vs editorial SEO",
+    "Link equity distribution",
+    "Site auditing and optimization",
+    "AI vs human-generated content",
+    "Search engine crawling and indexing"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "The Three Types of SEO Framework",
+      "description": "SEO is divided into three main categories: Programmatic SEO (automated page generation), Editorial SEO (manually written content), and Technical SEO (site infrastructure and architecture)",
+      "application": "Use this framework to categorize and prioritize SEO efforts based on resources and goals",
+      "evidence": "There are three main types of SEO: Programmatic SEO. The production of product pages, landing pages, and other web pages automatically generated from a database of information. Editorial SEO. Articles, guides, and other content generated manually (written by a person) instead of automatically. Technical SEO. A website's infrastructure, including site architecture, internal link architecture, category pages, tags, redirects, and page speed.",
+      "source_attribution": "Ethan Smith"
+    },
+    {
+      "name": "Crawl Points and Link Proximity Model",
+      "description": "High-authority pages act as 'crawl points' where Google enters your site, and a page's proximity to these crawl points influences its share of link equity",
+      "application": "Identify your best-performing pages as crawl points and ensure important content has the shortest path from these entry points",
+      "evidence": "These high-authority and popular pages, called 'crawl points,' are locations where Google enters your site. And a page's proximity to a crawl point influences its share of the link juice. 'You want the shortest path from a crawl point,' says Ethan.",
+      "source_attribution": "Ethan Smith"
+    },
+    {
+      "name": "4-Step Internal Linking Strategy",
+      "description": "A systematic approach: 1) Perform site audit, 2) Identify best-performing pages, 3) Identify related content, 4) Link related content to best-performing pages",
+      "application": "Follow this sequence to build a comprehensive internal linking strategy that distributes link equity effectively",
+      "evidence": "Here are the four steps Ethan recommends to build your internal linking strategy: 1. Perform a site audit... 2. Identify your best-performing pages... 3. Identify related content... 4. Link related content to the best-performing pages.",
+      "source_attribution": "Ethan Smith"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Internal linking is the most underutilized SEO lever with immediate impact potential",
+      "reasoning": "Over 90% of websites don't properly utilize internal linking, yet it's essential for search engine crawling and indexing. Poor link spread creates significant missed opportunities that can be fixed for quick wins.",
+      "context": "Companies struggling with SEO performance and looking for high-impact, low-effort improvements",
+      "evidence": "Consistently, we'll see [that] if you don't have good link spread, fixing it has significant opportunity. Of anything that I can recommend to companies, as the quick win, the thing to do at the start, it's this.",
+      "applicability": "Any website with existing content looking to improve SEO performance, especially content-heavy sites"
+    },
+    {
+      "insight": "Editorial SEO is becoming more effective than programmatic SEO for driving traffic",
+      "reasoning": "Human-written content provides better quality, accuracy, and relevance that search engines increasingly prioritize over automated content generation",
+      "context": "The evolving landscape of search engine algorithms and content quality expectations",
+      "evidence": "The way that you grow is with programmatic and with editorial SEO. And I think editorial SEO, and by that I mean articles and content, manually written content, is underappreciated.",
+      "applicability": "Companies with content marketing strategies and those choosing between automated vs manual content creation"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Internal linking volume recommendations",
+      "details": "Each page should have at least 5-10 internal links to maximize SEO benefit and link equity distribution",
+      "evidence": "Use internal links to connect pages — the more, the better. (Ethan recommends at least 5–10 links per page.)",
+      "metrics_mentioned": [
+        "5-10 internal links per page",
+        "90% of websites don't properly utilize internal linking"
+      ]
+    },
+    {
+      "topic": "Site audit methodology",
+      "details": "Use tools like Screaming Frog to crawl sites and identify total internal links, broken links, and performance metrics for optimization prioritization",
+      "evidence": "Using a program like Screaming Frog, crawl your site to pull data for an internal link audit. You'll learn the total number of internal links, find any broken links that take visitors to an error page, and gain performance metrics that show you which pages are most in need of improvement.",
+      "metrics_mentioned": [
+        "total number of internal links",
+        "broken links",
+        "performance metrics"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on high-impact, underutilized tactics rather than complex solutions",
+      "context": "Ethan's experience optimizing SEO for major companies and identifying the most effective levers",
+      "evidence": "Of anything that I can recommend to companies, as the quick win, the thing to do at the start, it's this.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "SEO as a Growth Engine",
+      "description": "Successful companies like MasterClass, Medium, and Upwork leverage SEO as a significant growth driver by increasing organic visibility and funnel entry",
+      "evidence": "They're hugely successful companies that knew search engines like Google and Bing could play a significant role in their growth — and they all turned to search engine optimization (SEO) guru Ethan Smith to make it happen.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Use descriptive anchor text for internal links",
+      "description": "Anchor text should be relevant and descriptive of the content it links to, helping both users and search engines understand the connection",
+      "evidence": "Just be sure to use descriptive anchor text that's relevant to the content it's linked to."
+    },
+    {
+      "principle": "Contextual links are more valuable than navigational links",
+      "description": "Links within content body are more valuable for SEO than menu/sidebar links because they provide context and drive deeper engagement",
+      "evidence": "These links are more valuable for SEO because they connect pages and deepen context."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Editorial SEO is more effective than programmatic SEO for driving traffic",
+    "AI should not be used for actual content writing, only for workflow preparation",
+    "Over 90% of websites are missing out on internal linking opportunities",
+    "Internal linking is more impactful than most other SEO tactics as a quick win"
+  ],
+  "actionable_takeaways": [
+    "Perform a site audit using Screaming Frog to identify internal linking opportunities",
+    "Add 5-10 internal links to each page on your website",
+    "Identify your best-performing pages and use them as crawl points",
+    "Link related content to your highest-traffic pages to distribute link equity",
+    "Use descriptive anchor text that accurately describes the linked content",
+    "Focus on contextual links within content rather than just navigational links",
+    "Avoid using AI for actual content writing, but leverage it for research and structure",
+    "Prioritize fixing broken internal links that lead to error pages"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Screaming Frog",
+      "context": "Recommended by Ethan Smith for crawling sites and performing internal link audits to identify optimization opportunities"
+    },
+    {
+      "title": "Graphite",
+      "context": "Ethan Smith's boutique growth agency specializing in programmatic SEO, content strategy, and growth design"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__ethan-smith-the-power-of-internal-linking-for-seo",
+    "input_tokens": 3386,
+    "output_tokens": 2161,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

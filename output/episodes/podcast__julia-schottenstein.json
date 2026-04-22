@@ -1,0 +1,192 @@
+{
+  "episode_title": "M&A, competition, pricing, and investing | Julia Schottenstein (dbt Labs)",
+  "episode_date": "2023-07-13",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Julia Schottenstein",
+    "role": "Product leader at dbt Labs, leading dbt Cloud product",
+    "expertise_areas": [
+      "M&A",
+      "Product Management",
+      "Venture Capital",
+      "Pricing Strategy",
+      "Open Source",
+      "Data Infrastructure"
+    ],
+    "background": "Former professional investor at NEA focused on early-stage startups for technical audiences. Transitioned from VC to product management at dbt Labs after trying to invest in the company. Co-hosts Analytics Engineering Podcast and led the acquisition of Transform by dbt Labs."
+  },
+  "core_topics": [
+    "M&A strategy and execution",
+    "Transition from VC to product management",
+    "Open source vs proprietary product decisions",
+    "Pricing strategy and willingness to pay research",
+    "Competition and market positioning",
+    "Early-stage company evaluation criteria",
+    "Community-driven product development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Four Pillars of Early-Stage Company Evaluation",
+      "description": "Framework for evaluating early-stage companies based on people, market, product, and distribution",
+      "application": "Used for both investment decisions and career decisions about which companies to join",
+      "evidence": "So there are four things that I care about when I'm looking at really early stage companies and it's people, market, product and distribution.",
+      "source_attribution": "Julia Schottenstein"
+    },
+    {
+      "name": "M&A Pain Infliction Strategy",
+      "description": "Strategy to get noticed by potential acquirers by creating competitive pressure in areas where you have advantage while maintaining friendly relationships",
+      "application": "Figure out your competitive advantage area and inflict pain on potential buyers to make them notice you, but do it in a friendly, open way",
+      "evidence": "I would figure out the area that you bring a competitive advantage. And I would inflict pain on that potential buyer. Make it impossible for them to not notice you because that's when they're going to have their ears perk up and say, 'Well, what's going on with this company?'",
+      "source_attribution": "Julia Schottenstein"
+    },
+    {
+      "name": "Competition Philosophy: Three Pillars",
+      "description": "Framework for thinking about competition: hold true to vision, grow the pie, lean into strengths",
+      "application": "Used to guide competitive strategy and partnership decisions",
+      "evidence": "We really have three pillars when it comes to competition. So the first is hold true to our vision... The second philosophy we have is really a grow the pie philosophy... And then the last one is we want to lean into our strengths.",
+      "source_attribution": "dbt Labs (Nick Handel)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Open source core with proprietary value-add layers creates powerful flywheel effects",
+      "reasoning": "Open source reduces friction for adoption → more users across diverse use cases → attracts ecosystem partners → creates network effects → enables horizontal scaling",
+      "context": "Building developer tools and infrastructure products that need wide adoption",
+      "evidence": "dbt is really easy to get started with at your company with reduced friction... As our company grows, we get to invest back into our community and our product and the flywheel begins to spin faster.",
+      "applicability": "Developer tools, infrastructure, and horizontal platforms"
+    },
+    {
+      "insight": "Manual consulting work before building product creates deep understanding of real pain points",
+      "reasoning": "Direct exposure to customer problems → understanding friction points → building solutions into product → more mature product experience",
+      "context": "Early-stage product development and achieving product-market fit",
+      "evidence": "dbt Labs started as Fishtown Analytics, a consulting firm... whenever they encountered paper cuts or friction or the workflow was taking longer than they expected, they would build that into dbt.",
+      "applicability": "B2B products, especially in complex technical domains"
+    },
+    {
+      "insight": "Value creation over value capture drives long-term success",
+      "reasoning": "Focusing on customer value first → strong customer relationships → sustainable pricing power → market leadership",
+      "context": "Pricing strategy and competitive positioning",
+      "evidence": "When we talk about what is the value of dbt Labs to our customers, they often talk about how it's either 20 to 35% as valuable as what they spend on their cloud data warehouse. But what we charge our customers is a very small fraction of that 20 to 35% and that's by design.",
+      "applicability": "Platform products and ecosystem plays"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Open source adoption metrics as leading indicators",
+      "details": "Track weekly active companies using open source version as proxy for market penetration and conversion potential",
+      "evidence": "we have 20,000 companies using dbt every single week",
+      "metrics_mentioned": [
+        "20,000 weekly active companies",
+        "8,000 companies using scheduler",
+        "10 million runs per month"
+      ]
+    },
+    {
+      "topic": "Conversion rate and churn tracking during pricing changes",
+      "details": "Carefully monitor conversion rates and churn rates when implementing pricing changes to understand price elasticity",
+      "evidence": "We track our conversion rates really carefully. We track our turn rates very carefully and I think largely we were happy with the change that we made",
+      "metrics_mentioned": [
+        "conversion rates",
+        "churn rates"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "T-shaped generalist skills make product managers more effective within organizations",
+      "context": "Transitioning from VC to product management and reflecting on what makes PMs successful",
+      "evidence": "I really think my special T or my superpower is that I'm a T-shaped generalist... it's precisely because I've had a diverse background that makes me more effective when I'm trying to get things done within the organization.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Investing in your network as a PM is underrated but highly valuable",
+      "context": "Learning from experience as a VC and applying it to product management",
+      "evidence": "I still spend a lot of time investing in my network and I think it's an underrated way for a PM to spend their time... I ask them questions, how did you navigate open source? How did you navigate pricing?",
+      "level": "manager"
+    },
+    {
+      "lesson": "Create memorable moments for your team to build shared understanding",
+      "context": "Teaching a complex algorithm to an engineering team during a product redesign",
+      "evidence": "I showed up to a team offsite with a spool of rope and sticky notes... it was a way that you couldn't leave that exercise without knowing exactly what was going on because everyone had a role to play.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Consulting-to-Product Evolution",
+      "description": "Starting as a consulting firm to understand customer problems deeply before building a product",
+      "evidence": "dbt Labs started as Fishtown Analytics, a consulting firm... they worked really, really closely and hands-on with all of their consulting partners to get the pain point and really solve firsthand challenges",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Community-Driven Development",
+      "description": "Having a significant percentage of employees actively use and contribute to the product creates authentic feedback loops",
+      "evidence": "at dbt Labs we have over 30% of our employee headcount has contributed to our data transformation workflow... across every discipline",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Open Source Ecosystem Strategy",
+      "description": "Using open source core to drive adoption while building proprietary features for enterprise value capture",
+      "evidence": "We think about dbt open source. It's really the guts of the data transformation... on the cloud side we build proprietary software that supercharges the development life cycle",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Worse is Better - Ship Early and Iterate",
+      "description": "Prioritize shipping functional solutions over perfect ones to enable learning from real usage",
+      "evidence": "worse is better and tech debt is a champagne problem... perfect doesn't exist and you should instead go with good enough because when you ship, that's the moment when you get to learn a lot from your users"
+    },
+    {
+      "principle": "Single-Threading for Team Focus",
+      "description": "Focusing teams on fewer initiatives with clear single missions improves execution",
+      "evidence": "Do fewer things and try to single thread the team as much as possible... One mission. Yeah. We're all working rowing in the same direction."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Inflict competitive pain on potential acquirers while maintaining friendly relationships",
+    "Be transparent about being in a 'Hail Mary' M&A situation rather than trying to hide desperation",
+    "Tech debt is a champagne problem - you're lucky to have it because it means people are using your product",
+    "Most VC investments don't return money and that's expected - founders shouldn't feel guilty about outcomes"
+  ],
+  "actionable_takeaways": [
+    "Use corp dev teams to get introductions to product sponsors at potential acquirer companies",
+    "Talk to dozens of customers about pricing using relative value questions rather than direct willingness to pay",
+    "Build a network of operators at companies ahead of you and regularly ask them tactical questions",
+    "Have your whole team actively use your own product to create authentic feedback loops",
+    "Start M&A relationship building early when you don't need it, not when you're desperate",
+    "When evaluating early-stage companies, score them on people, market, product, and distribution"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Range by David Epstein",
+      "context": "Recommended by Julia for understanding generalist strengths"
+    },
+    {
+      "title": "Quiet by Susan Cain",
+      "context": "Recommended by Julia for learning about introvert strengths"
+    },
+    {
+      "title": "Pricing Innovation by Madhavan Ramanujam",
+      "context": "Referenced for pricing strategy principles"
+    },
+    {
+      "title": "Gödel, Escher, Bach",
+      "context": "Inspired Julia's creative team exercise with rope and sticky notes for algorithm teaching"
+    },
+    {
+      "title": "In Depth podcast by First Round",
+      "context": "Julia's recommendation for learning from operators"
+    },
+    {
+      "title": "Logan Bartlett Show",
+      "context": "Julia's recommendation for tech industry trends"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__julia-schottenstein",
+    "input_tokens": 15170,
+    "output_tokens": 2662,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

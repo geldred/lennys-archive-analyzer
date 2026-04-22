@@ -1,0 +1,152 @@
+{
+  "episode_title": "Expanding your business internationally",
+  "episode_date": "2020-02-04",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Christopher Cederskog and Georg Bauser, former Airbnb international expansion leaders, now run expansion-partner.com",
+    "expertise_areas": [
+      "international expansion",
+      "marketplace business models",
+      "European market development",
+      "business strategy"
+    ],
+    "background": "Former Airbnb colleagues who built the European Airbnb business from scratch during the company's international expansion and battle with Wimdu. Now run a business that helps companies with international expansion."
+  },
+  "core_topics": [
+    "International expansion strategy",
+    "Market selection and prioritization",
+    "Business model adaptation for international markets",
+    "Product localization and globalization",
+    "Distribution strategy for new markets",
+    "Organizational structure for international operations",
+    "Marketplace liquidity building"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Four-Part International Expansion Framework",
+      "description": "A framework for executing international expansion organized into four categories: Business Model, Product, Distribution, and Organization, sorted from most challenging to least challenging",
+      "application": "Answer questions in each category to understand requirements before expanding, helping to itemize and prioritize the work needed",
+      "evidence": "We like to follow a four-part framework that we've developed over the years. For each category below, answer each question to help you understand what you'll need to have in place before you begin expanding. This list is sorted from most challenging to least challenging",
+      "source_attribution": "Christopher Cederskog and Georg Bauser"
+    },
+    {
+      "name": "Divide and Conquer Liquidity Cycle",
+      "description": "A tactical approach for achieving marketplace liquidity: Constrain geography, achieve liquidity, then review geography (split or move to new areas)",
+      "application": "Start with one city/region, achieve a clear liquidity threshold (like $10k GMV over 30 days), then either split into subregions or expand to new cities",
+      "evidence": "One of our favorite tactics is a divide and conquer cycle: Constrain geo, achieve liquidity, review geo (split or move). For example, if you want to launch in the UK, start with London. Achieve liquidity there - in my experience, it's helpful to set a clear definition of liquidity based on GMV over time.",
+      "source_attribution": "Christopher Cederskog and Georg Bauser"
+    },
+    {
+      "name": "Two-List Market Prioritization",
+      "description": "Create two sorted lists of potential markets - short-term based on existing demand/traffic, and long-term based on TAM and execution ease - then merge into single ranked list",
+      "application": "Short-term list considers existing demand/supply, web/app traffic, and local advantages. Long-term list focuses on largest TAM and easiest execution. Merge to create final market priority ranking",
+      "evidence": "Start by making two sorted lists of potential markets: 1. Short-term: Look at your existing demand/supply, web/app traffic, and local product advantages such as ease of language/payment localization. 2. Long-term: Where is the largest TAM, and which regions/countries are easiest to execute in?",
+      "source_attribution": "Christopher Cederskog and Georg Bauser"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "International expansion makes businesses more defensible and creates significant business value beyond just market size",
+      "reasoning": "Beyond the obvious market size benefit, international expansion strengthens network effects (especially for marketplaces), provides competitive defense against international players threatening home markets, improves equity stories for investors, and helps with talent access and morale",
+      "context": "Companies considering whether to expand internationally beyond their home market",
+      "evidence": "International expansion will make your business more defensible, create a lot of business value, and build a truly global brand. It's also fantastic for employee morale and recruiting",
+      "applicability": "Marketplace businesses and companies with network effects, particularly those facing potential international competitive threats"
+    },
+    {
+      "insight": "Strong international competitors can threaten your home market if you don't expand defensively",
+      "reasoning": "International competitors can use their global expansion to raise more growth capital, hire faster, and become serious threats in your home market, as evidenced by HelloFresh vs Blue Apron and Spotify vs US music services",
+      "context": "Competitive dynamics in global markets where domestic players face international threats",
+      "evidence": "If you aren't careful, strong international competitors can threaten your home market — think HelloFresh (German, $4bn market cap) vs. Blue Apron (US, $50m market cap) and Spotify (Swedish, 100m+ paying subscribers) vs. Apple Music, Pandora, Tidal, Rdio",
+      "applicability": "Companies in competitive markets where international players are gaining strength"
+    },
+    {
+      "insight": "International expansion requires restarting your marketplace liquidity muscle with updated tactics",
+      "reasoning": "You need to dust off early growth tactics but adapt them for new technology and market conditions, as some old tactics may no longer work while others may work better now",
+      "context": "Marketplace companies expanding to new geographic markets where they need to rebuild liquidity from scratch",
+      "evidence": "You will need to retrain the organizational 'liquidity muscle': dust off v1 of your old market development playbook, interview early employees and make a list of specific growth tactics that you tried in the early days. Be open to new ideas as technology and markets change",
+      "applicability": "Marketplace businesses expanding internationally that need to recreate supply-demand balance in new markets"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Liquidity definition and measurement for marketplace expansion",
+      "details": "Setting clear liquidity thresholds for international markets, with $10k GMV over rolling 30-day period as a benchmark that works across many different businesses",
+      "evidence": "I've found that $10k in GMV over a rolling 30 day period works well for many different businesses, though yours may differ",
+      "metrics_mentioned": [
+        "$10k GMV",
+        "30-day rolling period",
+        "$4bn market cap (HelloFresh)",
+        "$50m market cap (Blue Apron)",
+        "100m+ paying subscribers (Spotify)"
+      ]
+    },
+    {
+      "topic": "Geographic constraint strategy for marketplace liquidity",
+      "details": "Start with constrained geography to achieve liquidity before expanding, using specific city-by-city approach rather than country-wide launches",
+      "evidence": "One of our favorite tactics is a divide and conquer cycle: Constrain geo, achieve liquidity, review geo (split or move). For example, if you want to launch in the UK, start with London",
+      "metrics_mentioned": [
+        "$10k GMV over 30 days"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "International expansion significantly boosts employee morale and recruiting effectiveness",
+      "context": "Leading teams through international expansion initiatives",
+      "evidence": "It's also fantastic for employee morale and recruiting – when you tell your team about your international expansion plans, one of the first questions you'll hear will be 'Can I go??'",
+      "level": "manager"
+    },
+    {
+      "lesson": "Don't over-invest in long-term processes early in international expansion, but do invest heavily in documentation and knowledge sharing",
+      "context": "Building organizational capabilities for international expansion while managing uncertainty",
+      "evidence": "What works will change over time. Don't over-invest in long-term processes (for now). Do invest heavily in documentation, data gathering, and knowledge sharing",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "International restart organizational structure",
+      "description": "Recognize that international expansion requires restarting marketplace operations in distant geographies with language and cultural barriers, requiring both data analysis and high-touch customer engagement",
+      "evidence": "Remember that you are restarting a marketplace in a far away geography where many team members may not speak the local languages and cultural barriers turn out to be higher than expected. Use data AND do things that don't scale",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Globalization, internationalization, and localization as distinct product requirements",
+      "description": "International expansion requires thinking through how to make products fast everywhere, handle payments globally, and adapt to local market needs",
+      "evidence": "How do we globalize, internationalize, localize? How do we set up our infrastructure to make our product fast everywhere? Payments!"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Start international expansion with extreme geographic constraint (single city) rather than country-wide launches",
+    "Cultural barriers in international expansion are often higher than expected, even for experienced teams",
+    "The top international expansion markets are rarely surprising (UK, Germany, France, China, Canada, Australia)"
+  ],
+  "actionable_takeaways": [
+    "Create two sorted lists of potential international markets (short-term based on existing demand, long-term based on TAM)",
+    "Use the four-part framework: assess Business Model changes, Product localization needs, Distribution strategy, and Organizational requirements",
+    "Start with one city in your target country rather than launching country-wide",
+    "Set a clear liquidity definition (like $10k GMV over 30 days) before expanding further",
+    "Interview early employees to document your original growth tactics before international expansion",
+    "Use both data analysis and high-touch customer engagement ('do things that don't scale') in new markets",
+    "Invest heavily in documentation, data gathering, and knowledge sharing rather than long-term processes initially"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Lenny's blog post on kickstarting marketplaces",
+      "context": "Recommended as a good starting point for liquidity tactics that others have used in marketplace development"
+    },
+    {
+      "title": "expansion-partner.com",
+      "context": "Chris and Georg's business that helps companies through international expansion process, available for direct consultation"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__this-week-12-expanding-your-business-internationally",
+    "input_tokens": 3813,
+    "output_tokens": 2471,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

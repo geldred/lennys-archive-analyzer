@@ -1,0 +1,168 @@
+{
+  "episode_title": "How to get promoted",
+  "episode_date": "2022-02-01",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "career development",
+      "growth",
+      "engineering leadership"
+    ],
+    "background": "16-year career spanning engineering (intern to head of engineering) and product management (junior PM to manager of PMs), with experience getting promoted roughly nine times across different roles"
+  },
+  "core_topics": [
+    "Career advancement strategies",
+    "Promotion frameworks",
+    "Performance management",
+    "Leadership development",
+    "Impact-driven work",
+    "Scope expansion",
+    "Gap analysis and skill development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Seven-Strategy Promotion Framework",
+      "description": "A systematic approach to getting promoted consisting of seven key strategies: deliver more impact, take on more scope, demonstrate gap closure, find an influential champion, pay attention to promotion patterns, ask for it, or quit and go elsewhere",
+      "application": "Use all strategies in combination, with consistent great work as the foundation, to significantly increase promotion chances",
+      "evidence": "I've found seven strategies for significantly increasing your chances of getting a promotion, no matter your role",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Gap Identification and Action Planning Process",
+      "description": "A structured 5-step process to identify and address skill gaps that prevent promotion: identify 2-3 key gaps with manager, create 3-10 concrete actions, align on action plan spreadsheet, schedule monthly career coaching sessions, and maintain ongoing focus",
+      "application": "Implement as a systematic career development process between performance review cycles",
+      "evidence": "Put together 3-10 concrete actions you (and your manager) can take over the next six months to improve at these skills/behaviors/attributes. Align on this list with your manager and put them into an action plan spreadsheet",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Potential Before Performance Principle",
+      "description": "The concept that promotions are based on demonstrating ability to handle the next level, not just excelling at the current level",
+      "application": "Take on responsibilities and scope that match the role you want before getting promoted to it",
+      "evidence": "People don't get promoted for doing their jobs really well. They get promoted by demonstrating their potential to do more",
+      "source_attribution": "Tara Jaye Frank"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Impact delivery is the most fundamental requirement for promotion, often more important than process or politics",
+      "reasoning": "Companies desperately want to give more responsibility to people who deliver results → If you aren't getting promoted, you usually aren't seen as someone who can consistently deliver significant impact → Therefore, consistent impact delivery is the primary driver of promotion decisions",
+      "context": "Addressing why someone might be stuck at the same level for years",
+      "evidence": "If you aren't getting promoted, it usually means you aren't seen as someone who can consistently deliver significant impact",
+      "applicability": "All roles and levels, but particularly important for individual contributors seeking management roles"
+    },
+    {
+      "insight": "Scope expansion demonstrates readiness for promotion more effectively than perfect execution at current level",
+      "reasoning": "Promotions require demonstrating capability for the next level → The best way to show capability is by actually doing work at that level → Taking on expanded scope provides concrete evidence of readiness",
+      "context": "How to demonstrate promotion readiness when stuck at current level",
+      "evidence": "there's no better way to demonstrate that you can take on more responsibility than by taking on more responsibility. Like they say: do the job you want",
+      "applicability": "Most effective for mid-level to senior transitions, particularly in product and engineering roles"
+    },
+    {
+      "insight": "Company-specific promotion patterns matter more than generic career advice",
+      "reasoning": "Every company prioritizes different skills and behaviors → Generic career ladders don't capture these nuances → Observing actual promotion patterns reveals what the company truly values",
+      "context": "Why following standard career advice might not work at your specific company",
+      "evidence": "There's a reason no two company career ladders are alike. Explicitly or implicitly, every company prioritizes different skills and behaviors. If you pay attention to who gets promoted, you can start to see what actually matters at your company",
+      "applicability": "All companies and roles, particularly important in scaling organizations with evolving priorities"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Impact measurement for promotions",
+      "details": "Six specific ways to deliver measurable impact: contribute to hitting ambitious business growth goals, lead important project launches, work on high-visibility projects, save company money, improve operational efficiency, move to teams working on critical work",
+      "evidence": "There are many ways you can deliver more impact: 1. Contribute to hitting more ambitious goals that directly map to business growth 2. Lead and successfully launch an important project 3. Work on higher-visibility, more important, projects 4. Save the company a lot of money 5. Help the company run significantly more efficiently 6. Move to a team that's working on more critical work",
+      "metrics_mentioned": [
+        "business growth goals",
+        "cost savings",
+        "efficiency improvements"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Patience and readiness are crucial - being promoted too early can lead to failure",
+      "context": "Warning against over-fixating on promotions without developing necessary capabilities",
+      "evidence": "One of the most common ways to crash and burn at a company is to be put in a role you aren't ready for",
+      "level": "general"
+    },
+    {
+      "lesson": "Treat your manager as a partner in promotion, not a gatekeeper",
+      "context": "How to build a productive relationship with your manager around career development",
+      "evidence": "Treat your manager as a partner, not a gatekeeper",
+      "level": "IC"
+    },
+    {
+      "lesson": "Having an influential champion can be the most powerful factor in promotion decisions",
+      "context": "Understanding the calibration process where managers discuss promotions",
+      "evidence": "The most underappreciated, and often the most powerful, ingredient in getting promoted is to have someone with influence fight for you in the calibration process",
+      "level": "general"
+    },
+    {
+      "lesson": "Create a 'wins' folder to track and communicate your impact",
+      "context": "Practical advice for building a case for promotion",
+      "evidence": "Start a 'wins' folder or document to keep track of your wins and impact",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Calibration-based promotion process",
+      "description": "Promotions happen through calibration processes where managers across the company discuss performance of every report, making influential champions crucial",
+      "evidence": "Promotions generally happen through a calibration process, where managers across the company come together to discuss the performance of every report",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Minimum tenure and structural constraints on promotions",
+      "description": "Companies have practical limitations including minimum time in role, available positions, budget constraints, and readiness requirements that can block promotions regardless of performance",
+      "evidence": "There's a minimum amount of time you need to be in your current role before you can get promoted. There aren't any available roles at the new level. The company isn't doing well and doesn't have the budget to promote people. You just aren't ready for the next level",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Getting promoted is compared to eating a huge burrito - lots of work, unclear internals, temporary satisfaction followed by regret",
+    "Sometimes the best path to promotion is quitting and working elsewhere, though this is often defeatist",
+    "You may need to do the job of the next level for up to a year before being recognized, but longer than that requires a hard conversation"
+  ],
+  "actionable_takeaways": [
+    "In your next 1:1, ask your manager to identify the 2-3 skills/behaviors keeping you from the next level",
+    "Create an action plan spreadsheet with 3-10 concrete actions to address your gaps",
+    "Schedule monthly 'career coaching' sessions to review progress on action items",
+    "Start a 'wins' folder to track your impact and successes",
+    "Have a conversation about what to read between the lines beyond the official career ladder",
+    "Chat with recently promoted colleagues about what they did",
+    "Tell your manager you want to be promoted if you haven't already",
+    "Look for opportunities to take on work your manager currently does",
+    "Move to teams working on more critical or high-visibility projects"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Action plan spreadsheet template",
+      "context": "Provided by Lenny for tracking career development actions and progress"
+    },
+    {
+      "title": "What most contributed to you getting your last promotion? (Twitter thread)",
+      "context": "Lenny's Twitter discussion for additional perspectives"
+    },
+    {
+      "title": "Do You Want to Get Promoted? by HBR",
+      "context": "Harvard Business Review article on promotion strategies"
+    },
+    {
+      "title": "Becoming a senior PM by Jackie Bavaro",
+      "context": "Lenny's Newsletter article specifically for PM career advancement"
+    },
+    {
+      "title": "The power of performance reviews system",
+      "context": "First Round article on integrating action plans into performance review processes"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-get-promoted",
+    "input_tokens": 4697,
+    "output_tokens": 2410,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

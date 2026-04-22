@@ -1,0 +1,185 @@
+{
+  "episode_title": "Linear's secret to building beloved B2B products",
+  "episode_date": "2025-01-30",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Nan Yu",
+    "role": "Head of Product at Linear",
+    "expertise_areas": [
+      "B2B Product Strategy",
+      "Product Management",
+      "Customer Discovery",
+      "Go-to-Market",
+      "Product-Sales Collaboration"
+    ],
+    "background": "Head of Product at Linear, previously worked at Mode (BI tools) and Everlane (direct-to-consumer fashion). Known for Linear's exceptional user experience and rapid enterprise growth. Has experience across competitive industries including fashion, data analytics, and project management tools."
+  },
+  "core_topics": [
+    "Speed vs Quality Trade-offs",
+    "Customer Discovery and Emotional Product Design",
+    "B2B Feature Prioritization Strategy",
+    "Product-Sales-Marketing Collaboration",
+    "Systematic Creative Problem Solving",
+    "Enterprise Software Adoption Patterns",
+    "Job Search and Interview Strategy"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "10% Rule for Product Development",
+      "description": "By the time 10% of your allocated development time has passed, you should have something workable that tests key hypotheses",
+      "application": "For a month-long project, have a functional prototype within the first week that can be tested internally",
+      "evidence": "What it really looks like is you have some rough time budget for how long you think something's going to take. By the time 10% of it has passed, after week one, you have something that works that tests some kind of key hypothesis internally.",
+      "source_attribution": "Nan Yu / Linear team"
+    },
+    {
+      "name": "Extreme Prototyping Method",
+      "description": "Build the most extreme version of a feature along specific traits to explore the full possibility space, then find the right balance",
+      "application": "When designing drafts feature, build the fastest unsafe version, then the safest auto-save version, then find the optimal middle ground",
+      "evidence": "What's the most outrageous version of this along some trait? The whole goal of this is to try to expand the search space of what you're trying to do.",
+      "source_attribution": "Nan Yu, inspired by Brian Chesky's 11-star experience concept"
+    },
+    {
+      "name": "IC vs Middle Manager Filter",
+      "description": "Categorically reject customization features requested by middle managers for reporting that make IC workflows worse",
+      "application": "Any feature request that fits 'customization features requested by middle managers to make reporting easier at the cost of making IC workflows worse' gets an automatic no",
+      "evidence": "The stuff that we absolutely have to say no to is the exact kind of thing that leads to this bloatedness that makes ICs hate their lives, and it's very specific. It's customization features requested by middle managers in order to make reporting a little bit easier at the cost of making IC workflows worse.",
+      "source_attribution": "Nan Yu / Linear team"
+    },
+    {
+      "name": "Empathy Through Emotional Pain Points",
+      "description": "Discover customer problems by understanding the specific emotional pain points and bad feelings they experience",
+      "application": "Keep asking questions until you understand not just what customers want, but how they feel bad when they can't get it",
+      "evidence": "My goal is to feel bad in the same way that customers feel bad.",
+      "source_attribution": "Nan Yu"
+    },
+    {
+      "name": "Double Triangle Collaboration Model",
+      "description": "PM sits at the center connecting two triangles: building side (PM-Engineering-Design) and selling side (PM-Sales-Marketing)",
+      "application": "PMs should actively participate in sales calls, marketing copy, and go-to-market strategy, not just product development",
+      "evidence": "You're taking the building side of the organization and the selling side of the organization and bringing it together.",
+      "source_attribution": "Nan Yu"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Speed and quality are not trade-offs - competence enables both simultaneously",
+      "reasoning": "When people think speed means rushing/sloppiness, they miss that true expertise allows rapid iteration without quality degradation. Expert practitioners in any field demonstrate this - their speed indicates their skill level.",
+      "context": "Common belief that you must choose between moving fast or maintaining quality in product development",
+      "evidence": "People talk about this as if there were a trade-off because when they think about speed, the thing they over-index on is rushing or being sloppy. What they should be indexing on is being really competent.",
+      "applicability": "Any product team, especially those struggling with development velocity"
+    },
+    {
+      "insight": "B2B software adoption means buying into a way of working, not just solving problems",
+      "reasoning": "Every B2B tool embodies specific processes and practices. When companies adopt software, they're inheriting the workflow philosophy embedded in that tool, which teaches them how to work.",
+      "context": "Understanding why enterprise software adoption is challenging and sticky",
+      "evidence": "When you adopt that tool, you're not just adopting the actual software, you're adopting the idea that this is a practice that you ought to be doing in the first place.",
+      "applicability": "B2B product teams, especially those selling to enterprises"
+    },
+    {
+      "insight": "Focus on concentrated use cases rather than building broad customization features",
+      "reasoning": "When getting requests for big general features, dig deeper to find specific concentrated pools of use cases that can be solved as native features rather than customization tools.",
+      "context": "Handling feature requests that seem to require extensive customization capabilities",
+      "evidence": "For this big general feature that people are asking for, are there actually more specific use cases that we should be solving, and we should be solving really, really well?",
+      "applicability": "B2B products facing pressure to add customization features"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Enterprise adoption leading growth segments",
+      "details": "Linear has reached a tipping point where enterprise adoption is leading growth because of brand penetration and positioning as 'for companies that want to act like startups'",
+      "evidence": "Growth in enterprise has been leading the other segments because I think this year, especially we reached a tipping point where I think with software, so much of the buying decision is based on almost like a brand thing, like is this for us?",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Survey results showing switching intent",
+      "details": "Linear is the number one tool people want to switch to from Jira when asking 'what tool do you wish you could switch to if your IT department allowed you to?'",
+      "evidence": "One of the questions asked was, what tool do you wish you could switch to if your IT department allowed you to? The number one answer by far is people want to switch from Jira to Linear.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Approach job interviews by identifying the hiring manager's burning problem and positioning yourself as the solution",
+      "context": "Job searching strategy for product management roles",
+      "evidence": "Put on your discovery hat and go figure out what is the actual job to be done of the hiring manager when they're bringing on a new PM onto their team? And if you can do that and then make a good case that you are the person to solve that problem, then hiring you becomes a binary choice.",
+      "level": "general"
+    },
+    {
+      "lesson": "Act like you already work at the company during interviews",
+      "context": "Interview strategy advice for standing out from other candidates",
+      "evidence": "Just act like you already worked there. What would you do? So, then when you're in this interview process and someone's asking you questions... You can ask them like, 'What are your OKRs this quarter? How can someone help you achieve those?'",
+      "level": "general"
+    },
+    {
+      "lesson": "PMs should embrace the go-to-market side of their role for maximum impact",
+      "context": "Product managers looking to increase their impact and effectiveness",
+      "evidence": "If you're leaving something on the table in terms of the kind of impact that you are having at your job, that's probably the thing that you're leaving on the table... It's probably the sort of sell side that there's an opportunity for you to have more impact.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Gradual User Circle Expansion",
+      "description": "Release features first to internal users, then expanding circles of beta customers before general availability",
+      "evidence": "We have a gradually increasing sort of circle of users that use every single feature. So, by the time it hits GA, by the time it gets released, it's been used by a lot of different users up to that point.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Small Team Constraint as Feature",
+      "description": "Keeping teams intentionally small creates beneficial constraints that prevent taking on too many features too early",
+      "evidence": "Some of the reason we've done it this way is because we don't have the bandwidth to action everything. So, we have this backlog that we maintain to make sure that when we do take it on, we're pretty set up for success.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Deadline Scarcity Principle",
+      "description": "Treat deadlines as P0 problems when they exist, but use them sparingly since marketing opportunities are limited",
+      "evidence": "With marketing and communication with customers, you basically have a limited amount of opportunities to do so... If you miss one of those opportunities, you don't get it back again.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design for the native language of expert users",
+      "description": "B2B products must use terminology and concepts that feel natural to expert practitioners who have sensitive BS detectors",
+      "evidence": "We sell to very expert practitioners, and they have a very sensitive BS detector. So, a big part of what we try to do is we try to help our marketing team pick exactly the right word and the right phrasing to make us sound native to the language that our customers speak.",
+      "application": "Work closely with product marketing to craft messaging that resonates with expert users"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Speed and quality are not trade-offs - believing they are is a red flag that indicates lack of competence",
+    "Most product teams waste time on estimation rather than shipping early prototypes",
+    "PMs should be deeply involved in sales and marketing, not just product development",
+    "B2B software teaches companies how to work, not just what to work on",
+    "The correct amount is 'too much minus one' - you need to push to extremes to find the right balance"
+  ],
+  "actionable_takeaways": [
+    "Build a working prototype within the first 10% of your development timeline",
+    "Automatically reject feature requests from middle managers that make IC workflows worse for reporting purposes",
+    "Join sales calls and ask discovery questions to understand customer emotional pain points",
+    "Build extreme versions of features to explore the possibility space before finding the right balance",
+    "When job searching, research the hiring manager's specific problems and position yourself as the solution",
+    "Get involved in writing marketing copy and product messaging, not just product specs",
+    "Create expanding circles of users for new features: internal → beta → general availability",
+    "Ask customers about their OKRs and specific quarterly goals, not just high-level company objectives"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Design of Everyday Things by Don Norman",
+      "context": "Recommended by Nan as the book that taught him to see everything as a designed product that can be improved"
+    },
+    {
+      "title": "The Diplomat (Netflix)",
+      "context": "Recommended as a recent TV show with West Wing vibes"
+    },
+    {
+      "title": "Sakura Micron pens",
+      "context": "Felt tip pens originally designed for comic book artists that don't bleed through pages"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__nan-yu",
+    "input_tokens": 24242,
+    "output_tokens": 2981,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

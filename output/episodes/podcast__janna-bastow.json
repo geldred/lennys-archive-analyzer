@@ -1,0 +1,88 @@
+{
+  "episode_title": "Building better product roadmaps | Janna Bastow (Mind the Product, ProdPad)",
+  "episode_date": "2022-10-16",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Janna Bastow",
+    "role": "Co-founder of Mind the Product and Founder of ProdPad",
+    "expertise_areas": [
+      "product roadmapping",
+      "product management",
+      "community building",
+      "product strategy"
+    ],
+    "background": "Co-founded Mind the Product (the largest community of product people) and founded ProdPad (roadmapping software). Inventor of the Now, Next, Later roadmapping framework and recognized expert in product roadmapping methodology."
+  },
+  "core_topics": [
+    "product roadmapping methodology",
+    "roadmap as strategy prototype",
+    "Now, Next, Later framework",
+    "product planning and assumptions testing"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Roadmap as Strategy Prototype",
+      "description": "Treating roadmaps like design prototypes - not as fixed plans but as tools for testing strategic assumptions at the product level",
+      "application": "Create roadmaps to validate strategic assumptions with team members and customers, then iterate based on feedback rather than treating them as commitments",
+      "evidence": "The whole point about a roadmap is that it's not designed to be your plan. I think about it as being a prototype for your strategy... The value isn't in your roadmap, the value is in the roadmapping process.",
+      "source_attribution": "Janna Bastow"
+    },
+    {
+      "name": "Now, Next, Later Framework",
+      "description": "A roadmapping framework that organizes product initiatives into time-based buckets without specific dates",
+      "application": "Replace date-based roadmaps with this framework to maintain flexibility while providing direction",
+      "evidence": "Janna is the inventor of the roadmapping framework, Now, Next, Later",
+      "source_attribution": "Janna Bastow"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Roadmaps should focus on assumption validation rather than commitment tracking",
+      "reasoning": "Just like design prototypes test assumptions about user experience, roadmaps should test assumptions about strategic direction. The process of sharing and getting feedback reveals flawed assumptions before significant investment.",
+      "context": "Traditional roadmaps are treated as fixed plans that teams commit to, leading to inflexibility and poor outcomes when assumptions prove wrong",
+      "evidence": "What you're actually doing is laying out your assumptions of the problems that you're solving. So you're saying, 'I think we have this problem, then this problem. What do you think?' The whole point is that you just share your early assumptions with other people on the team, with customers, even, like anybody who will listen and just check that you're on the right path.",
+      "applicability": "All product teams, especially those in uncertain or rapidly changing markets"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Transition from product manager to founder by building communities and tools around your expertise",
+      "context": "Janna went from being a product manager to founding both a community (Mind the Product) and a SaaS tool (ProdPad) in the product management space",
+      "evidence": "Janna co-founded Mind the Product, which I believe is the largest community of product people anywhere... and the founder of ProdPad",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Community-First Business Building",
+      "description": "Building the largest community in a space before or alongside creating commercial products for that same community",
+      "evidence": "Janna co-founded Mind the Product, which I believe is the largest community of product people anywhere. She's also... the founder of ProdPad",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Prototyping Process Over Prototype Artifact",
+      "description": "The value comes from the iterative process of testing assumptions, not from the final deliverable itself",
+      "evidence": "So the value isn't the prototype, the value is in the prototyping process... you'd throw out the original prototype, because it wasn't very good and you'd make a new one."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Roadmaps shouldn't be treated as plans or commitments but as assumption-testing tools",
+    "The value of a roadmap is in the roadmapping process, not the roadmap document itself"
+  ],
+  "actionable_takeaways": [
+    "Reframe your next roadmap as a strategy prototype rather than a commitment",
+    "Share your roadmap assumptions with team members and customers to get feedback before building",
+    "Focus on the problems you're solving rather than specific features when roadmapping",
+    "Use the Now, Next, Later framework instead of date-based roadmaps to maintain flexibility"
+  ],
+  "recommended_resources": [],
+  "_meta": {
+    "custom_id": "podcast__janna-bastow",
+    "input_tokens": 1830,
+    "output_tokens": 1252,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

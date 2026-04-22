@@ -1,0 +1,183 @@
+{
+  "episode_title": "Competing with giants: An inside look at how The Browser Company builds product | Josh Miller (CEO)",
+  "episode_date": "2023-03-19",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Josh Miller",
+    "role": "CEO and co-founder of The Browser Company",
+    "expertise_areas": [
+      "product strategy",
+      "team building",
+      "consumer software",
+      "company culture",
+      "storytelling"
+    ],
+    "background": "Previously worked at Facebook and the White House, spent time as a VC at Thrive Capital. Co-founded The Browser Company which makes Arc browser. Has experience building consumer social software and understands both product development and business strategy from multiple angles."
+  },
+  "core_topics": [
+    "Product philosophy: optimizing for feelings vs metrics",
+    "Building high-performing teams with 'heartfelt intensity'",
+    "Hiring exceptional talent and company culture",
+    "Building in public and radical trust building",
+    "Alternative organizational structures (no traditional PMs)",
+    "Long-term vision for internet computing",
+    "Storytelling and brand building"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Optimize for Feelings Framework",
+      "description": "Instead of optimizing purely for metrics and graphs, focus on the emotions and feelings you want to evoke in users - joy, surprise, speed, organization, focus, etc.",
+      "application": "For each project or feature, start by defining what feeling you want to create for users, then use metrics as a tool to validate if you're achieving that emotional outcome",
+      "evidence": "What do you think Walt Disney was optimizing for when he was crafting Disneyland? What do you think Phil Knight was thinking about when he made that first version of the Nike running shoe?",
+      "source_attribution": "Josh Miller / The Browser Company"
+    },
+    {
+      "name": "D5/D7 Retention Metric",
+      "description": "Focus on a single key metric: how many people use your product at least 5 days out of 7 days per week, which captures retention, engagement, and growth in one number",
+      "application": "Track weekly growth rate of D5/D7 users rather than absolute numbers or traditional DAU/MAU metrics",
+      "evidence": "We really focus on one key metric... how many people turn to Arc at least five days a week? That is all we obsess over... because for us it captures retention, engagement, and growth in a single metric.",
+      "source_attribution": "Josh Miller / The Browser Company"
+    },
+    {
+      "name": "Heartfelt Intensity Hiring",
+      "description": "Hire people who show up with genuine passion and something they want to prove, regardless of their specific domain - everyone has their own version of intensity",
+      "application": "Look for candidates who have fire in their belly and a personal mission, whether it's UI craft, performance optimization, or other areas",
+      "evidence": "If you have a team that has heartfelt intensity and is there for a purpose and something to prove, you give them a very exciting, ambitious product and get out of their way and they will do remarkable work.",
+      "source_attribution": "Josh Miller / The Browser Company"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "For commoditized consumer software, emotional differentiation is a business necessity, not just nice-to-have",
+      "reasoning": "When products are functionally identical (like web browsers), the only way to win market share is through emotional connection and brand preference, which directly drives growth and retention",
+      "context": "Web browsers are universal, commoditized, but highly lucrative - everyone uses them but they're all essentially the same",
+      "evidence": "So we have a product that everyone in the world uses, where they're all identical, essentially, interchangeable commodities... you have to win on how much do people love your product and feel an emotional connection to it",
+      "applicability": "Consumer products in commoditized markets where functional differentiation is minimal"
+    },
+    {
+      "insight": "Match your product development approach to your market's winning conditions",
+      "reasoning": "Different product categories have different success factors - some win on latency, others on security, others on emotional connection. Choose a market where your strengths align with winning conditions",
+      "context": "Explaining why craft-focused approach works for browsers but might not work for enterprise security software",
+      "evidence": "we actually think about it not as a 'We're focusing on the user experience over revenue or growth.' We, in fact, picked a category of software we're focusing on brand and user experience is how you get growth and revenue.",
+      "applicability": "All products, but especially important for startups choosing their market and positioning"
+    },
+    {
+      "insight": "Give new features and teams novel names to avoid preconceived limitations",
+      "reasoning": "Familiar names come with baggage and assumptions that constrain thinking. New names force first-principles thinking about what you're actually trying to accomplish",
+      "context": "Discussing why they have a 'storytelling team' instead of 'marketing' and avoid traditional role titles",
+      "evidence": "when you give something a new name, it sheds a lot of preconceived notions of what the thing should be... it's meant to almost be a rhetorical tactic, to make people think truly first principles about what are we trying to do here?",
+      "applicability": "New features, team structures, or any initiative where you want to avoid legacy thinking"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "D5/D7 retention metric and growth tracking",
+      "details": "Focus on users who use the product 5+ days per week, track week-over-week growth rate rather than absolute numbers. Currently 30-40% retention on this metric.",
+      "evidence": "for the past eight months or so, we've been growing over 10% every single week... our retention curve's going up and up a little bit, despite getting further away from the earliest most passionate adopters",
+      "metrics_mentioned": [
+        "10% week-over-week growth",
+        "30-40% D5/D7 retention",
+        "8 months of consistent growth"
+      ]
+    },
+    {
+      "topic": "Organic growth through emotional connection",
+      "details": "When users feel surprise or joy, they naturally share and tell friends, creating organic growth without dedicated growth team",
+      "evidence": "we don't have a growth team and we have no semblance of growth projects. However... we want people to feel surprise or joy... When people feel that way, they go, 'Oh, my God, what was that?' And they start telling their friends",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Remove yourself from product development processes as you scale",
+      "context": "Learning to delegate and get out of the team's way as CEO",
+      "evidence": "This past January... we have started removing me from a lot of the product development process, which seems to be really healthy.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Interview goal should be to convince people NOT to join, not to sell them",
+      "context": "Hiring philosophy at The Browser Company",
+      "evidence": "Our goal of interviews is to convince people not to join The Browser Company... I don't pitch them and say, 'What do you want to ask me? Anything you want? I'll be super honest, most people shouldn't want to work here.'",
+      "level": "founder"
+    },
+    {
+      "lesson": "Publicly celebrate team members and their contributions, not just the CEO",
+      "context": "Building company culture and attracting talent",
+      "evidence": "From the very first person we hired, we celebrated them publicly... whenever we ship something, we go out of our way to celebrate the people that worked on it publicly",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Building the team as the primary product",
+      "description": "Treat team building and company culture as your main product, with the actual software product being a secondary output",
+      "evidence": "I as the CEO as notionally the head of product, I view our product as our team... It is not a new web browser. It is, let's build the dream team, our dream team.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Values derived from organic team behavior",
+      "description": "Discover company values by observing and interviewing existing team members about what they love about the company, rather than imposing top-down values",
+      "evidence": "I just kept hearing the same things from the team... there are some traits that define our team, extremely organically and naturally. No one told people what our values were.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Multidisciplinary team structure without traditional PMs",
+      "description": "Hire 'mutts' who can take on various roles and responsibilities based on project needs rather than rigid organizational structures",
+      "evidence": "we like to hire mutts... have the mindset of, 'I make things, and I will do what I need to do to make what I want to make. Whenever that verb is, whenever that discipline is.'",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Radical diversity in team archetypes",
+      "description": "Deliberately hire people with very different backgrounds, sensibilities, and approaches to avoid homogeneity",
+      "evidence": "let's hire radically different archetypes. Ellis cannot be more different than Nash. Nash cannot be more different than Josh... that can be hard sometimes... but they're very different.",
+      "applicability": "Team building across design, storytelling, and product teams"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Traditional Silicon Valley metrics-obsessed approach misses emotional connection and leaves value on the table",
+    "Corporate values are often meaningless propaganda - better to discover values organically from team behavior",
+    "Product managers as a role may be unnecessary if you hire multidisciplinary people who can take on various responsibilities",
+    "Building in public and radical transparency is necessary for rebuilding trust in tech companies",
+    "The web browser category is actually one of the most universal consumer software categories"
+  ],
+  "actionable_takeaways": [
+    "For each new feature, start by defining what emotion or feeling you want users to experience",
+    "Track a single metric that captures retention, engagement, and growth (like D5/D7) rather than multiple disparate metrics",
+    "Interview your entire team to discover organic company values rather than imposing them top-down",
+    "Give new features and teams novel names to avoid preconceived limitations",
+    "In interviews, try to convince candidates NOT to join to filter for genuine interest",
+    "Publicly celebrate individual team members and their contributions, not just leadership",
+    "Choose markets where your natural strengths align with the winning conditions",
+    "Regularly remove yourself from processes as a leader to let the team operate independently"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Harold and the Purple Crayon",
+      "context": "Recommended by Josh as one of his top book recommendations"
+    },
+    {
+      "title": "Seeing Is Forgetting the Name of the Thing One Sees (book about Robert Irwin)",
+      "context": "Josh's number one PM book recommendation"
+    },
+    {
+      "title": "General Magic (documentary)",
+      "context": "Recommended as one of the best pieces of media about the technology industry"
+    },
+    {
+      "title": "Tuple",
+      "context": "SASS product they love - ostensibly for pair programming but works great for quick colleague communication with fantastic audio quality"
+    },
+    {
+      "title": "The Last of Us episode 3",
+      "context": "Recent TV show that made Josh cry and demonstrated emotional storytelling"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__josh-miller",
+    "input_tokens": 22540,
+    "output_tokens": 2875,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

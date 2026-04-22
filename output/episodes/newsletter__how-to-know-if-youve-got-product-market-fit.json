@@ -1,0 +1,167 @@
+{
+  "episode_title": "How to know if you've got product-market fit",
+  "episode_date": "2020-01-28",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "product-market fit",
+      "startup strategy"
+    ],
+    "background": "Former growth PM at Airbnb, now writes influential newsletter on product and growth topics, synthesizes insights from extensive network of product leaders and VCs"
+  },
+  "core_topics": [
+    "product-market fit definition",
+    "pre-product PMF indicators",
+    "post-product PMF metrics",
+    "retention analysis",
+    "organic growth patterns",
+    "customer acquisition economics",
+    "PMF measurement frameworks"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Sean Ellis PMF Survey",
+      "description": "Survey users asking 'How would you feel if you could no longer use the product?' and measure percent who answer 'very disappointed'",
+      "application": "If over 40% answer 'very disappointed', you have PMF",
+      "evidence": "Survey your users and ask them 'How would you feel if you could no longer use the product?' and measure the percent who answer 'very disappointed.' If that percentage is over 40%, you have PMF.",
+      "source_attribution": "Sean Ellis / Rahul Vohra"
+    },
+    {
+      "name": "Retention Curve Flattening",
+      "description": "Plot % active users over time for various cohorts to create retention curves",
+      "application": "If the curve flattens off at some point, you have probably found PMF for some market or audience",
+      "evidence": "Plot the % active users over time (for various cohorts) to create a retention curve. If it flattens off at some point, you have probably found product/market fit for some market or audience.",
+      "source_attribution": "Brian Balfour"
+    },
+    {
+      "name": "Burn Multiple",
+      "description": "Net Burn divided by Net New ARR - measures how much you burn to achieve each unit of growth",
+      "application": "Lower burn multiple indicates better PMF as market is pulling product rather than startup pushing product",
+      "evidence": "The startup that generates $1M million in ARR by burning $2M is more impressive than one that does it by burning $5M. In the former case, it appears that the market is pulling product out of the startup, whereas in the latter case, the startup is pushing its product onto the market.",
+      "source_attribution": "David Sacks"
+    },
+    {
+      "name": "Sisyphus Boulder Metaphor",
+      "description": "Pre-PMF feels like pushing a boulder up a hill, post-PMF feels like chasing a boulder rolling down",
+      "application": "Use as mental model to assess whether you're forcing growth or being pulled by market demand",
+      "evidence": "Pushing a boulder: don't have product/market fit. Chasing a boulder: have product/market fit. Both are very demanding, but feel totally different.",
+      "source_attribution": "Emmett Shear"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "PMF is not a discrete one-time achievement but an ongoing state that can be lost",
+      "reasoning": "Markets evolve, competitors arrive, and customer needs change, making PMF a moving target rather than a permanent state",
+      "context": "Understanding the dynamic nature of product-market fit for strategic planning",
+      "evidence": "Product/market fit isn't a one-time, discrete point in time that announces itself with trumpet fanfares. Competitors arrive, markets segment and evolve, and stuff happens—all of which often make it hard to know you're headed in the right direction before jamming down on the accelerator.",
+      "applicability": "All products and companies at any stage"
+    },
+    {
+      "insight": "Visible customer excitement is the earliest and most reliable PMF indicator",
+      "reasoning": "Emotional reactions like dilated pupils and love letters indicate deep value creation before any metrics are available",
+      "context": "Pre-product validation and early customer development",
+      "evidence": "The real metric for both consumer apps and enterprise is — do someone's pupils dilate when they use your stuff? Whether you're handing them a demo or if you drew something on the whiteboard.",
+      "applicability": "Pre-product and early-stage products across consumer and enterprise"
+    },
+    {
+      "insight": "Products with strong PMF continue growing despite poor execution",
+      "reasoning": "When market demand is strong enough, customers will tolerate broken experiences, indicating genuine need",
+      "context": "Assessing PMF strength during operational challenges",
+      "evidence": "If your product is broken and people are still using it, if you have high retention with a broken product, that's a clear sign you have PMF. When Twitter was constantly going down in the fail whale days, and no one moved off of Twitter.",
+      "applicability": "Consumer products and high-growth startups"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Organic growth as PMF indicator",
+      "details": "Over 50% of new accounts should come from direct or organic traffic, driven by word-of-mouth recommendations",
+      "evidence": "Ideally more than 50% of your new accounts come from direct or organic traffic.",
+      "metrics_mentioned": [
+        "50% organic traffic",
+        "40% very disappointed survey response"
+      ]
+    },
+    {
+      "topic": "Enterprise sales yield metric",
+      "details": "Sales team contribution margin divided by total cost to field the sales team, with >1.0 indicating PMF",
+      "evidence": "A sales team may cost on the order of $500k - $600k. When a company gets to a sales yield of greater than 1.0, that's how you know you've hit PMF.",
+      "metrics_mentioned": [
+        "$500k-$600k sales team cost",
+        "1.0 sales yield ratio"
+      ]
+    },
+    {
+      "topic": "Cohort retention analysis",
+      "details": "Track user cohorts over 12+ months to see if retention curves flatten, indicating a core group finding value",
+      "evidence": "Look at a group of people that tried your product in a period of time (e.g. during one month). Then look at how many of those people continue to use your product later (e.g. 12 months later).",
+      "metrics_mentioned": [
+        "12 months retention period"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Most people have only vague understanding of PMF and don't pursue it systematically",
+      "context": "Observation from Lenny's research and network interactions",
+      "evidence": "I've noticed that most people (including myself) have only a vague grasp on what product-market fit actually is. And even fewer people are going after it in a systematic way.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Pre-product validation through payment intent",
+      "description": "Get customers to pay before you have a product to validate genuine demand",
+      "evidence": "Nothing will be a better signal of interest and PMF if you can get people to put down money before you have a product. Try this even if it's a consumer app that you won't charge for — it'll show you how much value you're creating in people's lives.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Enterprise trial pull-away test",
+      "description": "End free trials abruptly - if customers don't scream, you don't have PMF because they aren't desperate",
+      "evidence": "For enterprise businesses, at the end of your free trial, you should pull the trial. If the customer doesn't scream, you don't have PMF. Because if they aren't going to buy it at the end of the 30 days, they aren't desperate.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "PMF can be validated even for free consumer apps by getting people to pay upfront",
+    "Broken products with high retention are better PMF indicators than polished products with low retention",
+    "Enterprise customers should 'scream' when you remove free trials - if they don't, you lack PMF"
+  ],
+  "actionable_takeaways": [
+    "Survey users with 'How would you feel if you could no longer use the product?' and aim for 40%+ 'very disappointed' responses",
+    "Create retention curves for user cohorts and look for flattening rather than continuous decline",
+    "Try to get customers to pay before you have a finished product, even for consumer apps",
+    "Track what percentage of new accounts come from organic/direct traffic - aim for 50%+",
+    "Calculate your burn multiple (Net Burn / Net New ARR) to measure growth efficiency",
+    "For enterprise: end free trials abruptly to test if customers are truly desperate for your product",
+    "Look for signs of visible excitement in customer demos and interactions"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Lean Startup Playbook for Achieving Product-Market Fit by Dan Olsen",
+      "context": "Recommended guide for finding PMF"
+    },
+    {
+      "title": "The Never-Ending Road To Product Market Fit by Brian Balfour",
+      "context": "Recommended guide for finding PMF"
+    },
+    {
+      "title": "The Only Thing That Matters by Marc Andreessen",
+      "context": "Recommended guide for finding PMF"
+    },
+    {
+      "title": "How Superhuman Built an Engine to Find Product/Market Fit by Rahul Vohra",
+      "context": "Recommended guide for finding PMF, source of 40% survey methodology"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-know-if-youve-got-product-market-fit",
+    "input_tokens": 4542,
+    "output_tokens": 2438,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

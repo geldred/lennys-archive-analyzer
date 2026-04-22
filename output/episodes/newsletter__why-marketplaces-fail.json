@@ -1,0 +1,171 @@
+{
+  "episode_title": "Why marketplaces fail",
+  "episode_date": "2021-04-13",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "marketplace strategy",
+      "product management",
+      "growth",
+      "startup evaluation"
+    ],
+    "background": "Former Airbnb growth PM who now writes influential product management newsletter and advises startups. Known for synthesizing frameworks from extensive network of product leaders and marketplace founders."
+  },
+  "core_topics": [
+    "Marketplace failure patterns",
+    "Product-market fit for two-sided markets",
+    "Unit economics in marketplaces",
+    "Supply and demand dynamics",
+    "Scaling challenges",
+    "Liquidity and matching efficiency",
+    "Competitive positioning strategies"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three Ways to Win on Demand Side",
+      "description": "Framework for how marketplaces can beat non-marketplace alternatives by focusing on three core value propositions",
+      "application": "Marketplaces should choose one primary way to win: deliver much cheaper products (through inventory-less model), deliver much better products (through exclusive new supply), or deliver much better experience (through aggregation)",
+      "evidence": "Broadly, when going up against a non-marketplace alternative, you have three ways to win on the demand side: 1. Deliver a much cheaper product, thanks to your inventory-less model and economies of scale 2. Deliver a much better product, thanks to exclusive new supply that you create 3. Deliver a much better experience, thanks to aggregating previously disaggregated supply",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Two Supply-Side Value Creation Models",
+      "description": "Framework for attracting and retaining supply in marketplaces by providing meaningful value",
+      "application": "Marketplaces must either create entirely new revenue opportunities for individuals or add incremental revenue to existing businesses",
+      "evidence": "In order to attract and keep your supply, you have two options: 1. Create new revenue opportunities for people (e.g. Airbnb, Outschool, Cameo) 2. Add incremental revenue to existing businesses (e.g. Doordash, Thumbtack, Snackpass)",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Five Fatal Marketplace Failure Modes",
+      "description": "Comprehensive categorization of the most common reasons marketplaces fail, each representing a fundamental breakdown in marketplace mechanics",
+      "application": "Marketplace founders should systematically evaluate their business against each failure mode: demand-side PMF, supply-side PMF, liquidity, unit economics, and scaling too fast",
+      "evidence": "Though marketplaces, like any startup, fail for a combination of reasons, there does generally seem to be one fatal issue that kills a marketplace. Below, I'll share the five most common reasons marketplaces fail",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Marketplaces are fundamentally 2x harder than single-sided businesses because you need product-market fit on both supply and demand sides",
+      "reasoning": "Traditional businesses only need to find PMF with customers, but marketplaces must simultaneously solve for both sides of the market, each with different needs and incentives",
+      "context": "Founders evaluating whether to build a marketplace vs single-sided business",
+      "evidence": "You could argue they are 2x as hard as a non-marketplace because you have to find Product/Market TWICE, for your supply AND for your demand",
+      "applicability": "All marketplace businesses at any stage"
+    },
+    {
+      "insight": "Marketplace failure often stems from solving a problem people like in theory but won't pay for in practice",
+      "reasoning": "Many marketplace ideas sound compelling and get positive feedback, but fail because the pain point isn't acute enough to drive actual usage and payment behavior",
+      "context": "Validating marketplace demand beyond initial positive feedback",
+      "evidence": "The problem was people liked the idea of our idea, not our solution. Journalists flocked to write about us, but they never signed up for the service... We were great in theory but not in practice",
+      "applicability": "Early-stage marketplaces in validation phase"
+    },
+    {
+      "insight": "Supply-side economics must work for competent, reliable providers, not just anyone willing to work",
+      "reasoning": "Marketplace quality depends on attracting skilled supply, but skilled people typically have better alternatives than part-time, uncertain marketplace work",
+      "context": "On-demand service marketplaces struggling with supply quality and retention",
+      "evidence": "Most competent people are not looking for part-time work. The exception to this are people looking for supplemental income, but those people have full-time jobs which conflicted with our high demand periods",
+      "applicability": "Service marketplaces, particularly on-demand models"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Liquidity metrics: search-to-fill ratio and time-to-match",
+      "details": "Marketplaces must reliably match supply with demand through high fill-rate and fast matching times. Poor search-to-fill ratios indicate supply imbalances that kill user experience",
+      "evidence": "We had a supply imbalance and our search-to-fill was poor",
+      "metrics_mentioned": [
+        "search-to-fill ratio",
+        "time-to-match",
+        "fill-rate"
+      ]
+    },
+    {
+      "topic": "Unit economics pressure in marketplaces",
+      "details": "Marketplaces face unique economic constraints because they must balance competitive pricing for customers, fair compensation for supply, and platform profitability",
+      "evidence": "unit economics matter a lot more [for marketplaces] than in pure software businesses",
+      "metrics_mentioned": [
+        "$5 an hour",
+        "$15 for the day",
+        "$30 a day",
+        "$85",
+        "$19",
+        "$29"
+      ]
+    },
+    {
+      "topic": "Scaling metrics degradation",
+      "details": "Rapid scaling can cause dramatic drops in key operational metrics as quality control becomes harder to maintain",
+      "evidence": "Successful onboarding plummeted more than 40 percent. Handy had to cancel thousands of bookings as demand outstripped the supply of available pros",
+      "metrics_mentioned": [
+        "40 percent drop in onboarding",
+        "thousands of cancelled bookings"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Respect the difficulty of marketplace building while learning from failures",
+      "context": "Analyzing failed marketplaces to extract learnings",
+      "evidence": "I want to express my utmost respect for anyone who ever attempts to build a marketplace startup—or any startup. The startup journey is unbelievably hard, and my goal with this post is to help you avoid unnecessary pain",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Premature scaling without operational excellence",
+      "description": "Companies that scale geography or services before perfecting their core market and operations often lose competitive edge and quality control",
+      "evidence": "When you look at Fab's decision to go to Europe, we were still nascent in the US... We had our ducks in a row, but not everything figured out... The expansion caused Fab to lose its competitive edge",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Promotional pricing death spiral",
+      "description": "Using unsustainably low promotional prices to acquire customers who never convert to full pricing, creating a customer acquisition model that can't reach profitability",
+      "evidence": "A cleaning company charges north of $85 for a 2.5-hour house cleaning, but to rope in as many new customers as possible, it offers the service for a promotional price of $19. Guess what happens when the introductory deal is used up? You don't need an MBA to solve this riddle. The customer never books again",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Certainty, Trust, and Quality as marketplace pillars",
+      "description": "Successful marketplaces must provide certainty of supply availability, trust in transactions, and quality of service/products",
+      "evidence": "Certainty, Trust, & Quality. These three things are the pillars that I have come to believe are needed to make any marketplace work"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Marketplaces fail more from lack of demand-side PMF than supply-side issues, despite common focus on supply acquisition",
+    "Promotional pricing strategies often create unsustainable customer acquisition patterns that doom marketplace unit economics",
+    "Competent supply providers typically aren't looking for part-time marketplace work, creating an inherent quality vs. availability tension"
+  ],
+  "actionable_takeaways": [
+    "Before building a marketplace, validate that customers will actually pay for your solution, not just express interest in the concept",
+    "Ensure your unit economics work at scale by modeling the full cost structure including customer acquisition, supply compensation, and platform operations",
+    "Test liquidity in a narrow vertical or geographic market before expanding to prove you can achieve reliable matching",
+    "Design your supply-side value proposition to either create new income opportunities or meaningfully supplement existing business revenue",
+    "Maintain quality control systems that can scale with your marketplace growth to avoid operational breakdown",
+    "Choose one primary way to win against non-marketplace alternatives: cheaper, better product, or better experience"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Four Paths to Marketplace Success by D'Arcy Coolican",
+      "context": "Recommended by Lenny for further study on marketplace strategy"
+    },
+    {
+      "title": "Marketplace Supply Strategy: Comprehensive, Exclusive, or Curated by Casey Winters and Anne Lewandowski",
+      "context": "Recommended for understanding supply-side strategy decisions"
+    },
+    {
+      "title": "The a16z Marketplace 100",
+      "context": "Referenced as additional resource for marketplace examples and analysis"
+    },
+    {
+      "title": "Evaluating a marketplace idea (previous Lenny's Newsletter post)",
+      "context": "Lenny's own framework for evaluating marketplace business ideas, referenced as foundational reading"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__why-marketplaces-fail",
+    "input_tokens": 9047,
+    "output_tokens": 2550,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "episode_title": "Taking the week off",
+  "episode_date": "2024-05-28",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "career development",
+      "newsletter publishing"
+    ],
+    "background": "Former Airbnb growth PM who now writes one of the most influential product management newsletters, providing frameworks and insights to product leaders"
+  },
+  "core_topics": [
+    "newsletter break announcement",
+    "Memorial Day celebration",
+    "subscription promotion",
+    "content recommendations"
+  ],
+  "frameworks_and_mental_models": [],
+  "product_strategy_insights": [],
+  "growth_and_metrics": [
+    {
+      "topic": "newsletter subscription pricing strategy",
+      "details": "Offering limited-time discount of 20% off annual subscription for Memorial Day weekend, reducing price from $150 to $120",
+      "evidence": "In honor of Memorial Day, for the next 48 hours, get an annual subscription for just $120 (20% off). The last time I offered a discount was almost two years ago.",
+      "metrics_mentioned": [
+        "$120",
+        "20% off",
+        "48 hours",
+        "almost two years"
+      ]
+    }
+  ],
+  "career_and_leadership": [],
+  "company_building_patterns": [
+    {
+      "pattern": "newsletter PTO policy transparency",
+      "description": "Establishing and communicating clear time-off policies for newsletter publishing, including linking to documented posting schedule",
+      "evidence": "I'm taking this week off to celebrate Memorial Day weekend with my family (per my PTO policy).",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [],
+  "actionable_takeaways": [
+    "Establish and document clear PTO policies for content creators",
+    "Use holiday weekends as opportunities for limited-time promotions",
+    "Provide valuable content recommendations when taking breaks to maintain audience engagement",
+    "Reference and credit sources when sharing recommendations"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Frameworks for growing your career podcast episode with Bangaly Kaba",
+      "context": "Recommended by Lenny as essential listening that will make readers better at their job"
+    },
+    {
+      "title": "Who's Got the Monkey? (Harvard Business Review essay)",
+      "context": "Referenced multiple times by Lenny over the past month, originally shared by Gokul Rajaram"
+    },
+    {
+      "title": "101 Additional Advices by Kevin Kelly",
+      "context": "General recommendation for quality content"
+    },
+    {
+      "title": "Recomendo newsletter by Kevin Kelly",
+      "context": "General recommendation for quality content"
+    },
+    {
+      "title": "How to do great work by Paul Graham",
+      "context": "General recommendation for quality content"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__taking-the-week-off-3",
+    "input_tokens": 1566,
+    "output_tokens": 759,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

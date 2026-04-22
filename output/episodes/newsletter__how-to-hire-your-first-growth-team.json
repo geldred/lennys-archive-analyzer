@@ -1,0 +1,184 @@
+{
+  "episode_title": "How to hire your first growth team",
+  "episode_date": "2023-08-22",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Elena Verna (growth advisor/leader) and Andrea Wang (General Catalyst partner), with input from 12 growth experts",
+    "expertise_areas": [
+      "growth strategy",
+      "team building",
+      "product-led growth",
+      "organizational design",
+      "startup scaling"
+    ],
+    "background": "Elena Verna is a legendary growth advisor and angel investor. Andrea Wang is a former growth leader at Amplitude and Lime, now partner at General Catalyst. Together they interviewed 12 top growth minds including leaders from Lyft, Pinterest, GitLab, Amplitude, and others."
+  },
+  "core_topics": [
+    "When to hire your first growth team",
+    "Growth team structure and organization",
+    "Centralized vs decentralized growth teams",
+    "Growth team roles and responsibilities",
+    "Company stage considerations for growth hiring",
+    "Growth team evolution and organizational maturity",
+    "Founder-led growth vs dedicated growth hires"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Growth Team Formation Framework",
+      "description": "Growth teams are typically formed around four core goals: (1) acquisition, (2) activation, (3) monetization, and/or (4) engagement, with 90% starting with acquisition",
+      "application": "Start with acquisition because there's more user volume in early customer journey stages, biggest drop-offs occur in acquisition, improved acquisition leads to healthier downstream metrics, and monetization requires organizational trust",
+      "evidence": "Growth teams and pods are typically formed around (1) acquisition, (2) activation, (3) monetization, and/or (4) engagement goals. And 90% of the time, acquisition is the first goal new growth teams take on.",
+      "source_attribution": "Elena Verna and Andrea Wang synthesis"
+    },
+    {
+      "name": "Company Stage Growth Hiring Framework",
+      "description": "Growth hiring follows three distinct stages: Before PMF (develop hypothesis only), Finding PMF (founder-led growth), Scaling PMF (hire dedicated growth roles)",
+      "application": "Don't hire growth before PMF validation. During PMF search, founders should lead growth efforts. Only hire dedicated growth after you're ready to scale validated PMF",
+      "evidence": "Growth is about increasing the distribution of the core product. If there is no validation that the product has found PMF, growth has nothing to grow. PMF has to happen first, then growth.",
+      "source_attribution": "Elena Verna and Andrea Wang"
+    },
+    {
+      "name": "Builder vs Leader First Hire Principle",
+      "description": "Your first growth hire should be a 'builder' (execution-focused generalist) rather than a growth leader, because leaders need 6-12 months to understand local problems",
+      "application": "Hire builders like Acquisition PM, Activation PM, or Growth Marketer as first hires. Save growth leader hires until you have established growth processes and systems",
+      "evidence": "A growth leader should not be your first hire... Hiring a 'builder' profile (e.g. Acquisition PM, Activation PM, Monetization PM, Acquisition Growth Marketer, Retention Growth Marketer) as your first hire is a better bet.",
+      "source_attribution": "Elena Verna and Andrea Wang"
+    },
+    {
+      "name": "Centralized vs Decentralized Growth Team Archetypes",
+      "description": "Two main structures: Centralized (optimized for velocity, all growth functions report to Head of Growth) vs Decentralized (optimized for growth culture, growth roles report to functional heads but collaborate as tribe)",
+      "application": "Use centralized for velocity issues, decentralized for cultural alignment. Structure should evolve based on business needs and organizational maturity",
+      "evidence": "Dedicated growth teams best solve for 1-3. Growth tribes best solve for 4-5... Different structures are effective at varying times.",
+      "source_attribution": "Multiple growth leaders including Adam Fishman"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Growth teams don't build new products—they create distribution strategies for existing product value",
+      "reasoning": "Most product and marketing teams create or expand core value, but growth specifically connects more people to existing value through scientific, data-driven distribution optimization",
+      "context": "Defining the role and scope of growth teams versus product and marketing teams",
+      "evidence": "Most product and marketing teams are built to create or expand the core value provided to customers. Growth is connecting more people to the existing value.",
+      "applicability": "All product companies with established product-market fit"
+    },
+    {
+      "insight": "Growth model hypothesis must be developed pre-PMF even if you don't hire growth talent",
+      "reasoning": "Product design decisions depend on distribution strategy from inception—product-led requires different product experience than marketing/sales-led approaches",
+      "context": "Founders planning their go-to-market and product strategy before achieving PMF",
+      "evidence": "if you are planning to be product-led, then the product has to be designed with acquisition, monetization, and retention distribution goals in mind from the very beginning. If you are planning to be marketing/sales-led, then the product experience will look very different from inception",
+      "applicability": "Pre-PMF startups across all stages"
+    },
+    {
+      "insight": "Sustainable growth is about evolution, not revolution",
+      "reasoning": "Even experienced growth leaders need 6-12 months to understand local business complexity, forcing them to copy-paste from previous experiences when pressured for immediate results",
+      "context": "Companies looking to hire senior growth leaders to quickly solve growth problems",
+      "evidence": "even the most experienced growth leaders will take at least 6 to 12 months to understand the local problem fully... When growth leaders need immediate results, they are forced to simply copy-paste from their previous experiences, often resulting in initiatives that do not produce desired outcomes.",
+      "applicability": "Companies at scaling PMF stage considering senior growth hires"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Growth team success metrics and problems they solve",
+      "details": "Growth teams solve five core problems: (1) increase learning velocity, (2) begin experimentation practice, (3) pressure-test business assumptions, (4) connect initiatives to outcomes, (5) create data-driven growth mindset",
+      "evidence": "The growth team is meant to solve the following: 1. Increase learning velocity 2. Begin experimentation practice 3. Pressure-test existing business assumptions 4. Connect initiatives to outcomes 5. Create a data-driven growth mindset",
+      "metrics_mentioned": [
+        "90% of growth teams start with acquisition",
+        "less than 25% of company headcount responsible for forecast"
+      ]
+    },
+    {
+      "topic": "Acquisition as primary growth focus",
+      "details": "90% of new growth teams start with acquisition because of higher user volume for experimentation, biggest drop-offs occur in acquisition funnel, and acquisition improvements benefit downstream metrics",
+      "evidence": "90% of the time, acquisition is the first goal new growth teams take on... There is more user volume in the earlier stages of the customer journey for the growth team to take a scientific, data-driven approach",
+      "metrics_mentioned": [
+        "90%"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Founders must lead initial growth efforts rather than outsourcing to hires",
+      "context": "During the PMF validation stage when founders are tempted to hire growth talent early",
+      "evidence": "just like you wouldn't outsource your PMF to a PM, you cannot outsource your initial growth ideas... Founder-led growth is the best path here, where the founder drives growth efforts across product-led, marketing-led, or sales-led motions.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Growth team career progression can be unclear in centralized structures",
+      "context": "One of the drawbacks of centralized growth teams is limited career paths",
+      "evidence": "Career growth: Unclear career progression for people on the growth team—not all growth marketers and growth PMs want to be growth leaders.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Hiring team members with specific growth mindset is crucial for success",
+      "context": "Building effective growth teams requires particular personality and skill characteristics",
+      "evidence": "Hiring team members with a specific mindset was crucial, although some personnel changes occurred in the first 12 months.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Growth Team Structure Evolution",
+      "description": "Growth teams typically evolve between centralized and decentralized structures based on business needs, organizational maturity, and specific problems being solved",
+      "evidence": "The growth team structure is not static, and growth teams' structure typically evolves based on business needs and organizational maturity... We have seen companies oscillate between centralized and decentralized models as circumstances change.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Centralization Risk of Growth Hoarding",
+      "description": "Dedicated centralized growth teams often hoard growth responsibility because they can execute faster, leading to rest of organization becoming disconnected from growth outcomes",
+      "evidence": "Centralization of responsibility: Dedicated teams often hoard growth responsibility because they can do it faster and better than anyone else. This often results in all growth outcome accountability falling on the dedicated team",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Growth Culture Distribution Challenge",
+      "description": "Companies struggle with 'absolution effect' where existence of dedicated growth team relieves other functions of growth responsibility",
+      "evidence": "Challenges included alignment due to rapid company growth and the 'absolution effect,' where the existence of a dedicated growth org seemed to relieve others of growth responsibility.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Don't hire a growth leader as your first growth hire—hire a builder instead",
+    "90% of growth teams should start with acquisition, not activation or retention",
+    "Growth hiring before PMF validation is a waste of capital and equity",
+    "Centralized growth teams often become too isolated and hoard growth responsibility",
+    "Founder-led growth is superior to early growth hires during PMF validation phase"
+  ],
+  "actionable_takeaways": [
+    "Don't hire growth team before validating PMF—focus on developing growth model hypothesis instead",
+    "Start with acquisition as your first growth focus area since 90% of teams do this successfully",
+    "Hire a 'builder' (Acquisition PM, Growth Marketer) as first growth hire, not a growth leader",
+    "Begin with decentralized growth structure if unsure, then move to centralized when velocity becomes an issue",
+    "Assess your biggest growth bottleneck (acquisition, activation, engagement, monetization) before hiring",
+    "Establish growth mindset across organization, not just within growth team",
+    "Plan for growth team structure evolution—it will change as business needs evolve",
+    "Ensure sufficient data tracking and growth model understanding before making first growth hire"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Elena Verna: Six rules of hiring for growth",
+      "context": "Additional resource for growth hiring best practices"
+    },
+    {
+      "title": "Reforge: Growth Leadership course",
+      "context": "Comprehensive growth leadership training"
+    },
+    {
+      "title": "Reforge: How to pick your ideal growth team structure",
+      "context": "Detailed guide on growth team organizational design"
+    },
+    {
+      "title": "Adam Fishman: Hiring your first Growth employee—part 1",
+      "context": "Practical advice on first growth hire from Lyft/Patreon growth leader"
+    },
+    {
+      "title": "Andrew Chen: Hiring a Head of Growth",
+      "context": "Strategic guidance on senior growth leadership hiring"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-hire-your-first-growth-team",
+    "input_tokens": 6962,
+    "output_tokens": 2933,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

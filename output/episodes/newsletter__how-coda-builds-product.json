@@ -1,0 +1,184 @@
+{
+  "episode_title": "How Coda builds product",
+  "episode_date": "2023-01-31",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lane Shackleton",
+    "role": "CPO at Coda",
+    "expertise_areas": [
+      "Product Management",
+      "Product Strategy",
+      "Team Leadership",
+      "Product Development Processes"
+    ],
+    "background": "CPO at Coda with extensive experience at Google and YouTube. Previously frustrated by PM-centric decision making at Google, now focused on building joint Product and Design teams. Has deep interest in brand, design, and product interplay, including early career wine business experience."
+  },
+  "core_topics": [
+    "Product development planning cycles",
+    "OKR implementation and strategy",
+    "Product and design review processes",
+    "Team structure and organization",
+    "Joint Product and Design team model",
+    "Using Coda for product management workflows",
+    "Product development rituals and culture"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Planning Time Rule",
+      "description": "Planning should take up no more than 10% of the execution time period",
+      "application": "If planning for a quarter, planning period should be slightly less than nine days",
+      "evidence": "As a general rule, though, our view is that planning should take up no more than 10% of the execution time period. So if you're planning for a quarter, your planning period should be slightly less than nine days.",
+      "source_attribution": "Lane Shackleton/Coda"
+    },
+    {
+      "name": "Good Strategy Bad Strategy Framework",
+      "description": "Good strategy is an answer to a specific challenge, starting with identifying key challenges facing the business",
+      "application": "Start annual planning by reviewing customer insights and data to determine most important challenges, then develop strategies against those challenges",
+      "evidence": "To arrive at Big Bets, we use a strategy process that is inspired by one of my favorite strategy books, called Good Strategy Bad Strategy. One of the core ideas behind the book is that good strategy is an answer to a specific challenge.",
+      "source_attribution": "Inspired by Good Strategy Bad Strategy book"
+    },
+    {
+      "name": "Two-Way Writeups",
+      "description": "Documentation format that includes pulse for gathering sentiment and Dory for asking questions",
+      "application": "Used for quarterly planning artifacts and product discussions to enable asynchronous feedback",
+      "evidence": "The artifact that gets produced is a two-pager, in two-way writeup style, with two classic Coda rituals: a pulse for gathering sentiment and Dory for asking questions",
+      "source_attribution": "Coda"
+    },
+    {
+      "name": "Ambiguity to Clarity Principle",
+      "description": "The job of PMs and designers is to turn ambiguity into clarity at all levels",
+      "application": "Relentlessly take ambiguous things, prioritize them, and make them clear - first to themselves, then to teams, then to customers",
+      "evidence": "my view is that it's the job of our PMs and designers to turn ambiguity into clarity... Great PMs and designers, and great teams, relentlessly take ambiguous things, prioritize them, and make them clear—first clear to themselves, then clear to their teams, and ultimately clearer to customers.",
+      "source_attribution": "Shishir Mehrotra/Lane Shackleton"
+    },
+    {
+      "name": "Right vs. Familiar Value",
+      "description": "Choosing what's correct from first principles rather than defaulting to familiar approaches",
+      "application": "Applied to everything from company equity structure to product building blocks to interaction details",
+      "evidence": "We have a value called 'Right vs. Familiar,' where the basic idea is that the world tends toward the familiar. Our job is to understand whether the familiar thing makes sense, or whether to tear something down and build up our view of what's 'right' from first principles.",
+      "source_attribution": "Coda company value"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Planning cycles should evolve based on product maturity and team size",
+      "reasoning": "Early stage products with few customers need different planning motions than mature products with established customers. As products mature and teams grow, longer planning cycles become necessary and feasible.",
+      "context": "Coda evolved from 2-week sprints to 6-week sprints to quarterly planning as they grew from 10-15 engineers to 30+ engineers",
+      "evidence": "The planning motion you need to build a nascent product with few customers is quite different from that of a more developed product with lots of established customers. As we progressed along that journey over the past seven years, the way we plan evolved a lot.",
+      "applicability": "All product teams, especially those in growth phases"
+    },
+    {
+      "insight": "OKRs should focus on input metrics teams can control rather than output metrics",
+      "reasoning": "Output metrics like activation are lagging indicators influenced by many factors and rarely change in a single quarter. Input metrics are more actionable and within team control.",
+      "context": "Teams struggling to move activation metrics in quarterly OKRs",
+      "evidence": "someone might say, 'It's so hard to move activation in OKRs.' But that's because it's a lagging output metric, influenced by lots of different inputs, which rarely changes in a single quarter. So we want teams to goal themselves around metrics they have control over.",
+      "applicability": "Teams using OKR frameworks"
+    },
+    {
+      "insight": "Joint Product and Design teams enable better decisions through shared context",
+      "reasoning": "PMs traditionally became default decision makers because they had the most context from speaking with all stakeholders. Sharing this context with designers enables better collaborative decision making.",
+      "context": "Addressing PM-centric decision making observed at Google and YouTube",
+      "evidence": "My reflection was that the orientation of PMs as decision makers wasn't due to bad intent on anyone's part. Instead, PMs were just the people with the most context... The idea is to enable better product decisions by having PMs and designers share the same context and information.",
+      "applicability": "Product teams struggling with PM-designer collaboration"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Input vs Output Metrics in OKRs",
+      "details": "Teams should focus on input metrics they can control rather than lagging output metrics that are hard to move in a quarter",
+      "evidence": "we try to ensure that teams are distinguishing between 'input' and 'output' metrics. I find these often get confused. For example, someone might say, 'It's so hard to move activation in OKRs.' But that's because it's a lagging output metric",
+      "metrics_mentioned": [
+        "activation"
+      ]
+    },
+    {
+      "topic": "$100 Voting Exercise",
+      "details": "Voting exercise used to gauge alignment during strategy planning sessions",
+      "evidence": "We run a few $100 voting exercises to get a pulse on where we may have some alignment versus not, then we debate further and ultimately decide.",
+      "metrics_mentioned": [
+        "$100"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Practice and preparation are essential for product management excellence",
+      "context": "Drawing from team sports background and applying to PM craft",
+      "evidence": "Have a hard conversation with an engineering manager coming up? Practice it 20 times with a peer or your manager. Want to become great at influencing your cross-functional peers? Practice your pitch 10 times until it's convincing... if you want to be great at your craft of building product, your preparation should look more like a pro athlete's than like someone who's winging it.",
+      "level": "general"
+    },
+    {
+      "lesson": "Small autonomous teams with clear ownership work best",
+      "context": "Years of experience with different team structures at Coda",
+      "evidence": "we've learned that small teams with autonomy tend to work best. By a small team, I mean roughly one PM, one designer, and two to four engineers.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Decentralized leadership with autonomous teams",
+      "description": "Move from centralized prioritization to bottom-up, decentralized team decision making as company grows",
+      "evidence": "Initially, the Product, Design, and Engineering leads centralized prioritization stack ranking. As it became more bottom-up and decentralized, we needed to plan further out. Overall, I'm a big believer in decentralized leadership and giving teams autonomy to solve problems.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Golden Rituals Framework",
+      "description": "Company rituals should be named, known by every employee by their first Friday, and templated",
+      "evidence": "We talk a lot about Bing Gordon's definition of a company's golden rituals. The three criteria he has for rituals are: they are named, every employee knows them by their first Friday at the company, and they are templated.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Fluid roles between PMs and designers based on work quality",
+      "description": "Roles should be focused around high-quality work rather than arbitrary definitions, allowing designers to write specs and PMs to design",
+      "evidence": "The roles of designers and PMs are fluid and focused around high-quality work and enabling their teammates, instead of arbitrary definitions of what makes a PM or a designer. Sometimes, designers write specs. Sometimes, PMs draw in Figma."
+    },
+    {
+      "principle": "Design Huddle for iterative feedback",
+      "description": "Weekly forum where designers can bring work at any stage for feedback, with clear specifications of project phase and feedback type needed",
+      "evidence": "Designers specify the topics, the project phase, the time they need, and the type of feedback they are looking for. We usually get to two to four topics from various designers per meeting, in a round-robin style."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Reject the 70% OKR success target in favor of 100% commitment expectation",
+    "Use the same tool (Coda) for everything instead of specialized tools for different functions",
+    "Joint Product and Design reporting structure rather than separate organizations",
+    "Planning time should be exactly 10% of execution time - no more, no less"
+  ],
+  "actionable_takeaways": [
+    "Implement the 10% rule: limit planning time to 10% of execution period",
+    "Create two-way writeups with pulse and Dory sections for gathering feedback",
+    "Use $100 voting exercises to gauge alignment during strategy sessions",
+    "Focus OKRs on input metrics teams can control rather than lagging output metrics",
+    "Practice presentations and difficult conversations 10-20 times before delivery",
+    "Structure small autonomous teams with 1 PM, 1 designer, and 2-4 engineers",
+    "Create team hubs that serve as single source of truth for all team information",
+    "Implement clear review meeting roles: Driver, Makers, Braintrust, and Interested",
+    "Use press releases early in product development to align on customer value"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Good Strategy Bad Strategy book",
+      "context": "Recommended by Lane Shackleton as inspiration for Coda's strategy process, specifically the idea that good strategy answers specific challenges"
+    },
+    {
+      "title": "Team hub template",
+      "context": "Coda template that teams use as starting point for organizing all team information in one place"
+    },
+    {
+      "title": "Dory and Pulse template",
+      "context": "Core Coda ritual template for gathering questions and sentiment, can be accessed by typing '/dory and pulse' in any Coda doc"
+    },
+    {
+      "title": "Launch calendar template",
+      "context": "Centralized tracking for all customer-facing launches including features, improvements, partnerships, and campaigns"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-coda-builds-product",
+    "input_tokens": 8130,
+    "output_tokens": 2935,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

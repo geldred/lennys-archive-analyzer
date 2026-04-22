@@ -1,0 +1,139 @@
+{
+  "episode_title": "What to ask your users about Product-Market Fit",
+  "episode_date": "2020-06-02",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Matt Gallivan",
+    "role": "Director of Research at Slack",
+    "expertise_areas": [
+      "user research",
+      "product research",
+      "product-market fit assessment"
+    ],
+    "background": "Over a decade leading research teams at NPR, Facebook, Airbnb, and Slack. Former colleague of Lenny's at Airbnb with expertise in product research methodologies."
+  },
+  "core_topics": [
+    "Product-market fit assessment",
+    "User research methodologies",
+    "Survey design for PMF validation",
+    "User interview techniques",
+    "Behavioral vs. attitudinal research"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Sean Ellis PMF Survey Question",
+      "description": "A single question to measure user disappointment if the product were no longer available, with 40% answering 'very disappointed' as the critical threshold for PMF",
+      "application": "Use in surveys with 100+ active users to measure user affection for your product",
+      "evidence": "How would you feel if you could no longer use this product: Very Disappointed, Somewhat Disappointed, Not Disappointed? Ellis claims 40% of users answering 'very disappointed' is the critical threshold",
+      "source_attribution": "Sean Ellis, popularized by Rahul Vohra"
+    },
+    {
+      "name": "Three-Pillar PMF Assessment",
+      "description": "PMF requires three elements: user affection (measured by disappointment), relative utility (compared to alternatives), and actual usage behavior",
+      "application": "Structure PMF research around these three dimensions rather than relying on a single metric",
+      "evidence": "While product-market fit looks different for every product, it's hard to imagine a scenario where you'll attain PMF if people don't feel some degree of affection for your product, don't find it useful, and don't use it",
+      "source_attribution": "Matt Gallivan"
+    },
+    {
+      "name": "Assumption Falsification Approach",
+      "description": "Structure PMF research to test and potentially disprove the underlying assumptions your product is built on",
+      "application": "Break down your product assumptions and design questions that could falsify them rather than confirm them",
+      "evidence": "As you collect data, you should be trying to falsify your product's underlying assumptions: is it true that people are experiencing the problem your product sets out to solve in the first place?",
+      "source_attribution": "Matt Gallivan"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "PMF research should focus on behavior over stated preferences",
+      "reasoning": "What people say they do and what they actually do are different; behavioral questions reveal actual usage patterns that logs can't capture",
+      "context": "When assessing whether users are actually choosing your product when they need to solve the problem it addresses",
+      "evidence": "This third question is useful because it's behavioral. It will give you a rough signal of whether or not your product is actually being used at the times you think it should be— something your logs can't see",
+      "applicability": "All products seeking PMF validation, especially early-stage products"
+    },
+    {
+      "insight": "PMF requires clear qualitative differentiation, not just incremental improvement",
+      "reasoning": "Users should be able to articulate specific, detailed reasons why your product is superior to alternatives, indicating genuine preference rather than convenience",
+      "context": "When evaluating whether your product has achieved meaningful differentiation in the market",
+      "evidence": "There should be clear, qualitative daylight between the ways that people talk about using your product and the ways they use alternatives, and people should have no trouble articulating detailed specifics of why your product is preferable",
+      "applicability": "Competitive markets where multiple solutions exist for the same problem"
+    },
+    {
+      "insight": "Enthusiasm is a necessary but not sufficient condition for PMF",
+      "reasoning": "Users expressing potential rather than actual value indicates you're only halfway to PMF; hope without current satisfaction isn't enough",
+      "context": "When users express optimism about your product but haven't yet experienced its full value",
+      "evidence": "If your users are telling you that they want to love your product because it has so much potential, then you're only halfway there",
+      "applicability": "Early-stage products with promising features but incomplete execution"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Sean Ellis PMF threshold",
+      "details": "40% of users answering 'very disappointed' to losing the product is considered the critical threshold for product-market fit",
+      "evidence": "Ellis claims 40% of users answering 'very disappointed' is the critical threshold for his question",
+      "metrics_mentioned": [
+        "40% very disappointed threshold"
+      ]
+    },
+    {
+      "topic": "Sample size requirements for PMF surveys",
+      "details": "Need 100+ active users to make survey-based PMF assessment statistically meaningful, otherwise switch to qualitative interviews",
+      "evidence": "If you can easily reach 100+ active users, consider a survey... If you can't easily survey 100+ active users, talk to 6-12 of them",
+      "metrics_mentioned": [
+        "100+ users for surveys",
+        "6-12 users for interviews"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Good researchers approach problems with 'it depends' thinking rather than prescriptive answers",
+      "context": "When asked for advice on PMF research methodology",
+      "evidence": "Like any good researcher, I'd answer this by saying 'it depends.' And it depends on many factors",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Multi-method validation approach",
+      "description": "Use multiple research approaches (surveys, interviews, behavioral data) and triangulate between them rather than relying on single metrics",
+      "evidence": "Using multiple approaches and triangulating between them is your best bet",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Open-ended behavioral questions reveal true usage patterns",
+      "description": "Ask about the last time users performed a task without mentioning your product, then understand their decision-making process",
+      "evidence": "Walk me through the last time you did X [where X is some essential function of your product]. For each key decision you made along the way, tell me a bit about why you made those decisions. You'll notice this question doesn't even refer to your product at all"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "NPS (Net Promoter Score) is not useful for PMF assessment despite widespread adoption",
+    "Asking users what they want is not research and should be avoided",
+    "40% 'very disappointed' threshold may be directionally correct but shouldn't be treated as gospel"
+  ],
+  "actionable_takeaways": [
+    "For 100+ users: Create a survey with the Sean Ellis disappointment question, relative utility comparison, and behavioral usage questions",
+    "For smaller user bases: Conduct 6-12 interviews focusing on task workflows, product comparisons, and motivation for trying your product",
+    "Avoid NPS questions when assessing PMF - they don't provide useful signal",
+    "Structure research to falsify your assumptions rather than confirm them",
+    "Look for two key signals in interviews: explicit superior value articulation and genuine enthusiasm",
+    "Use behavioral questions that don't mention your product to understand actual usage patterns"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Sean Ellis blog post on PMF measurement",
+      "context": "Referenced as the source for the 40% disappointment threshold methodology"
+    },
+    {
+      "title": "Rahul Vohra's First Round article on Superhuman's PMF engine",
+      "context": "Cited as popularizing the Sean Ellis PMF question methodology"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__what-to-ask-your-users-about-product-market-fit",
+    "input_tokens": 3642,
+    "output_tokens": 1969,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

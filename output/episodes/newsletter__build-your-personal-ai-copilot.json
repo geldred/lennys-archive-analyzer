@@ -1,0 +1,143 @@
+{
+  "episode_title": "Build your personal AI copilot",
+  "episode_date": "2025-07-22",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Tal Raviv",
+    "role": "Product Manager and AI productivity expert",
+    "expertise_areas": [
+      "AI productivity tools",
+      "product management",
+      "AI automation",
+      "workflow optimization"
+    ],
+    "background": "Product manager who transitioned from AI skeptic to expert, teaching workshops to 20,000+ tech employees and founders on leveraging AI for complex work tasks. Created 63 free video tutorials on AI agents and offers AI build sprints."
+  },
+  "core_topics": [
+    "Building AI copilots for product managers",
+    "Providing context to LLMs for better results",
+    "AI-powered workflow automation",
+    "AI prototyping and development",
+    "Long-term AI collaboration strategies",
+    "Professional AI tool adoption",
+    "Context-driven AI productivity"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "AI Copilot Construction Framework",
+      "description": "A four-step process for building personalized AI assistants: (1) Hire your copilot with instructions, (2) Onboard with project knowledge, (3) Kick off initiatives in dedicated chat threads, (4) Put copilot to work with conversational prompts",
+      "application": "Use Projects feature in LLMs like ChatGPT, Claude, or Gemini to create persistent, context-aware AI assistants for ongoing work",
+      "evidence": "With Projects, building your AI copilot is much like bringing on a new teammate. Each project is made up of three elements: project knowledge, instructions, and chat threads. And each of these elements corresponds with a step in the onboarding process",
+      "source_attribution": "Tal Raviv"
+    },
+    {
+      "name": "Context-First AI Collaboration",
+      "description": "LLMs become effective thinking partners only when provided with the same background knowledge a human colleague would need - company strategy, team dynamics, project history, and ongoing context",
+      "application": "Continuously feed AI tools with company documents, project updates, and conversational context rather than treating them as isolated query engines",
+      "evidence": "When LLMs have this valuable and ongoing context about our goals, our role, our projects, our team, and our wider org, they become our 'AI copilot'—a real thinking partner for long-term, complex work",
+      "source_attribution": "Tal Raviv"
+    },
+    {
+      "name": "AI as Thinking Partner (Not Replacement)",
+      "description": "Approach AI as an inspirational colleague who challenges assumptions and provides different perspectives, rather than as a tool that should produce perfect answers or replace human judgment",
+      "application": "Focus on taking valuable insights from AI outputs while applying human taste and judgment, similar to working with a mentor or advisor",
+      "evidence": "Working successfully with a thinking partner—human or machine—is about taking the good and disregarding the bad... Even when they're wrong, LLMs can be weirdly inspiring and motivating",
+      "source_attribution": "Tal Raviv, quoting Daniel Kahneman's collaboration philosophy"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI tools feel generic and disappointing because users don't provide enough context, not because the tools lack capability",
+      "reasoning": "The author's experience shifted from disappointment with ChatGPT to seeing 'superpowers' once he provided proper context (templates, background, and detailed requirements) for user story creation",
+      "context": "Product managers struggling to see AI productivity gains in strategic work",
+      "evidence": "I realized that AI tools had felt like blunt, generic instruments because I wasn't providing enough context. LLMs can be highly effective for intelligent knowledge work, but only when we provide them with the same background knowledge that any person would need to do the same work",
+      "applicability": "All knowledge workers using AI tools for complex, strategic tasks"
+    },
+    {
+      "insight": "Event-driven AI automations are more effective than batch processing for product management tasks",
+      "reasoning": "AI automations work best when processing individual items as they arrive with immediate context, rather than trying to analyze multiple items on a schedule",
+      "context": "Building AI automations for repetitive product management tasks",
+      "evidence": "AI automations shine in one-at-a-time, repetitive tasks. They do best when designed for immediate responses to individual triggers... ✅ RIGHT (Event-Driven): 'When a new support ticket arrives, analyze it and alert me if it's urgent'",
+      "applicability": "Product managers building workflow automations and process improvements"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI productivity workshop scale and adoption",
+      "details": "Teaching workshops to over 20,000 tech employees and founders on AI productivity, with students reporting daily usage and leadership recognition",
+      "evidence": "Over nearly a year now, I've taught workshops to more than 20,000 tech employees and founders on how to leverage AI for complex, innovative tasks at work... Months after building a copilot, students tell me they 'use it every day' and it's 'always open at work'",
+      "metrics_mentioned": [
+        "20,000+ workshop participants"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Overcoming technology resistance through practical necessity can lead to breakthrough productivity gains",
+      "context": "Transitioning from AI skeptic to expert when faced with a bottleneck in user story creation for engineering team",
+      "evidence": "Here's my embarrassing story: 11 months ago I wasn't using AI at work—at all... I couldn't keep up, and all of a sudden I became my team's bottleneck. I did what any experienced product manager would do: I whined and complained",
+      "level": "IC"
+    },
+    {
+      "lesson": "Teaching others becomes a natural outcome when you achieve significant productivity improvements",
+      "context": "Students naturally become internal advocates and teachers after experiencing AI productivity gains",
+      "evidence": "They move so fast that leadership taps them to teach everyone else how they got so productive. And they do! One student created a career development copilot for women on her team",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI-First Onboarding Acceleration",
+      "description": "Using AI copilots to dramatically accelerate new employee onboarding and context acquisition, leading to faster strategic contribution",
+      "evidence": "A third built an onboarding copilot when joining a new company. Two weeks in, when he presented his product strategy, his CEO remarked, 'It feels like you've been here for months'",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Speech-to-text for natural AI interaction",
+      "description": "Using dictation features to naturally ramble and provide context to AI, similar to how you'd explain things to a colleague, rather than trying to structure thoughts perfectly upfront",
+      "evidence": "I recommend using the dictation feature... to ramble about what you know to get things started. Let loose about the problem, customer, background, stakeholders, organizational politics—everything that's on your mind and relevant to this initiative"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI copilots should be treated as thinking partners that inspire rather than replace human thinking",
+    "The key to AI productivity isn't perfect prompting but providing comprehensive context",
+    "Event-driven AI automations are superior to batch processing for most product management tasks",
+    "AI tools feeling 'generic' is a user problem (lack of context) not a technology limitation"
+  ],
+  "actionable_takeaways": [
+    "Create a new project in ChatGPT, Claude, or Gemini and set up instructions defining your AI copilot's role and personality",
+    "Upload 2-3 key company documents (strategy deck, landing page, org chart) to project knowledge",
+    "Start a dedicated chat thread for each major initiative and use speech-to-text to provide full context",
+    "Ask 'What is the single most important thing I should do next?' after providing context",
+    "Use the 'gossip to AI' habit - regularly update your copilot on project changes and developments",
+    "At the end of initiatives, create a 'lessons learned' document and add it to project knowledge",
+    "For AI automations, focus on event-driven triggers rather than batch processing",
+    "Use AI copilots to generate detailed prompts for external AI prototyping tools"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Tal Raviv's 63 free video tutorials on AI agents",
+      "context": "Comprehensive tutorials on using AI agents at work, mentioned as resource for deeper learning"
+    },
+    {
+      "title": "Cursor (AI-powered development environment)",
+      "context": "Alternative method for building AI copilots, especially for those without access to Projects features"
+    },
+    {
+      "title": "AI prototyping tools: v0, Replit, Lovable, Bolt",
+      "context": "External tools for building interactive prototypes using prompts generated by AI copilots"
+    },
+    {
+      "title": "AI automation platforms: Zapier Agents, Lindy AI, Relay app, Cassidy AI, Gumloop",
+      "context": "Platforms for building event-driven AI automations for repetitive product management tasks"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__build-your-personal-ai-copilot",
+    "input_tokens": 10226,
+    "output_tokens": 2318,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

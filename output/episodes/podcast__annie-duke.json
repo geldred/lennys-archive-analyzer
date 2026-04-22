@@ -1,0 +1,184 @@
+{
+  "episode_title": "This will make you a better decision-maker | Annie Duke (author of \"Thinking in Bets\" and \"Quit,\" former pro poker player)",
+  "episode_date": "2024-05-02",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Annie Duke",
+    "role": "Author, Special Partner at First Round Capital",
+    "expertise_areas": [
+      "decision-making",
+      "behavioral psychology",
+      "quitting strategies",
+      "venture capital",
+      "poker strategy"
+    ],
+    "background": "Former professional poker player who won over $4 million in tournaments including a World Series of Poker Bracelet. Author of bestselling books 'Thinking in Bets' and 'Quit.' Currently works as Special Partner at First Round Capital and helps companies improve decision-making processes."
+  },
+  "core_topics": [
+    "Decision-making frameworks and mental models",
+    "Making implicit assumptions explicit",
+    "Shortening feedback loops in long-term decisions",
+    "Pre-mortems and kill criteria",
+    "Group decision-making processes",
+    "Quitting strategies and sunk cost bias",
+    "Venture capital decision evaluation"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Discover-Discuss-Decide Framework",
+      "description": "A meeting structure where discovery (gathering opinions) happens independently before meetings, discussion occurs in meetings focusing on disagreements, and decisions are made by designated decision-makers after meetings",
+      "application": "Send questions to team members independently before meetings, have them respond without seeing others' answers, then use meeting time only for discussing areas of disagreement",
+      "evidence": "People generally think the purpose of a meeting is for three things, discover, discuss, decide. The only thing that's ever supposed to happen in a meeting is the discussion part.",
+      "source_attribution": "Annie Duke"
+    },
+    {
+      "name": "Mental Time Travel",
+      "description": "A decision-making tool that involves projecting yourself into the future to gain perspective on current problems and decisions",
+      "application": "When facing a difficult situation, ask yourself how you'll think about this in 10 years, or how it will make for a great story at Thanksgiving when you're older",
+      "evidence": "Nothing is as important as it seems when you're thinking about it, that's a really important one... this is going to be so great for you when you're 40 at Thanksgiving.",
+      "source_attribution": "Daniel Kahneman (quote), Annie Duke (application)"
+    },
+    {
+      "name": "Kill Criteria Pre-commitment",
+      "description": "Setting up specific signals and predetermined actions before starting a project that will trigger stopping or pivoting",
+      "application": "During pre-mortems, identify early warning signals and attach specific actions to each signal that you commit to taking if those signals appear",
+      "evidence": "So a pre-mortem, it's great only if you set up kill criteria. Commit to actions that you're going to take if you see those signals.",
+      "source_attribution": "Annie Duke"
+    },
+    {
+      "name": "No Long Feedback Loops Principle",
+      "description": "The concept that feedback loops are only as long as you choose them to be - you can identify leading indicators and necessary conditions to shorten any feedback loop",
+      "application": "Instead of waiting for final outcomes, identify what must happen along the way (necessary but not sufficient conditions) and track those as faster feedback",
+      "evidence": "There is no such thing as a long feedback loop. And the way you choose to shorten the feedback loop is to say, what are the things that are correlated with the outcome that I eventually desire?",
+      "source_attribution": "Annie Duke"
+    },
+    {
+      "name": "Nevertheless Leadership Technique",
+      "description": "A method for acknowledging input while maintaining decision authority, balancing being heard with following through on decisions",
+      "application": "Listen to objections or concerns, reflect them back to show you heard them, then use 'nevertheless' to proceed with your decision",
+      "evidence": "I hear you. Nevertheless, you're grounded for two weeks. I hear what you're saying and I understand. Nevertheless, this is what's going to happen.",
+      "source_attribution": "Annie Duke"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Making implicit decision criteria explicit dramatically improves decision quality and enables feedback loops",
+      "reasoning": "When decision-makers operate on intuition alone, they can't learn from outcomes or improve their process. By making implicit models explicit, teams can track accuracy, identify strengths/weaknesses, and refine their approach over time.",
+      "context": "Applies to any decision-making process where outcomes can be tracked back to initial judgments",
+      "evidence": "It's so incredibly necessary in improving decision quality to take what's implicit and make it explicit. It's not that intuition is crap, your intuition is sometimes right. If you don't make it explicit, then you don't get to find out when it's wrong.",
+      "applicability": "All product teams making recurring decisions about features, roadmaps, hiring, or strategic direction"
+    },
+    {
+      "insight": "Group brainstorming and decision-making in meetings is systematically inferior to independent input followed by structured discussion",
+      "reasoning": "Cross-influence, loudest voice effects, and conformity bias contaminate group idea generation. Independent input preserves diverse perspectives and reveals true disagreement patterns.",
+      "context": "Traditional meeting structures where teams try to brainstorm, discuss, and decide simultaneously",
+      "evidence": "There's cross influence, the loudest person in the room tends to then have an outsized influence on the decision, the most confident person in the room tends to have an outsized influence on the decision.",
+      "applicability": "Any team making collaborative decisions about product direction, feature prioritization, or strategic planning"
+    },
+    {
+      "insight": "Pre-mortems are only valuable when coupled with pre-committed kill criteria and specific actions",
+      "reasoning": "Simply imagining failure doesn't change behavior due to various biases that prevent stopping. Pre-committing to specific actions when specific signals appear creates structure that overcomes these biases.",
+      "context": "Product development, feature launches, or any initiative where early stopping might be beneficial",
+      "evidence": "What you find with pre-mortems, this actually work... it generally doesn't actually change their plan very much or it changed their behavior... use the pre-mortem to set up kill criteria.",
+      "applicability": "Product teams launching new features, companies pursuing new market segments, or any high-uncertainty initiative"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Leading indicators for venture success prediction",
+      "details": "Instead of waiting 10 years for exits, track Series A funding rates, product-market fit signals, ARR growth, and talent retention as faster feedback on investment decisions",
+      "evidence": "have you ever had a company that exited for more than a billion dollars that did not fund at Series A? And the answer is no.",
+      "metrics_mentioned": [
+        "Series A funding rate",
+        "ARR growth",
+        "talent retention",
+        "customer acquisition cost"
+      ]
+    },
+    {
+      "topic": "Decision accuracy improvement through structured evaluation",
+      "details": "First Round improved their investment decision-making by creating explicit rubrics, tracking partner predictions, and measuring accuracy against outcomes",
+      "evidence": "we now can actually look and say, how good are the partners at actually forecasting this thing? Right? Are they random? Are they better than random?",
+      "metrics_mentioned": [
+        "Series A funding prediction accuracy",
+        "Partner rating calibration scores"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Humility and open-mindedness are more important than being right",
+      "context": "Observing Daniel Kahneman's approach to intellectual discourse and collaboration",
+      "evidence": "It's hard for me to describe properly how humble this man was... He was just so open-minded to the idea that he knows what he knows now, but he knows that he doesn't know everything.",
+      "level": "general"
+    },
+    {
+      "lesson": "Children knowing they are loved matters more than specific parenting techniques",
+      "context": "Parenting advice that applies to leadership - the relationship foundation matters more than tactical approaches",
+      "evidence": "the only thing that matters really is that your kids know you love them, really know deep in their bones, know you love them.",
+      "level": "general"
+    },
+    {
+      "lesson": "Leaders must balance hearing input with maintaining decision authority",
+      "context": "Managing team dynamics when making decisions that not everyone will agree with",
+      "evidence": "You have to have the balance between them feeling heard, which I think is incredibly important that your children feel heard, and following through on what you know or believe is right.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Structured Decision Architecture",
+      "description": "Creating explicit rubrics, independent input collection, and structured discussion processes that can scale across an organization",
+      "evidence": "What we've been able to do with that now because I've been there for five years is we now can actually look, say the partnership as a whole, and look at these ratings that they're making of the component pieces",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Anti-Alignment Culture",
+      "description": "Accepting that teams won't always agree and building processes that work with disagreement rather than forcing consensus",
+      "evidence": "the word alignment in terms of we're all aligned as a group, right? The word alignment is stupid and it shouldn't be used... People don't actually agree, they're not actually aligned on the decision.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Alignment in teams is a harmful myth - people shouldn't be expected to agree after discussions",
+    "There are no long feedback loops - you choose how long to wait for feedback by selecting what to measure",
+    "Most people quit long after they should have, not too early",
+    "Brainstorming in groups is systematically inferior to independent idea generation",
+    "Pre-mortems without pre-committed actions are largely useless"
+  ],
+  "actionable_takeaways": [
+    "Before any meeting, send questions to participants independently and ask them not to reply-all",
+    "Focus meeting discussions only on areas where people disagree, not areas of agreement",
+    "Create kill criteria with specific actions during pre-mortems, not just identify risks",
+    "Use the 'nevertheless' technique: acknowledge input, then proceed with your decision",
+    "Track leading indicators rather than waiting for final outcomes to evaluate decision quality",
+    "Make your implicit decision criteria explicit by creating structured rubrics",
+    "Practice mental time travel by asking how you'll view current problems in 10 years",
+    "Set up decision processes where one person decides after hearing all input"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Thinking in Bets (book by Annie Duke)",
+      "context": "Annie's bestselling book on decision-making under uncertainty"
+    },
+    {
+      "title": "Quit: The Power of Knowing When to Walk Away (book by Annie Duke)",
+      "context": "Annie's book on strategic quitting and overcoming sunk cost bias"
+    },
+    {
+      "title": "The Alliance for Decision Education",
+      "context": "Annie's organization working to bring decision-making education to K-12 schools"
+    },
+    {
+      "title": "Effective Decision-Making course on Maven",
+      "context": "Annie's twice-yearly course teaching these frameworks in depth"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__annie-duke",
+    "input_tokens": 20644,
+    "output_tokens": 2800,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "episode_title": "How to achieve hypergrowth in your business and career | Carilu Dietrich (Atlassian, Miro, Segment, 1Password)",
+  "episode_date": "2023-04-30",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Carilu Dietrich",
+    "role": "Former CMO and advisor to hypergrowth B2B companies",
+    "expertise_areas": [
+      "Marketing leadership",
+      "Hypergrowth strategy",
+      "Product-led growth",
+      "Career development",
+      "B2B SaaS"
+    ],
+    "background": "Former head of marketing at Atlassian through their IPO, has advised CEOs and CMOs of hypergrowth B2B companies like Segment, Miro, 1Password, Bill.com, Productboard, Sprout Social, and Weights & Biases"
+  },
+  "core_topics": [
+    "Hypergrowth fundamentals and characteristics",
+    "Career advancement to executive roles",
+    "Product-led growth vs sales-led strategies",
+    "Brand advertising and marketing spend",
+    "Building trust between marketing and leadership",
+    "Bundling strategies and competitive dynamics"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three Pillars of Hypergrowth",
+      "description": "Hypergrowth requires organic/inbound/viral word of mouth, an amazing product people love, and riding the lightning by hiring 2X-3X leaders who have seen the next stage",
+      "application": "Companies must focus on product excellence first, create viral mechanics, and proactively hire experienced leaders ahead of growth stages",
+      "evidence": "In order to get hypergrowth, you have to have organic, inbound, and viral word of mouth. You can't pay enough to grow at those rates and have a viable company.",
+      "source_attribution": "Carilu Dietrich"
+    },
+    {
+      "name": "Company Quality Evaluation Framework",
+      "description": "10-part framework for evaluating company potential including Rule of 40, investor quality, NPS, net dollar retention, growth rate, burn rate, market position, and Glassdoor ratings",
+      "application": "Used for selecting which companies to join or advise, particularly for later-stage career moves",
+      "evidence": "I have a Post-it note... about what I look for. 10 parts of what would evaluate to see... Rule of 40, which is your profitability and your costs together. The quality of the investors.",
+      "source_attribution": "Carilu Dietrich"
+    },
+    {
+      "name": "Amazon Press Release Method",
+      "description": "Writing the press release at the beginning of product ideation to ensure marketability and clear value proposition",
+      "application": "Helps align product and marketing teams by starting with the end customer message in mind",
+      "evidence": "One of the issues between marketing and product is the product will work so hard on something... that it won't really be a theme that the marketing team can talk about.",
+      "source_attribution": "Amazon (applied by Carilu Dietrich)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Bundling hurts product-led growth velocity but can work for sales-led motions",
+      "reasoning": "Bundling creates complexity in evaluation and decision-making → slows down self-service conversions → reduces PLG effectiveness. However, sales teams can handle complexity and explain value.",
+      "context": "Companies transitioning from single to multi-product offerings",
+      "evidence": "Specifically for product led growth companies, bundling is not a great land strategy... it really slowed down the product led growth motion.",
+      "applicability": "B2B SaaS companies with product-led growth models"
+    },
+    {
+      "insight": "Product excellence is the foundation that amplifies all marketing efforts",
+      "reasoning": "Marketing spend without product-market fit leads to waste → great product creates organic word-of-mouth → advertising amplifies what already works",
+      "context": "Companies considering large marketing investments",
+      "evidence": "The biggest thing is an amazing product that people love to use... the advertising just amplifies.",
+      "applicability": "All product companies, especially those considering brand advertising"
+    },
+    {
+      "insight": "Best-of-breed vs. all-in-one positioning shifts with economic cycles",
+      "reasoning": "Economic pressure makes CFOs cost-conscious → bundled solutions become more attractive → specialized tools must prove significant value premium",
+      "context": "Economic downturns and competitive pressure from large platforms",
+      "evidence": "Right now, CFOs are putting the squeeze. Is Slack really that much better than Microsoft if the Microsoft one is free with all of our other purchases?",
+      "applicability": "Specialized software companies competing against platform players"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Net Dollar Retention as hypergrowth indicator",
+      "details": "Snowflake achieved 180% NDR, meaning existing customers almost doubled spending without new customer acquisition",
+      "evidence": "Net dollar retention, if you have a customer and they just renew at the same dollar rate, it would be 100. So 180 is almost doubling just their customers.",
+      "metrics_mentioned": [
+        "180% NDR for Snowflake",
+        "100% baseline for renewals"
+      ]
+    },
+    {
+      "topic": "Atlassian's R&D investment model",
+      "details": "Spent 2-3X more on R&D than competitors while spending much less on sales and marketing, creating self-selling products",
+      "evidence": "We spend way less on sales and marketing... we had almost no sales org... And we took all that money and put it into product.",
+      "metrics_mentioned": [
+        "2-3X R&D spend vs competitors",
+        "15-25% of leads from paid search"
+      ]
+    },
+    {
+      "topic": "Sales engagement thresholds for PLG companies",
+      "details": "Companies like Airtable and Miro only engage salespeople after 20-40 users at an account are already paying",
+      "evidence": "Sometimes it's a high number of 20, 40 people at an account have to be engaged before a salesperson engages.",
+      "metrics_mentioned": [
+        "20-40 users threshold for sales engagement"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Work 2 hours extra daily when young to accelerate career growth",
+      "context": "Early career decision to become CMO through intensive learning and experience accumulation",
+      "evidence": "I worked two hours later than everyone else on the team. And I had this thought in my brain that two hours every day for five years would get me how many more years of experience than someone else?",
+      "level": "IC"
+    },
+    {
+      "lesson": "Take on responsibilities outside your job description to gain cross-functional insights",
+      "context": "Volunteering to run product beta and release engineering when head of product left",
+      "evidence": "I volunteered to moonlight in the product department and run the beta, and do release engineering. And taking on other responsibilities gave me insights into other departments that made me more successful.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Company momentum is more important than individual performance for career acceleration",
+      "context": "Comparing growth at Oracle vs Atlassian over similar time periods",
+      "evidence": "I was a leader at Oracle for five years, and my team grew from five to seven over five years. And I was a leader at Atlassian for four years, and my team grew from 15 to 100.",
+      "level": "manager"
+    },
+    {
+      "lesson": "CMO success requires thinking in CEO and board terms, not just marketing metrics",
+      "context": "Why CMOs get fired and how to build trust with leadership",
+      "evidence": "The CMO isn't focused enough on the revenue... they don't feel like the CMO really has a handle on what will drive the revenue.",
+      "level": "executive"
+    },
+    {
+      "lesson": "Economic downturns create career acceleration opportunities for those who work harder",
+      "context": "Career growth during 2000s and 2008 downturns",
+      "evidence": "Some of my greatest career growth came in the economic downturns... Because other people take their foot off the gas, and you can put your foot down.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Hiring ahead for hypergrowth",
+      "description": "Hypergrowth companies must hire leaders who have experience at 2-3X their current scale before they reach that scale",
+      "evidence": "They really need to keep hiring 2X and 3X leaders who have seen the next stage of growth, because it's going to be here before you know it.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Cross-company strategy alignment for growth levers",
+      "description": "Big growth initiatives like moving upmarket require coordinated effort across all departments, not just marketing or sales",
+      "evidence": "The big growth levers are strategy problems, not individual departmental problems.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Community-driven growth engine",
+      "description": "Building user groups and communities where customers sell to prospects more effectively than salespeople",
+      "evidence": "Atlassian, one of our secrets was this amazing user group community where we just paid for beer and a pizza, and we'd facilitate local in-city leaders.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Consistent brand execution over sustained periods",
+      "description": "Effective brand advertising requires consistent visual identity and sustained investment over multiple quarters or years",
+      "evidence": "Oracle had the front page of the Wall Street Journal, back page of The Economist, this boring advertising template with the red bar, but it made it memorable.",
+      "level": "general"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Most expensive advertising can be worth it if the product is excellent and execution is sustained",
+    "Bundling actually hurts product-led growth companies despite seeming like a logical upsell strategy",
+    "Economic downturns are the best times for career acceleration if you're willing to work harder",
+    "Product-led growth companies should wait longer to hire salespeople than conventional wisdom suggests",
+    "Ask job candidates how many people they've fired to assess real management experience"
+  ],
+  "actionable_takeaways": [
+    "Evaluate potential employers using the 10-point framework: Rule of 40, investor quality, NPS, NDR, growth rate, burn rate, market position, and Glassdoor ratings",
+    "Write press releases before building product features to ensure marketability",
+    "Work 2+ hours extra daily early in career to accelerate learning and experience",
+    "Take on cross-functional responsibilities to understand how the whole business works",
+    "Build communities where customers can talk to each other and prospects can listen",
+    "Only hire salespeople after clear product-market fit signals, not as a growth hack",
+    "Focus brand advertising on fewer channels with consistent execution over time",
+    "In PLG companies, set high user thresholds (20-40 users) before sales engagement"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Tao Te Ching by Stephen Mitchell",
+      "context": "Carilu's #1 life philosophy book she's carried for 25 years, about the flow of life"
+    },
+    {
+      "title": "Never Split the Difference",
+      "context": "Negotiation book by former CIA hostage negotiator, helps with work negotiations and parenting"
+    },
+    {
+      "title": "How To Win Friends and Influence People",
+      "context": "Classic relationship building book - people want to hear about themselves, not you"
+    },
+    {
+      "title": "The Millionaire Next Door",
+      "context": "Illustrates how industry selection impacts success - worst software companies make 65% profit vs best antique stores at 1-2%"
+    },
+    {
+      "title": "Tara Brach guided meditations",
+      "context": "Free meditation resources for those struggling to establish meditation practice"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__carilu-dietrich",
+    "input_tokens": 18265,
+    "output_tokens": 2984,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

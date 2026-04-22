@@ -1,0 +1,155 @@
+{
+  "episode_title": "How to activate your investor network",
+  "episode_date": "2022-12-06",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Sam Corcos",
+    "role": "CEO at Levels Health",
+    "expertise_areas": [
+      "network building",
+      "investor relations",
+      "company building",
+      "fundraising"
+    ],
+    "background": "CEO of Levels Health, known for exceptional ability to leverage investor networks for company building. Has sent 2,626 requests to investor network over 3+ years with 63% response rate and 44% conversion rate."
+  },
+  "core_topics": [
+    "investor network activation",
+    "network theory and eigenvector centrality",
+    "effective investor asks",
+    "investor relationship management",
+    "startup fundraising strategy",
+    "company building tactics"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Eigenvector Centrality for Network Building",
+      "description": "An algorithm that measures the transitive influence of nodes - focusing on how many people all the people you know, know, rather than just how many people you know directly",
+      "application": "Build investor network by targeting the person with highest degree centrality in each different network rather than collecting many similar people",
+      "evidence": "Eigenvector centrality is an algorithm that measures the transitive influence of nodes. In other words, it's not 'how many people you know'; it's 'how many people all the people you know, know.'",
+      "source_attribution": "Network theory concept applied by Sam Corcos"
+    },
+    {
+      "name": "Three Pillars of Good Investor Asks",
+      "description": "Framework for structuring investor requests to maximize response rates and value",
+      "application": "Make asks Targeted (only to relevant people), Time-bounded (less than a minute to execute), and Specific (clear scope and limited request)",
+      "evidence": "If I had to simplify what makes for a good investor ask into three main concepts, they would be: Targeted: Only send them to the people who are relevant, Time-bounded: Ideally, executing the request should take less than a minute, Specific: Be specific in your request, and limit the scope of the request",
+      "source_attribution": "Sam Corcos"
+    },
+    {
+      "name": "Matching vs. Sales Problem for Investor Selection",
+      "description": "Approach investor selection as finding the right match rather than convincing people to join",
+      "application": "Set clear expectations early about involvement level, allowing investors to opt out if they don't have bandwidth rather than trying to convince everyone",
+      "evidence": "you should be thinking about building your investor network as solving for a matching problem rather than a sales problem (i.e. you're looking to find the right match, not convince them to join)",
+      "source_attribution": "Sam Corcos"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Activating investor networks is one of the biggest untapped sources of value at most startups",
+      "reasoning": "Most founders expect investors to proactively add value without context, but investors need specific, well-crafted asks. The fault lies with founders not knowing how to ask effectively.",
+      "context": "Founders often feel disappointed by 'value add' investors who don't deliver expected value",
+      "evidence": "I talk to a lot of founders who feel like they were sold a bill of goods by their 'value add' investor, who ends up doing very little for them. I can tell you from personal experience that it's almost always the founder's fault that they aren't getting value from their investors.",
+      "applicability": "All startups with investor networks, regardless of stage"
+    },
+    {
+      "insight": "Diversity in investor backgrounds dramatically increases network value",
+      "reasoning": "Having access to different dense networks through key connectors provides much broader surface area for expertise and connections than having many similar investors",
+      "context": "Building an effective investor network for company building beyond just fundraising",
+      "evidence": "A failure mode of building a network that is optimized for degree centrality is that everyone ends up being similar, and it's extremely limiting when you have a request that is outside of your normal area of influence.",
+      "applicability": "All startups building investor networks"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Investor Network Activation Performance Metrics",
+      "details": "Over 3+ years, Sam sent 2,626 requests to investor network with 1,664 responses (63% response rate) and 1,151 successful conversions (44% conversion rate)",
+      "evidence": "from June 27, 2019, to October 26, 2022 (about 3 years and 4 months), I personally sent 2,626 requests to our investor network. Of those emails sent out, 1,664 received a response, and 1,151 were able to deliver on what was asked.",
+      "metrics_mentioned": [
+        "2,626 total requests",
+        "1,664 responses",
+        "1,151 conversions",
+        "63% response rate",
+        "44% conversion rate"
+      ]
+    },
+    {
+      "topic": "Women Investor Outperformance",
+      "details": "Female investors on cap table outperformed male investors by more than 10x on allocation-to-conversions ratio",
+      "evidence": "the women on our cap table have been disproportionately helpful. As measured on an allocation-to-conversions ratio, the women have outperformed by more than 10x.",
+      "metrics_mentioned": [
+        "10x outperformance",
+        "30+ women on cap table"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Founders should always know what their team needs and make it easy for team members to communicate those needs",
+      "context": "Building systematic processes for identifying and addressing team needs through investor network",
+      "evidence": "Every month, my EA sends a message to our team asking them for two things that they could use help with. The responses are consolidated and added to our investor update, and I add them to my list as well.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Always follow up and close the loop when investors deliver on requests",
+      "context": "Maintaining strong investor relationships for continued value creation",
+      "evidence": "When an investor (or really, anyone) delivers on one of your requests, you should follow up with them at the conclusion of whatever it is they delivered... Sending follow-ups and appreciation takes very little time, and yet in my experience, almost nobody puts in the work to do them.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Systematic Investor Network Activation",
+      "description": "Regular, structured process of sending targeted requests to investor network using simple tools (email + Google Sheet) rather than complex systems",
+      "evidence": "On a tactical level, we don't use any special tooling other than email and a list of our investors in a Google Sheet. Anytime we need to send out an investor ask, I skim the list and I personally send an email to each person who I think might be able to contribute.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "VC Services Model Utilization",
+      "description": "Taking full advantage of venture capital firms' operator support services beyond just the main partner relationship",
+      "evidence": "our team has had meaningful interactions with 94 people on the a16z team. This covers everything ranging from support on HR policy, advice on growth strategy, financial model review, network connections",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "It's almost always the founder's fault when investors don't provide value - not the investor's fault",
+    "Investor requests are not like precious gems - you don't have limited 'chips' to cash in with investors",
+    "Early employees of post-IPO companies are among the most valuable angel investors despite smaller check sizes",
+    "Women investors significantly outperform male investors on helpfulness metrics (10x better allocation-to-conversions ratio)"
+  ],
+  "actionable_takeaways": [
+    "Create a Google Sheet tracking all investors with their backgrounds and expertise areas",
+    "Set up monthly team process asking for two things each person needs help with",
+    "Use TextExpander snippet with common asks to quickly respond when people offer help",
+    "Send targeted, time-bounded, specific requests to relevant investors only",
+    "Always follow up with thank you notes when investors deliver on requests",
+    "Optimize for eigenvector centrality when building investor network - target connectors from different industries",
+    "Set clear expectations about desired investor involvement before accepting their money",
+    "Track investor request metrics to understand what works and who is most helpful"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Strength of Weak Ties by Mark Granovetter (1973)",
+      "context": "Classic academic paper on network theory recommended by Sam for understanding weak tie connections"
+    },
+    {
+      "title": "Funded podcast with Jason Yeh (Parts 1 & 2)",
+      "context": "Sam's deeper dive on network theory concepts for fundraising"
+    },
+    {
+      "title": "TextExpander",
+      "context": "Tool Sam uses for quickly pasting common investor asks when people offer help"
+    },
+    {
+      "title": "Levels investor updates and all-hands meetings",
+      "context": "Publicly available examples of how Levels shares company information with investors"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-activate-your-investor-network",
+    "input_tokens": 6806,
+    "output_tokens": 2313,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

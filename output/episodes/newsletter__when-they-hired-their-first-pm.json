@@ -1,0 +1,152 @@
+{
+  "episode_title": "When they hired their first PM",
+  "episode_date": "2023-11-14",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "company building",
+      "product strategy",
+      "startup operations"
+    ],
+    "background": "Former Airbnb growth PM who writes extensively about product management and company building patterns, with access to extensive network of founders and product leaders"
+  },
+  "core_topics": [
+    "First PM hiring timing and patterns",
+    "PM role definition and value proposition",
+    "Internal vs external PM hiring strategies",
+    "Trust and delegation dynamics with founders",
+    "B2B vs B2C PM hiring considerations",
+    "Product-market fit relationship to PM hiring"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three Jobs of a Product Manager",
+      "description": "A simple framework defining the core responsibilities of product managers across three key areas",
+      "application": "Use this to evaluate whether you need a PM and what value they would provide",
+      "evidence": "Here's a simple way to think about the jobs of a product manager: 1. Shape the product: Harness insights from customers, stakeholders, and data to prioritize and build a product that will have optimal impact on the business. 2. Ship the product: Ship high-quality product on time and free of surprises. 3. Synchronize the people: Align all stakeholders around one vision, strategy, goal, roadmap, and timeline to avoid wasted time and effort.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Trust is Given vs Trust is Earned",
+      "description": "Two mental models for how founders can approach trusting their first PM, with high-trust environments being more successful",
+      "application": "Choose to trust your first PM on principle rather than making them earn trust over time",
+      "evidence": "Often founders are operating from a 'trust is earned' mental model, so by default they don't trust their employees and expect them to earn that respect over time... The alternative to 'trust is earned' (low trust) is 'trust is given' (high trust). In this model, you choose to trust your employee on principle.",
+      "source_attribution": "Kenneth Berger, first PM at Slack"
+    },
+    {
+      "name": "Founder PM Readiness Questions",
+      "description": "Three key questions founders should ask themselves to determine if they're ready to hire their first PM",
+      "application": "Use these questions to self-assess before making the PM hire",
+      "evidence": "If you're looking to push out your first PM hire, the questions you need to ask yourself are: 1. Do you want to be doing this work? 2. Are you good at it? 3. What are you not spending time on that you could be, if you had a PM?",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "More than half of companies hire their first PM before achieving product-market fit, contrary to conventional advice",
+      "reasoning": "Survey data shows that despite common advice to wait until PMF, most successful companies actually bring on PMs earlier, particularly in B2B contexts where product complexity and customer relationships require dedicated product management",
+      "context": "Timing decision for first PM hire in relation to product-market fit achievement",
+      "evidence": "Surprisingly, more than half of companies hired their first PM before finding product-market fit, which is counter to the advice you hear. Particularly in B2B.",
+      "applicability": "Especially relevant for B2B companies with complex customer relationships and product requirements"
+    },
+    {
+      "insight": "Founders should not delegate product strategy to their first PM, only execution",
+      "reasoning": "Strategy requires deep company context and vision that only founders possess early on, while PMs can provide valuable execution leverage without needing to own strategic direction",
+      "context": "Role definition and boundaries for first PM hires",
+      "evidence": "I've seen too many founders make the mistake of bringing in a 'product person' to fix the fact that they don't have PMF and figure out the product strategy almost from scratch. Bring in a PM when you're confident about the direction you're heading. It's the founders' jobs to set the strategic direction of the company.",
+      "applicability": "All early-stage companies, particularly pre-PMF startups"
+    },
+    {
+      "insight": "Companies with product-minded founders often hire PMs very early because they understand the strategic value",
+      "reasoning": "Founders with product backgrounds recognize the leverage and specialization that dedicated PMs provide, leading them to prioritize this hire even when they could technically do the work themselves",
+      "context": "Hiring patterns among companies with product-experienced founders",
+      "evidence": "Interestingly, many companies with a strong product founder hired a PM very early. Coda and Snyk (who both had PM founders) hired their PM essentially as their first employee, and Slack (with Stewart Butterfield) just over a year in.",
+      "applicability": "Companies with product-experienced founders or where product is the primary competitive differentiator"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Typical PM hiring benchmarks",
+      "details": "Most companies hire their first PM after 2-3 years with 10-15 engineers and 15-25 total employees",
+      "evidence": "The typical company waited two to three years to hire their first product manager. They typically had 10 to 15 engineers and 15 to 25 total employees.",
+      "metrics_mentioned": [
+        "2-3 years",
+        "10-15 engineers",
+        "15-25 total employees"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "First PMs should focus on quick wins to build credibility with engineering teams",
+      "context": "Engineers at smaller companies are often skeptical of adding PMs to the team",
+      "evidence": "Engineers in smaller companies are understandably nervous about adding a PM, so have the first PM identify and lead quick, easy wins to prove their value immediately. Do this even before setting up a longer-term product roadmap.",
+      "level": "IC"
+    },
+    {
+      "lesson": "The biggest challenge for first PMs is founder trust and delegation",
+      "context": "Many founders struggle to cede control of product decisions to their first PM",
+      "evidence": "The founders should be okay handing off product decisions. The biggest problem I see is when founders don't really want to cede control.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Internal transfers often make the best first PMs due to existing trust and product knowledge",
+      "context": "Many successful companies promoted engineers, analysts, or other team members to PM roles rather than hiring externally",
+      "evidence": "Our first PM actually joined as a growth PM, and I found that to be a good role to start the product org. If you're a product founder, finding a good core PM as your first PM is very hard, whereas growth PM can actually be very complementary to the founder's core product skill set.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "PM Hiring Sequence Evolution",
+      "description": "Companies typically follow a predictable sequence: founder does PM work → divides duties among engineers/designers → hires dedicated PM",
+      "evidence": "Generally, the sequence is: a founder takes on the PM duties, they then divide up the duties among the early engineers and designers, and then eventually they bring on a full-time product manager.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Contract-to-Hire PM Validation",
+      "description": "Some companies use contract arrangements to test PM fit before making full-time commitments",
+      "evidence": "We didn't outright seek to hire a PM or head of product. Nan [Yu] actually started as a contractor to help us lay out the foundation and roadmap for Linear Insights... Contract-to-hire was also the perfect way for us to experience a new type of skill set on the team in a less risky way.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "More than half of successful companies hired their first PM before achieving product-market fit, despite conventional advice to wait",
+    "Companies that hired PMs very early (like Snyk and Coda as first employees) and those that waited years (like Stripe and Figma) both succeeded equally well",
+    "Early PMs are mostly useful in B2B contexts and can actually be a hindrance in B2C products by disempowering engineering and design",
+    "Almost a quarter of first PMs were previously engineers, not traditional product managers"
+  ],
+  "actionable_takeaways": [
+    "Ask yourself three questions before hiring a PM: Do you want to do this work? Are you good at it? What could you focus on instead?",
+    "Look for first PMs with strong IC superpowers (design, technical skills) or deep domain expertise in your field",
+    "Consider internal transfers or contract-to-hire arrangements to reduce risk and build trust",
+    "Have your first PM focus on quick wins to prove value before tackling long-term roadmap work",
+    "Ensure cross-functional stakeholders (engineering, design) have input on PM hiring decisions",
+    "Choose to give trust to your first PM rather than making them earn it over time",
+    "Keep strategy decisions with founders while delegating execution to the PM"
+  ],
+  "recommended_resources": [
+    {
+      "title": "When to hire your first product manager (Lenny's previous article)",
+      "context": "Referenced as Lenny's first attempt at answering this question"
+    },
+    {
+      "title": "Advice for joining as the first product manager",
+      "context": "Recommended for further study on this topic"
+    },
+    {
+      "title": "Hiring your early team in B2B",
+      "context": "Additional resource for B2B hiring strategies"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__when-they-hired-their-first-pm",
+    "input_tokens": 6831,
+    "output_tokens": 2472,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

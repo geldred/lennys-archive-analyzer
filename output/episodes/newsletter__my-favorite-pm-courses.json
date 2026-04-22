@@ -1,0 +1,121 @@
+{
+  "episode_title": "My favorite PM courses",
+  "episode_date": "2022-12-20",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "product education",
+      "career development"
+    ],
+    "background": "Former Airbnb growth PM who taught his own PM course and extensively researched the PM education landscape. Author of popular product newsletter with deep network in product community."
+  },
+  "core_topics": [
+    "Product management education",
+    "Course recommendations",
+    "Career development for PMs",
+    "Learning and development strategies",
+    "Product management skill building"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Tiered Learning Framework",
+      "description": "Different courses for different career stages - senior PMs need strategy and leadership courses while up-and-coming PMs need foundational skills",
+      "application": "Match learning investments to career stage and specific skill gaps",
+      "evidence": "I'm going to go out on a limb and recommend 10 PM courses to check out—five for senior PMs and five for up-and-coming PMs",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Course Quality Criteria",
+      "description": "Evaluate courses based on being live, cohort-based, having multiple cohorts completed, and planning future cohorts",
+      "application": "Use these criteria to filter high-quality learning experiences from low-value options",
+      "evidence": "I'm mostly limiting my recommendations to courses that are (1) live, (2) cohort-based, (3) have run a couple of cohorts, and (4) plan to run many more",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product management education is experiencing a golden age with transformational learning opportunities",
+      "reasoning": "The proliferation of high-quality courses creates unprecedented learning opportunities, but requires careful selection to avoid wasting time and money",
+      "context": "End-of-year L&D budget decisions and career development planning",
+      "evidence": "We're living in a golden age of courses. Courses as far as the eye can see. A great course can change your life (I know many people who've had transformational experiences), and a bad course can be a huge time and money suck.",
+      "applicability": "All PM career stages seeking professional development"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Senior PMs should focus on career management, strategy, and leadership development",
+      "context": "Career progression beyond IC product management roles",
+      "evidence": "Managing your PM career in 2023 & beyond by Shreyas Doshi—just launched and is already beloved by one and all",
+      "level": "director"
+    },
+    {
+      "lesson": "Early career PMs need strong foundations before specializing in advanced topics like growth",
+      "context": "Building core PM competencies before advancing",
+      "evidence": "Product Management Foundations by Reforge—probably the best course out there for new PMs",
+      "level": "IC"
+    },
+    {
+      "lesson": "Never too early to start learning about growth as a PM",
+      "context": "Building comprehensive PM skillset",
+      "evidence": "The Growth Series by Reforge—never too early to start learning about growth",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [
+    {
+      "principle": "Continuous customer interviewing transforms product development",
+      "description": "Systematic approach to ongoing customer research changes how products are built",
+      "evidence": "Continuous Interviewing by Teresa Torres—will change the way you build product"
+    },
+    {
+      "principle": "Assumption testing prevents wasted effort on wrong ideas",
+      "description": "Structured approach to validating product assumptions before building",
+      "evidence": "Assumption Testing by Teresa Torres—will help you avoid wasting time on the wrong ideas"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Including a non-live, non-cohort-based course (GoPractice simulator) despite stated criteria because of strong recommendations",
+    "Recommending learning about growth early in PM career rather than waiting for senior levels"
+  ],
+  "actionable_takeaways": [
+    "Choose courses based on your career stage - senior PMs focus on strategy/leadership, junior PMs on foundations",
+    "Prioritize live, cohort-based courses that have run multiple successful cohorts",
+    "Take advantage of end-of-year L&D budgets to invest in course education",
+    "Start with foundational PM courses before moving to specialized topics like growth",
+    "Consider courses from established providers like Reforge, Maven, and recognized experts"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Managing your PM career in 2023 & beyond by Shreyas Doshi",
+      "context": "Recommended for senior PMs as a newly launched course already beloved by participants"
+    },
+    {
+      "title": "Product Management Foundations by Reforge",
+      "context": "Described as probably the best course out there for new PMs"
+    },
+    {
+      "title": "Continuous Interviewing by Teresa Torres",
+      "context": "Will change the way you build product"
+    },
+    {
+      "title": "Product Strategy by Reforge",
+      "context": "Foundational course created by Casey Winters and Fareed Mosavat"
+    },
+    {
+      "title": "Simulator for Learning Data-Driven Product Management by GoPractice",
+      "context": "Highly recommended despite not meeting live/cohort criteria"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__my-favorite-pm-courses",
+    "input_tokens": 3711,
+    "output_tokens": 1464,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

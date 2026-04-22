@@ -1,0 +1,163 @@
+{
+  "episode_title": "My favorite product management templates",
+  "episode_date": "2020-08-04",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "Product Management",
+      "Growth",
+      "Strategy",
+      "Templates and Frameworks"
+    ],
+    "background": "Former Airbnb growth PM who now writes a popular newsletter helping product managers with frameworks, templates, and strategic guidance. Curates and synthesizes best practices from across the product management community."
+  },
+  "core_topics": [
+    "Product management templates",
+    "PRD and 1-pager templates",
+    "Strategy frameworks",
+    "Vision frameworks",
+    "Go-to-market planning",
+    "Decision-making frameworks",
+    "Roadmap planning"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "S.P.A.D.E. Decision-Making Framework",
+      "description": "A structured framework for making decisions systematically",
+      "application": "Used for making complex product and business decisions",
+      "evidence": "Gokul's S.P.A.D.E. decision-making framework",
+      "source_attribution": "Gokul Rajaram"
+    },
+    {
+      "name": "V2MOM Template",
+      "description": "Vision, Values, Methods, Obstacles, and Measures framework for strategic alignment",
+      "application": "Creates alignment within companies around strategic initiatives",
+      "evidence": "V2MOM template by Marc Benioff",
+      "source_attribution": "Marc Benioff"
+    },
+    {
+      "name": "Amazon Working Backwards PR Template",
+      "description": "Start with the press release and work backwards to define product requirements",
+      "application": "Used for defining product strategy by imagining the end state first",
+      "evidence": "Amazon's working backwards PR template by Ian McAllister",
+      "source_attribution": "Ian McAllister"
+    },
+    {
+      "name": "Geoffrey Moore's Positioning Framework",
+      "description": "Structured approach to defining product positioning",
+      "application": "Used to clearly articulate product value proposition and target market",
+      "evidence": "Geoffrey Moore's positioning framework by Josh Smith",
+      "source_attribution": "Geoffrey Moore"
+    },
+    {
+      "name": "Jobs to Be Done Framework",
+      "description": "Framework for understanding customer needs based on the jobs they're trying to accomplish",
+      "application": "Used for product development and understanding customer motivations",
+      "evidence": "Jobs to Be Done framework",
+      "source_attribution": "Clayton Christensen"
+    },
+    {
+      "name": "The Pyramid Principle",
+      "description": "Structured approach to organizing and presenting ideas hierarchically",
+      "application": "Used for clear communication and structured thinking in business documents",
+      "evidence": "The Pyramid Principle",
+      "source_attribution": "Barbara Minto"
+    },
+    {
+      "name": "The Ladder of Needs",
+      "description": "A technique for creating compelling product visions by understanding different levels of user needs",
+      "application": "Used to develop product vision that resonates at multiple levels",
+      "evidence": "The Ladder of Needs by Catherine (Kit) Ulrich",
+      "source_attribution": "Catherine (Kit) Ulrich"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Every project should start with a structured 1-pager that defines the problem, solution, and success criteria",
+      "reasoning": "Having a clear starting document forces clarity of thinking and alignment before diving into detailed work",
+      "context": "Beginning any product development project",
+      "evidence": "My personal 1-pager template—How I start every project",
+      "applicability": "All product teams and project types"
+    },
+    {
+      "insight": "Non-goals are as important as goals in product requirements",
+      "reasoning": "Explicitly stating what you're not trying to achieve prevents scope creep and maintains focus",
+      "context": "Writing product requirements documents",
+      "evidence": "Love this whole template, particularly the 'Non-Goals' section",
+      "applicability": "All product development projects"
+    },
+    {
+      "insight": "Success criteria and risks should be defined upfront in any product initiative",
+      "reasoning": "Defining success criteria early provides clear targets, while identifying risks allows for proactive mitigation",
+      "context": "Product planning and project initiation",
+      "evidence": "Love the focus on success criteria and risks",
+      "applicability": "All product initiatives regardless of size"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Keeping strategic documents to one page forces clarity and focus",
+      "context": "Creating strategy and planning documents",
+      "evidence": "A reminder of how valuable it is to keep these to one page, at least to start",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Template-driven consistency",
+      "description": "Using standardized templates across teams creates consistency in thinking and communication",
+      "evidence": "Below are all of my favorite templates and frameworks that I rely on",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [],
+  "actionable_takeaways": [
+    "Use Lenny's 1-pager template to start every new project with clear problem definition and success criteria",
+    "Include a 'Non-Goals' section in all PRDs to maintain focus and prevent scope creep",
+    "Apply the S.P.A.D.E. framework for structured decision-making on complex product choices",
+    "Use Amazon's working backwards PR template to define product strategy from the end state",
+    "Keep initial strategy documents to one page to force clarity and focus",
+    "Define success criteria and risks upfront for every product initiative",
+    "Leverage community-sourced templates rather than starting from scratch"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Lenny's personal 1-pager template",
+      "context": "Recommended as the starting point for every project"
+    },
+    {
+      "title": "Kevin Yien's PRD template (Square PM)",
+      "context": "Particularly recommended for the Non-Goals section and step-by-step flow"
+    },
+    {
+      "title": "Gokul's S.P.A.D.E. decision-making framework",
+      "context": "For structured decision-making processes"
+    },
+    {
+      "title": "Amazon's working backwards PR template",
+      "context": "For defining product strategy by starting with the end state"
+    },
+    {
+      "title": "V2MOM template by Marc Benioff",
+      "context": "For creating alignment within companies"
+    },
+    {
+      "title": "Jobs to Be Done framework",
+      "context": "For understanding customer motivations in product development"
+    },
+    {
+      "title": "The Pyramid Principle",
+      "context": "For structured thinking and clear communication"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__my-favorite-product-management-templates",
+    "input_tokens": 4976,
+    "output_tokens": 1782,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

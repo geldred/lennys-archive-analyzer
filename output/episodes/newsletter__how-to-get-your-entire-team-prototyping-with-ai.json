@@ -1,0 +1,185 @@
+{
+  "episode_title": "How to get your entire team prototyping with AI",
+  "episode_date": "2025-06-10",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Colin Matthews",
+    "role": "Product strategy consultant and AI prototyping expert",
+    "expertise_areas": [
+      "AI prototyping",
+      "product development",
+      "team workflows",
+      "component libraries"
+    ],
+    "background": "Product expert who has taught over 500 PMs AI prototyping techniques and conducted numerous free online classes. Has two posts in Lenny's top 10 most popular posts of all time. Specializes in practical AI tool implementation for product teams."
+  },
+  "core_topics": [
+    "AI prototyping tools and workflows",
+    "Component library creation strategies",
+    "Team adoption of AI prototyping",
+    "Product development lifecycle with AI",
+    "Visual fidelity management in prototypes",
+    "Baseline and fork workflow methodology",
+    "Cross-functional team collaboration"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three-Tier Component Library Approach",
+      "description": "A framework for building component libraries using three methods: screenshots (easiest), Chrome extensions (medium effort), and code (highest effort/quality)",
+      "application": "Teams choose the method based on their technical capabilities and quality needs, with each providing increasing levels of visual fidelity and realism",
+      "evidence": "There are three different approaches to building component libraries with AI prototyping tools, with different advantages and tradeoffs in effort and output: 1. Screenshots 2. Chrome extensions 3. Code",
+      "source_attribution": "Colin Matthews"
+    },
+    {
+      "name": "Baselines and Forks Workflow",
+      "description": "A methodology where teams create high-quality reproductions of current product experiences (baselines) and then fork them to experiment with new ideas without rebuilding from scratch",
+      "application": "Create a master baseline, fork it for each new experiment, and use simple prompts to iterate on ideas while maintaining consistent starting points",
+      "evidence": "Baselines and forks are best used when you want to explore multiple different ideas without having to rebuild the starting page each time. They provide your team with another leg up in getting high-quality results quickly when using AI prototyping tools.",
+      "source_attribution": "Colin Matthews"
+    },
+    {
+      "name": "Fidelity-Context Matching Framework",
+      "description": "A framework for choosing appropriate prototype fidelity (low, medium, high) based on the audience and purpose of the prototype",
+      "application": "Use medium fidelity for internal engineering communication, high fidelity for executive presentations and customer testing",
+      "evidence": "It's critically important to choose the appropriate fidelity for your prototype based on the context, and then set clear expectations with team members around that level of fidelity. For example, if you're explaining an interaction to an engineer, mid-fi is totally fine, and it's a waste of time to push past that. Whereas if you're pitching your CEO on funding a new team that will require millions in new investment, a functional high-fi mock is probably worth the time.",
+      "source_attribution": "Colin Matthews"
+    },
+    {
+      "name": "Six-Stage Product Development Lifecycle with AI",
+      "description": "A structured approach that maps AI prototyping usage across six stages: Discovery, Roadmap/Alignment, PRD/Mocks, User Interviews, Engineering Scoping, and Delivery",
+      "application": "Each stage has defined fidelity requirements, ownership roles, and time investments for optimal AI prototype usage",
+      "evidence": "Below, I've outlined the six main steps in the product development lifecycle and how prototypes can be leveraged, as well as what fidelity they should be and who is responsible for the prototype.",
+      "source_attribution": "Colin Matthews"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI prototyping fails at the team level when individuals work in silos without shared workflows and standards",
+      "reasoning": "Teams struggle with adoption because they lack handoff guidance and quality standards, leading to isolated experimentation that can't be operationalized or scaled effectively",
+      "context": "The challenge of moving from individual AI tool usage to effective team adoption",
+      "evidence": "Without handoff guidance or high-quality prototypes, AI prototyping is left to explorations and experiments, which are hard to operationalize and scale.",
+      "applicability": "Any product team trying to adopt AI prototyping tools beyond individual experimentation"
+    },
+    {
+      "insight": "Component libraries are essential infrastructure for scaling AI prototyping across teams",
+      "reasoning": "They solve the core problem of prototype quality and consistency by providing reusable building blocks that maintain brand standards without manual cleanup",
+      "context": "Teams struggling with low-quality prototypes that can't be shown to customers or stakeholders",
+      "evidence": "Component libraries give your team a set of shared artifacts that make it easy for anyone to create realistic prototypes with AI. Your component library can be shared across your entire team, making it easy to onboard new team members and maintain high-quality visuals for testing directly with customers or in meetings with senior stakeholders.",
+      "applicability": "Product teams using AI prototyping tools who need consistent, professional-quality outputs"
+    },
+    {
+      "insight": "The code generated by AI prototyping tools is largely unusable for production development",
+      "reasoning": "AI-generated code doesn't follow existing patterns, use the same libraries, or match the programming language and architecture of real codebases",
+      "context": "Managing expectations about what engineering teams can actually use from AI prototypes",
+      "evidence": "It's important to remember that the code generated by AI prototyping tools is mostly useless to your engineering team (unless your components are built using your existing code). It doesn't follow any of the existing patterns, use any of the same libraries, or may not even be written in the same programming language.",
+      "applicability": "Product teams and engineering organizations setting expectations for AI prototype handoffs"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI prototyping adoption scale and impact",
+      "details": "Colin has taught over 500 PMs AI prototyping techniques over 5 months, plus 10,000 more in free online sessions, indicating significant market demand",
+      "evidence": "After having taught more than 500 PMs over the past five months how to get the best out of these tools (along with another 10,000 in numerous free online lightning lessons)",
+      "metrics_mentioned": [
+        "500+ PMs trained",
+        "10,000+ in free sessions",
+        "5 months timeframe"
+      ]
+    },
+    {
+      "topic": "Time investment benchmarks for AI prototyping",
+      "details": "Different prototype fidelity levels require specific time investments: 20 minutes for medium fidelity, 20-60 minutes for high fidelity depending on complexity",
+      "evidence": "Creating the initial page with my component library took me about 20 minutes, mostly ironing out all the little details... We'll refine our initial prototype, use our component library, and come out with a much more polished prototype. This can take anywhere from 20 to 60 minutes, depending on the complexity of your prototype.",
+      "metrics_mentioned": [
+        "20 minutes for medium fidelity",
+        "20-60 minutes for high fidelity"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Teaching and sharing expertise can establish thought leadership and create business opportunities",
+      "context": "Colin's success in teaching AI prototyping has led to course creation, workshops, and newsletter features",
+      "evidence": "After having taught more than 500 PMs over the past five months how to get the best out of these tools... For more from Colin, check out his free 45-minute live online class... and his course AI Prototyping for Product Managers... You can also book Colin for one-day team workshops with your team.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Structured Tool Adoption Framework",
+      "description": "Organizations need formal workflows and standards to successfully adopt AI tools at scale, rather than leaving adoption to individual experimentation",
+      "evidence": "These common questions are the reasons product, design, and engineering teams are struggling to figure out team workflows for AI tools. Without handoff guidance or high-quality prototypes, AI prototyping is left to explorations and experiments, which are hard to operationalize and scale.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Component-Driven Design System Extension",
+      "description": "Companies can extend their existing design systems into AI prototyping tools through component libraries, maintaining brand consistency across new tool adoption",
+      "evidence": "Component libraries are the first big improvement you can bring to your team. They allow you to maintain branding and consistent styling without having to manually clean up each prototype to look like your product.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Reflection-Driven Iterative Improvement",
+      "description": "Use AI to analyze its own outputs and identify improvements rather than manually spotting issues",
+      "evidence": "If you want to refine the components, I recommend starting with this prompt: 'List the differences between the screenshot and your implementation. How can you match the design more exactly? Don't code.' This technique (called reflection) makes it easy to leverage the AI to quickly make UX improvements."
+    },
+    {
+      "principle": "Context-Appropriate Fidelity Selection",
+      "description": "Choose prototype fidelity based on audience and purpose rather than always aiming for highest quality",
+      "evidence": "AI prototyping introduces medium fidelity—better than a napkin drawing but still not as good as your finalized Figma mocks... It's critically important to choose the appropriate fidelity for your prototype based on the context, and then set clear expectations with team members around that level of fidelity."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI-generated code from prototyping tools is mostly useless for production development",
+    "Medium fidelity prototypes are often sufficient for engineering communication, making high fidelity a waste of time",
+    "Component libraries require upfront investment but are essential infrastructure, not optional nice-to-haves",
+    "The biggest barrier to AI prototyping adoption is team workflow problems, not individual tool skills"
+  ],
+  "actionable_takeaways": [
+    "Start building a component library using screenshots of your current product with the provided prompt template",
+    "Create a baseline prototype of your current product experience and fork it for new experiments",
+    "Use direct image links or SVG code instead of letting AI generate fake logos",
+    "Implement the six-stage product development lifecycle framework with defined fidelity requirements",
+    "Set up Chrome extensions like Magic Patterns for component extraction from live websites",
+    "Use Unsplash for realistic placeholder images in prototypes",
+    "Create team standards for when to use medium vs high fidelity prototypes",
+    "Fork projects before making changes to preserve your baseline components"
+  ],
+  "recommended_resources": [
+    {
+      "title": "v0 (AI prototyping tool)",
+      "context": "Recommended by Colin as one of the primary AI prototyping tools for building quick prototypes"
+    },
+    {
+      "title": "Bolt (AI prototyping tool)",
+      "context": "Mentioned as a popular tool for AI prototyping alongside v0, Replit, and Lovable"
+    },
+    {
+      "title": "Magic Patterns",
+      "context": "Specifically recommended as the only tool that supports extracting components from webpages directly via Chrome extension"
+    },
+    {
+      "title": "Cursor (AI code editor)",
+      "context": "Recommended for teams wanting to use their actual codebase components in prototypes"
+    },
+    {
+      "title": "Figma MCP server",
+      "context": "New tool that allows AI agents to retrieve styling information from Figma designs for more accurate component reproduction"
+    },
+    {
+      "title": "Brandfetch",
+      "context": "Recommended as a logo repository for finding company logos to use in prototypes instead of AI-generated versions"
+    },
+    {
+      "title": "Colin's AI Prototyping for Product Managers course",
+      "context": "Referenced as a way to learn more about AI prototyping techniques, with discount code LENNYSLIST"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-get-your-entire-team-prototyping-with-ai",
+    "input_tokens": 7492,
+    "output_tokens": 3007,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

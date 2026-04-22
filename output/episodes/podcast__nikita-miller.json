@@ -1,0 +1,67 @@
+{
+  "episode_title": "Driving alignment and urgency within teams, work-life balance, and the changing PM landscape | Nikita Miller (The Knot, Trello)",
+  "episode_date": "2023-04-06",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Nikita Miller",
+    "role": "Senior Vice President and Head of Product at The Knot Worldwide",
+    "expertise_areas": [
+      "Product Management",
+      "Growth",
+      "Team Leadership",
+      "Remote Work"
+    ],
+    "background": "Senior product leader with experience at The Knot Worldwide, Dooly, and over 5 years as head of growth and retention at Trello. Known for expertise in product strategy, team alignment, and distributed team management."
+  },
+  "core_topics": [
+    "Balancing outcomes vs outputs in product development",
+    "Team alignment and cross-functional collaboration",
+    "Product management career advice",
+    "Remote and distributed team effectiveness",
+    "Product development processes and frameworks"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Outcomes-Output Balance Framework",
+      "description": "A mental model for balancing strategic outcomes with tactical output velocity in product development",
+      "application": "Ensure teams focus on outcomes while maintaining sufficient shipping velocity to validate and iterate",
+      "evidence": "if you have a team that's doing all of the ideation and figuring out how to make decisions quickly and getting the right documentation and setting up the right product briefs and design briefs and experiment briefs, all the things that we know go into to successful product development, that's great, but if you're also not shipping a lot of things to market quickly enough, then it just doesn't matter that much.",
+      "source_attribution": "Nikita Miller"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Companies can swing too far toward outcomes focus and neglect output velocity, which undermines product success",
+      "reasoning": "While outcomes are important for doing the right things, without sufficient output (shipping velocity), teams cannot validate assumptions or iterate effectively. The premise is that both strategic thinking and execution velocity are required. The evidence shows that perfect planning without shipping creates no market feedback. The conclusion is that balanced approach is needed.",
+      "context": "Product teams that have embraced outcomes-focused methodologies but struggle with execution speed",
+      "evidence": "many of the companies that I've either worked with or advised, coached over the past few years, it was all about outcomes. Everyone was, 'Outcomes, outcomes, outcomes,' which is right... And some folks, myself included at certain points, swung way too far on the outcomes train and forgot that output is an indicator of that.",
+      "applicability": "Teams and companies that have adopted outcomes-focused product development methodologies"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [],
+  "company_building_patterns": [
+    {
+      "pattern": "Outcomes-Output Pendulum",
+      "description": "Organizations tend to swing between extreme focus on outcomes versus outputs, requiring conscious balance management",
+      "evidence": "many of the companies that I've either worked with or advised, coached over the past few years, it was all about outcomes... some folks, myself included at certain points, swung way too far on the outcomes train and forgot that output is an indicator of that.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Output velocity matters more than many outcomes-focused teams realize - shipping frequently is essential even when doing proper strategic planning"
+  ],
+  "actionable_takeaways": [
+    "Audit your team's outcomes-to-output ratio - ensure you're shipping frequently enough to validate your strategic assumptions",
+    "Set up proper product briefs, design briefs, and experiment briefs as part of your development process",
+    "Track both strategic outcomes AND shipping velocity as complementary metrics"
+  ],
+  "recommended_resources": [],
+  "_meta": {
+    "custom_id": "podcast__nikita-miller",
+    "input_tokens": 1723,
+    "output_tokens": 957,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

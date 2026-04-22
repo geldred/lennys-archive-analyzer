@@ -1,0 +1,192 @@
+{
+  "episode_title": "Geoffrey Moore on finding your beachhead, crossing the chasm, and dominating a market",
+  "episode_date": "2024-01-25",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Geoffrey Moore",
+    "role": "Author and business strategist",
+    "expertise_areas": [
+      "go-to-market strategy",
+      "technology adoption lifecycle",
+      "market segmentation",
+      "B2B sales",
+      "strategic marketing"
+    ],
+    "background": "Author of Crossing the Chasm, one of the most influential go-to-market books ever written with over a million copies sold. Former consultant at Regis McKenna, the premier high-tech marketing agency in the 1980s. Expert on disruptive innovation and technology market dynamics."
+  },
+  "core_topics": [
+    "Technology adoption lifecycle and crossing the chasm",
+    "Beachhead market selection and targeting",
+    "Bowling alley strategy for market expansion",
+    "Four distinct go-to-market playbooks",
+    "Early market vs pragmatist customer dynamics",
+    "AI startup strategies and market positioning",
+    "Venture capital funding and valuation stages"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Technology Adoption Lifecycle",
+      "description": "A framework describing four distinct phases of technology adoption: early market (visionaries), bowling alley (pragmatists with compelling problems), tornado (horizontal market adoption), and Main Street (commoditized services)",
+      "application": "Use different go-to-market playbooks for each phase, as strategies that work in one phase actively undermine success in others",
+      "evidence": "In the early market, customers say 'We believe what you believe.' After the chasm, they say 'I'm not sure about that, but we need what you have.'",
+      "source_attribution": "Geoffrey Moore"
+    },
+    {
+      "name": "Fish to Pond Ratio",
+      "description": "Your target segment should be sized so you can become a dominant player (30-50% market share) within 2 years at high growth rates",
+      "application": "Pick segments big enough to matter but small enough to lead - allows ecosystems to form around you as the clear market leader",
+      "evidence": "You want to be... Your first pond, your target segment should be something that in the next two years, if you hit your really high growth rates, you could be 30, 40, 50% of the market share in that segment.",
+      "source_attribution": "Geoffrey Moore"
+    },
+    {
+      "name": "Bonfire Analogy",
+      "description": "Starting a market fire requires concentrated effort in one place, like holding a match to kindling, rather than spreading efforts across multiple segments",
+      "application": "Focus all initial go-to-market efforts on a single, adjacent beachhead segment rather than trying to serve multiple segments simultaneously",
+      "evidence": "The tendency when you're in the chasm is, 'I just need more customers. I should take any customer I could find,' because we need revenue. It's like taking a match and running it back and forth under a log. It's not going to light the log.",
+      "source_attribution": "Geoffrey Moore"
+    },
+    {
+      "name": "Compelling Reason to Buy",
+      "description": "Pragmatists need severe, deteriorating problems that force them to act faster than they want to, creating urgency to work with unproven vendors",
+      "application": "Identify segments where the problem is getting worse and existing solutions are failing, creating pressure for customers to take risks on new vendors",
+      "evidence": "You need the customer to be coming toward you even though you're new and you're unproven, and frankly you scare the crap out of them, but they're even more afraid of the problem that they're saddled with.",
+      "source_attribution": "Geoffrey Moore"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Visionaries and pragmatists require fundamentally different value propositions and cannot be used as references for each other",
+      "reasoning": "Visionaries make independent decisions and want to be different from peers, while pragmatists rely on peer references and risk reduction. Using visionary customers as references for pragmatists backfires because pragmatists don't identify with or trust visionaries' decision-making.",
+      "context": "The 'chasm' between early adopters and mainstream market adoption",
+      "evidence": "The pragmatist looks at the visionary and goes, 'That's not my guy. First of all, he thinks I'm dumb. He thinks he's smarter than I am. Second of all, he does stuff that I would never do, and he makes decisions in a way that I would never make them.'",
+      "applicability": "B2B technology companies transitioning from early adopters to mainstream market"
+    },
+    {
+      "insight": "Product positioning for crossing the chasm follows a consistent formula across all markets",
+      "reasoning": "Position against both incumbent vendors (who understand the business but lack new technology) and technology competitors (who have good tech but lack domain expertise). This creates a defensible positioning as the technology leader specialized in solving the specific problem.",
+      "context": "Crossing the chasm phase when targeting pragmatist buyers",
+      "evidence": "We are the technology leaders who have specialized and committed to solve this problem... Nobody is going to handle this problem with this kind of technology the way we will, and that's our claim of fame.",
+      "applicability": "B2B startups with disruptive technology entering established markets"
+    },
+    {
+      "insight": "Product-led growth cannot cross the chasm because it bypasses the necessary enterprise buying process",
+      "reasoning": "Crossing the chasm requires engaging economic buyers who control budgets and can sponsor risk-bearing decisions. Product-led growth attracts end users first but cannot create the top-down enterprise commitment needed for chasm crossing.",
+      "context": "Modern B2B SaaS companies using bottom-up adoption strategies",
+      "evidence": "You cannot cross the chasm of product-led growth, you can't because it is like saying, 'Well, yeah, I'm going to cure Covid by just putting vaccines out in public places.'",
+      "applicability": "B2B SaaS companies that start with product-led growth but need enterprise sales"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Venture capital funding optimization",
+      "details": "Each funding round should change your company's valuation state 2-3x by taking specific risks off the table, not just extending runway",
+      "evidence": "A venture capitalist gives you money, and what they're buying from you with this money is, 'I want you to use this money to change the state of your company such that when we raise the next round, the next investor will value your company two to three times higher than we're valuing it today.'",
+      "metrics_mentioned": [
+        "2-3x valuation increase",
+        "rule of 40"
+      ]
+    },
+    {
+      "topic": "Chasm crossing success metric",
+      "details": "You know you've crossed the chasm when you achieve cash flow positive operations and could survive without additional venture funding",
+      "evidence": "You know you've crossed the chasm when you say, 'I don't have to raise any more venture capital. Now, I may want to because I have ambitions to be globally dominant.' But you get to raise it on your nickel and on your timeline, not on, 'Oh my God, I'm running out of money.'",
+      "metrics_mentioned": [
+        "cash flow positive",
+        "$10-20 million revenue range"
+      ]
+    },
+    {
+      "topic": "Trapped value calculation for market sizing",
+      "details": "Target markets with $10 billion of trapped value to build a billion-dollar company, as companies typically capture 10% of the value they unlock",
+      "evidence": "If you want a billion-dollar company, you better find $10 billion worth of trapped value that your technology could [unlock]... the world will give you a portion of the gain, typically 10%.",
+      "metrics_mentioned": [
+        "10% value capture ratio",
+        "$1B company needs $10B trapped value"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Entrepreneurs should prioritize impact over extreme wealth accumulation",
+      "context": "Discussion about the purpose and responsibility of entrepreneurship in solving world problems",
+      "evidence": "I wouldn't make becoming a billionaire my goal... If you're gifted enough to be able to start a software company and do something original, you're a scarce resource, so don't waste it.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Hire domain experts rather than traditional enterprise salespeople when crossing the chasm",
+      "context": "Building sales teams for chasm-crossing companies vs. established enterprise sales",
+      "evidence": "You want somebody that looks more like a sales engineer than a salesperson. You want somebody very diagnostic, very committed to the integrity of the problem solution framework.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Success in one phase can become a liability if you don't adapt playbooks to market evolution",
+      "context": "Companies that fail to evolve their go-to-market approach as markets mature",
+      "evidence": "What people struggle with is, I have been successful with this playbook, the market has moved to the next phase, but I'm really good at the old playbook, so I want to stay with the playbook I'm good at. So that's when they get in trouble.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Project to Solution to Product Evolution",
+      "description": "Early market uses project model (custom work for visionaries), chasm crossing uses solution model (standardized approach to specific problems), tornado uses product model (horizontal standardization)",
+      "evidence": "Every one of them is kind of a snowflake. It needs a ton of special services... Then the second one is the Crossing the Chasm playbook... you go from the project model to the solution model.",
+      "stage": "pre-PMF to post-PMF transition"
+    },
+    {
+      "pattern": "Ecosystem Formation Around Market Leaders",
+      "description": "Partners and ecosystems only form around companies that are #1 in their segment, creating sustainable competitive advantages through network effects",
+      "evidence": "Ecosystems form around market leaders, and they do not form around the rest of us... the only way you can get an ecosystem to organize around you is to go after a segment where you're a big fish in that pond.",
+      "stage": "post-PMF scaling"
+    },
+    {
+      "pattern": "Single Round Chasm Crossing",
+      "description": "With focused execution, companies should be able to cross the chasm and dominate a single use case in a single market within 18-24 months on a single funding round",
+      "evidence": "With a single round of funding, you should be able to cross the chasm and dominate a single use case in a single market within 18 to 24 months.",
+      "stage": "pre-PMF to post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Start diagnostic conversations with pen and paper to show active listening",
+      "description": "During customer discovery calls, visibly taking handwritten notes demonstrates engagement and makes customers feel heard",
+      "evidence": "You probably still want to remember to use a pen because you actually want them to see you writing down their words, because that means, 'Okay, he's listening. He's listening.'"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Product-led growth cannot cross the chasm - enterprise buying processes are fundamentally required",
+    "Discounting before crossing the chasm increases rather than decreases customer risk perception",
+    "Most marquee customers from the early market cannot be used as references for chasm crossing",
+    "Traditional enterprise salespeople are poor at chasm crossing - need more diagnostic, consultative approach",
+    "B2C consumer computing models don't apply to B2B chasm crossing frameworks"
+  ],
+  "actionable_takeaways": [
+    "Qualify your beachhead market with: same geography, same industry, same profession, same compelling use case",
+    "Start customer discovery calls with: 'We understand there's this problem... is that true?' rather than product demos",
+    "Size your target segment so you can achieve 30-50% market share within 2 years",
+    "Don't raise more venture capital until you've changed your company's risk/valuation state",
+    "Focus on one adjacent segment at a time using the bowling pin strategy",
+    "Hire sales engineers rather than traditional salespeople for chasm crossing",
+    "Position against both incumbent vendors and technology competitors simultaneously",
+    "Never discount during the chasm crossing phase - it increases perceived risk"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Crossing the Chasm by Geoffrey Moore",
+      "context": "Core framework for B2B technology go-to-market strategy"
+    },
+    {
+      "title": "Inside the Tornado by Geoffrey Moore",
+      "context": "Playbook for the tornado phase of market adoption"
+    },
+    {
+      "title": "The Infinite Staircase by Geoffrey Moore",
+      "context": "Guide to living a meaningful life through secular ethics and complexity science"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__geoffrey-moore",
+    "input_tokens": 22111,
+    "output_tokens": 3201,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

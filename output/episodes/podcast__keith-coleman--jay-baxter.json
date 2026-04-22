@@ -1,0 +1,188 @@
+{
+  "episode_title": "An inside look at X's Community Notes | Keith Coleman (VP of Product) and Jay Baxter (ML Lead)",
+  "episode_date": "2025-02-27",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Keith Coleman & Jay Baxter",
+    "role": "Keith Coleman: VP of Product for Community Notes at X; Jay Baxter: ML Lead for Community Notes at X",
+    "expertise_areas": [
+      "product strategy",
+      "machine learning",
+      "content moderation",
+      "misinformation",
+      "algorithm design",
+      "community-driven systems"
+    ],
+    "background": "Keith Coleman is the product lead who founded Community Notes after giving up managing a large PM team to focus on solving misinformation. Jay Baxter is the founding ML engineer who designed the bridging-based algorithm that makes Community Notes work by finding agreement among people who typically disagree."
+  },
+  "core_topics": [
+    "Community Notes algorithm and how it works",
+    "Building products that scale through community participation",
+    "Lean team operations and the 'Thermal' project structure",
+    "Principles of transparency and open-source product development",
+    "Surviving organizational changes and leadership transitions",
+    "Using bridging-based consensus to combat misinformation",
+    "AI integration in community moderation systems"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Bridging-Based Algorithm",
+      "description": "An algorithm that looks for agreement from people who have disagreed in the past to identify neutral, accurate content",
+      "application": "Used to surface Community Notes that achieve surprising agreement across polarized groups, indicating neutrality and accuracy",
+      "evidence": "We actually look for agreement from people who have disagreed in the past. And what we see is when people actually have that sort of surprising agreement, that's what makes the notes so neutral and accurate and well-written",
+      "source_attribution": "Jay Baxter and the Community Notes team"
+    },
+    {
+      "name": "Thermal Project Structure",
+      "description": "A lean project framework with one clear driver, one senior decision-maker, 100% team focus, and autonomous decision-making processes",
+      "application": "Structure teams with clear leadership, dedicated focus, senior sponsorship, and freedom from corporate processes like OKRs",
+      "evidence": "One key attribute is there's one clear driver of the project, who's effectively a founder... Another was 100% focus, so everyone on the project is expected to be totally focused on it",
+      "source_attribution": "Kayvon Beykpour and Keith Coleman"
+    },
+    {
+      "name": "Voice of the People Principle",
+      "description": "Product decisions are made by community consensus rather than company editorial control",
+      "application": "Design systems where the community controls outcomes and the company cannot override community decisions",
+      "evidence": "This thing is going to be the voice of the people. It's going to represent the voice of people. It's not going to represent the company's voice... We don't have a button that will change the status of a note",
+      "source_attribution": "Keith Coleman"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Pseudonymity enables more honest cross-partisan agreement than real names",
+      "reasoning": "People are hesitant to publicly disagree with their perceived side but are willing to find common ground anonymously",
+      "context": "Switching from real names to pseudonymous contributors in Community Notes",
+      "evidence": "People are actually more willing to cross partisan boundaries when they are anonymous or pseudonymous than when they are under their real name",
+      "applicability": "Products requiring honest feedback across polarized groups"
+    },
+    {
+      "insight": "Quality must be established before speed and scale",
+      "reasoning": "Trust is the foundation - a single bad note can undermine the entire system's credibility",
+      "context": "Building Community Notes with conservative quality thresholds",
+      "evidence": "We view the worst possible mistake as showing a bad note because that's going to undermine trust and the trust is why people like the product",
+      "applicability": "Content moderation and community-driven products"
+    },
+    {
+      "insight": "Open source everything builds trust at scale",
+      "reasoning": "Transparency allows external validation and prevents accusations of bias or manipulation",
+      "context": "Making Community Notes algorithm and data completely open source",
+      "evidence": "The code that decides what notes share has to be out in the open. All of the data and ratings that make it happen have to be out in the open",
+      "applicability": "Products dealing with sensitive content or requiring public trust"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Community Notes engagement impact",
+      "details": "Notes cause 30-40% drop in likes/reposts in A-B tests, 50-60% drop in total virality network-wide",
+      "evidence": "We saw more like 30 to 40% engagement rate drops for likes and reposts... multiple different external research groups have both found consistently that there's a 50 or 60% drop in total reposts",
+      "metrics_mentioned": [
+        "30-40% engagement drop",
+        "50-60% virality reduction",
+        "8% of proposed notes shown"
+      ]
+    },
+    {
+      "topic": "Community Notes scale and growth",
+      "details": "Hundreds of notes per day vs 10 traditional fact checks, 95K notes seen 30B times in 2024, 950K contributors",
+      "evidence": "There are hundreds of notes per day... over let's say the last year, 2024, we had something like 95,000 notes that were seen about 30 billion times... There's something like 950,000 contributors around the world",
+      "metrics_mentioned": [
+        "95,000 notes in 2024",
+        "30 billion views",
+        "950,000 contributors",
+        "hundreds of notes per day",
+        "10 traditional fact checks per day"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Impact comes from building, not managing larger teams",
+      "context": "Keith giving up a large PM management role to build Community Notes",
+      "evidence": "If I had stayed running a large consumer PM team, what would I have produced? 16 more pages of OKRs?... I think building Community Notes has had way bigger impact on the world",
+      "level": "director"
+    },
+    {
+      "lesson": "Low ego enables truth-seeking and better outcomes",
+      "context": "Keith's approach to product development and team leadership",
+      "evidence": "The only thing that I care about is delivering the outcome that the world finds helpful... it's about truth-seeking, let's find... what's actually going to make this work",
+      "level": "general"
+    },
+    {
+      "lesson": "Self-selection creates higher performing teams",
+      "context": "Community Notes team hiring and X's company-wide self-selection process",
+      "evidence": "We did not assign anyone to this project. People reached out to join... people are self-selecting to join... And that makes a huge difference",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Proof-driven expansion",
+      "description": "Prove the product works at each stage before expanding scope or scale",
+      "evidence": "We wanted the product to prove itself at any point... anytime that we were proposing doing something with the product... we always had the data that had convinced us",
+      "stage": "general"
+    },
+    {
+      "pattern": "Extreme team leanness",
+      "description": "Accomplish more with dramatically smaller teams through focus and reduced bureaucracy",
+      "evidence": "I've been amazed with just how much the team is able to accomplish with a small group... the team did it in two or three weeks. That must've felt amazing for them",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Mission-driven self-selection",
+      "description": "Let people opt into hardcore/ambitious work rather than assigning it",
+      "evidence": "He basically asked people to self-select to stay. You had to click the button... Twitter 2.0, now X, it's going to be hardcore. We're going to do ambitious things",
+      "stage": "mature"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Zero-click context delivery",
+      "description": "Surface contextual information directly where users see content, not behind links",
+      "evidence": "Often, a fact check warning would just say something like, 'Get the facts here.' And then, there's a link to some generic page... pulling the context up so that you have zero clicks that you need to make and keeping it specific is so important"
+    },
+    {
+      "principle": "Notification for retrospective correction",
+      "description": "Notify users when content they engaged with gets corrected to prevent lasting misinformation",
+      "evidence": "If I liked the post in the past, I get notified later if a community note shows up, so that I'm not remembering this false information"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Anonymous/pseudonymous contributors produce more honest cross-partisan agreement than real names",
+    "Most people can agree on facts even on highly polarized topics - there's more consensus than appears",
+    "Deleting code is often more important than writing it, especially with lean teams",
+    "80% staff reduction can improve product velocity rather than harm it",
+    "Community-driven content moderation can work better than professional fact-checkers at internet scale",
+    "Open sourcing your entire algorithm and data increases rather than decreases competitive advantage"
+  ],
+  "actionable_takeaways": [
+    "Set up 'Thermal' style teams: one founder/driver, one senior decision-maker, 100% focus, skip standard processes",
+    "Use Google Docs instead of heavy project management tools for small focused teams",
+    "Let people self-select into challenging projects rather than assigning them",
+    "Prove your product works at each expansion stage with concrete data before scaling",
+    "Make systems transparent and open source to build trust, especially for sensitive products",
+    "Look for bridging agreement across disagreeing groups to find neutral, accurate content",
+    "Use pseudonymity to enable more honest feedback in polarized environments",
+    "Focus on quality first, then optimize for speed - trust is the foundation",
+    "Delete unnecessary code and features to reduce maintenance burden on lean teams"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Community Notes data and algorithm on GitHub",
+      "context": "Open source code and data for replicating Community Notes system, mentioned as available for external researchers and contributors"
+    },
+    {
+      "title": "Supernotes project",
+      "context": "External research project using LLMs to generate better Community Notes, cited as example of open source collaboration"
+    },
+    {
+      "title": "Chris Bail's research on bridging divides",
+      "context": "Academic work that inspired the bridging-based algorithm approach for finding cross-partisan agreement"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__keith-coleman--jay-baxter",
+    "input_tokens": 28435,
+    "output_tokens": 2669,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

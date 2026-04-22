@@ -1,0 +1,49 @@
+{
+  "episode_title": "Skipping newsletter today",
+  "episode_date": "2023-10-10",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "content creation"
+    ],
+    "background": "Newsletter author who occasionally pauses regular content to address significant world events"
+  },
+  "core_topics": [
+    "Editorial pause due to world events",
+    "Community leadership and values"
+  ],
+  "frameworks_and_mental_models": [],
+  "product_strategy_insights": [],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Sometimes leadership means pausing business as usual to acknowledge more important matters",
+      "context": "Choosing to skip regular newsletter content due to significant world events",
+      "evidence": "Given what is happening in the world, we've got more important things to focus on right now.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [],
+  "actionable_takeaways": [
+    "Consider pausing regular business activities when world events warrant greater attention and respect",
+    "Use your platform to share resources for helping during crises"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Ways to help (linked post)",
+      "context": "Lenny shared a link for people looking for ways to help with the current situation"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__skipping-newsletter-today",
+    "input_tokens": 1530,
+    "output_tokens": 418,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

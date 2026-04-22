@@ -1,0 +1,139 @@
+{
+  "episode_title": "What is product management",
+  "episode_date": "2021-11-16",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "product strategy",
+      "career development",
+      "organizational design"
+    ],
+    "background": "Former growth PM at Airbnb, now runs influential product management newsletter and advises companies on product strategy and hiring"
+  },
+  "core_topics": [
+    "Product manager role definition",
+    "Core PM responsibilities",
+    "PM skills and attributes",
+    "Company variations in PM role",
+    "Startup vs big company PM differences",
+    "PM career development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "PM Impact Framework",
+      "description": "A three-part definition of the PM role focusing on business impact, team leverage, and customer problem solving",
+      "application": "Use as a baseline for understanding and evaluating PM performance across all contexts",
+      "evidence": "Your job as a PM is to deliver business impact by marshaling the resources of your team to identify and solve the most impactful customer problems.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Three Core Jobs Framework",
+      "description": "PM responsibilities broken into Shape the product, Ship the product, and Synchronize the people",
+      "application": "Day-to-day framework for prioritizing PM activities and understanding role scope",
+      "evidence": "Shape the product: Harness insights from customers, stakeholders, and data to prioritize and build a product that will have the most impact on the business. Ship the product: Ship high-quality product on time and free of surprises. Synchronize the people: Align all stakeholders around one vision, strategy, goal, roadmap, and timeline to avoid wasted time and effort.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "PM Leverage Principle",
+      "description": "A PM's output equals the output of their team, emphasizing force multiplication over individual contribution",
+      "application": "Focus on activities that increase team effectiveness rather than doing work yourself",
+      "evidence": "Your job isn't to do the building yourself but instead to increase the leverage of your cross-functional teammates—designers, engineers, data scientists, researchers—to deliver impact. To paraphrase Andy Grove, a product manager's output = the output of their team.",
+      "source_attribution": "Andy Grove (adapted by Lenny Rachitsky)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "PM role varies significantly across two key dimensions: which skills matter most and how much influence PMs have",
+      "reasoning": "Companies have different product cultures and organizational structures that affect what they expect from PMs and how much decision-making power they give them",
+      "context": "Understanding role variations when evaluating companies or defining PM expectations",
+      "evidence": "There are two axes across which the PM role most varies: Skills: Which skills matter most, Influence: How much influence a PM has within the org",
+      "applicability": "All companies hiring PMs or individuals considering PM roles"
+    },
+    {
+      "insight": "Business impact comes from solving customer problems, making customer focus essential to PM success",
+      "reasoning": "The connection between customer value and business value is fundamental to product success",
+      "context": "Defining what makes a PM effective versus just busy",
+      "evidence": "Business impact comes from solving customer problems. Thus, it's your job to lead your team to correctly identify, prioritize, and solve the most impactful customer problems.",
+      "applicability": "All product management contexts"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "PM skills evaluation data",
+      "details": "Survey of ~1000 PMs across hundreds of companies revealing which skills matter most for hiring",
+      "evidence": "In a different research project, I surveyed about 1,000 PMs across hundreds of companies and asked them what skills matter most when hiring PMs.",
+      "metrics_mentioned": [
+        "~1000 PMs surveyed",
+        "hundreds of companies"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on five core skills when starting as a PM: Communication, Collaboration, Execution, Customer insights, and Strategy",
+      "context": "Analysis of career ladders from multiple companies revealing common PM attributes",
+      "evidence": "You'll need to develop each of these to thrive as a PM long-term, but if you're just starting out, I'd suggest focusing on these five: Communication, Collaboration, Execution, Customer insights, Strategy",
+      "level": "IC"
+    },
+    {
+      "lesson": "Ask your manager what 'amazing' looks like in your specific PM role rather than relying on generic definitions",
+      "context": "Recognition that PM roles vary significantly across companies",
+      "evidence": "If you're already at a company and looking to understand the role better, ask your manager what 'amazing' in the role would look like.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "PM Influence Spectrum",
+      "description": "Organizations fall on a spectrum from mini-CEO (high PM influence) to project manager (low PM influence), with companies like Zynga and Apple representing different ends",
+      "evidence": "On one end of the spectrum, we have the mini-CEO, who is very much in charge. On the other end, we essentially have a project manager—responsible for execution but with no real say over what gets built.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Startup vs Big Company PM Differentiation",
+      "description": "Every aspect of the PM job differs between startups and large companies, requiring different skills and approaches",
+      "evidence": "The difference is even more significant than the two spectrums we looked at above. Every single part of the job is different",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "PM output should be measured by team output rather than individual contributions",
+    "The PM role varies so dramatically between companies that generic definitions are often unhelpful",
+    "Product sense, while important for hiring, is less emphasized in day-to-day PM evaluation frameworks"
+  ],
+  "actionable_takeaways": [
+    "Ask your manager what 'amazing' looks like in your specific PM role",
+    "When interviewing at companies, ask what skills they care about most and how much influence PMs have",
+    "Focus on developing five core skills as a new PM: Communication, Collaboration, Execution, Customer insights, Strategy",
+    "Find PMs at companies you're interested in and ask them about their specific job responsibilities",
+    "Use the three core jobs framework to structure your daily PM activities: Shape, Ship, Synchronize"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Product management career ladders",
+      "context": "Referenced by Lenny as source for PM attributes analysis"
+    },
+    {
+      "title": "A comprehensive survey of Product Management",
+      "context": "Referenced by Lenny as source for hiring skills data"
+    },
+    {
+      "title": "Product thinking post by Julie Zhuo",
+      "context": "Recommended by Lenny for learning about product sense"
+    },
+    {
+      "title": "High Output Management by Andy Grove",
+      "context": "Source of the leverage principle for PM output"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__what-is-product-management",
+    "input_tokens": 3966,
+    "output_tokens": 1854,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

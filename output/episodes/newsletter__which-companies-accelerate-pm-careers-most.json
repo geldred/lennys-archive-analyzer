@@ -1,0 +1,142 @@
+{
+  "episode_title": "Which companies accelerate PM careers most",
+  "episode_date": "2024-12-10",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "career development",
+      "company analysis",
+      "startup ecosystems"
+    ],
+    "background": "Former Airbnb growth PM who now writes influential newsletter on product management, partners with data companies to analyze career trajectories and company performance"
+  },
+  "core_topics": [
+    "PM career acceleration",
+    "Company talent development",
+    "Startup mafias and alumni networks",
+    "Fintech product management",
+    "Data-driven career analysis",
+    "PM promotion and leadership trajectories",
+    "Founder creation rates"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "PM Career Acceleration Framework",
+      "description": "Evaluates companies based on six metrics: most promotions, fastest immediate promotion, fastest rise to leadership roles, highest rate of becoming CPOs/Heads of Product, highest rate of becoming first PM at another company, and highest rate of becoming founders",
+      "application": "Use these six dimensions to evaluate potential employers for PM career development",
+      "evidence": "To do this, we looked at six data points to understand which companies' PM alumni go on to see: The most promotions, The fastest immediate promotion, The fastest rise to leadership roles (e.g. to VP, CPO, Head of Product), The highest rate of becoming CPOs and Heads of Product, The highest rate of becoming the first PM at another company, The highest rate of becoming founders",
+      "source_attribution": "Lenny Rachitsky in collaboration with Live Data Technologies"
+    },
+    {
+      "name": "Company Career Acceleration Evaluation Criteria",
+      "description": "Framework for choosing where to work based on (1) teaching the craft of product management and (2) track record of creating career inflections for PMs",
+      "application": "Evaluate potential employers on their ability to teach PM skills and accelerate career trajectories rather than just compensation or prestige",
+      "evidence": "I encourage them to find the company that (1) is best at teaching them the craft of product management and (2) has a track record of creating an inflection in the careers of the PMs who've worked there",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Fintech companies create exceptionally strong product leaders due to operating in 'hard mode'",
+      "reasoning": "Fintech work involves complex risk/fraud vectors, difficult regulatory stakeholders, and endless complicated tradeoffs, which forces PMs to develop stronger skills",
+      "context": "Explaining why 5 out of top 10 PM career acceleration companies are fintech",
+      "evidence": "fintech nurtures strong product leaders because fintech work is on hard mode—lots of risk/fraud vectors, difficult stakeholders (e.g. compliance, regulations), and endless complicated tradeoffs",
+      "applicability": "PMs seeking skill development in high-stakes, regulated environments"
+    },
+    {
+      "insight": "FAANG companies may create PMs who are less successful elsewhere due to company-specific optimization",
+      "reasoning": "PMs at FAANG companies learn to operate well within that specific company context but these skills may not transfer as effectively to other environments",
+      "context": "Explaining why FAANG companies lag behind in PM career acceleration metrics",
+      "evidence": "One explanation is that PMs at FAANG companies learn how to operate well within that specific company and are less successful elsewhere",
+      "applicability": "PMs considering FAANG roles should weigh company-specific vs. transferable skill development"
+    },
+    {
+      "insight": "Company size and age don't predict PM career acceleration ability",
+      "reasoning": "Small, newer companies like Discord (600 employees) and Deel (founded 2019) rank highly alongside established companies, showing that acceleration capability isn't correlated with traditional success metrics",
+      "context": "Analyzing which company characteristics drive PM career success",
+      "evidence": "Discord is the smallest of the companies on this list to rank highly, and is punching well above its weight. Deel is the newest company on this list to rank highly",
+      "applicability": "PMs should evaluate companies based on acceleration metrics rather than size or prestige"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "PM founder creation rates by company",
+      "details": "Palantir leads with almost 25% of PMs becoming founders, Plaid follows with almost 20%",
+      "evidence": "The standout company is Palantir, where almost a quarter of Palantir PMs went on to start their own company. Almost a fifth of Plaid PM alumni went on to start a company",
+      "metrics_mentioned": [
+        "25% founder rate at Palantir",
+        "20% founder rate at Plaid"
+      ]
+    },
+    {
+      "topic": "Company valuation and employee count benchmarks",
+      "details": "Data points provided for each top 10 company including employee count, founding year, and valuation",
+      "evidence": "Revolut, founded in 2015 and headquartered in London, is a global neobank and financial technology company, with around 10,000 employees and last valued at $45 billion",
+      "metrics_mentioned": [
+        "Revolut: 10,000 employees, $45B valuation",
+        "N26: 1,500 employees, $6B valuation",
+        "eBay: 12,000 employees, $30B market cap",
+        "Palantir: 4,000 employees, $150B market cap"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Career acceleration requires both skill development and networking/alumni effects",
+      "context": "Analysis of why certain companies create better career outcomes",
+      "evidence": "It could be mentorship that PMs got at the company, or it could be that the company hires strong people. It might simply be that the company logo on a resume creates more opportunities",
+      "level": "general"
+    },
+    {
+      "lesson": "Geographic diversity in top PM development companies challenges US-centric assumptions",
+      "context": "European companies Revolut and N26 ranking #1 and #2",
+      "evidence": "The top two companies are based in Europe!",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "New Startup Mafias Formation",
+      "description": "Newer companies are creating founder networks similar to historical examples like PayPal mafia, with Palantir, Plaid, and other recent companies producing high rates of successful alumni",
+      "evidence": "The new startup mafias: Palantir, Plaid, N26, Ramp, Intercom, Revolut, Duolingo, Uber, Notion, and Coinbase",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Fintech PM Development Dominance",
+      "description": "Financial technology companies represent 5 out of top 10 PM career acceleration companies, suggesting sector-specific advantages in PM development",
+      "evidence": "Fintech is dominant—5 out of the top 10 companies! Did not expect that. It's probably no coincidence that the PayPal mafia has been so successful",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "eBay beats every FAANG company in PM career acceleration despite being an older marketplace company",
+    "FAANG companies lag significantly behind in developing transferable PM skills compared to smaller companies",
+    "European companies (Revolut, N26) lead the global rankings for PM career acceleration",
+    "Fintech companies dominate PM development despite not being traditionally viewed as PM-first companies",
+    "Company size and age are poor predictors of PM career acceleration capability"
+  ],
+  "actionable_takeaways": [
+    "Evaluate potential employers using the six-metric framework: promotions, promotion speed, leadership roles, CPO rates, first PM rates, and founder rates",
+    "Consider fintech companies for PM roles due to their 'hard mode' environment that develops strong product skills",
+    "Look beyond FAANG companies for transferable PM skill development",
+    "Research alumni trajectories from target companies before making career decisions",
+    "Don't dismiss smaller or newer companies - they may offer better career acceleration than established giants",
+    "Consider European companies like Revolut and N26 for global PM career opportunities"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Live Data Technologies",
+      "context": "Data partner that tracks hiring, firing, and promotion data for 160 million people worldwide, used for the career acceleration analysis"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__which-companies-accelerate-pm-careers-most",
+    "input_tokens": 4359,
+    "output_tokens": 2169,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

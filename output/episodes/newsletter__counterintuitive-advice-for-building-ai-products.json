@@ -1,0 +1,191 @@
+{
+  "episode_title": "Counterintuitive advice for building AI products",
+  "episode_date": "2024-07-02",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Experts",
+    "role": "Various AI product builders and leaders",
+    "expertise_areas": [
+      "AI product development",
+      "product management",
+      "user experience design",
+      "startup growth"
+    ],
+    "background": "20+ successful builders and founders from companies including Adobe, GitHub, Intercom, Perplexity, Canva, Runway, HeyGen, and Superhuman who have built AI products"
+  },
+  "core_topics": [
+    "AI product development mindset shifts",
+    "User experience design for AI products",
+    "Data and infrastructure considerations",
+    "Product strategy for AI features",
+    "Performance metrics and scalability",
+    "User adoption and retention patterns",
+    "AI product differentiation strategies"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "AI Embracers vs AI Skeptics Segmentation",
+      "description": "A framework for understanding user adoption based on attitudes toward AI technology rather than functional needs",
+      "application": "Segment users into AI embracers (novelty-driven, quick adoption, potential churn) vs AI skeptics (need trust-building, become superusers with right onboarding)",
+      "evidence": "I frequently speak with customers who reject AI products that meet their needs simply because they don't trust or want to embrace AI. With the right messaging and onboarding, these skeptics can become superusers!",
+      "source_attribution": "Hilary Gridley, WHOOP"
+    },
+    {
+      "name": "Technology-First Product Development",
+      "description": "Starting AI product development by asking 'What is technologically possible?' and prototyping, rather than starting with customer needs",
+      "application": "Begin projects by prototyping AI capabilities first, then finding product-market fit, reversing traditional product development",
+      "evidence": "Often the best place to start projects is by asking, 'What is technologically possible?' and prototyping. This is a big mindset shift for anyone who has built software for the past decade",
+      "source_attribution": "Paul Adams, Intercom"
+    },
+    {
+      "name": "Core Workflow Wedge Strategy",
+      "description": "Selecting initial AI features based on high-effort workflows that yield substantial rewards and invite repeat use",
+      "application": "Target workflows that feel like chores where AI can provide significant time savings and create habit-forming experiences",
+      "evidence": "Start with a core workflow that feels like a chore where the promise-to-payoff is high if you get it right. You want to select a place where the upfront user effort yields a big reward and invites repeat use",
+      "source_attribution": "Paige Costello, Asana"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Demo value isn't user value - building cool AI demos doesn't equal customer love or utility",
+      "reasoning": "Many AI products fail because they focus on impressive demonstrations rather than solving real user problems, leading to low retention despite initial excitement",
+      "context": "The challenge of AI products having high initial traction but poor long-term engagement",
+      "evidence": "Demo value isn't user value. Building a cool AI demo doesn't mean we have a product that customers love and is useful",
+      "applicability": "All AI product development, especially early-stage startups"
+    },
+    {
+      "insight": "Small, invisible AI features often have bigger impact than complex AI features",
+      "reasoning": "Users prefer simple, seamless integrations over flashy AI capabilities because they solve frequent pain points without cognitive overhead",
+      "context": "Product teams focusing resources on complex AI features while neglecting simple improvements",
+      "evidence": "The smallest (and almost invisible) features are usually the fan favorites. Things like pre-filling names, tiny bits of UI magic, simple data transformations often have a bigger impact and more customer adoption than the Big AI Features™",
+      "applicability": "All product stages, particularly for incremental AI integration"
+    },
+    {
+      "insight": "AI products should be designed to leverage and ride the improving capability curve of foundation models",
+      "reasoning": "Building products that compete with model strengths is futile; instead, products should be architected to automatically benefit from model improvements",
+      "context": "Rapid advancement in foundation model capabilities",
+      "evidence": "If built the right way, AI-infused products automatically get better on their own when the underlying model improves. So build products in a way that leverages the strengths of the underlying foundation models and doesn't compete with those strengths",
+      "applicability": "AI-first products and features built on foundation models"
+    },
+    {
+      "insight": "Speed of AI responses can be a major competitive differentiator",
+      "reasoning": "Even when competitors have similar AI features, the user experience of instant vs. on-demand generation creates significant UX advantages",
+      "context": "Competing AI products with similar capabilities",
+      "evidence": "Gmail and Outlook have similar features, but you have to generate the replies and summaries on demand—and then wait for them to finish generating. In Superhuman, we pre-compute them so they are always instantaneous. That simple difference is a massive lever on the user experience",
+      "applicability": "AI products with real-time user interactions"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "GitHub Copilot acceptance rate benchmark",
+      "details": "Developers accept and commit 35% of Copilot code suggestions, establishing a baseline for AI coding assistant performance",
+      "evidence": "GitHub Copilot has an acceptance rate of 35%. That is to say, developers commit 35% of Copilot suggestions into their code editor",
+      "metrics_mentioned": [
+        "35% acceptance rate"
+      ]
+    },
+    {
+      "topic": "AI-generated content adoption at Incident.io",
+      "details": "Users prefer AI-generated incident summaries over writing their own, showing strong adoption for workflow automation",
+      "evidence": "It turns out that users vastly, vastly prefer automatically generated summaries to writing these themselves; 75% of incident summaries are now AI-generated",
+      "metrics_mentioned": [
+        "75% AI-generated summaries"
+      ]
+    },
+    {
+      "topic": "AI product adoption statistics",
+      "details": "Market survey showing widespread AI integration plans and current implementation status",
+      "evidence": "A recent survey by Emergence Capital found that 60% of companies have already integrated generative AI into their products, and another 24% have it on their roadmap",
+      "metrics_mentioned": [
+        "60% already integrated AI",
+        "24% have AI on roadmap",
+        "2 in 5 gen AI products haven't made revenue"
+      ]
+    },
+    {
+      "topic": "Time spent in-app metric reversal",
+      "details": "AI productivity features may reduce traditional engagement metrics while providing more value",
+      "evidence": "So don't be surprised if the best AI features reduce metrics like time spent in-app",
+      "metrics_mentioned": [
+        "reduced time spent in-app"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "AI creates opportunities for startups to win customers faster due to corporate AI mandates",
+      "context": "Larger companies having board-level pressure to implement AI solutions",
+      "evidence": "'AI mandates' at larger companies create a window for startups to gain customers faster than they could pre-AI, simply because the board and CEO of larger companies are pushing for something in AI to happen in their org",
+      "level": "founder"
+    },
+    {
+      "lesson": "Designers become more important in AI product development",
+      "context": "AI models becoming commoditized while interfaces become key differentiators",
+      "evidence": "And designers will be more important than ever before, imagining entirely new ways to transform the interfaces of our everyday work and life with the superpowers of AI",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI-Native Thinking Evolution",
+      "description": "Companies typically start with bolt-on AI features before developing truly integrated AI-native experiences",
+      "evidence": "It takes time to think AI-native. The first-pass product is often a bolt-on or simple chat experience. The high-value experience is a deeper rethink once you have played with the technology",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Proprietary Data Advantage",
+      "description": "Companies with unique, licensed datasets gain competitive advantages as models commoditize",
+      "evidence": "The AI products I am most excited about leverage a proprietary or uniquely structured set of data—for which they have a license to use rather than scrape it",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Guided AI Interaction Design",
+      "description": "Reducing the intimidation of blank prompts by providing visual options and guidance",
+      "evidence": "Our iterations on Magic Media have lessened that fear-inducing empty prompt box and introduced more visual options to guide you to a great image, as well as help to get people prompting in the right way"
+    },
+    {
+      "principle": "UI/UX Equal to Model Performance",
+      "description": "User interface improvements can have equal impact on conversion as model improvements",
+      "evidence": "Experimenting to find the right UI/UX for an AI feature can have an equally big impact on conversion metrics as research updates to the AI model itself"
+    },
+    {
+      "principle": "Longitudinal AI Product Testing",
+      "description": "Testing AI products requires longer periods and attitude-based segmentation rather than traditional methods",
+      "evidence": "When testing AI products, I focus on: Longitudinal validation: Are we testing for a long enough period to understand how engagement changes once the novelty wears off?"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Branding products as 'AI-powered' actually helps user engagement and understanding, despite being potentially cringe",
+    "It's easier and safer for startups to work on hard AI problems rather than easy ones",
+    "Start AI product development by asking 'what's technologically possible' rather than starting with user needs",
+    "The best AI products may reduce time spent in-app while providing more value",
+    "Prompt engineering can be more impactful than building new features",
+    "Companies should focus on workflows users do 100 times per day rather than impressive new capabilities"
+  ],
+  "actionable_takeaways": [
+    "Segment users by AI attitude (embracers vs skeptics) rather than just functional needs",
+    "Start with workflows that feel like chores and have high promise-to-payoff ratios",
+    "Pre-compute AI responses where possible to achieve instant results",
+    "Spend significant time iterating on prompts rather than just building new features",
+    "Plan for scalability bottlenecks from day one in AI infrastructure",
+    "Include both AI embracers and skeptics in user testing groups",
+    "Focus on small, frequent-use AI improvements over complex flagship features",
+    "Design products to leverage foundation model strengths rather than compete with them",
+    "Test AI products longitudinally to understand post-novelty engagement patterns",
+    "Consider explicitly branding AI features as AI-powered to set proper user expectations"
+  ],
+  "recommended_resources": [
+    {
+      "title": "RAG (Retrieval-Augmented Generation)",
+      "context": "Dan Siroker mentioned RAG works surprisingly well when given right context and asked to include source links"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__counterintuitive-advice-for-building-ai-products",
+    "input_tokens": 6905,
+    "output_tokens": 2803,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

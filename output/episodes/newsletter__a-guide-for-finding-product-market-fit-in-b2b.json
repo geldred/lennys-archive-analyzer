@@ -1,0 +1,209 @@
+{
+  "episode_title": "A guide for finding product-market fit in B2B",
+  "episode_date": "2023-09-12",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "B2B startup founders and executives from companies like Notion, Databricks, Figma, Retool, Gong, etc.",
+    "expertise_areas": [
+      "B2B startup building",
+      "Product-market fit",
+      "Enterprise software",
+      "SaaS growth",
+      "Company scaling"
+    ],
+    "background": "20+ successful B2B founders and executives from companies including Notion, Databricks, Airtable, Figma, Retool, Gong, Ramp, GitHub, Gusto, and others who have achieved significant scale and PMF"
+  },
+  "core_topics": [
+    "Product-market fit definition and timeline",
+    "Five-step framework for finding PMF",
+    "Signs and signals of approaching PMF",
+    "Customer obsession and early validation",
+    "Pricing strategies for early B2B products",
+    "Transition from push to pull marketing",
+    "Growth metrics and milestones"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Five-Step PMF Framework",
+      "description": "A progressive framework for achieving product-market fit: (1) Get one company to love your product, (2) Get one company to pay meaningfully for it, (3) Get multiple companies to love and pay, (4) Notice shift from push to pull/organic growth, (5) Keep growing consistently",
+      "application": "Use as a roadmap to systematically progress toward PMF, focusing on one step at a time rather than trying to achieve everything at once",
+      "evidence": "Step 1: Get one company to love your product, Step 2: Get one company to pay (a meaningful amount of money) for your product, Step 3: Get more than one company to love and pay for your product, Step 4: Start noticing a shift from push to pull, and organic growth, Step 5: Keep growing consistently",
+      "source_attribution": "Lenny Rachitsky (synthesized from founder interviews)"
+    },
+    {
+      "name": "PMF as Continuous Process",
+      "description": "Product-market fit isn't a binary yes/no moment but a gradual process of finding fit with larger and larger market segments",
+      "application": "Stop thinking of PMF as a destination and instead view it as an ongoing journey of expanding market fit",
+      "evidence": "My problem with the term is that you always have product-market fit with one group and not with the next. The group that you haven't achieved product-market fit with is the one you really want to target.",
+      "source_attribution": "Shishir Mehrotra (Coda)"
+    },
+    {
+      "name": "Message-Market Fit vs Product-Market Fit",
+      "description": "Early stage companies can achieve 'message-market fit' (people interested in your positioning) before achieving full product-market fit",
+      "application": "Test messaging through cold outbound response rates, press coverage interest, and elevator pitch reactions before the product is fully built",
+      "evidence": "When we launched, in mid-2020, I think we had 'message-market fit.' We were able to differentiate and have people be interested in our unique messaging, but we didn't have the product there yet.",
+      "source_attribution": "Eric Glyman (Ramp)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "B2B founders consistently underestimate how long PMF takes - median is 2 years from idea",
+      "reasoning": "Analysis of 24 top B2B startups showed consistent timeline patterns, with most taking 9-18 months from working product to PMF feeling",
+      "context": "Early-stage B2B founders planning timelines and investor expectations",
+      "evidence": "The median time from idea to feeling product-market fit was roughly 2 years. Start to worry if you've been working on your idea for over 2 years and not feeling PMF",
+      "applicability": "Most B2B startups, excluding exceptional cases like Figma that took 4+ years"
+    },
+    {
+      "insight": "Customer obsession at the single-customer level is more important than broad market validation early on",
+      "reasoning": "Multiple founders emphasized getting one customer to truly love the product rather than trying to please many customers moderately",
+      "context": "Early stage B2B companies trying to find initial traction",
+      "evidence": "You won't be great for anyone. Just get the thing to be really damn useful for one customer.",
+      "applicability": "Pre-PMF B2B startups with fewer than 10 customers"
+    },
+    {
+      "insight": "Retention is implicitly critical but founders don't use it as their primary PMF signal",
+      "reasoning": "Despite retention being foundational, successful founders focused more on customer love, payment willingness, and organic growth as PMF indicators",
+      "context": "B2B companies measuring PMF progress",
+      "evidence": "Surprisingly, no founders I spoke with used retention as their signal of PMF. It might have been implicit, but if you read the quotes, that wasn't really ever the main story.",
+      "applicability": "All B2B companies, but suggests retention should be table stakes rather than the primary success metric"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "PMF Timeline Benchmarks",
+      "details": "Median 2 years from idea to PMF feeling, 9-18 months from working product to PMF, 1-3 months to get alpha product out",
+      "evidence": "The median time from idea to feeling product-market fit was roughly 2 years. From a working product to feeling PMF typically took 9-18 months. Most companies got an alpha product out the door in 1-3 months.",
+      "metrics_mentioned": [
+        "2 years median timeline",
+        "9-18 months product to PMF",
+        "1-3 months to alpha"
+      ]
+    },
+    {
+      "topic": "Customer Count Milestones",
+      "details": "3-10 paid customers is typically when founders first feel real PMF, with specific examples of companies feeling confident after 10+ customers",
+      "evidence": "For most founders, hitting 3 to 10 paid customers was the moment they felt like they had real PMF... In the earliest early phases, the only really meaningful measure of product-market fit is whether you can close more than 10 customers",
+      "metrics_mentioned": [
+        "3-10 paid customers",
+        "10+ customers",
+        "11 out of 12 design partners converted"
+      ]
+    },
+    {
+      "topic": "Revenue Milestones",
+      "details": "First five-figure deals signal early PMF, six-figure deals provide stronger confidence, with some founders needing $5-30M ARR to feel secure",
+      "evidence": "folks overwhelmingly said they'd pay five figures for the Wizard of Oz prototype... For me, it was probably our first six-figure deal when it was like, 'Oh crap, a company will actually pay us for this.'... In Q2 of 2017, my CFO came in... 'I think we're going to end this year at $30 million revenue.'",
+      "metrics_mentioned": [
+        "Five-figure deals",
+        "$500k deal",
+        "Six-figure deals",
+        "$5-10 million ARR",
+        "$30 million ARR"
+      ]
+    },
+    {
+      "topic": "Growth Rate Consistency",
+      "details": "Week-over-week and month-over-month consistent growth becomes a key PMF indicator, with some companies targeting 20% WoW growth",
+      "evidence": "what gave me confidence we had some level of PMF was our ability to grow our MRR consistently week over week. We had a goal of growing 20% WoW.",
+      "metrics_mentioned": [
+        "20% WoW growth target",
+        "Regular week-over-week growth",
+        "Consistent MRR growth"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Founders must spend 50% of their time talking to customers, especially technical founders",
+      "context": "Technical founders naturally gravitate toward building but miss critical customer insights",
+      "evidence": "The biggest thing I will tell founders is, you have to spend half your time talking to your customers. If you're a B2B company, that means becoming a salesperson. Figure out how to spend the collective time of your founding team: 50% needs to be talking to customers.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Trust becomes your secret weapon when you have no product-market fit yet",
+      "context": "Early-stage founders building relationships with first customers who take risks on unproven products",
+      "evidence": "But at the end of the day, Dylan was thinking about it in terms of trust. He was like, 'Look, I convinced this guy to use our product. They're actually trying to use it for work, and if we fuck it up for them, I don't want that on my conscience.'",
+      "level": "founder"
+    },
+    {
+      "lesson": "Founders often don't recognize PMF when they have it and should act more aggressively",
+      "context": "Successful founders reflecting on missed opportunities due to conservative approach",
+      "evidence": "Looking back, we had [PMF] for like a year, and I wish that I had recognized that sooner, because I think I would have acted differently.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Forward Deployment Strategy",
+      "description": "Embedding engineers and analysts directly in customer offices to ensure product success and gather deep insights",
+      "evidence": "we created a team of data analysts to serve as our technical customer-facing teams (sales engineers, customer support, and implementation analysts) to quickly deploy and develop instances of Looker for our customer.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Real-time Customer Monitoring",
+      "description": "Building systems to monitor every user interaction and immediately respond to issues or friction points",
+      "evidence": "we built this custom analytics server along with FullStory, and anytime anyone was in the app and using the app, we got notified immediately on Slack. Invariably, they'd run into a bunch of issues. And anytime they ran into any issue, we'd immediately reach out.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Design Partner Conversion Model",
+      "description": "Using unpaid beta/design partners as a pipeline for paid customers, with high conversion rates indicating PMF",
+      "evidence": "We had 12 design partners. We gave them the software in January. In May, we made a decision to tell them the betas were over and that we'd start charging for it. Out of 12, 11 ended up buying.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Obsessive attention to every customer touchpoint detail",
+      "description": "Optimizing every element of customer experience, down to individual tooltips and copy",
+      "evidence": "Every single line of copy in your website, every single line of copy in your app. I personally looked at probably 200 tool tips in the app. Back then, every single one, I optimized like crazy.",
+      "source_attribution": "Tomer London (Gusto)"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "PMF is not a binary yes/no moment but a continuous process of expanding market fit",
+    "Founders often have PMF earlier than they realize but don't act on it aggressively enough",
+    "Retention, while important, is not what successful founders use as their primary PMF signal",
+    "Getting customers to ask for features or express frustration when your product breaks can be stronger PMF signals than satisfaction surveys",
+    "You should charge more than you think you should for B2B products - founders consistently underestimate willingness to pay"
+  ],
+  "actionable_takeaways": [
+    "Spend 50% of founding team time talking to customers, not just building product",
+    "Build systems to monitor every user interaction and immediately respond to issues",
+    "Get one customer to truly love your product before trying to scale to many",
+    "Charge more than you initially think - add zeros to your first pricing instinct",
+    "Look for 'pull' signals: cold inbound emails, word-of-mouth referrals, feature requests",
+    "Set up design partner programs that convert to paid customers as a PMF test",
+    "Target 3-10 paid customers as your first real PMF milestone",
+    "If stuck after 2+ years, deeply question whether the problem is truly important and underserved"
+  ],
+  "recommended_resources": [
+    {
+      "title": "How To Find Product Market Fit by David Rusenko",
+      "context": "Listed in further study resources for additional PMF guidance"
+    },
+    {
+      "title": "The Lean Startup Playbook for Achieving Product-Market Fit by Dan Olsen",
+      "context": "Listed in further study resources for systematic PMF approach"
+    },
+    {
+      "title": "The Creative Act by Rick Rubin",
+      "context": "Referenced to support the idea that exceptional outcomes don't follow standard rules"
+    },
+    {
+      "title": "Inside the Tornado by Geoffrey Moore",
+      "context": "Referenced by Box founder to describe the feeling of strong PMF demand"
+    },
+    {
+      "title": "Patrick McKenzie's pricing advice",
+      "context": "Referenced by Amplitude founder for 'charge more' philosophy that led to successful pricing"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__a-guide-for-finding-product-market-fit-in-b2b",
+    "input_tokens": 14553,
+    "output_tokens": 3333,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

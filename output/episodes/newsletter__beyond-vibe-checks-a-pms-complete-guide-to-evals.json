@@ -1,0 +1,186 @@
+{
+  "episode_title": "Beyond vibe checks: A PM's complete guide to evals",
+  "episode_date": "2025-04-08",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Aman Khan",
+    "role": "Director of Product at Arize AI, former PM at Spotify, Cruise, Zipline, and Apple",
+    "expertise_areas": [
+      "AI product management",
+      "machine learning evaluations",
+      "AI agent development",
+      "product strategy"
+    ],
+    "background": "Runs a popular course on evals with Andrew Ng, has been a product leader at major tech companies, and teaches AI product management. Authority on evaluating AI systems in production."
+  },
+  "core_topics": [
+    "AI product evaluation (evals)",
+    "LLM-based systems testing",
+    "AI agent development",
+    "Product management for AI products",
+    "Evaluation frameworks and methodologies",
+    "Production monitoring for AI systems",
+    "AI product quality assurance"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "The Four-Part Eval Formula",
+      "description": "A structured approach to writing LLM evaluations with four distinct components: setting the role, providing context, defining the goal, and establishing terminology/labels",
+      "application": "Used to create consistent, reliable evaluations for AI systems by giving judge-LLMs clear instructions and grounding",
+      "evidence": "Each great LLM eval contains four distinct parts: Part 1: Setting the role... Part 2: Providing the context... Part 3: Providing the goal... Part 4: Defining the terminology and label",
+      "source_attribution": "Aman Khan"
+    },
+    {
+      "name": "Four-Phase Eval Workflow",
+      "description": "A systematic process for developing and implementing evaluations: Collection (gather real user interactions), First-pass evaluation (write initial eval prompts), Iteration loop (refine based on results), and Production monitoring (continuous evaluation)",
+      "application": "Provides a complete methodology for building evaluation systems from initial development through production deployment",
+      "evidence": "Evals aren't just a one-time check. Gathering data to evaluate, writing evals, analyzing the results, and integrating feedback from evals is an iterative workflow from initial development through continuous improvement after launch",
+      "source_attribution": "Aman Khan"
+    },
+    {
+      "name": "AI Testing as Driving Test Analogy",
+      "description": "Evaluating AI systems is compared to giving someone a driving test, focusing on awareness, decision-making, and safety rather than simple pass/fail checks",
+      "application": "Helps PMs understand that AI evaluation requires testing for qualitative behaviors and decision-making capabilities, not just deterministic outputs",
+      "evidence": "Evaluating AI systems is less like traditional software testing and more like giving someone a driving test: Awareness: Can it correctly interpret signals and react appropriately to changing conditions? Decision-making: Does it reliably make the correct choices, even in unpredictable situations? Safety: Can it consistently follow directions and arrive safely at the intended destination",
+      "source_attribution": "Aman Khan"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Evals are the defining skill for AI PMs and the hidden lever behind exceptional AI products",
+      "reasoning": "While PMs focus on prompts and latest LLMs, evals provide the only way to measure specific impact of individual changes and gain confidence in product decisions. They enable breaking down system components and measuring effectiveness systematically.",
+      "context": "The current state where AI PMs obsess over prompts but ignore evaluation capabilities",
+      "evidence": "every PM building with generative AI obsesses over crafting better prompts and using the latest LLM, yet almost no one masters the hidden lever behind every exceptional AI product: evaluations... I'd argue that the ability to write great evals isn't just important—it's rapidly becoming the defining skill for AI PMs in 2025 and beyond",
+      "applicability": "Any team building AI products, especially those using LLMs and AI agents"
+    },
+    {
+      "insight": "Start with specific, simple evals before adding complexity",
+      "reasoning": "Complex evals create noisy signals and cause teams to lose trust in the approach. Simple, focused evaluations build confidence and can be enhanced over time.",
+      "context": "Teams adopting evaluation practices for the first time",
+      "evidence": "Making evals too complex too quickly can create 'noisy' signals (and cause the team to lose trust in the approach). Focus on specific outputs rather than complex evaluations—you can always add sophistication later",
+      "applicability": "Teams new to AI product evaluation or those struggling with evaluation adoption"
+    },
+    {
+      "insight": "Evals should be validated against real user feedback, not just internal metrics",
+      "reasoning": "The ultimate test of an AI system is whether it solves user problems, so evaluations must align with actual user outcomes rather than just passing internal benchmarks.",
+      "context": "Ensuring evaluation systems provide meaningful product insights",
+      "evidence": "Forgetting to validate eval results against real user feedback. Remember that you're not just testing code, you're validating if your AI can truly solve user problems",
+      "applicability": "All AI product teams, especially those focused on user-facing applications"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Evaluation accuracy benchmarks",
+      "details": "Teams should aim for at least 90% accuracy when comparing eval results against human-labeled ground truth data",
+      "evidence": "Aim for at least 90% accuracy compared with your human-labeled ground truth",
+      "metrics_mentioned": [
+        "90% accuracy threshold",
+        "10-100 examples for ground truth dataset"
+      ]
+    },
+    {
+      "topic": "Dataset size recommendations",
+      "details": "Start with 10-100 examples with human labels for ground truth evaluation, and test initial evals on 5-10 representative examples",
+      "evidence": "I'd recommend having between 10 and 100 examples with human labels to start with, as a rule of thumb, to use as ground truth for evaluation... Run your eval on 5 to 10 representative examples from real interactions",
+      "metrics_mentioned": [
+        "10-100 examples",
+        "5-10 examples for initial testing"
+      ]
+    },
+    {
+      "topic": "Continuous evaluation monitoring",
+      "details": "Set up evals to run automatically on live user interactions to track system performance over time and serve as leading indicators for business outcomes",
+      "evidence": "You can continuously run the 'friendly' eval on all your incoming requests and agent responses, to get a score over time... They can serve as proxy leading metrics for changes you make to your system",
+      "metrics_mentioned": [
+        "Continuous monitoring scores",
+        "Leading metrics"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Master evaluation skills as a competitive advantage in AI product management",
+      "context": "The emerging importance of AI evaluation capabilities in product management careers",
+      "evidence": "If you're not actively building this muscle, you're likely missing your biggest opportunity for impact-building AI products",
+      "level": "general"
+    },
+    {
+      "lesson": "Focus on user problem-solving rather than technical metrics alone",
+      "context": "Ensuring evaluation practices align with business and user value",
+      "evidence": "Writing good evals forces you into the shoes of your user—they are how you catch 'bad' scenarios and know what to improve on",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Iterative evaluation development",
+      "description": "Build evaluation capabilities through continuous iteration: start simple, collect real data, refine based on results, and scale to production monitoring",
+      "evidence": "Evals aren't just a one-time check... is an iterative workflow from initial development through continuous improvement after launch",
+      "stage": "general"
+    },
+    {
+      "pattern": "Data-driven AI system improvement",
+      "description": "Use evaluations as benchmarks for A/B testing AI system changes, providing quantitative basis for product decisions",
+      "evidence": "they are the final boss when A/B testing prompts for your AI system... giving you a benchmark you can use for continual improvement",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Clear specification of success criteria",
+      "description": "Articulate what good and bad outcomes look like in precise, actionable terms that can guide both human and AI judgment",
+      "evidence": "Clearly articulating what you want your judge-LLM to measure isn't just a step in the process; it's the difference between a mediocre AI and one that consistently delights users... translating nuanced user expectations into precise criteria your LLM judge can follow"
+    },
+    {
+      "principle": "Ground evaluations with concrete examples",
+      "description": "Use few-shot prompting with specific examples of good and bad outputs to improve evaluation accuracy and consistency",
+      "evidence": "You can add a few examples to your prompt of 'good' and 'bad' evals to ground the LLM response... Provide one or two specific examples of 'good' and 'bad' evals as part of your prompt—few-shot prompting—for increased eval performance"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Prompts and latest LLMs get attention, but evals are the real differentiator for AI product success",
+    "AI system testing is more like giving a driving test than traditional software unit testing",
+    "LLM-based evaluations can be as reliable as human judgment when done correctly at scale",
+    "Most AI PMs are missing their biggest opportunity for impact by not mastering evaluation skills"
+  ],
+  "actionable_takeaways": [
+    "Pick one critical feature of your AI product to evaluate, starting with hallucination detection",
+    "Write a simple eval checking whether LLM output correctly references provided content",
+    "Run your eval on 5-10 representative examples from real interactions",
+    "Aim for 90% accuracy compared to human-labeled ground truth before deploying",
+    "Set up continuous evaluation monitoring on live user interactions",
+    "Build a dataset of 10-100 examples with human labels for ground truth evaluation",
+    "Use the four-part eval formula: role, context, goal, and terminology",
+    "Start with open source tools like Phoenix or Ragas for evaluation infrastructure",
+    "Validate eval results against actual user feedback and outcomes",
+    "Focus on specific outputs rather than complex evaluations initially"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Evaluating AI Agents course (DeepLearning.ai with Andrew Ng)",
+      "context": "Recommended by Aman Khan for hands-on learning about evaluation techniques"
+    },
+    {
+      "title": "Phoenix (open source evaluation tool)",
+      "context": "Recommended for logging and managing LLM application data and prompts when getting started"
+    },
+    {
+      "title": "Ragas (open source RAG evaluators)",
+      "context": "Maintains repository of RAG-specific evaluators for retrieval-augmented generation systems"
+    },
+    {
+      "title": "Arize eval hub",
+      "context": "Free resource for LLM evaluation tools and guides"
+    },
+    {
+      "title": "Mastering Evals as an AI Product Manager (Maven course)",
+      "context": "Aman Khan's upcoming course for hands-on evaluation skills"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__beyond-vibe-checks-a-pms-complete-guide-to-evals",
+    "input_tokens": 6634,
+    "output_tokens": 2788,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

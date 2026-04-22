@@ -1,0 +1,170 @@
+{
+  "episode_title": "A Three-Step Framework For Solving Problems 👌",
+  "episode_date": "2019-06-14",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "problem definition",
+      "product strategy",
+      "team alignment"
+    ],
+    "background": "Former Airbnb PM who worked on growth initiatives including social travel features, sharing hard-won lessons about the importance of proper problem definition in product development"
+  },
+  "core_topics": [
+    "Problem definition frameworks",
+    "Product development methodology",
+    "Team alignment processes",
+    "Stakeholder communication",
+    "Scope management",
+    "Product strategy execution"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three-Step Problem Solving Framework",
+      "description": "A systematic approach to problem solving consisting of: 1) Crystallize the problem you are solving, 2) Align on the problem with your team and stakeholders, 3) Keep coming back to the problem",
+      "application": "Use before diving into design or engineering on any new product or feature to ensure proper problem definition and team alignment",
+      "evidence": "Step 1: Crystallize the problem you are solving, Step 2: Align on the problem with your team and stakeholders, Step 3: Keep coming back to the problem",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Problem Statement Structure",
+      "description": "A framework for crafting effective problem statements with five key attributes: short, focused, references unfulfilled need, includes what and why, solution-agnostic",
+      "application": "When defining problems, ensure statements are single sentences, focus on user needs, avoid jumping to solutions, and include both the problem and why it matters",
+      "evidence": "Key attributes of a strong problem statement include: It's short. Aim for a single sentence to describe the actual problem. It's focused. It includes just a single clear problem that can be owned by a single team and solved in a reasonable amount of time.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Jobs-To-Be-Done Framework",
+      "description": "A framework for understanding user needs by focusing on the 'job' users are trying to accomplish rather than demographic characteristics",
+      "application": "Use when crafting problem statements to focus on unfulfilled user needs rather than assumed solutions",
+      "evidence": "Try to focus this around a user need, but can also be a business need if necessary. The Jobs-To-Be-Done framework is especially useful here.",
+      "source_attribution": "Clayton Christensen (referenced by Lenny)"
+    },
+    {
+      "name": "Silver Burrito Problem",
+      "description": "A metaphor explaining how team members often have different interpretations of the same problem statement, similar to how everyone imagines their ideal burrito when seeing a wrapped one",
+      "application": "Use this concept to recognize when alignment is needed and to actively surface different interpretations before they cause problems later",
+      "evidence": "Problem statements are like silver burritos. Everyone on your team has a unique version of the problem in their heads. Sometimes they are nearly identical. Sometimes they are very different.",
+      "source_attribution": "Lenny Rachitsky (inspired by Peter Kirwan's Chipotle observation)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Nothing is more certain to cause a project to fail than a misunderstanding of the problem you are solving",
+      "reasoning": "Based on personal experience at Airbnb where a social travel feature failed because the team solved the wrong problem (connecting travelers vs. finding quality local experiences), leading to poor adoption despite good execution",
+      "context": "When teams jump to solutions without properly defining the underlying user need or problem",
+      "evidence": "nothing is more certain to cause a project to fail than a misunderstanding of the problem you are solving",
+      "applicability": "All product development projects, especially new features and products"
+    },
+    {
+      "insight": "Nailing the problem statement is the single most important step in solving any problem",
+      "reasoning": "Proper problem definition prevents building solutions that don't address real user needs and helps teams stay focused throughout execution",
+      "context": "Product development where teams often rush to solutions without understanding the core problem",
+      "evidence": "I firmly believe that nailing the problem statement is the single most important step in solving any problem. It's deceptively easy to get wrong, and when done well it's a superpower of the best leaders.",
+      "applicability": "All stages of product development, particularly important for new initiatives"
+    },
+    {
+      "insight": "Teams often start with good alignment but lose focus on the original problem during execution",
+      "reasoning": "As projects become complex and scope grows, teams naturally drift from the original problem unless actively reminded of it",
+      "context": "During the design and development phases when teams are deep in implementation details",
+      "evidence": "We often start with great intentions and alignment, but when it counts most — when the work is actually being done — we often don't hold on to the problem we set out to solve.",
+      "applicability": "All product development projects, especially complex ones with long development cycles"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Success criteria definition for problem solving",
+      "details": "Define concrete, measurable goals that directly connect to team KPIs, ideally with specific numbers and timeframes",
+      "evidence": "Try hard to make it a concrete number, e.g., 10% increase in X, 50% decrease in Y, 20% adoption of feature Z within 3 months.",
+      "metrics_mentioned": [
+        "10% increase",
+        "50% decrease",
+        "20% adoption within 3 months"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Proper problem definition is a superpower of the best leaders",
+      "context": "Leading product development teams and ensuring they build solutions that actually address user needs",
+      "evidence": "It's deceptively easy to get wrong, and when done well it's a superpower of the best leaders.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Use problem statements to reduce scope creep and maintain project focus",
+      "context": "Managing complex projects where teams want to add features that don't serve the core problem",
+      "evidence": "Nothing helps reduce scope creep more than coming back to the problem statement and the success metrics.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Problem-First Development Process",
+      "description": "Establish clear vision and strategy before tackling individual problems, then follow systematic problem definition before design/engineering work begins",
+      "evidence": "If your team doesn't have a clear vision (i.e. where you're going) or overall strategy (i.e. how you'll get there), pause here and figure these things out first",
+      "stage": "general"
+    },
+    {
+      "pattern": "Stakeholder Alignment Cascade",
+      "description": "First align the core team on the problem, then extend alignment to stakeholders before beginning execution",
+      "evidence": "Once your team is aligned, share with your stakeholders. It's extremely important that your team and the folks judging your success are aligned on the problem you are solving before you get too deep into design/eng.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Start every design review by reviewing the problem statement",
+      "description": "Make problem review a standard part of the design process to maintain focus and prevent solution drift",
+      "evidence": "In every design review, make sure the designers start by reviewing the problem statement. If it's not clear, ask 'What problem are we trying to solve?'"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "The most important part of problem solving isn't the solution—it's properly defining the problem first",
+    "Beautiful products that solve no real problems are worse than ugly products that solve real problems",
+    "Team alignment on problems is more important than alignment on solutions"
+  ],
+  "actionable_takeaways": [
+    "Use the provided 1-pager template to crystallize problems before starting any new project",
+    "Always start design reviews by reviewing the problem statement",
+    "Include problem statement reviews in every progress update to stakeholders",
+    "Ask 'Am I confident this will solve the problem we set out to solve?' before finalizing designs",
+    "Collect both quantitative and qualitative evidence when validating problem importance",
+    "Write problem statements as single sentences that are solution-agnostic",
+    "Define success criteria as concrete numbers with specific timeframes when possible"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Deep Work by Cal Newport",
+      "context": "Recommended by Lenny for improving problem-solving skills"
+    },
+    {
+      "title": "The Subtle Art of Not Giving a F*ck by Mark Manson",
+      "context": "Referenced multiple times for insights on problem-solving mindset and the nature of problems"
+    },
+    {
+      "title": "Good Strategy, Bad Strategy by Richard Rumelt",
+      "context": "Recommended for understanding strategy before diving into problem definition"
+    },
+    {
+      "title": "Measure What Matters by John Doerr",
+      "context": "Recommended for improving problem-solving skills, likely related to defining success metrics"
+    },
+    {
+      "title": "Lean Analytics by Alistair Croll and Benjamin Yoskovitz",
+      "context": "Recommended for improving problem-solving skills, particularly around measurement"
+    },
+    {
+      "title": "1-Pager Template (Google Doc)",
+      "context": "Provided by Lenny as a practical tool for crystallizing problems using the framework questions"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__a-three-step-framework-for-solving-problems",
+    "input_tokens": 7251,
+    "output_tokens": 2426,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

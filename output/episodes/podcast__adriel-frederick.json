@@ -1,0 +1,79 @@
+{
+  "episode_title": "Humanizing product development | Adriel Frederick (Reddit, Lyft, Facebook)",
+  "episode_date": "2022-10-20",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Adriel Frederick",
+    "role": "VP of Product at Reddit",
+    "expertise_areas": [
+      "product strategy",
+      "algorithmic products",
+      "marketplace dynamics",
+      "user acquisition",
+      "growth",
+      "product leadership"
+    ],
+    "background": "VP Product at Reddit focusing on incubating and scaling new products. Previously Director of Product at Lyft leading marketplace and pricing teams for 5 years, and early PM at Facebook leading user acquisition team for 4 years. Known as an under-the-radar product leader who focuses on execution over social media presence."
+  },
+  "core_topics": [
+    "algorithmic product management",
+    "human-AI collaboration in products",
+    "product leadership development",
+    "diversity in tech",
+    "growth hacking origins",
+    "marketplace dynamics",
+    "user acquisition strategies"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Human-Algorithm Responsibility Framework",
+      "description": "A decision-making framework for algorithmic products that defines clear boundaries between what algorithms should handle versus what humans should control",
+      "application": "Product managers should determine what the algorithm should be responsible for, what people are responsible for, and create a framework for making decisions between the two",
+      "evidence": "When you are working on algorithmic heavy products, your job is figuring out what the algorithm should be responsible for, what people are responsible for, and the framework for making decisions.",
+      "source_attribution": "Adriel Frederick"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Algorithms alone cannot optimize products effectively without human oversight and intent",
+      "reasoning": "Algorithms have fundamental limitations: they don't understand long-term effects, can't predict human behavioral responses, and lack understanding of product intent. Therefore, human product managers are essential to guide algorithmic decision-making.",
+      "context": "Managing algorithmic-heavy products where there's temptation to let algorithms make all optimization decisions",
+      "evidence": "the algorithms don't understand long term effects often, nor do they understand how people might respond to it, nor do they understand your intent for the product",
+      "applicability": "Companies building algorithmic products, recommendation systems, marketplace platforms, and AI-powered features"
+    },
+    {
+      "insight": "Product managers must actively define the role boundaries between humans and algorithms",
+      "reasoning": "In algorithmic products, success depends on explicitly determining what decisions should be automated versus what requires human judgment and strategic thinking.",
+      "context": "The rise of 'techno utopian' thinking that suggests algorithms can handle all product decisions",
+      "evidence": "That is our job. When you are working on algorithmic heavy products, your job is figuring out what the algorithm should be responsible for, what people are responsible for, and the framework for making decisions.",
+      "applicability": "Product teams working on AI/ML products, recommendation engines, automated decision systems"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Execution and building great products matters more than social media presence for product leaders",
+      "context": "Recognition of product leaders who focus on doing the work rather than building personal brands online",
+      "evidence": "he doesn't spend all day on Twitter and instead is executing and building great products",
+      "level": "VP/executive"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Rejecting 'techno utopian' approach of letting algorithms make all product decisions without human oversight",
+    "Great product leaders can be under the radar and don't need strong social media presence to be effective"
+  ],
+  "actionable_takeaways": [
+    "For algorithmic products, explicitly define what decisions the algorithm should make versus what requires human judgment",
+    "Create a clear framework for decision-making boundaries between automated systems and human oversight",
+    "Consider long-term effects and human behavioral responses that algorithms might miss when designing product features"
+  ],
+  "recommended_resources": [],
+  "_meta": {
+    "custom_id": "podcast__adriel-frederick",
+    "input_tokens": 1696,
+    "output_tokens": 1023,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

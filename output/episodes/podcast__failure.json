@@ -1,0 +1,161 @@
+{
+  "episode_title": "Failure",
+  "episode_date": "2023-12-13",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Various product leaders, growth experts, and executives",
+    "expertise_areas": [
+      "product management",
+      "design leadership",
+      "growth",
+      "company building",
+      "engineering leadership"
+    ],
+    "background": "Compilation episode featuring failure stories from past guests including Katie Dill (Airbnb), Paul Adams (Intercom), Tom Conrad (Quibi, Pets.com), Sri Batchu (Ramp), JZ (Airbnb/Webflow), Gina Gotthilf (Duolingo), and Maggie Crowley (Toast)"
+  },
+  "core_topics": [
+    "learning from failure",
+    "product failures and disasters",
+    "leadership mistakes",
+    "career setbacks and recovery",
+    "experiment design and conclusive failure",
+    "company building through adversity"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Conclusive Failure Framework",
+      "description": "Designing experiments to fail decisively so you can learn definitively rather than repeating failed attempts",
+      "application": "Maximize treatment effect in experiments - throw all possible tactics at testing a hypothesis to get a definitive answer",
+      "evidence": "Failure is not that you didn't drive revenue, failure is not learning. So it's really important that you learn when you fail... you can only learn if you've designed the right test and you failed conclusively",
+      "source_attribution": "Sri Batchu"
+    },
+    {
+      "name": "A Side vs B Side Career Framework",
+      "description": "Understanding that careers have both highlight moments (A side) and struggle/failure periods (B side), both of which are normal and necessary",
+      "application": "Recognize B side moments as temporary phases rather than permanent failures, maintain resilience during setbacks",
+      "evidence": "We are very encouraged in our lives, especially professionally, to talk about our A side all the time... But between all of those highlights, there were so many B moments that get shoved under the rug",
+      "source_attribution": "Gina Gotthilf"
+    },
+    {
+      "name": "Trust-First Leadership Model",
+      "description": "Before implementing changes as a leader, you must first earn trust by listening and bringing people along rather than imposing change",
+      "application": "When joining as a new leader, spend time listening to understand team motivations before making changes",
+      "evidence": "I hadn't earned their trust... They had no idea that they could trust in what I was trying to build... You can inflict change on people, but if you want to do it with them, really trust is the key element there",
+      "source_attribution": "Katie Dill"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Products built from competitive fear rather than user needs are destined to fail",
+      "reasoning": "When product decisions are driven by fear of competitors rather than understanding user problems, teams lose focus on creating genuine value",
+      "context": "Google's social products like Buzz and Google+ failing because they were built from fear of Facebook",
+      "evidence": "A lot of the motivation for those projects came from a place of fear. It didn't come from a place of let's make a great product for people, let's really understand the things people struggle with",
+      "applicability": "Any product team considering competitive responses, especially in large tech companies"
+    },
+    {
+      "insight": "Solution-first thinking is the biggest mistake new PMs make",
+      "reasoning": "Getting attached to a specific solution prevents proper problem discovery and leads to building the wrong thing",
+      "context": "Common pattern seen in new PM training and Airbnb Plus failure",
+      "evidence": "Something that is really hard to untrain, but I think every human does it, is you jump to solutions... you get really attached to a solution, a way of implementing something",
+      "applicability": "New product managers and teams in early product development stages"
+    },
+    {
+      "insight": "Unit economics must work from day one, not at scale",
+      "reasoning": "Magical thinking about economics improving at scale often leads to fundamentally broken business models that can't be fixed with execution",
+      "context": "Airbnb Plus and Quibi failures due to unsustainable cost structures",
+      "evidence": "I think you actually need to really make sure the unit economics work right at the beginning... there are things where I think you have magical thinking around unit economics",
+      "applicability": "New product initiatives, especially those requiring significant operational investment"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Growth experiment success rates and learning",
+      "details": "Growth experiments typically have ~30% success rate, focus should be on learning from failures rather than just success metrics",
+      "evidence": "Growth experiments in my history are typically like 30%-ish success rate. So the vast majority of things that you try don't work",
+      "metrics_mentioned": [
+        "30% success rate"
+      ]
+    },
+    {
+      "topic": "Maximizing treatment effect in B2B experiments",
+      "details": "B2B companies lack large sample sizes, so should maximize the treatment effect by using all possible tactics to test a hypothesis definitively",
+      "evidence": "In B2B, you don't usually have the luxury of large M... And so to counteract that, I recommend people just trying to maximize the treatment effect",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Public speaking disasters are survivable and can be turned around in the moment",
+      "context": "Freezing on stage at Cannes in front of thousands, walking off, then returning to finish successfully",
+      "evidence": "I just froze. I couldn't remember what I was supposed to say... walked off stage, I was still mic'd up, cursed... But I can manage to turn it around",
+      "level": "general"
+    },
+    {
+      "lesson": "New leaders must listen first before implementing changes",
+      "context": "Early days at Airbnb, getting confronted by half the design team about leadership approach",
+      "evidence": "Instead of coming in swinging, come in listening, so that you can really set out to make change that actually has true positive impact on the folks around you",
+      "level": "manager"
+    },
+    {
+      "lesson": "Careers are longer than people think, allowing multiple pivots and recoveries",
+      "context": "Multiple career changes and setbacks that eventually led to success",
+      "evidence": "People are going around being like, 'Life is short, life is short.' But that's so true. We waste so much time. But also I think we don't recognize how much opportunity we have in front of us",
+      "level": "general"
+    },
+    {
+      "lesson": "Haven't shipped something shitty means you haven't had enough experience as a PM",
+      "context": "Interview question about worst product shipped reveals PM experience level",
+      "evidence": "I don't think you're a good PM if you haven't shipped something that's really shitty. You just haven't had enough reps, you haven't done it enough times",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Embrace failure culture for innovation",
+      "description": "Building company culture that celebrates failure as learning, enabling bigger bets and faster iteration",
+      "evidence": "Part of that was a company that embraces failure that says it's okay to try things... if you make big bets, you're going to get a lot of it wrong",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Returning remaining capital to investors",
+      "description": "When a public company realizes it cannot succeed, shutting down early and returning remaining funds rather than burning through all capital",
+      "evidence": "We shut the company down and returned the remaining balance to the investors, which no public company had ever done before",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Dogfooding prevents obvious product mistakes",
+      "description": "Growth teams should test their own experiments before launching to catch obvious flaws",
+      "evidence": "If we had just tested that, we would've all known that this was a super lame badge... Why are we not testing our experiments?"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Never do rewrites - they almost always take longer than expected and rarely deliver expected value",
+    "Getting fired or laid off multiple times early in career can actually open doors and lead to better opportunities",
+    "Failure is more valuable than success for learning if you design experiments to fail conclusively",
+    "Companies built from competitive fear rather than user needs are destined to fail"
+  ],
+  "actionable_takeaways": [
+    "Ask 'What's the worst product you've ever shipped?' in product interviews to assess experience",
+    "Design experiments to maximize treatment effect, especially in B2B where sample sizes are small",
+    "When joining as a new leader, spend first month listening before implementing changes",
+    "Always dogfood/test your own experiments before launching them",
+    "Validate unit economics work from day one, don't rely on scale to fix fundamentally broken models",
+    "Focus on user problems first, solutions second - avoid solution-first thinking",
+    "Return remaining capital to investors if company cannot succeed rather than burning through all funds"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Chewy case study",
+      "context": "Example of how online pet retail can work when executed properly with right timing, as contrast to Pets.com failure"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__failure",
+    "input_tokens": 16702,
+    "output_tokens": 2358,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

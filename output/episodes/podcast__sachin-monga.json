@@ -1,0 +1,175 @@
+{
+  "episode_title": "Building Substack | Sachin Monga (Substack, Facebook)",
+  "episode_date": "2022-10-30",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Sachin Monga",
+    "role": "Head of Product at Substack",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "social platforms",
+      "creator economy",
+      "subscription models"
+    ],
+    "background": "Joined Substack through acquisition of his startup Cocoon. Previously spent 7+ years at Facebook working on growth, platform, ads, and sharing products. Led product teams at scale and now heads product at Substack during its transition from tool to network."
+  },
+  "core_topics": [
+    "Building product at Substack",
+    "Transition from advertising to subscription models",
+    "The recommendations feature and network effects",
+    "Working with strong product-minded founders",
+    "Scaling product teams and processes",
+    "Creator economy and writer monetization",
+    "Platform vs network evolution"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Build with Writers, Build with Readers",
+      "description": "A product development principle where any fundamental change to the platform is done by bringing the core users (writers/readers) along through pilots and feedback loops before broad rollout",
+      "application": "Create invite-only product labs with engaged users, mock up features and get feedback, run pilots before shipping to everyone",
+      "evidence": "Instead, we just ran a little pilot... We actually have now we've set up something called the Product Lab... we can take a feature recommendations to writers and get quick feedback and ensure that we're never just rolling something out to everyone without going through this step first.",
+      "source_attribution": "Sachin Monga / Substack team"
+    },
+    {
+      "name": "Control-First Product Design",
+      "description": "When choosing between different ways to implement a feature, default to the approach that gives maximum control to users rather than the platform",
+      "application": "For discovery features, instead of algorithmic recommendations, let writers choose who to recommend. For reader experience, prioritize user agency over engagement optimization",
+      "evidence": "All things equal, do the one that holds constant this principle of control... there's certainly a way to do that where writers have the max amount of control. We picked that way even if it might seem harder to pull off.",
+      "source_attribution": "Sachin Monga reflecting Substack's principles"
+    },
+    {
+      "name": "Customer-Oriented Team Structure",
+      "description": "Organize product teams around customer types and timeless problems rather than product surfaces or features",
+      "application": "Structure teams as 'writer team', 'reader team', 'growth team' rather than 'app team', 'dashboard team', 'podcasting team'",
+      "evidence": "We have teams that are oriented around customers and solving bit of a timeless customer problem. We'll never be done serving writers... I really like the focus on a customer and a timeless mission really rather than orienting around what might be a bit more of an ephemeral surface area",
+      "source_attribution": "Sachin Monga"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Subscription models unlock radically different product experiences compared to advertising models",
+      "reasoning": "Advertising requires maximizing time spent and attention to create sellable eyeballs, which constrains product decisions. Subscriptions allow optimizing for user value and control instead of engagement metrics.",
+      "context": "Comparing Facebook's advertising-driven constraints with Substack's subscription-driven freedom",
+      "evidence": "When ultimately advertising is the business model that is powering this whole thing... you need to accumulate a lot of time spent and attention and convert that into basically sellable eyeballs. But it's not that hard to imagine what a better solution would be. It's just that ads as the business model made it really hard to pull off.",
+      "applicability": "Any platform considering business model transitions or new platforms choosing between monetization approaches"
+    },
+    {
+      "insight": "Network effects work best when they preserve creator control and authenticity",
+      "reasoning": "Substack's recommendations feature succeeded because it maintained writer agency over discovery rather than using algorithmic recommendations, creating genuine endorsements that users trust.",
+      "context": "Designing discovery features for creator platforms",
+      "evidence": "What if we just ask writers, who do you recommend? What if we just put that in the subscribe flow and just made it as simple as possible?... It created this goodwill viral loop, which was really interesting to see play out.",
+      "applicability": "Creator platforms, marketplaces, and social networks designing discovery and recommendation systems"
+    },
+    {
+      "insight": "Platform evolution requires careful sequencing - earn the right to build network features",
+      "reasoning": "Substack had to first prove value as a tool before it could become a network. Trying to build network effects too early would have failed because there wasn't enough supply or trust.",
+      "context": "Substack's evolution from newsletter tool to creator network",
+      "evidence": "There's all these things that we kind of couldn't do until we earned our place at the table and the right to be able to do those things that we're doing now... we're really evolving in a lot of ways from a tool into a network.",
+      "applicability": "Early-stage platforms and marketplaces planning their evolution from single-player to multi-player experiences"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Recommendations feature impact on network growth",
+      "details": "The recommendations feature has driven millions of new subscriptions across tens of thousands of writers, with over 1 in 3 new subscriptions now coming from the Substack network",
+      "evidence": "Recommendations specifically now have driven in the millions of new subscriptions for writers across the board, across I think like tens of thousands of unique writers... more than one in three new subscriptions across Substack are coming from the Substack network and around one in 10 paid subscriptions now too.",
+      "metrics_mentioned": [
+        "millions of new subscriptions",
+        "tens of thousands of writers",
+        "1 in 3 new subscriptions from network",
+        "1 in 10 paid subscriptions from network"
+      ]
+    },
+    {
+      "topic": "1000 True Fans economics validation",
+      "details": "Lenny's experience demonstrates Kevin Kelly's 1000 True Fans theory - reaching $100K annual revenue with 1000 paid subscribers at ~$10/month",
+      "evidence": "When I got to a thousand paid subscribers, which feels very doable, I was making around a 100K... It's shocking how much you could make with so few people that really care about what you're doing.",
+      "metrics_mentioned": [
+        "1000 paid subscribers",
+        "$100K annual revenue",
+        "$10/month subscription"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "As head of product with a product-minded founder, start as facilitator rather than decision maker",
+      "context": "Joining Substack when Chris (CEO) couldn't be in every meeting but teams needed his vision and context",
+      "evidence": "I think the first thing was really treating my role in the beginning more as a facilitator than a decision maker when it comes to product... my main role was actually just solving that. And if nothing else, if Chris could have a really good sense of what all the teams are doing and if the teams knew where he was coming from and could start to get better at modeling him and his vision, that would be a win.",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "High-growth startups require comfort with constant change and not knowing what you're doing",
+      "context": "The challenge of building processes that become obsolete as soon as you figure them out due to rapid growth",
+      "evidence": "Almost by definition any time you figure out how to do a thing, you'll now reach this next phase of growth and it'll be obsolete... as soon as you figure it out, it's obsolete. It's just really hard... Doing the thing well means that you're not going to know what you're doing.",
+      "level": "general"
+    },
+    {
+      "lesson": "Building trust with founder requires consistent communication and demonstrating alignment with their vision",
+      "context": "Working relationship with Chris at Substack after initial trust-building period",
+      "evidence": "We start the week, Chris and I, we sit down for an hour. We go through what do we feel like are the big problems to focus on this week, what are the things we're worried about. We sit down at the end of the week and we check in again. There's just a lot of open communication.",
+      "level": "VP/executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "One-time transition from founder-driven to product-driven company",
+      "description": "The challenge of scaling from a founder who could be in every meeting making decisions to having structured product teams and processes",
+      "evidence": "We're coming to the close of this kind of one-time inflection point of becoming a product driven company... We were just getting to the point where we wouldn't have one weekly meeting where Chris could be in the room... and decide what we're doing in the next two weeks.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Supply-driven marketplace growth",
+      "description": "Platforms can initially focus primarily on supply side because supply (writers) drives their own demand through external promotion",
+      "evidence": "Substack has this magical advantage platforms have where your supply drives all your demand. I go out and promote my newsletter, people sign up for Substack. It makes sense why there's not initially a huge focus on the demand growth",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Preserve user agency in interface design",
+      "description": "When designing experiences, prioritize giving users control over their experience rather than optimizing for engagement metrics",
+      "evidence": "When you show up to Substack.com, that experience should be something that you have a much greater degree of agency over or if you download the app than if you maybe opened up TikTok or something."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Architecture and urban planning books are more valuable for software product managers than most tech books",
+    "The economic model for supporting writing has been terrible for the entire history of the internet until recently",
+    "It's better to give writers full control over recommendations even if it's harder to implement than algorithmic approaches",
+    "Most press coverage about your company is noise that should be ignored rather than signal to act on"
+  ],
+  "actionable_takeaways": [
+    "When building discovery features, default to user-controlled curation over algorithmic recommendations",
+    "Set up a product lab with 100+ engaged users to pilot new features before broad rollout",
+    "Structure product teams around customer types rather than product surfaces for more stable organization",
+    "As a new product leader with a product-minded founder, focus first on facilitating communication rather than making decisions",
+    "For creator platforms, start by proving value as a single-player tool before building network effects",
+    "Use weekly alignment meetings with founders to build trust and ensure strategic consistency",
+    "Test subscription models even if you're not sure people will pay - users are more willing to pay than you think"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Timeless Way of Building by Christopher Alexander",
+      "context": "Recommended by Sachin as the book he gives away most - about how architectural principles apply to digital product design and the importance of aligning builder and user incentives"
+    },
+    {
+      "title": "You Are Not Late by Kevin Kelly",
+      "context": "Referenced as inspiration for why it's never too late to start on the internet - we're still in early days of how the internet will evolve"
+    },
+    {
+      "title": "1000 True Fans by Kevin Kelly",
+      "context": "Classic essay about how creators can make a living with a small number of devoted fans who will pay for their work"
+    },
+    {
+      "title": "The Martyr Made Podcast by Darryl Cooper",
+      "context": "Example of high-quality creator content that works well on subscription model - deep historical storytelling for dedicated audience"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__sachin-monga",
+    "input_tokens": 18239,
+    "output_tokens": 2960,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

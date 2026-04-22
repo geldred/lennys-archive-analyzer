@@ -1,0 +1,160 @@
+{
+  "episode_title": "How to increase your product's retention",
+  "episode_date": "2020-08-25",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "retention",
+      "user onboarding"
+    ],
+    "background": "Former growth PM at Airbnb, now writes popular newsletter on product strategy and growth tactics"
+  },
+  "core_topics": [
+    "retention measurement and cohort analysis",
+    "product improvement strategies",
+    "user onboarding optimization",
+    "creating product stickiness",
+    "churn prevention tactics",
+    "user re-engagement",
+    "customer targeting refinement"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Seven-Strategy Retention Framework",
+      "description": "A ranked framework of seven approaches to increase retention: improve product, improve onboarding, make it stickier, catch users before they leave, remind users of value, bring back users, change your users",
+      "application": "Prioritize efforts starting with product improvement and onboarding, as these typically have highest impact",
+      "evidence": "Here are the seven ways increase the rate of new users finding value in your product, and thus increase retention, ranked roughly in order of expected impact",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Cohort Retention Analysis",
+      "description": "Measure what percentage of new users are still active X months/weeks/days later, rather than blending old and new users",
+      "application": "Create charts showing retention curves for each cohort to identify trends and product-market fit signals",
+      "evidence": "What percentage of new users are still active X months/weeks/days later? e.g. '30% of users are still active after 3 months.' This allows you to look at the long-term stickiness of your users",
+      "source_attribution": "Standard analytics practice"
+    },
+    {
+      "name": "First Mile Product Principle",
+      "description": "Get people to the core product as fast as possible, but not faster - focus on new user experience over existing user features",
+      "application": "Optimize onboarding flow to minimize time to value while maintaining quality of first experience",
+      "evidence": "The first principle we learned at Pinterest is that we should get people to the core product as fast as possible — but not faster.",
+      "source_attribution": "Casey Winters, former head of growth at Pinterest"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Focus on new user experience rather than adding features for existing users to improve retention",
+      "reasoning": "Existing retained customers already find value, but new users haven't experienced that value yet. It's easier to connect more people to existing value than to create new value.",
+      "context": "Most product teams spend time adding features for long-term customers who are already retained",
+      "evidence": "The standard advice of listening to long-term customers who are already retained, and adding features for them— that doesn't work. But that's where most product teams spend their time. In my experience, the real levers to improve retention dramatically are in the experience for new users.",
+      "applicability": "All product types, but especially important for early-stage companies"
+    },
+    {
+      "insight": "Retention rate flattening is the best measure of product-market fit",
+      "reasoning": "When retention stops decreasing over time, it indicates there's a core group of users who continue finding value in the product",
+      "context": "Companies trying to determine if they have product-market fit",
+      "evidence": "if it flattens, or stops decreasing over time, that means there is a group of users who continue to find value in your product. This is important because it happens to be the best measure of product-market fit",
+      "applicability": "All products, especially early-stage companies seeking PMF"
+    },
+    {
+      "insight": "Poor retention makes all other metrics irrelevant",
+      "reasoning": "If users don't stick around, growth efforts are just filling a leaky bucket with no sustainable business foundation",
+      "context": "Companies focusing on acquisition over retention",
+      "evidence": "if you have poor retention, nothing else matters",
+      "applicability": "All businesses, but critical insight for early-stage companies"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Cohort retention measurement methodology",
+      "details": "Track percentage of users from each signup cohort who remain active over time periods, visualized as both table and line charts to identify trends",
+      "evidence": "What percentage of new users are still active X months/weeks/days later? e.g. '30% of users are still active after 3 months.'",
+      "metrics_mentioned": [
+        "30% retention after 3 months",
+        "14% retention after 10 weeks",
+        "10% long-term retention floor"
+      ]
+    },
+    {
+      "topic": "Annual plan conversion impact on churn",
+      "details": "Shifting majority of new customers to annual plans can be the most impactful lever for reducing churn",
+      "evidence": "One portfolio company spent years trying to improve churn. The most important lever was shifting 70% of new cohorts to annual.",
+      "metrics_mentioned": [
+        "70% annual plan conversion rate"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Retention is the single most important growth metric for early-stage companies to get right",
+      "context": "Startups often focus on acquisition metrics while ignoring the fundamental issue of user retention",
+      "evidence": "For early-stage companies, it's the single most important growth metric to get right.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Manual onboarding at scale",
+      "description": "Companies like Superhuman and Airtable use 1:1 onboarding to ensure new users experience value, even though it doesn't scale",
+      "evidence": "Superhuman is famous for their 1:1 onboarding strategy, but in reality, many companies (particularly B2B) start with a hands-on onboarding. Why? Because it's a lot easier to get your message across person-to-person vs. through the product.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Network effects value creation",
+      "description": "In marketplaces and social networks, the product becomes more valuable as more people use it, creating natural retention improvements",
+      "evidence": "In businesses with network effects, like marketplaces (e.g. Airbnb) and social networks (e.g. Snapchat), the 'product' becomes more valuable as more people use it.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Minimize user choices in onboarding flow",
+      "description": "Default options and pre-populated fields make significant difference in pulling users through first experience",
+      "evidence": "The users of your product don't want to make choices, especially when they are in the first mile. The default options you provide, like which tab they land on and pre-populating fields with suggested selections, make all the difference in pulling new users through the first mile."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Significantly increasing retention is actually very difficult because people's time is already fully allocated",
+    "Adding features for existing retained customers doesn't improve retention - focus on new users instead",
+    "Cutting paid traffic can improve retention metrics by improving user quality, even if it reduces overall growth",
+    "Sometimes it's better to pivot to a different problem than try to force retention improvements"
+  ],
+  "actionable_takeaways": [
+    "Set up cohort retention analysis using tools like Amplitude, Mixpanel, or Google Analytics to track retention trends",
+    "Create retention curve charts to identify if/where your retention flattens as a PMF signal",
+    "Implement manual 1:1 onboarding for new users to improve their first experience",
+    "Add 'pause' or 'snooze' options instead of cancellation to reduce churn",
+    "Pre-populate form fields and reduce choices in onboarding flows",
+    "Shift more customers to annual plans to reduce churn rates",
+    "Focus retention improvement efforts on new user experience rather than adding features for existing users",
+    "Analyze your highest-retention user segments to understand what makes them different"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Do You Have Product-Market Fit? It's All About Retention by Casey Winters",
+      "context": "Recommended viewing for understanding retention as PMF indicator"
+    },
+    {
+      "title": "Why Retention Is The Silent Killer by Brian Balfour",
+      "context": "Deep dive on why retention matters more than other metrics"
+    },
+    {
+      "title": "Crafting The First Mile Of Product by Scott Belsky",
+      "context": "Guide to improving new user onboarding experience"
+    },
+    {
+      "title": "Amplitude, Mixpanel, Google Analytics cohort analysis tools",
+      "context": "Built-in functionality for tracking cohort retention"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-increase-your-products-retention",
+    "input_tokens": 7259,
+    "output_tokens": 2269,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

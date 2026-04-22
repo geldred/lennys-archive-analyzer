@@ -1,0 +1,182 @@
+{
+  "episode_title": "When and how to run a billboard campaign",
+  "episode_date": "2024-06-18",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Reed McGinley-Stempel",
+    "role": "CEO and founder of Stytch",
+    "expertise_areas": [
+      "B2B SaaS",
+      "Out-of-home advertising",
+      "Brand marketing",
+      "Authentication APIs"
+    ],
+    "background": "Co-founder of Stytch, an authentication API company. Has run multiple successful billboard campaigns and researched OOH advertising across numerous B2B SaaS companies including Ramp, Notion, Vanta, Rippling, Canva, Brex, Writer, Bland, and Statsig."
+  },
+  "core_topics": [
+    "Out-of-home (OOH) advertising for B2B SaaS",
+    "Billboard campaign ROI and measurement",
+    "Brand awareness vs direct response marketing",
+    "Creative strategy for memorable ads",
+    "Campaign planning and execution",
+    "Budget allocation and timing",
+    "Attribution and measurement challenges"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Frequency + Resonance = Recall Framework",
+      "description": "Effective OOH advertising requires both frequency (how often it's seen) and resonance (how relevant it feels to the viewer), which together drive recall and brand awareness",
+      "application": "Use either a lot of placements for frequency, or create extremely resonant messages that can go viral, or combine both approaches for maximum impact",
+      "evidence": "Effective OOH is about frequency (how often it's seen) and resonance ('this feels relevant to me'), both of which help with recall.",
+      "source_attribution": "Kira Klaas, Former Global Head of Brand Marketing at Notion"
+    },
+    {
+      "name": "Three-Question Emotional Resonance Test",
+      "description": "A framework to evaluate whether marketing creative will drive action by testing for emotional impact",
+      "application": "Ask three questions about your ad: Will it make them smile? Will it make them nod their head? Will it make them tell a friend?",
+      "evidence": "Emotion takes buyers from awareness to action. There are three questions we ask ourselves at Vanta to make sure our marketing is hitting the mark: Will it make them smile? Will it make them nod their head? Will it make them tell a friend?",
+      "source_attribution": "Sarah Scharf, VP of Marketing at Vanta"
+    },
+    {
+      "name": "OOH as Experience, Not Just Ads",
+      "description": "Treating out-of-home advertising as experiential marketing that integrates with complementary channels rather than standalone advertisements",
+      "application": "Integrate OOH strategy with digital channels, community events, social media, and other touchpoints to create comprehensive brand experiences",
+      "evidence": "We don't just think of OOH as ads; we think of them as experiences. The more you integrate your OOH strategy with complementary channels, frequency and resonance go up—and the more effective each can be",
+      "source_attribution": "Kira Klaas, Former Global Head of Brand Marketing at Notion"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "OOH advertising works best for brand awareness rather than immediate pipeline generation, especially for B2B businesses where only a fraction of the ICP is in-market at any given time",
+      "reasoning": "B2B sales cycles are long and buyers aren't always ready to purchase immediately. OOH campaigns aim to create emotional connections now so buyers remember the brand when they enter the market later.",
+      "context": "B2B SaaS companies evaluating whether to invest in billboard advertising versus performance marketing",
+      "evidence": "It's important to remember that billboards and other OOH spots are broad-stroke mediums, so they work best for high-level brand awareness, rather than immediate pipeline generation. For B2B businesses especially, the reality is that only a fraction of your ideal customer profile is actually in the market right now. An OOH campaign aims to make your audience feel something now so that they remember your brand in the future.",
+      "applicability": "B2B SaaS companies with concentrated target audiences in specific geographic locations"
+    },
+    {
+      "insight": "Attribution for billboard advertising is inherently murky and imperfect, requiring companies to focus on directional metrics rather than precise ROI calculations",
+      "reasoning": "Unlike digital advertising with tracking pixels and UTM tags, physical ads lack precise attribution mechanisms. The impact manifests across multiple funnel metrics rather than direct conversions.",
+      "context": "Marketing leaders trying to justify billboard spend with traditional performance metrics",
+      "evidence": "Unlike with digital demand generation (think: Google Ads), where there are tracking pixels, UTM tags, and a clear view of money in versus money out, attribution for physical ads is murky and imperfect. You may never get a big final number to share in your board presentation, and that's OK.",
+      "applicability": "Any company considering OOH advertising that needs to set proper expectations for measurement"
+    },
+    {
+      "insight": "Geographic concentration of target audience is crucial for OOH success - companies need high-density target markets to justify the investment",
+      "reasoning": "Billboards are location-specific investments, so they only work when there's sufficient concentration of the target audience in that geographic area to generate meaningful impressions.",
+      "context": "B2B companies deciding whether OOH makes sense for their specific market and customer base",
+      "evidence": "For us at Stytch, we knew we wanted to target software engineers and tech workers, and we found that those people were heavily concentrated in San Francisco, or would at least visit for conferences. We mapped our target Sales accounts, typical commuting routes, and conference venues, then picked ad locations to maximize impressions near those locations.",
+      "applicability": "B2B companies with geographically concentrated target audiences, especially in tech hubs"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Billboard campaign performance metrics and benchmarks",
+      "details": "Stytch's April 2024 campaign included 80 bus ads, 130 bus/transit shelter ads, and 11 billboards, resulting in significant brand awareness lifts",
+      "evidence": "During the campaign, we saw a more than 25% uplift in branded search traffic and an over 70% increase in branded search clicks globally (social media is powerful!). We also sustained a 10% to 15% uplift after the billboards came down. Further down the funnel, more than 10% of our sales opportunities created since the campaign have explicitly cited billboards or bus ads as a factor in exploring Stytch.",
+      "metrics_mentioned": [
+        "25% uplift in branded search traffic",
+        "70% increase in branded search clicks",
+        "10-15% sustained uplift post-campaign",
+        "10% of sales opportunities cited OOH"
+      ]
+    },
+    {
+      "topic": "OOH budget allocation guidelines",
+      "details": "Billboard costs and budget recommendations for B2B SaaS companies considering OOH investments",
+      "evidence": "To offer a directional sense, a billboard on Highway 101 in San Francisco is probably about $20,000 at minimum for a month. Larger billboards in high-profile locations (or locations where viewers sit in traffic!) might go for more like $50K to $80K. At 400,000 to 1 million impressions per week, this is actually a relatively affordable CPM, particularly if you amplify your OOH campaign across digital ads, socials, and more. However, it's ultimately an investment in awareness. It shouldn't be the majority of your marketing budget (Andrew Racine from Writer offered a maximum of 20% as a rule of thumb)",
+      "metrics_mentioned": [
+        "$20,000 minimum monthly cost",
+        "$50K-$80K for premium locations",
+        "400,000-1 million impressions per week",
+        "Maximum 20% of marketing budget"
+      ]
+    },
+    {
+      "topic": "Viral billboard campaign performance",
+      "details": "Examples of highly successful viral billboard campaigns and their measurable impact",
+      "evidence": "Bland's billboard demo video garnered 25 million views, tens of thousands of phone calls, and hundreds of qualified leads. Vanta's SOC 2 billboard garnered thousands of upvotes on Reddit (running an ad with any upvotes on Reddit is an achievement; getting 1,000 upvotes organically is next-level) and helped them land their biggest enterprise customer.",
+      "metrics_mentioned": [
+        "25 million video views",
+        "Thousands of phone calls",
+        "Hundreds of qualified leads",
+        "Thousands of Reddit upvotes"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Use intuition and best judgment when attribution data is imperfect rather than avoiding investments due to measurement challenges",
+      "context": "Marketing leaders dealing with the attribution challenges of brand marketing vs performance marketing",
+      "evidence": "With out-of-home advertising, you should make the investment because the logic makes sense. While you should try to get a directional read on OOH impact, you also have to use your best judgment around where your audience is and what message they respond to. Intuition can carry you far in marketing.",
+      "level": "director"
+    },
+    {
+      "lesson": "Plan marketing campaigns with significant lead times to secure the best inventory and placements",
+      "context": "Marketing leaders planning OOH campaigns and needing to coordinate with other initiatives",
+      "evidence": "Design and production require at least a few months; Cody Morgan from Ramp recommends planning further out (at least six months) to get the best ad inventory.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Brand investment timing for B2B startups",
+      "description": "The optimal conditions for B2B startups to invest in brand advertising like billboards based on company characteristics",
+      "evidence": "If the following traits match your B2B SaaS company, an out-of-home campaign is a no-brainer to my mind: [companies with geographic concentration of target audience, sufficient budget for brand investment, and compelling brand messaging]",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Team morale boost from external brand validation",
+      "description": "Physical advertising creates internal excitement and validation that benefits team morale and culture",
+      "evidence": "And employees have posted hundreds of pictures to our internal #billboard-spotting Slack channel (on average, 2.1 per employee)—so it's pretty good for team morale too! As a founder, it's unbelievably cool to get to see billboards or bus ads for Stytch on my way to work.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Avoid putting complex software UI on billboards",
+      "description": "Software interfaces are too complex to convey value in the OOH format and should be avoided in favor of emotional messaging",
+      "evidence": "In advertising, as brands mature, you'll likely see the fidelity of the product depiction becoming less literal and more abstract—more inspiring. For tech brands advertising on OOH, your software UI isn't going to be the most memorable aspect of your ad, and it's probably too complex to convey much value in the OOH ad format. Being clear on who you're for and how you want to make people feel is the most important creative consideration behind designing OOH ads."
+    },
+    {
+      "principle": "Context-specific design for each billboard placement",
+      "description": "Every billboard placement requires considering the specific viewer experience, distance, and environmental factors",
+      "evidence": "Every placement is different. Consider the viewer experience for each ad. Market rides with an ethnographic eye are central to designing a campaign that stands out. Is the highway littered with billboards one after the other to the point where no one is paying attention, not to mention remembering what they saw? Are the newsstands facing the street targeting the drivers, or are they better suited for the pedestrians who are two to four lanes on the other side of the street from the poster box?"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Controversy is actually beneficial for billboard advertising, whereas it can seem classless in digital ads - it's seen as playful and daring in OOH",
+    "Taking jabs at competitors works better on billboards than digital ads, especially when 'punching up' at larger incumbents",
+    "Attribution measurement being imperfect is acceptable and shouldn't prevent investment if the strategic logic makes sense",
+    "B2B software companies should advertise on old-school mediums like billboards despite the seeming mismatch with modern technology products"
+  ],
+  "actionable_takeaways": [
+    "Map your target customer accounts, commuting routes, and event venues before selecting billboard locations",
+    "Mix different types of OOH ads (billboards, bus ads, transit shelters) to maximize frequency and reach",
+    "Set aside budget for paid search ads on your brand name during and after the campaign to capture increased search traffic",
+    "Hire a professional photographer to document your billboards for social media amplification",
+    "Plan at least 6 months ahead to secure the best billboard inventory and placements",
+    "Ensure your website experience is optimized and aligned with billboard creative, especially on mobile",
+    "Use Google Street View to evaluate potential billboard placements and visibility issues",
+    "Create internal Slack channels or mechanisms for employees to share billboard sightings and boost morale"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Notion OOH Planning Template",
+      "context": "Kira Klaas's public template for planning large-scale OOH campaigns, including campaign briefs for media owners and agencies - available at www.notion.so/templates/out-of-home-planning"
+    },
+    {
+      "title": "Division of Labor (Creative Agency)",
+      "context": "Stytch worked with this agency for creative development of their billboard campaigns"
+    },
+    {
+      "title": "Kasper Koczab (Brex OOH Expert)",
+      "context": "Stytch worked with Kasper from Brex to help select ad placements and maximize campaign impact"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__when-and-how-to-run-a-billboard-campaign",
+    "input_tokens": 7211,
+    "output_tokens": 3416,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "episode_title": "Generating buzz",
+  "episode_date": "2020-12-08",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "product launches",
+      "marketing"
+    ],
+    "background": "Former Airbnb growth PM who writes a popular newsletter for product leaders, synthesizing frameworks and insights from across the tech industry"
+  },
+  "core_topics": [
+    "product launches",
+    "marketing and buzz generation",
+    "viral mechanics",
+    "content marketing",
+    "pre-launch strategies",
+    "growth tactics",
+    "attention and remarkability"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "The Remarkability Framework",
+      "description": "To generate buzz, you must create something remarkable - literally worth making a remark about. This requires doing something that breaks through the noise of endless product launches and ads.",
+      "application": "Focus on creating one remarkable element of your launch that people will feel compelled to share with others",
+      "evidence": "Remarkable is a really cool word, because we think it just means neat, but it also means worth making a remark about.",
+      "source_attribution": "Seth Godin"
+    },
+    {
+      "name": "Ten Strategies for Remarkable Launches",
+      "description": "A categorized framework of launch tactics: remarkable videos, product demos, value props, offline stunts, controversy, giveaways, viral mechanics, influencer seeding, pre-launch teases, and being everywhere",
+      "application": "Choose one or more of these ten categories and execute something truly remarkable within that category",
+      "evidence": "Below, you'll find the ten most common strategies for launching something worth remarking about (including 49 real-life examples).",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The default state is that no one cares about your new product",
+      "reasoning": "Everyone's time is already allocated, and hundreds of products launch daily competing for attention. Therefore, you must actively break through this attention barrier.",
+      "context": "The challenge of product launches in an oversaturated market",
+      "evidence": "Here's the hard truth: No one cares about your new product. As Marc Andreessen said, 'everyone's time is already allocated.'",
+      "applicability": "All new product launches, regardless of stage or industry"
+    },
+    {
+      "insight": "Remarkable value propositions can generate immediate buzz",
+      "reasoning": "When your core offering is dramatically different or better than existing solutions, the value prop itself becomes the remarkable element that gets shared",
+      "context": "Companies struggling to differentiate in crowded markets",
+      "evidence": "Robinhood: '$0 commission stock brokerage', Gmail: 'Free email with 1GB of storage', Netflix: 'No Due Dates, No Late Fees'",
+      "applicability": "Products with genuinely disruptive economics or capabilities"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Referral program mechanics for pre-launch growth",
+      "details": "Companies use referral incentives to build waitlists and user bases before launch, offering everything from free products to equity",
+      "evidence": "Jet.com gave away 100,000 shares of stock options to the person who referred the most signups [Led to acquiring 350,000 users ahead of launch]",
+      "metrics_mentioned": [
+        "350,000 users",
+        "100,000 emails in one week",
+        "1 million users before launch",
+        "180k people waitlist",
+        "275k people waitlist"
+      ]
+    },
+    {
+      "topic": "Viral mechanics with measurable outcomes",
+      "details": "Successful viral programs combine remarkable incentives with easy sharing mechanics, often achieving massive growth multipliers",
+      "evidence": "Dropbox gave free storage for you and any friend you refer [Contributed to growth from 100k to 4m users in 15 months]",
+      "metrics_mentioned": [
+        "100k to 4m users in 15 months",
+        "40% increase in daily signups",
+        "100% month over month growth"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Launch success requires choosing one remarkable angle and executing it extremely well",
+      "context": "Product leaders planning launches in competitive markets",
+      "evidence": "Your goal is to create something worth remarking about. Something people will stop and pay attention to, and have to share with their friends.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Invite-only scarcity combined with influencer seeding",
+      "description": "Make the product hard to get while ensuring key influencers have access and are using it visibly",
+      "evidence": "Superhuman: Used by an increasing number of tech influencers (which you can see in email signatures), while being invite-only [Led to 275k people waitlist]",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Ongoing drumbeat of buzz through consistent remarkable content",
+      "description": "Some companies maintain continuous attention through regular remarkable announcements rather than one-time launches",
+      "evidence": "Notable mention: Remarkable ongoing drum-beat of buzz - MSCHF, Levels, Stir, Fast, Lambda School",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Product demos should showcase the remarkable core functionality",
+      "description": "Great product demos make the core value immediately obvious and shareable",
+      "evidence": "Examples include mmhmm's virtual presentation demo and Dropbox's simple file sync demonstration"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Controversy can be an effective launch strategy if executed thoughtfully",
+    "Offline stunts still work in the digital age and can generate massive online buzz",
+    "Being everywhere simultaneously can be more effective than focused channel strategies",
+    "Pre-launch mystery and teasing can generate more buzz than transparent communication"
+  ],
+  "actionable_takeaways": [
+    "Choose one of the ten remarkable launch strategies and commit to executing it exceptionally well",
+    "Study the 49 examples provided to understand how each strategy works in practice",
+    "Focus on creating something literally worth remarking about rather than just promoting your product",
+    "Consider building viral mechanics into your launch strategy with clear incentives for sharing",
+    "If going invite-only, ensure key influencers in your space have access and are using the product visibly",
+    "Plan remarkable elements for each stage: pre-launch tease, launch moment, and post-launch sustaining buzz",
+    "Measure the remarkability of your launch idea by asking: 'Will people feel compelled to share this with friends?'"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Seth Godin's Purple Cow philosophy",
+      "context": "Referenced for the core concept of being remarkable and worth making remarks about"
+    },
+    {
+      "title": "Marc Andreessen's insight on allocated attention",
+      "context": "Cited to explain why generating buzz is fundamentally difficult in today's attention economy"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__generating-buzz",
+    "input_tokens": 6628,
+    "output_tokens": 1798,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

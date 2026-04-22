@@ -1,0 +1,136 @@
+{
+  "episode_title": "How today's fastest-growing B2B businesses turned their early users into paying customers",
+  "episode_date": "2020-07-28",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Various B2B founders and executives",
+    "expertise_areas": [
+      "B2B SaaS",
+      "Growth",
+      "Sales Strategy",
+      "Pricing",
+      "Product Management"
+    ],
+    "background": "Compilation of insights from founders and executives at 25 fast-growing B2B companies including Okta, Segment, Figma, Slack, Shopify, Stripe, Atlassian, Canva, Twilio, Plaid, and Dropbox"
+  },
+  "core_topics": [
+    "Converting early users to paying customers",
+    "B2B sales strategies",
+    "Freemium vs. paid launch strategies",
+    "Bottom-up vs. outbound sales approaches",
+    "B2B pricing models",
+    "Self-service vs. sales-assisted conversion",
+    "Early stage revenue generation"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three B2B Early Sales Strategies Framework",
+      "description": "A categorization of how B2B companies convert early users into paying customers through three distinct approaches",
+      "application": "Choose one of three strategies: 1) Bottom-up + self-service (users upgrade themselves), 2) Bottom-up + inside sales (sales reps help users upgrade), or 3) Outbound sales (proactive sales outreach)",
+      "evidence": "It turns out there are just three strategies early-on: 1. Bottom-up + self-service, 2. Bottom-up + inside sales, 3. Outbound sales",
+      "source_attribution": "Lenny Rachitsky synthesis"
+    },
+    {
+      "name": "Van Westendorp Price Sensitivity Meter",
+      "description": "A pricing research methodology that uses four pricing curves to determine optimal pricing based on customer perceptions",
+      "application": "Survey users with pricing questions to plot four pricing curves and identify what makes sense for most users",
+      "evidence": "We sent our users the Van Westendorp survey to get a good feel for what they thought was a fair price for Segment. It essentially gives you these 4 pricing curves, and you can plot out what makes sense for most of your users",
+      "source_attribution": "Calvin French-Owen, Segment CTO"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "You don't need to launch with a paid plan if going bottom-up",
+      "reasoning": "Seven companies launched free-only and later worked with power users to figure out paid plans. This allows companies to first nail product-market fit and onboarding before building billing systems",
+      "context": "Early stage B2B companies trying to decide between launching with pricing vs. free-only",
+      "evidence": "Seven of the twenty-five companies I looked at (including Segment, Figma, and Airtable) had no paid plans when they launched. They then worked with their power-users to figure out what the paid plans should be",
+      "applicability": "Bottom-up B2B SaaS companies in early stages"
+    },
+    {
+      "insight": "All B2B companies eventually need a sales team, even bottom-up ones",
+      "reasoning": "Despite starting with self-service models, every company in the study eventually built sales teams to handle larger accounts and complex deals",
+      "context": "B2B companies scaling beyond initial self-service adoption",
+      "evidence": "100% of companies ended up building a sales team, including every bottom-up driven business",
+      "applicability": "All B2B SaaS companies as they scale"
+    },
+    {
+      "insight": "Not charging can become a barrier to enterprise adoption",
+      "reasoning": "Enterprise customers want to pay to ensure vendor stability and longevity, so free products can signal risk",
+      "context": "B2B companies deciding when to introduce pricing",
+      "evidence": "At the end of 2016, we started hearing from customers 'Hey, why aren't you charging, you idiots? I want to pay so that you don't go away.' So then we launched our paid plan",
+      "applicability": "B2B companies targeting enterprise customers"
+    },
+    {
+      "insight": "Sales strategies can be adjusted over time based on market learning",
+      "reasoning": "Companies can pivot from sales-driven to bottom-up or vice versa as they learn what works for their market and product",
+      "context": "B2B companies that need to evolve their go-to-market strategy",
+      "evidence": "You can adjust your sales strategy down the road — Zoom and Amplitude started sales-driven and later became bottom-up-driven. Box and New Relic did the reverse",
+      "applicability": "B2B companies at any stage willing to experiment with go-to-market approaches"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "B2B pricing models",
+      "details": "Four main options: flat monthly fee, per-seat monthly fee, usage-based fee, or transaction fee. Most companies use per-seat monthly, sometimes with combinations",
+      "evidence": "There are four options for charging B2B users: a flat monthly fee, a per-seat monthly fee, a usage-based fee, or a transaction fee. Most of the companies I looked at charge a monthly per-seat fee",
+      "metrics_mentioned": [
+        "3.75% transaction fee (Shopify's original model)"
+      ]
+    },
+    {
+      "topic": "Freemium adoption patterns",
+      "details": "Nearly all companies offered free plans from the start, usually freemium tiers rather than just trial periods",
+      "evidence": "Nearly company offered a free plan from the outset — usually a freemium tier, and occasionally a trial period",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Founder-led sales is critical for early B2B growth",
+      "context": "Most successful B2B companies relied on founders personally selling to early customers",
+      "evidence": "Frederic (my co-founder) and I personally sold them. Really it was looking then in the eye and getting them to trust us that it would work and be valuable. It was hard. A real grind in the beginning",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Progressive sales sophistication",
+      "description": "B2B companies typically start with founder-led sales, then add inside sales support, and eventually build full sales teams",
+      "evidence": "Founder-led sales is how most companies kick-started growth... 100% of companies ended up building a sales team",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Product-market fit before monetization",
+      "description": "Many successful B2B companies focused on nailing product-market fit and onboarding experience before building billing systems",
+      "evidence": "We didn't actually build out a real self-service system and start charging users until something like nine months after launching. The first thing we were trying to do was nail product-market fit!",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Shopify's original transaction-only pricing model (3.75%) 'totally didn't work' and switching to monthly SaaS pricing 'saved the company'",
+    "Not charging can become a barrier to enterprise adoption because customers want vendor stability",
+    "B2B products can have viral growth even when they're not social networks - Stripe spread through word of mouth because alternatives were so painful"
+  ],
+  "actionable_takeaways": [
+    "Use the Van Westendorp Price Sensitivity Meter survey to research optimal pricing with early users",
+    "Consider launching free-only if going bottom-up, then work with power users to design paid plans",
+    "Start with founder-led sales even if planning a self-service model",
+    "Plan to eventually build a sales team regardless of your initial go-to-market strategy",
+    "Offer a free tier (freemium or trial) from the outset",
+    "Focus on nailing product-market fit before building complex billing systems"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Van Westendorp Price Sensitivity Meter",
+      "context": "Recommended by Segment's CTO for researching optimal pricing based on customer perceptions"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-todays-fastest-growing-b2b-businesses-t_c5fff8d2",
+    "input_tokens": 5192,
+    "output_tokens": 2089,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

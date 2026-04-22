@@ -1,0 +1,190 @@
+{
+  "episode_title": "4 questions Shreyas Doshi wishes he'd asked himself sooner | Former PM leader at Stripe, Twitter, Google",
+  "episode_date": "2024-10-31",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Shreyas Doshi",
+    "role": "Former PM leader at Stripe, Twitter, Google",
+    "expertise_areas": [
+      "product management",
+      "product strategy",
+      "team leadership",
+      "prioritization",
+      "execution"
+    ],
+    "background": "Worked at Yahoo, Google, Twitter, and Stripe in various PM and leadership roles. Started as an engineer before transitioning to product management. Known for sharing product wisdom on Twitter with a large following."
+  },
+  "core_topics": [
+    "Pre-mortems for risk identification",
+    "LNO framework for time prioritization",
+    "Three levels of product work (Impact, Execution, Optics)",
+    "Execution problems as strategy/culture problems",
+    "Opportunity cost vs ROI mindset",
+    "High agency for product managers"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Pre-mortem Framework",
+      "description": "A proactive risk identification process where teams imagine their project has failed and work backwards to identify potential causes before they occur",
+      "application": "Start meetings with the prompt 'imagine this project has failed six months from now' then identify tigers (threats that will kill you), paper tigers (seeming threats you're not worried about), and elephants (things nobody is talking about)",
+      "evidence": "If you do a pre-mortem right, you will not have to do an ugly post-mortem. You might still do a post-mortem to learn, but odds are very high that it is not going to be a bad post-mortem.",
+      "source_attribution": "Gary Cline (Harvard Business Review article)"
+    },
+    {
+      "name": "LNO Framework",
+      "description": "Categorizes all tasks into three types: Leverage tasks (L) that give 10X+ return, Neutral tasks (N) that give 1:1 return, and Overhead tasks (O) that give less than you put in",
+      "application": "Focus your best energy and perfectionist tendencies on L tasks, spend less time on N and O tasks. Same activity can be L, N, or O depending on context.",
+      "evidence": "All your tasks are not created equal, there are actually three type of tasks that you end up doing... L tasks are such that when you put in a certain amount of effort, you get 10X or 100X in return in terms of impact.",
+      "source_attribution": "Shreyas Doshi (adapted from a blog post he read)"
+    },
+    {
+      "name": "Three Levels of Product Work",
+      "description": "All product work falls into three levels: Impact (what effect on users/business), Execution (how to get things done), and Optics (creating awareness of impact and execution)",
+      "application": "Recognize when conflicts arise from people operating at different levels. Align teams on which level to prioritize based on context and stage.",
+      "evidence": "You as a PM perhaps are fixated... on the execution level, which is what does it take to get something done? The CEO on the other hand is approaching it from the impact level... there is that mismatch.",
+      "source_attribution": "Shreyas Doshi"
+    },
+    {
+      "name": "Opportunity Cost vs ROI Mindset",
+      "description": "Instead of focusing on positive ROI work, focus on minimizing opportunity cost by asking 'is this the best use of my time?' rather than 'is this a good use of my time?'",
+      "application": "Stop filling your plate with quick wins and low-hanging fruit just because they have positive ROI. Focus on the optimal option, not just any good option.",
+      "evidence": "When you are in a high leverage role, you should stop doing work that simply provides a positive return on investment, ROI. And you should start focusing on work that minimizes opportunity cost.",
+      "source_attribution": "Shreyas Doshi (learned from observing Patrick at Stripe)"
+    },
+    {
+      "name": "70-20-10 Allocation Framework",
+      "description": "Allocate team time across different types of work with rough percentages to ensure balanced focus",
+      "application": "Example allocation: 60% incrementals, 30% big new initiatives, 10% stability/infrastructure. Adjust percentages based on context and strategy.",
+      "evidence": "Google had the 70% search and ads, 20% apps, which was things like Gmail and whatnot, and 10% on other big bets... I have found that approach very useful during planning.",
+      "source_attribution": "Google (adapted by Shreyas)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Most execution problems are actually strategy problems or culture problems in disguise",
+      "reasoning": "When teams are constantly solving the same execution problems repeatedly, it indicates deeper issues. Strategy problems manifest as misalignment due to unclear direction. Culture problems arise when incentives encourage local optimization over company-wide collaboration.",
+      "context": "High-performing organizations where smart, well-intentioned people keep running into the same execution issues despite putting bandaids on them",
+      "evidence": "Most execution problems that I encounter in a high performing environment where everybody has the right intentions are actually not execution problems, they are either strategy problems or interpersonal problems or cultural problems.",
+      "applicability": "Fast-growth startups and larger companies where teams are misaligned despite good intentions"
+    },
+    {
+      "insight": "Early stage teams should optimize for execution, not impact metrics",
+      "reasoning": "Impact takes time to materialize and may not be visible on short horizons. Early teams need to focus on converting insights into working products through strong execution.",
+      "context": "Early stage companies that have reasonable hypotheses about what might work but need to build and test quickly",
+      "evidence": "For early stage teams... what they should actually, I think, most early stage teams should actually optimize for execution... you will not see impact readily on a one week horizon or a one month horizon or perhaps even on a quarterly horizon.",
+      "applicability": "Pre-PMF startups and early-stage product teams"
+    },
+    {
+      "insight": "High agency is the differentiator between PMs who exceed expectations and those who don't reach their potential",
+      "reasoning": "PMs face constant adverse conditions. Those who take ownership, execute creatively through challenges, and show resilience achieve disproportionate impact regardless of their credentials on paper.",
+      "context": "Product management roles where resources are constrained and obstacles are frequent",
+      "evidence": "High agency is about finding a way to get what you want without waiting for conditions to be perfect or otherwise blaming the circumstances... it became clear to me that high agency was a big contributor.",
+      "applicability": "All PM roles, especially important in resource-constrained or fast-changing environments"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Google's $100 million opportunity filter",
+      "details": "Google ads team had an unwritten rule that opportunities under $100 million in potential revenue weren't worth pursuing due to the scale of their existing business",
+      "evidence": "There was this unwritten rule of thumb that, hey, if it's not going to generate more than $100 million in revenue, it's not worth talking about it.",
+      "metrics_mentioned": [
+        "$100 million revenue threshold",
+        "$1 million to $10 million",
+        "$10 million to $100 million scaling"
+      ]
+    },
+    {
+      "topic": "Network effects combined with core product differentiation create exceptional stickiness",
+      "details": "Twitter's lasting power comes from combining unique product features (no other product quite like Twitter) with network effects",
+      "evidence": "The stickiness that comes with combining network effects with core product differentiation, because Twitter had both... there's still no product like Twitter, despite now being a long time since the product was launched.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Transition from engineering to PM when you realize you're good but won't be great at engineering",
+      "context": "Working as an engineer at high-performing companies and recognizing the skill ceiling",
+      "evidence": "I realized that while I was a good engineer, I was perhaps a top 20% engineer. I realized that I would never be a great engineer, that I would never be a top 10% engineer.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Leaders should model the culture they want rather than just talking about values",
+      "context": "Observing Patrick and John Collison at Stripe during the company's scaling phase",
+      "evidence": "I learned the importance of setting the culture you want, simply by consistently being an example of the behaviors you want to replicate in the organization... they just lived those values so consistently.",
+      "level": "executive"
+    },
+    {
+      "lesson": "Listen more than you speak and ask one vital question",
+      "context": "Watching Jack Dorsey's leadership style during product meetings at Twitter",
+      "evidence": "I was struck by his ability to listen and ask great questions... he would just listen a lot more than you would expect, say, the CEO to listen. And then he would just ask one vital question.",
+      "level": "executive"
+    },
+    {
+      "lesson": "Use placebo productivity and change of location to tackle high-leverage but intimidating tasks",
+      "context": "Overcoming procrastination on strategic work that feels scary but important",
+      "evidence": "What I do is before I have to tackle an L task, that couple of days leading up to it, I do all these placebo productivity tasks... And I find that change of place just forces a focus and a shift in mindset.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "High energy, sound judgment, low ego, small teams",
+      "description": "This combination at Stripe created exceptional results and team dynamics",
+      "evidence": "When you combine high energy sound judgment, low ego and small teams, you just get magic... I saw that combination... more at Stripe than any other place I've been at.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Single account identity system",
+      "description": "Building multiple services under one account creates powerful bundling effects and user retention",
+      "evidence": "I learned the importance of building multiple services under a single account. I think that was the one Yahoo ID was such a powerful thing... which then Google really did extremely well later on.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Thinking really big by default",
+      "description": "Organizations can train people to naturally consider large-scale opportunities rather than limiting potential",
+      "evidence": "The main thing I learned was the power of thinking really big... Google helped people think big by default... I was struck by how many teams just limited the potential of what they could achieve.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Separate effort in building from effort in marketing/communication",
+      "description": "The features you spend the most time building aren't necessarily the ones you should emphasize when talking to customers",
+      "evidence": "John would often make... observations about, well, if we just talked about the product in this manner, that will likely resonate a lot more with customers... separate the effort involved in building something with the effort you want to put behind talking about said thing.",
+      "context": "Learning from John Collison at Stripe about product marketing"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Pre-mortems are more valuable than post-mortems because they prevent problems rather than just learning from them",
+    "Most execution problems in high-performing organizations are actually strategy or culture problems",
+    "Early stage teams should optimize for execution, not impact metrics",
+    "PMs should focus on minimizing opportunity cost rather than maximizing ROI",
+    "The same activity (like filing a bug report) can be high-leverage or overhead depending on context"
+  ],
+  "actionable_takeaways": [
+    "Run pre-mortems on important projects using tigers, paper tigers, and elephants framework",
+    "Categorize your tasks into L, N, O and focus perfectionist energy only on L tasks",
+    "When teams are misaligned, look for strategy or culture problems before adding more meetings",
+    "Use placebo productivity (doing N/O tasks first) to build momentum before tackling intimidating L tasks",
+    "Change your physical location when working on high-leverage but difficult tasks",
+    "Allocate team time with rough percentages across incremental, big bets, and infrastructure work",
+    "Ask 'is this the best use of my time?' instead of 'is this a good use of my time?'",
+    "Create shared vocabulary with your team for discussing different levels of work (impact, execution, optics)"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Harvard Business Review article on pre-mortems by Gary Cline",
+      "context": "Where Shreyas first learned about the pre-mortem concept"
+    },
+    {
+      "title": "Coda template for running pre-mortems",
+      "context": "Template created by Shreyas for implementing the pre-mortem process with tigers, paper tigers, and elephants"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__shreyas-doshi",
+    "input_tokens": 19841,
+    "output_tokens": 3229,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

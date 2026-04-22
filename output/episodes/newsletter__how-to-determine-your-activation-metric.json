@@ -1,0 +1,188 @@
+{
+  "episode_title": "How to determine your activation metric",
+  "episode_date": "2022-11-08",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Growth and product experts from Slack, Airtable, Linear, Figma, Asana, Snyk, Sprig",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "activation metrics",
+      "B2B SaaS",
+      "user retention"
+    ],
+    "background": "Collection of insights from leading growth and product experts at major SaaS companies including Merci Grace (former Head of Growth at Slack), Lauryn Isford (Head of Growth at Airtable), Karri Saarinen (CEO of Linear), Ben Williams (VP of Product at Snyk), Badrul Farooqi (first PM at Figma), Jackie Bavaro (first PM at Asana), and Rachel Wang (Product Lead at Sprig)"
+  },
+  "core_topics": [
+    "activation metrics",
+    "user retention correlation",
+    "multi-player B2B SaaS activation",
+    "quantitative analysis methods",
+    "user vs workspace-level metrics",
+    "causation vs correlation in metrics",
+    "collaborative product activation"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three-Step Activation Metric Discovery Process",
+      "description": "A systematic approach to finding activation metrics through brainstorming, correlation analysis, and causal testing",
+      "application": "1) Brainstorm potential 'aha' moments in user journey, 2) Run regression analysis to find inflection points in retention, 3) Run experiments to test causality",
+      "evidence": "Follow this three-step process: 1. Brainstorm, and explore your product usage data, for some potential 'aha' moments in the user journey. 2. Run a regression analysis to see if there's an inflection in retention when someone hits any of those moments, to establish a correlative relationship between some potential activation milestones and product retention. 3. Run some experiments to see if increasing the percentage of users hitting that moment increases their retention rate, to see if any of those correlative relationships translate into true causality.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Dual-Level Activation Framework",
+      "description": "Using both user-level actionable metrics and workspace-level monitoring metrics for multi-player products",
+      "application": "Set user-level metrics that growth teams can directly impact (e.g. 'sharing your first document') while monitoring workspace-level outcomes (e.g. 'workspace has 10 items and 2+ active editors by W4')",
+      "evidence": "teams typically work on moving the user-level metric while monitoring the workspace-level metric. For instance, a hypothetical collaboration product may define the following activation metrics: User-level: Create 10 items and invite 2 team members, Workspace-level: 50 items created and 5 active team members",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Multi-Metric Activation Assessment",
+      "description": "Using multiple metrics to assess different vectors of activation (aha moment, habit formation, sophistication)",
+      "application": "Track user-level activity metrics, workspace-level activity metrics, and sophistication metrics to diagnose which component of activation you're driving",
+      "evidence": "Our overall philosophy is to use a few different metrics that assess activation on different vectors, to help diagnose which precise component of activation (aha, habit forming, etc.) you're driving. At Airtable, we look at both user- and workspace/team-level metrics.",
+      "source_attribution": "Lauryn Isford"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Activation metrics should measure causality, not just correlation, with retention",
+      "reasoning": "Many teams mistake correlative relationships for causal ones, leading to optimization of metrics that don't actually drive retention. True activation metrics should demonstrate that increasing the rate of hitting the milestone actually increases retention rates through experimentation.",
+      "context": "Teams trying to optimize activation rates without understanding the underlying causal relationships",
+      "evidence": "A good activation metric is causal for your retention, not just correlative.",
+      "applicability": "All product types seeking to optimize user activation and retention"
+    },
+    {
+      "insight": "Collaborative products should focus on team-level activation milestones rather than individual user actions",
+      "reasoning": "The core value proposition of collaborative tools only materializes when teams adopt and use them together. Individual user metrics miss the collaborative aspect that drives retention and monetization.",
+      "context": "Multi-player B2B SaaS products where value comes from team collaboration",
+      "evidence": "At Snyk, where the core value is teams fixing security vulnerabilities, the activation metric is team-based, and is abbreviated as 'F30D,' which stands for 'fix in 30 days.' Teams that fix a vulnerability using Snyk within the first 30 days have a very strong likelihood of being retained and still fixing using Snyk three months later",
+      "applicability": "B2B SaaS products with collaborative features and team-based value propositions"
+    },
+    {
+      "insight": "Precision in activation metrics is better than broad coverage",
+      "reasoning": "Having a lower activation rate among users with high likelihood of long-term value provides better signal than having high activation rates among users with varied retention patterns.",
+      "context": "Teams debating whether to use narrow or broad activation criteria",
+      "evidence": "I've found that it's better to be precise and see a low activation rate percentage among users with a high likelihood of long-term value than to go broad and see a high hit rate among users with varied long-term retention.",
+      "applicability": "Products with diverse user segments and varying engagement patterns"
+    },
+    {
+      "insight": "Some products may benefit from not measuring activation at all",
+      "reasoning": "For complex B2B tools with long sales cycles, artificial activation metrics can cause teams to miss the bigger picture of customer adoption, which happens over months through organizational change rather than individual user actions.",
+      "context": "Enterprise B2B products with complex adoption patterns and long evaluation cycles",
+      "evidence": "At Linear, we don't measure activation. Our thinking has been that if we don't believe a metric is making us build a better product or a company in the long run, we shouldn't focus or worry about it... The leading indicators to the real activation look like constant and consistent usage over the weeks, with increasing user amounts. Some of our best customers took months or years before fully committing.",
+      "applicability": "Complex enterprise products with lengthy adoption cycles and organizational buy-in requirements"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Activation rate benchmarking through retention inflection analysis",
+      "details": "Teams identify activation thresholds by plotting retention curves and finding where they flatten, indicating habit formation",
+      "evidence": "Our B2C free/ads-based app uses the concept of daily streaks. We found that the retention curve flattens most after the seventh-day streak, which also ties into the reward we give on the seventh day. This was as simple as looking at an onboarding funnel on Mixpanel with application installed as step 1, and the day-1 streak through day-30 streak as the rest of the funnel. We then plot out the percentage drop-off until it started to flatten.",
+      "metrics_mentioned": [
+        "seventh-day streak",
+        "day-1 through day-30 streak",
+        "retention curve flattening"
+      ]
+    },
+    {
+      "topic": "Regression analysis for activation milestone validation",
+      "details": "Using statistical analysis to correlate specific user actions with long-term retention rates, typically measuring 30-day or 4-week retention",
+      "evidence": "We ran the correlation analysis between the key events we brainstormed and the four-week retention rate (where we saw the retention curve hit a plateau). We then checked if the frequency of hitting that event (i.e. hitting that milestone multiple times) changes the retention rate.",
+      "metrics_mentioned": [
+        "four-week retention rate",
+        "30-day retention",
+        "2-3x retention jump"
+      ]
+    },
+    {
+      "topic": "Collaborative activation metrics in SaaS",
+      "details": "Measuring team-based actions and multi-user engagement as stronger predictors of retention than individual user metrics",
+      "evidence": "Figma's core activation metric is collaboration in the same file with someone else within 24 hours—specifically, editing or commenting in a file after another user edits or comments in a file. Once this happens, we consider both users activated.",
+      "metrics_mentioned": [
+        "24 hours",
+        "50+ messages within first seven days",
+        "21X more likely to stay active",
+        "2+ users working together in week 4"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Partner with data teams but maintain strong product intuition when selecting metrics",
+      "context": "Choosing activation metrics requires both quantitative analysis and qualitative understanding of user behavior",
+      "evidence": "To pick an activation metric, start by exploring your data for good candidates. Partner with the data team and have a strong opinion about what real, human behavior your metric quantifies. Having the product intuition to understand the value your product provides should guide the process of elimination.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Use qualitative research to inform quantitative analysis, especially for new products with limited data",
+      "context": "Teams working on products without extensive usage data need alternative methods for identifying activation moments",
+      "evidence": "For our new products with little or no usage data: We conducted in-depth interviews with our target segment and asked them, 'What are the signals that this product is solving your problem?' We brainstormed a list of actions that reflect those signals. We ran a quantitative survey targeting the target segment, showing the list of actions and asking respondents, 'Which of the following is the first moment that you feel that this product solves your problem?'",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Activation Metric Validation Framework",
+      "description": "Systematic approach to ensure activation metrics are actually useful for business growth through testing experimentation capability, demonstrating wins, and maintaining metric-retention relationship",
+      "evidence": "Once you have a candidate for your activation metric, you need to test whether it works for your business. To do that, check that these things are true: 1. You can ship experiments. 2. You can post wins. 3. Increasing the rate of activation does not destroy the relationship between that activation metric and longer-term retention.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Noise Reduction in Sign-up Metrics",
+      "description": "Using simple activation milestones to filter out low-intent users from growth metrics, providing cleaner signals for analysis",
+      "evidence": "In Asana's early days, we got a lot of press for being Dustin Moskovitz's new startup. Each time a new article came out, we'd see a huge bump in sign-ups from people who were just curious. These people would have an awful retention rate because they never intended to use the tool. To filter them out from subsequent graphs, we sometimes used the simple milestone 'visited twice in a week.'",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design activation metrics around differentiated product experiences",
+      "description": "Focus activation on unique value propositions that users haven't experienced before, rather than generic product usage",
+      "evidence": "As a result, we focused on having designers experience something they didn't experience before: a single source of truth to design and work with others. This initial experience is differentiated, delightful, and helps inspire customers to continue using the product.",
+      "source_attribution": "Badrul Farooqi"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Some successful companies (like Linear) don't measure activation metrics at all, believing they can distract from building better overall experiences",
+    "For B2B products, real activation often happens outside the product through organizational adoption processes that take months or years",
+    "Single actions (like one fix at Snyk) can be sufficient for activation - more actions don't necessarily increase retention likelihood",
+    "Activation metrics should sometimes filter out curious users rather than trying to convert them"
+  ],
+  "actionable_takeaways": [
+    "Conduct user interviews asking 'What signals that this product is solving your problem?' to identify activation candidates",
+    "Run regression analysis between potential milestone events and 4-week retention rates to find correlative relationships",
+    "Test causality by running experiments to increase the percentage of users hitting potential activation moments",
+    "For collaborative products, define both user-level actionable metrics and workspace-level monitoring metrics",
+    "Plot retention curves in your analytics tool to find where drop-off flattens, indicating habit formation",
+    "Segment activation analysis by user type (e.g., workspace creators vs. invitees) for clearer insights",
+    "Use simple milestones like 'visited twice in a week' to filter noise from growth metrics",
+    "Validate activation metrics by ensuring you can ship experiments, post wins, and maintain the metric-retention relationship"
+  ],
+  "recommended_resources": [
+    {
+      "title": "What is a good activation rate (previous Lenny's Newsletter post)",
+      "context": "Referenced as foundational reading for understanding activation rate benchmarks across companies"
+    },
+    {
+      "title": "Reforge: Retention and Engagement",
+      "context": "Recommended for deeper study on retention and engagement metrics"
+    },
+    {
+      "title": "How to pick your activation metric by Henrique Cruz",
+      "context": "Additional resource for learning about activation metric selection"
+    },
+    {
+      "title": "Mark Roberge's process for activation milestone correlation analysis",
+      "context": "Referenced by a reader as a good methodology for correlating user actions with long-term retention"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-determine-your-activation-metric",
+    "input_tokens": 7260,
+    "output_tokens": 3380,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

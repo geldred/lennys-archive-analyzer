@@ -1,0 +1,191 @@
+{
+  "episode_title": "Inside the expert network training every frontier AI model | Garrett Lord (Handshake CEO)",
+  "episode_date": "2025-08-24",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Garrett Lord",
+    "role": "Co-founder and CEO of Handshake",
+    "expertise_areas": [
+      "AI data labeling",
+      "Expert networks",
+      "Marketplace building",
+      "Career platforms",
+      "Company building"
+    ],
+    "background": "Built Handshake over 10 years into the dominant career platform for college students (used by all Fortune 500 companies, 1,500+ colleges, 20M+ students). In January 2024, launched Handshake AI leveraging their expert network for AI model training, reaching $50M ARR in 4 months and on track for $100M+ ARR in first year."
+  },
+  "core_topics": [
+    "AI model training and data labeling",
+    "Expert networks vs generalist labor",
+    "Building new businesses within existing companies",
+    "Post-training vs pre-training in AI models",
+    "Leveraging existing platforms for AI opportunities",
+    "Career platforms and job matching",
+    "Scaling teams and maintaining culture"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Pre-training vs Post-training Model Development",
+      "description": "Pre-training involves feeding models the entire corpus of written human knowledge from the internet. Post-training involves augmenting and improving data across specific disciplines to enhance model capabilities.",
+      "application": "Most AI gains now come from post-training rather than pre-training, as models have essentially consumed all available internet data",
+      "evidence": "About 18 months ago, 24 months ago, we started to really see an asymptoting of gains coming from, because they had essentially sucked up all of the knowledge on the internet. And so, labs really shifted towards most of the gains now coming from the post-training side of the house.",
+      "source_attribution": "Garrett Lord / AI industry observation"
+    },
+    {
+      "name": "Leave Nothing to Chance Framework",
+      "description": "A mindset for capturing once-in-a-lifetime business opportunities by maximizing effort and eliminating regrets through exhaustive execution",
+      "application": "Applied during periods of unlimited demand - get on planes to meet customers, work late nights, check data multiple times, ship extra features",
+      "evidence": "There will never be a time like this. I've never seen anything like it. I doubt I'll ever feel anything like this in business again where there's unlimited demand. How do you make sure that three months from now, six months, you have no regrets?",
+      "source_attribution": "Garrett Lord"
+    },
+    {
+      "name": "The Only Moat in Human Data is Access to Audience",
+      "description": "In data labeling businesses, competitive advantage comes from having direct access to qualified experts rather than having to recruit them through expensive marketing and recruiting",
+      "application": "Companies without existing networks must spend millions on performance marketing and hundreds of recruiters to acquire experts, while platform companies can leverage existing trust and relationships",
+      "evidence": "The only moat in human data is access to an audience. Basically, there are many, many small players in this space, some midsize players in the space, and they're basically running TikTok ads, running Instagram ads, paying money for Google Search display ads, YouTube ads",
+      "source_attribution": "Garrett Lord"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The shift from generalist to expert labor in AI training creates massive opportunities for platforms with expert networks",
+      "reasoning": "As AI models become more sophisticated, they no longer benefit from basic generalist work (like drawing bounding boxes). Instead, they need experts who can identify subtle flaws and create high-quality domain-specific training data. This fundamentally changes the value proposition and economics of data labeling.",
+      "context": "AI models have consumed most available internet data, so further improvements require expert-generated content in specialized domains",
+      "evidence": "The models have gotten so good that the generalists are no longer needed. What they really need is experts, experts across every area that the models are focused on.",
+      "applicability": "Companies with access to expert networks, especially in STEM fields, academic institutions, and professional domains"
+    },
+    {
+      "insight": "Building new businesses within existing companies requires complete separation and founder-mode leadership",
+      "reasoning": "Successful internal innovation requires protecting the new venture from the processes and culture of the mature business. This includes separate teams, office space, compensation, metrics, and leadership attention.",
+      "context": "Scaling from $0 to $50M ARR in 4 months while maintaining a $200M existing business",
+      "evidence": "Separate engineering team, separate design team, separate accounts and operations team, separate finance team. Early on, everything was separate. People only had one job and one job only, and that was making Handshake AI successful.",
+      "applicability": "Mature companies ($100M+ revenue) trying to build new product lines or business models, especially in fast-moving markets like AI"
+    },
+    {
+      "insight": "Quality, volume, and speed are the three critical factors AI labs optimize for in data partnerships",
+      "reasoning": "AI researchers run multiple experiments simultaneously and need to quickly iterate on hypotheses. High-quality data is essential because bad training data is extremely difficult to overcome. Volume is needed to scale successful experiments.",
+      "context": "Working with seven frontier AI labs on training data generation",
+      "evidence": "They care about three things. They care about quality first and foremost... the other huge problems you have is volume... the other thing I would say model builders care about is speed, because they have all these hypotheses and they're constantly testing different pipelines.",
+      "applicability": "B2B companies serving AI labs, data providers, and companies building AI training infrastructure"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Zero customer acquisition cost advantage through existing platform",
+      "details": "Handshake leveraged their existing network of 18 million professionals, including 500,000 PhDs, to launch their AI data business without traditional marketing costs",
+      "evidence": "We have this massive strategic advantage, which is like no customer acquisition costs. The only moat in human data is access to an audience.",
+      "metrics_mentioned": [
+        "18 million professionals",
+        "500,000 PhDs",
+        "3 million master students",
+        "Zero CAC"
+      ]
+    },
+    {
+      "topic": "Unprecedented B2B growth trajectory",
+      "details": "Reached $50M ARR in 4 months, on track to exceed $100M ARR in first year, will likely exceed 10-year-old core business revenue within 2 years",
+      "evidence": "Zero to 50 is pretty good in four months, I think... I think we'll blow through that number, but yeah.",
+      "metrics_mentioned": [
+        "$50M ARR in 4 months",
+        "$100M+ ARR projected year 1",
+        "$200M core business ARR"
+      ]
+    },
+    {
+      "topic": "Expert retention and LTV optimization through community and training",
+      "details": "Built community-first experience with cohort training, instructional design, and progression from internal to customer projects to maximize lifetime value",
+      "evidence": "If you treat people really well, you train them really well, well, A, we have no customer acquisition costs... And then, if you treat them really well, because what they expect from us, they know Handshake... our LTVs and repeat engagement rate and retention rate on different projects is really high.",
+      "metrics_mentioned": [
+        "$100-200/hour expert pay rates",
+        "High LTV and retention rates"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Founder mode is essential when building new businesses within existing companies",
+      "context": "Leading the new AI business while maintaining the existing $200M platform business",
+      "evidence": "I was pretty hands-on. So, everyone reported directly to me. I really said in a lot of meetings, 'I'm not trying to be the boss, I'm just trying to get another smart guy in the room.'",
+      "level": "founder"
+    },
+    {
+      "lesson": "Young people have significant advantages in AI-native work environments",
+      "context": "Observing how younger workers adapt to AI tools compared to experienced professionals",
+      "evidence": "You used to put a Google Search on a skill on your resume because you grew up with Google. Being AI native, young people are at a huge advantage.",
+      "level": "general"
+    },
+    {
+      "lesson": "Resource advantages from mature businesses enable faster learning curves in new markets",
+      "context": "Using existing company resources to accelerate market research and team building",
+      "evidence": "One of the cool things about being a larger company is our core business is $200 million ARR, so it's like we had resources to be able to accelerate the learning curve here.",
+      "level": "executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Separate Team Architecture for Internal Innovation",
+      "description": "Complete operational separation including teams, office space, compensation, metrics, and culture when building new businesses within existing companies",
+      "evidence": "Everyone just came straight into this new org that I built, everyone did not have any responsibilities in the existing part of the business... we sat in a separate part of the office.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Unlimited Demand Capture Strategy",
+      "description": "When facing unlimited market demand, focus entirely on execution capacity rather than demand generation, with intense operational focus on quality and speed",
+      "evidence": "In this market there's essentially unlimited demand. If you can produce high quality volumes of data, you most likely will be able to sell whatever you produce... we're so bottlenecked on just meeting this opportunity.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Platform Extension vs New Platform Building",
+      "description": "Leveraging existing platform assets (audience, trust, data) to enter adjacent markets rather than building from scratch",
+      "evidence": "We have this massive strategic advantage, which is like no customer acquisition costs... we built a decade of trust with 18 million people, and they trust us, and we built a ton of brand affinity.",
+      "stage": "mature"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Expert-First Experience Design",
+      "description": "Treating highly qualified professionals (PhDs, experts) with appropriate respect through community building, quality training, and differentiated compensation rather than transactional task-work interfaces",
+      "evidence": "PhD students expect to be treated different than a lower cost international labor with a different work expectation... these PhDs come into a community, we have a instructional design team and an assessments team",
+      "context": "Designing data labeling experiences for experts vs generalist workers"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI will create more opportunities for young workers rather than displacing them, as AI-native skills become a competitive advantage",
+    "Humans will be needed in AI model training for the next decade until AGI/ASI, contrary to beliefs that this work will be automated away quickly",
+    "The biggest bottleneck in AI advancement is execution capacity of high-quality data generation, not availability of data itself",
+    "Expert networks have sustainable moats in AI training while generalist labor markets are becoming commoditized"
+  ],
+  "actionable_takeaways": [
+    "If you have an existing platform with experts or professionals, explore AI training opportunities immediately - the demand is unlimited",
+    "When building new businesses within existing companies, create complete operational separation including teams, space, and leadership attention",
+    "Focus on quality, volume, and speed when serving AI labs - these are their three primary optimization criteria",
+    "Young professionals should lean into AI-native skills as a competitive advantage in the job market",
+    "Use existing company resources to accelerate learning curves when entering new markets",
+    "Build community and training experiences for expert workers rather than treating them as commodity labor",
+    "During periods of unlimited demand, adopt a 'leave nothing to chance' mentality with maximum execution focus"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Zero to One by Peter Thiel",
+      "context": "Recommended by Garrett as fundamental reading for entrepreneurs, along with Peter Thiel's Stanford startup class"
+    },
+    {
+      "title": "Shoe Dog by Phil Knight",
+      "context": "Recommended as 'the epitome of starting a company' for understanding the entrepreneurial journey"
+    },
+    {
+      "title": "The Hard Thing About Hard Things by Ben Horowitz",
+      "context": "Recommended as a classic for understanding company building challenges"
+    },
+    {
+      "title": "GPQA Paper",
+      "context": "Public research paper demonstrating how experts identify and correct model failures in advanced domains"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__garrett-lord",
+    "input_tokens": 18940,
+    "output_tokens": 3107,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "episode_title": "The top 5 things PMs should know about engineering",
+  "episode_date": "2021-12-16",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Justin Gage",
+    "role": "Author of Technically newsletter",
+    "expertise_areas": [
+      "technical communication",
+      "software engineering education",
+      "product management"
+    ],
+    "background": "Author of the Technically newsletter, described as 'a place for not software engineers to learn about software engineering', talented at explaining deeply technical subjects clearly and directly"
+  },
+  "core_topics": [
+    "Technical literacy for product managers",
+    "Understanding company tech stack",
+    "Code contribution basics",
+    "Engineering process awareness",
+    "Technical communication skills"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Five-Layer Technical Knowledge Framework",
+      "description": "A structured approach for PMs to build technical knowledge across five key areas: tech stack, sensitive codebase areas, build/deploy process, code contribution ability, and technical fundamentals",
+      "application": "PMs should systematically learn each layer to become more effective in working with engineering teams",
+      "evidence": "The top five technical things PMs should know... a strong technical knowledge foundation means a more effective PM",
+      "source_attribution": "Justin Gage"
+    },
+    {
+      "name": "Research Before Ask Approach",
+      "description": "Do preliminary investigation (GitHub snooping, PR analysis) before asking engineers questions to build credibility and have more informed conversations",
+      "application": "Look at GitHub repositories, examine pull requests, understand deployment tools before engaging engineers",
+      "evidence": "Do as much snooping as you can, and then just ask your team... After you've done your snooping work to impress them, just ask one of your developers",
+      "source_attribution": "Justin Gage"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Technical constraints should inform product prioritization decisions",
+      "reasoning": "Different parts of the codebase have varying levels of complexity and risk, which directly impacts development timelines and resource allocation",
+      "context": "When planning product roadmaps and deciding what to build next",
+      "evidence": "If updating the marketing site copy takes a few days because Gatsby requires a re-deploy to change content, you might de-prioritize that work in favor of something that you can move on quicker",
+      "applicability": "All product companies, especially those with legacy systems or complex deployment processes"
+    },
+    {
+      "insight": "Understanding deployment processes enables better feature batching and release timing",
+      "reasoning": "Deployment complexity and timing affects how features should be grouped and when they can be delivered to users",
+      "context": "Release planning and feature delivery optimization",
+      "evidence": "If it takes a while to get newer versions of your software to your on-premise customers, as a PM, you might try to batch a few features on a tighter timeline so that your team can bundle them together for a single release",
+      "applicability": "Companies with complex deployment processes, on-premise software, or regulated environments"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Build trust with engineers by speaking their language and understanding their constraints",
+      "context": "Working effectively with engineering teams as a product manager",
+      "evidence": "speaking the language of your engineers helps build trust and improves communication",
+      "level": "manager"
+    },
+    {
+      "lesson": "Don't step on engineers' toes by getting too deep into technical work that isn't your core responsibility",
+      "context": "Balancing technical involvement as a PM",
+      "evidence": "you don't want to step on your engineers' toes, and getting too deep into the codebase isn't a great use of your time",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Technical Debt Awareness",
+      "description": "Identifying and working around sensitive or problematic parts of the codebase that slow down development",
+      "evidence": "the section of our codebase that dealt with onboarding was poorly organized and very difficult to test locally. That explained it!",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "PMs should contribute to product polish through small code changes",
+      "description": "Making small, self-contained changes like copy updates or design tweaks without relying on engineers",
+      "evidence": "Great products have great copy, and you shouldn't have to rely on your engineers to fix typos. Being able to make small changes yourself, be it copy or fixing an errant border radius (generally frontend stuff), will result in more polished products shipped faster"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "PMs should learn to contribute code for small changes rather than always relying on engineers",
+    "Technical literacy is more about understanding concepts in practice than learning to code from scratch"
+  ],
+  "actionable_takeaways": [
+    "Examine your company's GitHub repositories to understand the tech stack and programming languages used",
+    "Ask fellow PMs about projects that went surprisingly quickly or slowly to identify codebase sensitive points",
+    "Look at merged pull requests to understand your build and deploy process",
+    "Sit down with an engineer to learn how to make small code contributions like copy changes",
+    "Subscribe to engineering blogs from companies like Segment, Slack, Netflix, and Stitch Fix",
+    "Search for and research every technical term you don't understand instead of glossing over them",
+    "Find a developer friend outside your company to ask technical questions over coffee"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Technically newsletter by Justin Gage",
+      "context": "Recommended by Lenny as especially talented at explaining deeply technical subjects clearly for non-engineers"
+    },
+    {
+      "title": "Codecademy",
+      "context": "Mentioned by Justin Gage as a resource he used to brush up on coding skills"
+    },
+    {
+      "title": "Segment Engineering Blog",
+      "context": "Recommended by Justin as surprisingly easy to understand and useful for learning engineering terms"
+    },
+    {
+      "title": "Slack Engineering Blog",
+      "context": "Recommended as a good engineering blog to read for technical literacy"
+    },
+    {
+      "title": "Netflix Tech Blog",
+      "context": "Recommended as a good engineering blog to read for technical literacy"
+    },
+    {
+      "title": "Stitch Fix Engineering Blog",
+      "context": "Recommended as a good engineering blog to read for technical literacy"
+    },
+    {
+      "title": "Duo Security's Guide to SAML",
+      "context": "Example of good technical explainer content that makes complex concepts understandable"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__the-top-5-things-pms-should-know-about-engineering",
+    "input_tokens": 5115,
+    "output_tokens": 1672,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

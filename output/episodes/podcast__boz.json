@@ -1,0 +1,183 @@
+{
+  "episode_title": "Making Meta | Andrew 'Boz' Bosworth (CTO)",
+  "episode_date": "2024-03-03",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Andrew 'Boz' Bosworth",
+    "role": "Chief Technology Officer at Meta",
+    "expertise_areas": [
+      "AR/VR",
+      "Product Strategy",
+      "Engineering Leadership",
+      "AI/ML",
+      "Social Media",
+      "Hardware"
+    ],
+    "background": "Joined Facebook as the ~10th engineer in 2006. Created Facebook's News Feed, mobile ads platform, and led Reality Labs. 18+ years at Meta building foundational products that generated over $1 trillion in value."
+  },
+  "core_topics": [
+    "Early Facebook/Meta history and startup lessons",
+    "Communication and leadership principles",
+    "News Feed development and controversial product launches",
+    "AR/VR strategy and Apple Vision Pro comparison",
+    "Meta's organizational transformation and efficiency",
+    "Career development and personal growth",
+    "Product strategy and conviction-driven development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Communication is the Job",
+      "description": "Leadership success is exclusively achieved through creating artifacts or verbalizations that affect other humans. All impact flows through communication.",
+      "application": "Leaders should take extreme ownership of communication failures and focus on understanding their audience's mental model before crafting messages",
+      "evidence": "Communication is the job is, I really believe... whenever thing goes wrong, I ask myself, 'What could I have done differently in terms of how I communicated things for this to have gone better?'",
+      "source_attribution": "Andrew 'Boz' Bosworth"
+    },
+    {
+      "name": "Eye of Sauron Career Strategy",
+      "description": "There are two optimal career positions: working on the most important company priority (under intense scrutiny) or carrying water in important but neglected areas",
+      "application": "Choose projects that are either the CEO's top priority or critical infrastructure that leadership isn't paying attention to",
+      "evidence": "When Mark has determined that the thing that you're working on is the most important thing, there is no detail too small for him to notice. He will be in a review, and in the same review. We'll be like, 'Strategically, I think we're off course. And also, this one pixel is definitely wrong.'",
+      "source_attribution": "Andrew 'Boz' Bosworth"
+    },
+    {
+      "name": "Revealed vs. Stated Preferences",
+      "description": "User behavior data often contradicts what users say they want, requiring analysis of actual usage patterns over survey feedback",
+      "application": "When launching controversial features, monitor usage metrics alongside user complaints to understand true product-market fit",
+      "evidence": "Now News Feed was an easier case than people suspect, because everyone was outraged at the same time as they immediately doubled their usage of the product.",
+      "source_attribution": "Andrew 'Boz' Bosworth"
+    },
+    {
+      "name": "Identity Threat Management",
+      "description": "The worst professional behavior occurs when core identity feels threatened. Recognizing and managing this response is critical for leadership effectiveness.",
+      "application": "When feeling defensive, pause and embrace curiosity instead of defending your position. Ask 'Fascinating, tell me more about why you think that.'",
+      "evidence": "Your worst behavior is always going to come out when you think you're under identity threat. When you feel like some core part of how you see yourself is in question, you will react with every ounce of your fiber to defend that conception of yourself",
+      "source_attribution": "Andrew 'Boz' Bosworth"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product conviction requires distinguishing between core product direction and execution details",
+      "reasoning": "When facing user backlash, teams must diagnose whether the fundamental product is wrong or just the implementation details. News Feed succeeded because the core concept was right despite execution flaws.",
+      "context": "Launching controversial products that users initially reject",
+      "evidence": "When did you screw something small up, and when did you do something big up? When is the thing itself wrong, versus when were the details wrong? That is an art.",
+      "applicability": "Consumer products with network effects where user adoption patterns matter more than initial feedback"
+    },
+    {
+      "insight": "The most valuable products often require years of foundational investment before market validation",
+      "reasoning": "Both AI and Reality Labs required decade-long investments at Meta before showing returns. Companies must balance current performance with future bets.",
+      "context": "Long-term R&D investment during market downturns",
+      "evidence": "We've had two 10-year long huge investment areas. One has been AI, one has been reality labs. And AI's looking pretty good today... People don't notice that Fair, our AI research lab, is the second most cited research lab in AI behind Google.",
+      "applicability": "Large tech companies with sufficient resources for multi-year foundational technology bets"
+    },
+    {
+      "insight": "Transparency enables leverage of high-talent employees but requires sophisticated information management",
+      "reasoning": "Open information sharing allows talented people to contribute beyond their direct role, but creates overhead in filtering signal from noise.",
+      "context": "Organizational culture and information sharing",
+      "evidence": "Anytime they have the wrong information, or they don't have the information, you've now blocked one of the economically most valuable things that your company possesses, which is this person's time, attention, talent.",
+      "applicability": "High-growth tech companies with talented workforce where information asymmetry limits contribution"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "News Feed engagement validation",
+      "details": "Despite user complaints about News Feed launch, usage immediately doubled, providing behavioral validation that contradicted survey feedback",
+      "evidence": "everyone was outraged at the same time as they immediately doubled their usage of the product",
+      "metrics_mentioned": [
+        "doubled usage"
+      ]
+    },
+    {
+      "topic": "Mobile ads platform rescue",
+      "details": "Built the first mobile ad product in 2012 that helped save Meta's troubled IPO when stock price was struggling",
+      "evidence": "I spent six months and we built the first mobile ad product in 2012 and kind of saved the IPO, which had gotten pretty grim",
+      "metrics_mentioned": [
+        "stock price from $80 to $487",
+        "largest single day stock drop and gain in history"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Early career variety and learning optimization creates compound career benefits",
+      "context": "Moving between different roles every 6 months early in career while peers got promoted faster in single tracks",
+      "evidence": "I was willing to learn aggressively. I would move because I wasn't learning enough... What was cool about finally getting to the ads job, and likewise in the job I'm in now, is those jobs, I learned a ton for five years.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Leverage your manager and leaders more directly - they want you to succeed",
+      "context": "Most common advice given across all management contexts",
+      "evidence": "Nobody wants you to be more awesome than your manager does, because when you're amazing, your manager, his life gets easier, her life gets easier.",
+      "level": "general"
+    },
+    {
+      "lesson": "Being honest without being kind leads to career regrets and damaged relationships",
+      "context": "Early career mistakes in aggressive feedback delivery",
+      "evidence": "My biggest professional regrets were me not being right. And I used to think... I saw being honest as kind of a get out of jail free card. You could say whatever you wanted as long as you're being honest. That's just not the case at all.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Extreme ownership for organizational communication",
+      "description": "Leaders should take responsibility for all communication failures rather than blaming team members for misunderstanding",
+      "evidence": "If I can compliment you, really, one of the things I like about your program is, there's a whole system of professionals in our industry... I give somebody a piece of work and they come back six months later and they have done the wrong thing, I'll take the L.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Organizational flattening during efficiency periods",
+      "description": "During downturns, companies can create efficiency by removing management layers and having managers return to IC roles",
+      "evidence": "We made significant shifts in how we operated the business, which was super painful... there was a big flattening of the org. This was something a lot of people talked about, where managers became ICs.",
+      "stage": "mature"
+    },
+    {
+      "pattern": "Transparent information culture with sophisticated filtering",
+      "description": "Open information sharing enables talent leverage but requires individuals to develop strong information management skills",
+      "evidence": "Most people at most companies consume all the information that's given to them, but the information itself is carefully managed... We've turned that on its head... You have to have a system for managing your information.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Hand tracking and mixed reality reduce barriers to mainstream VR adoption",
+      "description": "Natural input methods make VR more accessible compared to controller-only interfaces",
+      "evidence": "I was really adamant, for example, that hand tracking and mixed reality make it into the headset... I always believed that they were for ease of use and for... making this feel much more accessible to more people.",
+      "applicability": "Consumer hardware products requiring broad market adoption"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Quest 3 is actually a better overall VR headset than Apple Vision Pro despite the price difference",
+    "Bottom-up culture is largely mythology - most successful product ideas come from top-down leadership vision",
+    "Early startup life is not glamorous and involves significant personal sacrifice that success stories don't capture",
+    "The best place to give feedback to strong-willed leaders is to present it and let them re-compile their worldview overnight",
+    "Identity threat is the root cause of most professional behavioral failures, not incompetence"
+  ],
+  "actionable_takeaways": [
+    "Send regular 'no response required' status emails to your manager with current progress and blockers",
+    "When disagreeing with someone, respond with 'Fascinating, tell me more about why you think that' instead of arguing",
+    "Draft specific emails for your manager to send to unblock you rather than just describing the problem",
+    "Optimize early career for learning variety over immediate promotion trajectory",
+    "Ask your manager directly how they prefer to receive updates and information",
+    "Take extreme ownership of communication failures when your team misunderstands direction",
+    "Embrace curiosity when you feel defensive or threatened rather than doubling down on your position"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Dream Machine",
+      "context": "Recommended by Boz as essential history of computing following J.C.R. Licklider, relevant for understanding human-in-the-loop AI"
+    },
+    {
+      "title": "Good Inside by Dr. Becky",
+      "context": "Parenting book that Boz says also contains lessons for managing emotions in professional contexts"
+    },
+    {
+      "title": "No Bad Kids by Janet Lansbury",
+      "context": "Part of modern parenting canon that Boz credits with improving his management skills"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__boz",
+    "input_tokens": 31968,
+    "output_tokens": 2815,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

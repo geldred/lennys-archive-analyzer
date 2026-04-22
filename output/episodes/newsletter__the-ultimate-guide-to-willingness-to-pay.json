@@ -1,0 +1,186 @@
+{
+  "episode_title": "The ultimate guide to willingness-to-pay",
+  "episode_date": "2024-02-13",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Kristen Berman",
+    "role": "Behavioral scientist and founder of Irrational Labs",
+    "expertise_areas": [
+      "behavioral science",
+      "pricing strategy",
+      "behavioral psychology",
+      "conversion optimization"
+    ],
+    "background": "Behavioral scientist who has worked with tech companies for a decade to drive behavior change. Leverages behavioral-science research to improve products' conversion, engagement, and pricing. Has helped dozens of companies revamp their pricing strategy with tremendous results."
+  },
+  "core_topics": [
+    "Willingness-to-pay methodologies",
+    "Pricing strategy and optimization",
+    "Behavioral science in product pricing",
+    "Quantitative and qualitative pricing research",
+    "Hypothetical bias in pricing studies",
+    "Incentive-compatible pricing methods",
+    "Product positioning impact on pricing"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Four Quantitative WTP Methods",
+      "description": "Four primary methodologies for determining customer willingness-to-pay: Van Westendorp, Becker-DeGroot-Marschak, Multiple Price List, and Discrete Choice",
+      "application": "Choose method based on product familiarity - direct methods for familiar products, choice-based for unusual/high-ticket items",
+      "evidence": "The choice of what method to use depends on what you're selling. Are you selling frequently bought, familiar products? Choose an open-ended method (Van Westendorp or BDM). Are you selling unusual or high-ticket items? Consider a choice-based method",
+      "source_attribution": "Academic research synthesis by Randy Gao, Simon Huang, and Minah Jung (2023)"
+    },
+    {
+      "name": "Incentive-Compatible Pricing",
+      "description": "Methods that give participants skin in the game by potentially requiring them to purchase at stated prices, reducing hypothetical bias",
+      "application": "Always include component where participants may be selected to actually purchase at their stated price",
+      "evidence": "The main conclusion from all of these papers is: whatever you do, include some incentive-compatible element. We don't want cheap talk. People should have some skin in the game",
+      "source_attribution": "Experimental economics literature"
+    },
+    {
+      "name": "Price vs. Positioning Framework",
+      "description": "Recognition that price is just one lever - positioning and product description significantly impact willingness-to-pay",
+      "application": "You have two levers: (1) change your prices and (2) change your positioning. Change customer perception of value to change WTP",
+      "evidence": "Stories can add measurable value to seemingly worthless items. Someone paid $51 for this yellow bear figure. Why? The story makes it feel scarce. Pasta that is described as 'sauceable' commands an 80% higher price",
+      "source_attribution": "Kristen Berman / Irrational Labs"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Pricing is the most under-leveraged growth lever in product teams",
+      "reasoning": "Despite enormous potential impact (1% pricing improvement = 11% profit increase), 50% of companies never run pricing studies and only 25% A/B test pricing changes",
+      "context": "Product teams avoid pricing due to perceived risk, technical complexity, and difficulty of execution",
+      "evidence": "Pricing is the most under-leveraged growth lever. It can drive enormous sustained growth (quickly) and often takes very little product work, yet is rarely prioritized or even discussed within product teams",
+      "applicability": "All product teams, especially SaaS and subscription businesses"
+    },
+    {
+      "insight": "Customers don't have predetermined willingness-to-pay - they construct it in real-time",
+      "reasoning": "Most customers haven't thought deeply about pricing until the moment of decision, making it malleable based on information provided",
+      "context": "Traditional assumption that customers have fixed price points in their heads",
+      "evidence": "But in reality, most of your customers haven't thought much about it. They are deciding in real time what they're willing to pay based on the information they have about the product",
+      "applicability": "Especially relevant for new products or unfamiliar product categories"
+    },
+    {
+      "insight": "Product positioning and description can be more impactful than price changes alone",
+      "reasoning": "How a product is described, positioned, and compared affects perceived value and willingness-to-pay significantly",
+      "context": "Focus on pricing optimization without considering positioning",
+      "evidence": "How much would you pay for a virtual whiteboard? Probably not $960 a year. Yet 'the visual workspace for innovation' Miro charges $80 a month for a team of 10 people. Clearly, they've figured out positioning",
+      "applicability": "All products, but especially important for new categories or premium positioning"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Pricing impact on profitability",
+      "details": "Small improvements in pricing can have outsized impact on business performance",
+      "evidence": "A McKinsey analysis suggests that a 1% improvement in your pricing can increase your profits by up to 11%",
+      "metrics_mentioned": [
+        "1% pricing improvement",
+        "11% profit increase"
+      ]
+    },
+    {
+      "topic": "Industry pricing research adoption rates",
+      "details": "Survey of 60 software companies revealed low adoption of systematic pricing research",
+      "evidence": "50% said their companies have never run pricing studies, and only 25% reported even A/B testing a pricing change",
+      "metrics_mentioned": [
+        "50% never run pricing studies",
+        "25% A/B test pricing",
+        "60 software companies surveyed"
+      ]
+    },
+    {
+      "topic": "Hypothetical bias in pricing studies",
+      "details": "People state higher willingness-to-pay in hypothetical scenarios than actual purchase behavior",
+      "evidence": "John List ran a donation study—the real treatment raised $310 for their cause, whereas more than twice that ($780) was pledged in the hypothetical",
+      "metrics_mentioned": [
+        "$310 actual donations",
+        "$780 hypothetical pledges",
+        "2x+ overestimation"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Start pricing research with minimal viable effort rather than perfection",
+      "context": "Many companies avoid pricing research due to perceived complexity",
+      "evidence": "As pricing expert Madhavan Ramanujam says on Lenny's Podcast, 'Talk to at least one person. Most companies are not even doing that.'",
+      "level": "manager"
+    },
+    {
+      "lesson": "Sweat the details in survey design - small wording changes matter significantly",
+      "context": "Running pricing surveys requires attention to copy and question design",
+      "evidence": "Copy matters. Re-read every question 15 times... Most academics prefer scales that range from 1 to 7 or 1 to 9. Label—but don't overlabel—your scales",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Start high and adjust down pricing strategy",
+      "description": "Launch at higher price point and reduce quickly based on market feedback, providing anchoring effect",
+      "evidence": "Apple launched the iPhone in 2007 and lowered the price by $200 within months. Twitter Blue announced a monthly subscription rate of $20 and promptly dropped to $8 a month. Start on the higher end of your range and adjust quickly",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Pre-launch demand validation through pricing",
+      "description": "Test demand for products before building them by offering at specific price points",
+      "evidence": "Brian Lafayette, when he was director of strategy at Meetup, did this with their Pro product: 'Essentially, before the Pro product even existed, we created a landing page for it.'",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Include realistic product representations in pricing research",
+      "description": "Provide clickable websites, demo videos, or real mock-ups rather than abstract descriptions",
+      "evidence": "The lowest-cost way to impact your revenue is to better help people see and understand how your product benefits them. Ideally, you should include a clickable website, a demo video, or real mock-ups in your survey"
+    },
+    {
+      "principle": "Always include 'would not purchase' option in pricing surveys",
+      "description": "Avoid inflating willingness-to-pay estimates by forcing purchase decisions",
+      "evidence": "Remember to always include the option to 'not purchase it.' Otherwise you'll get an inflated read on your WTP"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Van Westendorp method, despite being popular in tech, is not academically reputable and suffers from significant hypothetical bias",
+    "Direct pricing questions work better for familiar products, while choice-based methods work better for new/unusual products - opposite of common intuition",
+    "Multiple Price List method may systematically underestimate willingness-to-pay, causing companies to leave money on the table",
+    "The biggest pricing lever isn't changing the number - it's changing how customers perceive the product's value"
+  ],
+  "actionable_takeaways": [
+    "Always include incentive-compatible elements in pricing surveys (participants may have to actually purchase)",
+    "Choose Van Westendorp/BDM for familiar products, discrete choice for new/complex products",
+    "Test different product descriptions and positioning alongside price points",
+    "Start pricing higher and adjust down rather than starting low",
+    "Include 'would not purchase' option in all pricing surveys",
+    "Recruit participants who match your actual target audience",
+    "Use tools like Prolific for consumer research, get scrappy with B2B audiences",
+    "Always test pricing changes in-market when possible rather than relying solely on surveys"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Prolific",
+      "context": "Recommended by Kristen for recruiting consumer study participants - 1,000 people for 10-minute study costs $2,000"
+    },
+    {
+      "title": "Qualtrics survey design packages",
+      "context": "Used by Irrational Labs for discrete choice studies and conjoint analysis"
+    },
+    {
+      "title": "WTP Survey Questions Template",
+      "context": "Provides exact questions needed to run pricing studies using all four methods discussed"
+    },
+    {
+      "title": "Qualitative Research Guide",
+      "context": "Mega-guide with 100+ questions for B2B pricing research, authored with behavioral scientist Chris York"
+    },
+    {
+      "title": "Five academic papers on WTP",
+      "context": "Recommended for deeper research: 'All Roads Lead to Rome? Evaluating Value Elicitation Methods' and others"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__the-ultimate-guide-to-willingness-to-pay",
+    "input_tokens": 10275,
+    "output_tokens": 2706,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "episode_title": "A framework for finding product-market fit | Todd Jackson (First Round Capital)",
+  "episode_date": "2024-04-11",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Todd Jackson",
+    "role": "Partner at First Round Capital",
+    "expertise_areas": [
+      "product management",
+      "product-market fit",
+      "B2B SaaS",
+      "venture capital",
+      "startup strategy"
+    ],
+    "background": "Former product lead for Gmail, product manager for Facebook's newsfeed/photos/groups, director of product at Twitter, VP of product and design at Dropbox. Founded Cover (sold to Twitter). Now partner at First Round Capital focusing on seed-stage B2B companies."
+  },
+  "core_topics": [
+    "Product-market fit framework and levels",
+    "B2B SaaS customer discovery and validation",
+    "Four Ps framework for pivoting (persona, problem, promise, product)",
+    "Dollar-driven customer discovery methodology",
+    "Startup metrics and benchmarks by PMF stage",
+    "Pivot strategies and when to change direction",
+    "Sales-led B2B growth patterns"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Four Levels of Product-Market Fit",
+      "description": "Product-market fit progresses through four sequential levels: L1 (nascent), L2 (developing), L3 (strong), L4 (extreme). Each level has specific customer count targets, revenue ranges, team sizes, and metric benchmarks.",
+      "application": "Use to diagnose current PMF stage and understand what to optimize for next. L1: 3-5 customers, focus on satisfaction. L2: 5-25 customers, focus on demand. L3: 25-100+ customers, focus on efficiency. L4: 100+ customers, focus on TAM expansion.",
+      "evidence": "Level one, nascent product-market fit. You're just trying to get three to five customers and you're focused on satisfaction first and foremost. Level two is developing. This is where you're going from five to 25 customers, and you're really starting to focus on demand.",
+      "source_attribution": "Todd Jackson and First Round Capital team"
+    },
+    {
+      "name": "The Four Ps Pivot Framework",
+      "description": "When stuck at any PMF level, systematically change one or more of: Persona (who you target), Problem (what you solve), Promise (how you position it), Product (what you build). Different companies change different combinations.",
+      "application": "When growth stalls or you're stuck at a PMF level for 6+ months, analyze which of the four Ps needs to change. Start with persona/problem/promise before rebuilding product.",
+      "evidence": "Lattice kept the first one but changed the others. Vanta changed all four... Rather than guessing like, 'Oh, I'm going to write 50,000 lines of code and then see if somebody wants this thing,' I think it's better to talk to a bunch of customers.",
+      "source_attribution": "Todd Jackson"
+    },
+    {
+      "name": "Dollar-Driven Customer Discovery",
+      "description": "Customer discovery methodology focused on testing dollar potential rather than just collecting feedback. Involves identifying extreme value, confirming ability to pay, and testing willingness to pay through specific pricing questions.",
+      "application": "Ask non-leading questions about customer goals and challenges. Look for 'wow' statements and demonstrated interest behaviors. Use Madhavan Ramanujam's three-tier pricing questions: fair price, expensive price, prohibitively expensive price.",
+      "evidence": "I'm either looking for wow statements or I'm looking for demonstrated behavior that shows interest... 'What is a fair price you would pay for this thing that I just described to you?' And then you say your thing. And then I go, 'Okay. Well, what would be an expensive price?'",
+      "source_attribution": "Todd Jackson, with pricing methodology from Madhavan Ramanujam"
+    },
+    {
+      "name": "Three Dimensions of Product-Market Fit",
+      "description": "True product-market fit requires all three: Demand (widespread customer interest), Satisfaction (product solves critical need), and Efficiency (viable economic model). You optimize for these in sequence, not simultaneously.",
+      "application": "At early stages, sacrifice efficiency for satisfaction and demand validation. Only focus on efficiency metrics once you have proven demand and satisfaction at scale.",
+      "evidence": "Extreme product-market fit is a state of widespread demand for a product that satisfies a critical need and crucially can be delivered repeatably and efficiently to each customer... But the interesting thing is that you don't go for all three of them at once from the very beginning.",
+      "source_attribution": "Todd Jackson and First Round Capital"
+    },
+    {
+      "name": "The Marginal Customer Test",
+      "description": "As you progress through PMF levels, acquiring and serving the next incremental customer should become progressively easier, not harder. This indicates strengthening product-market fit.",
+      "application": "Track whether each new customer acquisition is easier than the last. If it's getting harder over time, you may be stuck at your current PMF level and need to pivot.",
+      "evidence": "If you have product-market fit, and as you are progressing along this journey, the marginal customer should be getting easier and easier and easier to get, easier to acquire them, easier to give them good service with a good product.",
+      "source_attribution": "Todd Jackson"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Most founders spend 99% of time building and 1% picking the market, but the market choice determines 10 years of constraints",
+      "reasoning": "The persona and problem selection creates the boundaries for everything else you'll do. Technical founders gravitate toward building because it's familiar, but the strategic choices about who to serve and what problem to solve are more impactful than execution quality.",
+      "context": "Early-stage B2B founders deciding on their initial target market and problem focus",
+      "evidence": "Founders spend 99% of their time building because that's what they've done. And they spend 1% of their time picking, in picking the market, picking the problem, picking the customer. And in reality, it's that pick that determines the constraints and the boundaries of where you're going to be working for the next, hopefully, 10 years of your life.",
+      "applicability": "Pre-seed and seed stage B2B founders in their first 6-18 months"
+    },
+    {
+      "insight": "Playing in existing categories is usually easier than creating new ones for B2B companies",
+      "reasoning": "Customers are already budgeting and shopping for solutions in established categories. Creating new categories requires educating the entire market about why they need this new thing, which is resource-intensive for startups.",
+      "context": "B2B positioning and go-to-market strategy decisions",
+      "evidence": "I think it's hard to create a category. It certainly works in some cases, but if you actually have a really interesting spin on an existing category, there's already buyers spending money on that thing. They're already looking for something to buy. So if you can do it, I do actually think that way is easier.",
+      "applicability": "B2B SaaS companies in positioning and category strategy phases"
+    },
+    {
+      "insight": "Efficiency metrics don't matter until you have proven demand and satisfaction",
+      "reasoning": "Optimizing for efficiency too early constrains your ability to learn what truly satisfies customers. Better to be inefficient while discovering PMF than to be efficiently building the wrong thing.",
+      "context": "Early-stage startups optimizing their focus and resource allocation",
+      "evidence": "At level one, your job is to find three to five customers that have a particular problem that is worth solving and to deliver them a satisfying solution... It's actually okay to be inefficient at this stage if it helps you uncover something that delivers an insanely good customer satisfaction.",
+      "applicability": "Pre-seed through Series A companies still finding product-market fit"
+    },
+    {
+      "insight": "Most B2B companies require 4-6 years to reach extreme product-market fit",
+      "reasoning": "Each PMF level requires different capabilities and metrics. Moving through satisfaction → demand → efficiency optimization takes time, especially as you scale from single customers to hundreds while maintaining quality.",
+      "context": "Founder and investor expectations around PMF timelines",
+      "evidence": "For the best enterprise companies, I would say they tend to reach extreme product-market fit in roughly four to six years... So again, this whole thing probably takes four to six years, and so let's just pick five years as the number to get to level four.",
+      "applicability": "B2B SaaS companies and their investors setting realistic timeline expectations"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "B2B PMF benchmarks by stage",
+      "details": "L1: <10 people, $0-500K ARR, 20 warm intros per customer. L2: ~20 people, $500K-5M ARR, 10% cold conversion, magic number 0.5-0.75. L3: 30-100 people, $5-25M ARR, >15% conversion, magic number >1. L4: 100+ people, $25M+ ARR, <12mo payback, burn multiple <1.",
+      "evidence": "Level one... You're probably in the $0 to 500K ARR, somewhere in that zone... Level two... You're in anywhere from the 500K to five million ARR zone... Level three... You're in this wide zone of five million, all the way up to 25 million ARR.",
+      "metrics_mentioned": [
+        "$0-500K ARR",
+        "$500K-5M ARR",
+        "$5-25M ARR",
+        "$25M+ ARR",
+        "10% cold conversion",
+        "magic number 0.5-0.75",
+        "burn multiple <3",
+        "NRR >110%"
+      ]
+    },
+    {
+      "topic": "Warning signs of PMF stagnation",
+      "details": "Stuck at level for 6+ months, regretted churn >20% (L2) or >10% (L3), difficulty finding marginal customers, low product usage, customers wouldn't be disappointed if product disappeared, each customer needs different core features.",
+      "evidence": "If you're hanging out here for six months, nine months, 12 months, and there's yellow flags that are appearing... let's say, your product disappeared overnight, your customers wouldn't be super disappointed... the most important feature is actually different for each one of them.",
+      "metrics_mentioned": [
+        "6-18 months timeline",
+        "20% regretted churn",
+        "10% regretted churn"
+      ]
+    },
+    {
+      "topic": "Customer discovery success rate patterns",
+      "details": "Early stage requires ~20 warm introductions to get 1 customer. To reach 3-5 customers typically requires 50+ conversations. Rule of thumb: talk to customers until you can predict 70-80% of what the next person will say.",
+      "evidence": "It probably takes you 20 warm intros to get one, something along those lines. So maybe to get to three to five, it's at least 50 conversations... if you talk to enough people and you can predict 70 to 80% of what the next person is going to say to you... that's when you've talked to enough people.",
+      "metrics_mentioned": [
+        "20:1 intro to customer ratio",
+        "50+ conversations",
+        "70-80% prediction accuracy"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Founders should avoid getting 'friend-zoned' by customers who like them but don't actually need their product",
+      "context": "Rick Song from Persona's approach to validating true customer need versus polite interest",
+      "evidence": "You don't want to get friend-zoned by your customers, where your customers like you, but they don't love you and they don't need you... 'I need your help. It is very important to me that this company succeeds and does not fail. So I don't want you to be nice to me. I want you to tell me is Persona a necessity for your company?'",
+      "level": "founder"
+    },
+    {
+      "lesson": "Most founders need to do 200% pivots, not 10% pivots, when stuck at a PMF level",
+      "context": "Jack Altman's reflection on the psychological difficulty of making big strategic changes when you have some traction",
+      "evidence": "Most founders do a 10% pivot, and what they need to be doing is a 200% pivot... It's psychologically hard as a founder. You've gotten to this many customers, you're starting to plateau, but you're like, 'I don't want to throw this whole thing away.'",
+      "level": "founder"
+    },
+    {
+      "lesson": "There's no shame in returning money to investors if PMF isn't working after 4-5 years",
+      "context": "Todd's advice on when founders should consider stopping versus continuing to iterate",
+      "evidence": "If a founder wants to return the money to investors, if a founder wants to look for a soft landing, there's no shame in that. Product-market fit is very, very hard... And everybody knows when they do a startup that the odds are that you will not get there.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Forward Deploy Sales Model",
+      "description": "For complex B2B products, spend significant time (20-40 hours) with prospects before they buy, doing actual implementation work to prove value. Only sell to customers already using the product.",
+      "evidence": "Lloyd would go into these customers, spend 20, 30, 40 hours before they were even a customer, modeling their data, teaching them how to use it... 75% close rate because they were only selling customers who were already using it.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Sequential PMF Optimization",
+      "description": "Focus on one dimension of PMF at a time: satisfaction first, then demand, then efficiency. Trying to optimize all three simultaneously leads to suboptimal outcomes.",
+      "evidence": "Of the three dimensions... it's satisfaction first, demand second, efficiency last when you're at level one. It's actually okay to be inefficient at this stage if it helps you uncover something that delivers an insanely good customer satisfaction.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Customer-Led Product Development",
+      "description": "Best founders become deeply personal with their first customers, texting on weekends and building genuine relationships to understand their problems intimately.",
+      "evidence": "They had all of these people, they were text messaging with all of their customers and they're meeting them on the weekends and stuff. They really, really knew their customer well. They were friends with their customers.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Demo fidelity must match product complexity and customer needs",
+      "description": "Different products require different demonstration approaches. Simple workflow tools can be sold with mockups, but complex data products need real implementations with customer data.",
+      "evidence": "Lattice is the kind of product I mentioned that could be sold with Figma mock-ups. Looker couldn't be sold that way. Looker, you actually had to do a demo with their real data. So it required a lot more work to do that. Vanta was neither like a demo or a mock-up, it was actually doing the work."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "It's okay and often necessary to be completely inefficient in the early stages if it helps you deliver exceptional customer satisfaction",
+    "60% of B2B startups never make it past Level 2 product-market fit (developing stage), which includes companies with $5M ARR and 20+ employees",
+    "Creating new product categories is usually harder than competing in existing categories with a better solution",
+    "Most founders pivot too little (10%) when they should pivot dramatically (200%) when stuck at a PMF level",
+    "The best enterprise companies take 4-6 years to reach extreme product-market fit, not months or even 1-2 years"
+  ],
+  "actionable_takeaways": [
+    "Use the Four Ps framework to diagnose pivot needs: change persona, problem, promise, or product when stuck for 6+ months at any PMF level",
+    "Ask customers the three-tier pricing questions: fair price, expensive price, and prohibitively expensive price to gauge true willingness to pay",
+    "Look for 'wow' statements and demonstrated interest behaviors, not just polite 'that's interesting' responses during customer discovery",
+    "Track whether your marginal (next) customer is getting easier or harder to acquire - it should get progressively easier with true PMF",
+    "Spend 12-18 months in Level 1 really nailing the persona and problem before optimizing for demand or efficiency",
+    "Ask customers directly: 'If this product disappeared, how disappointed would you be?' and 'Is this a necessity for your company?'",
+    "Focus on finding 3-5 deeply satisfied customers before trying to scale to 25+ customers",
+    "For complex B2B products, consider the forward deploy model: implement the solution for prospects before they buy"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Product-Market Fit Method Program",
+      "context": "Todd's free 8-session program for early B2B founders, applications at pmf.firstround.com, deadline May 7th"
+    },
+    {
+      "title": "First Round Review Paths to Product-Market Fit Series",
+      "context": "Collection of articles interviewing successful founders about their early PMF journey patterns"
+    },
+    {
+      "title": "Madhavan Ramanujam's pricing methodology",
+      "context": "Referenced for the three-tier pricing question framework in customer discovery"
+    },
+    {
+      "title": "Rahul Vohra's Superhuman PMF approach",
+      "context": "Published on First Round Review in 2018 as an example of bringing science to the art of finding PMF"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__todd-jackson",
+    "input_tokens": 25410,
+    "output_tokens": 4379,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

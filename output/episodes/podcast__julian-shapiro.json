@@ -1,0 +1,172 @@
+{
+  "episode_title": "Growth tactics, retention strategies, and becoming a better writer | Julian Shapiro (Demand Curve, Hyper, Webflow, TechCrunch)",
+  "episode_date": "2022-09-25",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Julian Shapiro",
+    "role": "Founder of Demand Curve, Partner at Hyper, Former VP Marketing at Webflow",
+    "expertise_areas": [
+      "growth marketing",
+      "product-led growth",
+      "writing",
+      "content strategy",
+      "audience building"
+    ],
+    "background": "Polymath founder of YC startup Demand Curve that trains companies on growth and marketing. Former VP Marketing at Webflow, part-time columnist at TechCrunch, creator of JavaScript animation engine used by Uber/WhatsApp/Samsung, currently full-time investor and partner at Hyper."
+  },
+  "core_topics": [
+    "Product-led acquisition frameworks",
+    "Twitter growth and audience building strategy",
+    "Content creation and handbook methodology",
+    "Growth channels and acquisition strategies",
+    "Building quality vs quantity followers",
+    "Viral growth mechanisms",
+    "User-generated content for growth"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Product-Led Acquisition (PLA)",
+      "description": "A growth framework where the use of the product inherently grows the product through four main categories: settling debts, conversations, billboarding, and user-generated content",
+      "application": "Prioritize product features that facilitate users inviting others through natural product usage rather than artificial incentives",
+      "evidence": "Product-led acquisition to your audience will be more commonly known as product-led growth, but I think product-led growth is a bit of a misnomer... the use of the product grows the product",
+      "source_attribution": "Julian Shapiro"
+    },
+    {
+      "name": "Mind Followers vs Labor Followers",
+      "description": "Categorizes followers into those who follow for original thoughts/insights (mind) versus those who follow for curated content/entertainment (labor)",
+      "application": "Focus on attracting mind followers through original insights rather than labor followers through curation, as mind followers have higher affinity and loyalty",
+      "evidence": "You have people who follow you for the quality of your brain, and you have people who follow you for sort of you being a glorified curator... When people follow you for your mind, when they're mind followers, not labor followers, higher affinity means more loyalty",
+      "source_attribution": "Julian Shapiro"
+    },
+    {
+      "name": "Billboarding Growth",
+      "description": "Growth mechanism where product use is inherently visible to others, creating free advertising through natural usage",
+      "application": "Design products with visible usage patterns like email signatures, shareable links, or physical visibility that naturally advertise the product",
+      "evidence": "Billboarding is this idea that the use of the product is inherently visible to people around you. The product advertises itself... If I have a Calendly account, I have to share my Calendly link with the world",
+      "source_attribution": "Julian Shapiro"
+    },
+    {
+      "name": "Evergreen Content Strategy",
+      "description": "Creating and continuously updating content that remains relevant over time rather than trending or news-based content",
+      "application": "Spend equal time updating old content as creating new content, focus on timeless topics rather than trends",
+      "evidence": "I'm spending as many hours going back and rewriting old blog posts and handbooks as I am writing ones... I avoid writing things that I feel like are a drop in the pan, just like talking about a trend",
+      "source_attribution": "Julian Shapiro"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Don't start a startup without knowing how it will grow, especially for SaaS companies",
+      "reasoning": "Growth channel selection should influence product direction from the start because acquisition methods have vastly different scalability, cost structures, and risk profiles",
+      "context": "Choosing between startup ideas when growth is a key differentiator",
+      "evidence": "The real lesson is don't start a company if you have no idea how it's going to grow... if you have three ideas before you as a founder and one of them lends itself to product-led acquisition really beautifully, then lean in that direction",
+      "applicability": "B2B and B2C SaaS companies in early stages"
+    },
+    {
+      "insight": "Product-led acquisition is superior to paid acquisition or content marketing due to lower dependency risk",
+      "reasoning": "Paid channels and SEO are subject to platform volatility (algorithm changes, CPM fluctuations) while product-led growth is internally controlled",
+      "context": "Choosing primary growth channels for sustainable scaling",
+      "evidence": "Your entire acquisition strategy is anchored on something that is completely out of your hands and very volatile. Product-led acquisition is like the better you craft your product and the incentive structures... that's entirely in your control",
+      "applicability": "Companies seeking sustainable, scalable growth channels"
+    },
+    {
+      "insight": "Referral programs are inferior to natural product-led acquisition",
+      "reasoning": "Referral programs attract users primarily interested in rewards rather than the product, leading to lower retention and less organic growth",
+      "context": "Choosing between artificial incentives and natural viral mechanics",
+      "evidence": "Referral programs generally are not exciting to me because you're usually trying to... self-selecting for folks who just want the reward very often... they don't invite other people typically",
+      "applicability": "Products considering viral growth mechanisms"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Four categories of product-led acquisition",
+      "details": "1) Settling debts (PayPal, Venmo), 2) Conversation access (Slack, Discord), 3) Billboarding (Calendly links, email signatures), 4) User-generated content (YouTube, TikTok platforms)",
+      "evidence": "If I'm using PayPal and I'm sending $1,000 to somebody else, there is no way they will not create a PayPal account to accept the $1,000",
+      "metrics_mentioned": [
+        "zero marginal cost",
+        "compounding effects",
+        "network graphs"
+      ]
+    },
+    {
+      "topic": "Twitter thread strategy for follower growth",
+      "details": "Threads are the primary way to gain followers because they provide equivalent exposure to a newsletter/blog post in one interaction, demonstrating consistent quality",
+      "evidence": "Threads, despite everything I've said, are the primary way to get followers... when people get exposure to a thread, they're basically getting exposure to the length of thoughts equivalent to you having sent a newsletter edition",
+      "metrics_mentioned": [
+        "30 tweets",
+        "250,000 Twitter followers"
+      ]
+    },
+    {
+      "topic": "UGC for SEO growth",
+      "details": "Encourage users to create publicly indexed conversations (like Quora, Reddit) to increase Google search surface area and keyword coverage",
+      "evidence": "Basically if you just encourage users to have conversations that are publicly indexed, that increases your surface area on Google for hitting more keywords and you get way more search traffic",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on quality over quantity in audience building",
+      "context": "Building a sustainable following and business through content",
+      "evidence": "I just care more about the quality of the follower than I do the volume",
+      "level": "founder"
+    },
+    {
+      "lesson": "Create learning assets that serve dual purposes - personal reference and public sharing",
+      "context": "Building expertise while creating valuable content",
+      "evidence": "They're forcing functions for me to hold myself accountable and to be thorough when learning something for my own benefit... by the time I've done that work, what usually happens is its only like... an extra 30 hours of work to make it palatable and digestible for the public",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Growth channel risk diversification",
+      "description": "Avoid over-dependence on volatile third-party platforms for acquisition by prioritizing internally controlled growth mechanisms",
+      "evidence": "You're at the mercy of the volatility of CPMs and whatever weird updates Facebook introduces or whatever targeting options they suddenly remove",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Product roadmap prioritization for growth",
+      "description": "When building product features, prioritize those that facilitate natural user acquisition through product usage",
+      "evidence": "If I'm a product person and I'm road mapping my product, I will think, is there anything in my product conducive to either one of those two functionalities, settling debts, or can I introduce chat within my product?",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Make sharing inherent to product value",
+      "description": "Design products where users must share or expose the product to others in order to derive full value",
+      "evidence": "If I have a Calendly account, I have to share my Calendly link with the world in order to create an event on my calendar"
+    },
+    {
+      "principle": "Content as living, updatable assets",
+      "description": "Treat published content as continuously improvable assets rather than one-time publications",
+      "evidence": "I consider everything I write to be evergreen... If you come back to anything I've written over the course of a year or year and a half, it'll be updated"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Most Twitter threads are 'cringe' and attract the wrong type of followers who are just looking for curated content rather than original insights",
+    "Referral programs are generally ineffective because they attract reward-seekers rather than genuine users",
+    "Quality of followers matters more than quantity - better to have fewer engaged followers than many passive ones",
+    "Product-led growth is a misnomer - the real concept companies should focus on is product-led acquisition"
+  ],
+  "actionable_takeaways": [
+    "Audit your product roadmap to identify features that could facilitate debt settlement or conversation access",
+    "Add 'powered by' or signature branding to any communications your product generates",
+    "Encourage users to create publicly indexed conversations if your product supports community features",
+    "Focus Twitter content on original insights rather than curation to attract higher-quality followers",
+    "Regularly update and improve existing content rather than only creating new content",
+    "Choose startup ideas that have natural viral growth mechanisms built into the product usage"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Paul Graham's writing",
+      "context": "Referenced as example of mind followers vs labor followers - creates original insights rather than curated content"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__julian-shapiro",
+    "input_tokens": 9069,
+    "output_tokens": 2638,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

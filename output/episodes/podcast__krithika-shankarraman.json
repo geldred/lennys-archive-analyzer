@@ -1,0 +1,197 @@
+{
+  "episode_title": "Growth tactics from OpenAI and Stripe's first marketer | Krithika Shankarraman",
+  "episode_date": "2025-05-25",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Krithika Shankarraman",
+    "role": "Executive in Residence at Thrive Capital, former VP of Marketing at OpenAI",
+    "expertise_areas": [
+      "Product Marketing",
+      "B2B/B2D Marketing",
+      "Brand Strategy",
+      "Demand Generation",
+      "Go-to-Market Strategy"
+    ],
+    "background": "First marketing hire at OpenAI and Stripe (only marketer for 3 years), early marketing leader at Retool and Dropbox, former engineer turned marketer with experience at Google Android. Currently helps Thrive Capital portfolio companies with marketing strategy and hiring."
+  },
+  "core_topics": [
+    "Anti-playbook marketing philosophy",
+    "Diagnostic framework for marketing strategy",
+    "Consumer marketing tactics for B2B products",
+    "Building marketing processes and brand consistency",
+    "Career development for marketing professionals",
+    "AI's impact on marketing and creativity"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "DATE Framework",
+      "description": "Four-step diagnostic approach to marketing: Diagnose the actual problem, Analyze competitors' approaches, Take a different path (differentiate), Experiment and validate",
+      "application": "Use this instead of copying other companies' playbooks. Start by diagnosing whether you have a top-of-funnel or conversion problem, then analyze competition to find gaps, intentionally differentiate, and test systematically",
+      "evidence": "Put together a four-step process that has served me pretty well. The first step here is diagnosing. So, diagnosing the actual problem... Second to me is analyzing your competitors' approaches... The next one is you have to intentionally take a different path than what everyone else is doing... And then the final piece is just experiment, test, validate",
+      "source_attribution": "Krithika Shankarraman"
+    },
+    {
+      "name": "20% and 80% Review Process",
+      "description": "Two-checkpoint system for marketing content: 20% for strategy review (what, who, approach) and 80% for execution review when changes can still be made substantively",
+      "application": "Implement Marketing Review forums and don't wait until 99% complete for feedback. Come back at 80% when you can still make meaningful changes",
+      "evidence": "I would say there are probably two checkpoints in a program that are really important to get aligned at. One is the 20% review... you come back at the 80% mark... if you come in at the 99% mark and you're just looking for a rubber stamp of approval, and you don't really have the slack in the system to be able to make any changes, then that review was worthless",
+      "source_attribution": "Krithika Shankarraman"
+    },
+    {
+      "name": "Expectations vs Reality Delta",
+      "description": "The delta between expectations and reality is the function for unhappiness - it's easier to change expectations than reality",
+      "application": "Focus energy on setting proper expectations with customers, stakeholders, and team members rather than trying to change difficult realities",
+      "evidence": "The delta between expectations and reality is the function for unhappiness. And so it is much easier to change expectations than it is reality, so I tend to spend a lot of my energy making sure that expectations are set",
+      "source_attribution": "Krithika Shankarraman"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Marketing's role shifts from awareness to use case education when you have a breakthrough product",
+      "reasoning": "Even the most magical products can fail if people don't understand how to use them. Awareness isn't always the bottleneck - comprehension and application often are.",
+      "context": "ChatGPT had massive awareness but users didn't know what to use it for",
+      "evidence": "Everyone knew of ChatGPT, but when you clicked one zoom level further, the thing that came up was, 'I don't know what to use it for.' The work of marketing ended up becoming creating this sort of use case epiphany where people could say, 'I had no idea ChatGPT can do that.'",
+      "applicability": "Products with high awareness but low engagement or adoption"
+    },
+    {
+      "insight": "Marketing and product should function as a three-legged race from the beginning, not a handoff at the end",
+      "reasoning": "When marketing is involved from early product development, you get customer insights, authentic language for messaging, and better go-to-market fit.",
+      "context": "The typical model treats marketing as taking a finished product to market",
+      "evidence": "Rather than thinking of it as a handoff at the end of the conveyor belt when the product's been built, you sort of hand it off to marketing to take it out the door. If you can think of it as sort of a three-legged race from the very beginning of product development, then you go to market with the right thing in the first place",
+      "applicability": "All product development, especially B2B and developer-focused products"
+    },
+    {
+      "insight": "Customer support issues are a goldmine for content strategy and product marketing",
+      "reasoning": "Support tickets reveal the exact language customers use to describe problems and the specific confusion points that need addressing.",
+      "context": "Using support rotation insights to create educational content at Stripe",
+      "evidence": "When I was doing the support rotation, there were thematic things that kept coming up. People were asking, 'Hey, do you process subscription payments or recurring payments?' Or, 'Can I pay people out with Stripe?' And I was like, 'Of course you could, but there's no reason you should know that because we don't tell you anywhere.'",
+      "applicability": "Any product with customer support function, especially technical products"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Vanity metrics vs revenue-driving metrics",
+      "details": "Focus on sales-qualified leads and pipeline generation rather than clicks, views, and impressions. Many paid channels may appear to work on surface metrics but not drive actual revenue",
+      "evidence": "A lot of marketing metrics tend to be vanity metrics about the number of clicks that you got, number of views, number of impressions. I think those are all bullshit numbers. Really, what you want to be looking at is your impact on either signups if you're a self-serve product, PLG, or in terms of a B2B company, sales leads and revenue that you're driving",
+      "metrics_mentioned": [
+        "sales-qualified leads",
+        "pipeline",
+        "revenue",
+        "signups"
+      ]
+    },
+    {
+      "topic": "Lead qualification scaling with AI",
+      "details": "When enterprise leads 40x overnight, used ChatGPT to code a Python script for lead qualification and scoring that was used in production",
+      "evidence": "When we turned on the contact sales form for ChatGPT Enterprise... our lead volume 40 X-ed overnight... I sat down with ChatGPT and I coded up a Python script that ended up functioning as our first lead qualification, lead-scoring model. That was used in production for way too long",
+      "metrics_mentioned": [
+        "40x lead volume increase"
+      ]
+    },
+    {
+      "topic": "Customer storytelling as differentiation engine",
+      "details": "At Retool, focused on customer marketing rather than competing on content because enterprise customers were a unique differentiator that competitors couldn't replicate",
+      "evidence": "What we decided to do was double down on customer marketing and customer storytelling because the thing that differentiated Retool from a lot of the copycat competitors in the market was that we had terrific traction with true enterprises who were paying for the product, who believed in the product, who were expanding within the product",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Being the only marketing person for years is not recommended",
+      "context": "Krithika was the only marketer at Stripe for 3 years",
+      "evidence": "I was also, I believe, the only marketing person for three years at Stripe. I do not recommend that to anybody.",
+      "level": "manager"
+    },
+    {
+      "lesson": "The chameleon CMO concept: modern marketers need to be comb-shaped rather than T-shaped",
+      "context": "Conventional wisdom says go deep in one pillar (T-shaped), but modern marketing requires adaptability across multiple disciplines",
+      "evidence": "I think this chameleon CMO concept is a bit of a novel one in that, again, I think modern marketing leaders have to be really good at a bunch of different things. They have to be very analytical... So the ability to diversify your interest, maybe going from T-shaped to comb-shaped is probably the right approach",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "Three-pillar framework for choosing where to work: People, Product, Potential",
+      "context": "Advice from Claire Hughes Johnson on work-life blend and career decisions",
+      "evidence": "There is a concept of a work-life blend... first and foremost is always people... The second to me is product, right? Do you go to sleep thinking about the product... And then third is sort of potential, right? Not just potential for the company to do well, but potential for your discipline to have an impact",
+      "level": "general"
+    },
+    {
+      "lesson": "Cross-functional experience provides healthy skepticism and higher quality standards",
+      "context": "Having an engineering background before marketing",
+      "evidence": "One thing it's definitely made me is very skeptical of most marketing channels and strategies and tactics... So I think that skepticism means that you just have a higher bar for the quality of the content, the substance of the content",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Support rotation for all new hires",
+      "description": "All new employees do customer support rotation to build empathy and understand customer language and pain points",
+      "evidence": "All new hires would do a support rotation just to build empathy with our customers. So, users first was a very core operating principle for the company, and we spent about 20% of our time collectively talking to customers",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Marketing's role evolution through company stages",
+      "description": "Marketing needs change every 3-6 months in hypergrowth: first getting launches communicated, then expanding reach, then managing multi-product ecosystem",
+      "evidence": "The first chapter at Stripe was really just getting through that backlog and making sure that the ethos at the company changed... The second chapter at Stripe was really starting to expand what a launch meant... And then it was about starting to think through the multi-product ecosystem",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Process as speed enabler, not inhibitor",
+      "description": "Good process speeds up companies by enabling new hires to be as effective as veterans within weeks through clear guidelines and review systems",
+      "evidence": "Good process or sufficient process is actually something that speeds up a company rather than slow it down... when you bring in someone new, you want them to be just as self-sufficient as somebody who's been at the company for two years. So in your second week, can you be as successful as someone who's been at the company for two years?",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Marketing artifacts as product extensions",
+      "description": "Marketing materials should be held to the same quality standards as the product itself, especially for technical audiences who can spot inconsistencies",
+      "evidence": "You couldn't really play act at understanding the product, especially when developers are trained to spot bugs, right? So not only do they spot those bugs in code, they spot those bugs in marketing and in blog posts. And so if the marketing pieces are your first impression of the product, they're an extension of the product itself",
+      "applicability": "Developer-focused products and technical audiences"
+    },
+    {
+      "principle": "Consistency creates speed through clear brand expectations",
+      "description": "When you understand how your brand should show up consistently across all touchpoints, it actually enables faster execution rather than slowing it down",
+      "evidence": "When you understand the consistency of your brand, it actually empowers the organization to move faster because you kind of understand how you want the brand to show up in the world. What is that experience that you want your customers to come away with when they interact with your brand?",
+      "applicability": "All companies, especially scaling organizations"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "There are no marketing playbooks - copying other companies' tactics without understanding the context and inputs that led to those decisions is ineffective",
+    "Being cheaper is a race to the bottom and not a durable differentiation strategy, especially with AI making models cheaper and more capable",
+    "Most marketing metrics (clicks, views, impressions) are 'bullshit numbers' - focus on sales-qualified leads and revenue instead",
+    "Good process speeds up companies rather than slowing them down, contrary to the 'move fast break things' mentality",
+    "Marketing should be involved from the beginning of product development, not handed off at the end",
+    "Developers should be told to install ad blockers rather than clicking on paid ads - authenticity matters more than traditional channels"
+  ],
+  "actionable_takeaways": [
+    "Implement the DATE framework: Diagnose your specific problem, Analyze competitors, Take a different path, and Experiment systematically",
+    "Set up a Marketing Review forum (weekly meeting or Slack channel) for transparent feedback and organizational learning",
+    "Use 20% and 80% review checkpoints rather than waiting until work is 99% complete for feedback",
+    "Do customer support rotations to understand customer language and pain points for content strategy",
+    "Audit your marketing metrics - stop tracking vanity metrics and focus on sales-qualified leads and revenue impact",
+    "Create educational content based on the most common customer support issues",
+    "Use AI tools like ChatGPT for data analysis if you're creative-focused, or for creative brainstorming if you're analytical",
+    "Set proper expectations with stakeholders rather than trying to change difficult realities",
+    "Spend 20% of time talking to customers, users, and non-users to understand their needs"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Obviously Awesome by April Dunford",
+      "context": "Recommended by Krithika for learning how to position a product from scratch, praised for 'real talk' approach"
+    },
+    {
+      "title": "Circe by Madeline Miller",
+      "context": "Personal reading recommendation for beautiful, lyrical prose - a retelling of Greek myth"
+    },
+    {
+      "title": "Granola (meeting notes app)",
+      "context": "Product recommendation for augmenting hand-written meeting notes while staying engaged in conversations"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__krithika-shankarraman",
+    "input_tokens": 21438,
+    "output_tokens": 3626,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "episode_title": "Communicating bad news - Issue 26",
+  "episode_date": "2020-05-19",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "team leadership",
+      "communication"
+    ],
+    "background": "Former Airbnb growth PM who led product initiatives including onboarding overhauls, now writes newsletter and advises product teams on strategy and execution"
+  },
+  "core_topics": [
+    "Communicating failed projects",
+    "Product management leadership",
+    "Stakeholder management",
+    "Learning from failures",
+    "Crisis communication"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Perspective-Taking for Bad News Communication",
+      "description": "Framework for delivering bad news by imagining yourself in the recipient's position to determine what information they need",
+      "application": "Before communicating bad news, ask what you would want to know if you were in charge: everything, as soon as possible, plus exactly how to move forward",
+      "evidence": "The trick to sharing bad news effectively is to imagine being on the other side of the table. What would you want to know if you were in charge?",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Five-Step Bad News Communication Framework",
+      "description": "Structured approach to communicating project failures: get ahead of it, highlight the good, share context, provide clear recommendations, separate yourself from the project",
+      "application": "Use all five steps when communicating failed projects to maintain credibility and leadership confidence",
+      "evidence": "Five tips for managing communication about a failed project: 1. Get ahead it... 2. Highlight the good... 3. Share the context... 4. Have a crystal clear POV on what to do next... 5. You and your projects are not the same thing",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Large-scale redesigns of key flows carry high risk and should be approached with caution",
+      "reasoning": "Personal experience shows that major overhauls often fail to improve metrics despite positive qualitative feedback, suggesting the complexity and risk of changing established user patterns",
+      "context": "Both Lenny and the question-asker experienced failed onboarding redesigns that took 6 months",
+      "evidence": "One learning for me was to be careful investing in large-scale redesigns of a key flow",
+      "applicability": "Any product team considering major redesigns of critical user journeys"
+    },
+    {
+      "insight": "Product managers must separate their identity from project outcomes to maintain effectiveness",
+      "reasoning": "Projects inherently have mixed success rates, and tying personal identity to project outcomes creates emotional distress and impairs decision-making",
+      "context": "Managing the psychological impact of failed projects on PM performance and leadership perception",
+      "evidence": "Although it's important to be excited and bought into the projects you take on, it's also important to not build your identity around your projects. Projects will come and go, some will succeed and some won't.",
+      "applicability": "All product managers at any stage of their career"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Metrics vs. qualitative feedback discrepancy in product launches",
+      "details": "New onboarding experience received positive user feedback but performed worse on key metrics compared to the old experience",
+      "evidence": "we launched the new experience and received positive feedback, but it turns out that the old experience performs better metrics-wise",
+      "metrics_mentioned": [
+        "unspecified onboarding metrics"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Taking ownership of inherited projects is part of the PM role, regardless of who initiated them",
+      "context": "PM joined team mid-project and had to handle the failure communication despite not starting the project",
+      "evidence": "Feels like you got a raw deal, doesn't it? Having to take the heat for a project you didn't initiate — how unfair. Well, that's part of the gig.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Sometimes you must let doomed projects fail rather than fighting the inevitable",
+      "context": "Lenny's experience with a project he knew would fail but couldn't convince his manager to stop",
+      "evidence": "Let it blow up. Let it fail... sometimes there's no way around something — sometimes you just have to go through it",
+      "level": "IC"
+    },
+    {
+      "lesson": "Leaders expect PMs to provide solutions, not just report problems",
+      "context": "When communicating bad news about failed projects to senior leadership",
+      "evidence": "It is essential that you provide your leaders with a recommendation for how to proceed. Be the solution to the problem, not just the messenger of it.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Proactive Bad News Communication",
+      "description": "Ensuring stakeholders hear negative news directly from the responsible party first, before it reaches them through other channels",
+      "evidence": "Make sure the external stakeholders hear the bad news from you first. You don't want the first time they hear about your project to be 'Hey, did you hear that big project Jane came in to lead is tanking?'",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Sometimes you should let projects fail rather than trying to save them when you know they're doomed",
+    "Large-scale redesigns of key user flows are often riskier than they appear and should be approached with extreme caution"
+  ],
+  "actionable_takeaways": [
+    "Create a brief deck or doc with project background, initial hypothesis, and context before sharing bad results",
+    "Always come prepared with a specific recommendation for next steps when delivering bad news",
+    "Proactively communicate failures to stakeholders before they hear about it from others",
+    "Extract and highlight learnings and positive outcomes even from failed projects",
+    "Separate your personal identity from project outcomes to maintain emotional stability and decision-making clarity"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Why Specific Positive Feedback is So Important",
+      "context": "Recommended as inspiration for the week ahead"
+    },
+    {
+      "title": "What Buddhism taught me about product",
+      "context": "Lenny's own post recommended to help create separation between yourself and your projects"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__communicating-bad-news---issue-26",
+    "input_tokens": 3143,
+    "output_tokens": 1641,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "episode_title": "Boris Cherny - Head of Claude Code at Anthropic on the transformation of software engineering and the future of AI coding",
+  "episode_date": "2026-02-19",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Boris Cherny",
+    "role": "Head of Claude Code at Anthropic",
+    "expertise_areas": [
+      "AI coding agents",
+      "software engineering",
+      "product development",
+      "AI safety",
+      "developer tools"
+    ],
+    "background": "Former Instagram/Meta engineer, TypeScript book author, led the development of Claude Code which now powers 4% of all GitHub commits globally. Previously worked on code quality at Meta for Facebook, Instagram, and WhatsApp."
+  },
+  "core_topics": [
+    "AI transformation of software engineering",
+    "Claude Code development and impact",
+    "Product strategy for AI tools",
+    "AI safety and responsible deployment",
+    "Future of coding and job roles",
+    "Building AI-native products",
+    "Latent demand in product development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Latent Demand Framework",
+      "description": "Look for how users are 'misusing' or hacking your product to do things it wasn't designed for, then build purpose-built solutions for those use cases",
+      "application": "Monitor user behavior for unexpected use patterns, then create dedicated products for those workflows",
+      "evidence": "Facebook Marketplace is based on the observation that 40% of posts in Facebook groups are buying and selling stuff. So, this is crazy. It's, like, people are abusing the Facebook groups product to buy and sell",
+      "source_attribution": "Boris Cherny / Meta product development"
+    },
+    {
+      "name": "Build for Model +6 Months",
+      "description": "Design products not for current AI capabilities but for where the model will be in six months, accepting short-term discomfort for long-term product-market fit",
+      "application": "Build features that may not work well with current models but will shine when capabilities improve",
+      "evidence": "The bet with Claude Code was, at some point, the model gets good enough that it can just write a lot of the code... when that model comes out, you're just going to hit the ground running",
+      "source_attribution": "Boris Cherny"
+    },
+    {
+      "name": "The Bitter Lesson for AI Products",
+      "description": "Always bet on the more general model rather than trying to optimize with smaller, specialized models or heavy scaffolding",
+      "application": "Use the most capable models available rather than trying to optimize costs with smaller models or complex workflows",
+      "evidence": "The more general model will always out-perform the more specific model... almost always try to bet on the more general model, if you can",
+      "source_attribution": "Rich Sutton's 'The Bitter Lesson' adapted by Boris Cherny"
+    },
+    {
+      "name": "Under-Resource to Force AI Adoption",
+      "description": "Deliberately under-fund projects to force teams to leverage AI tools for productivity gains",
+      "application": "Put one engineer on a project so they're motivated to use AI to achieve ambitious goals",
+      "evidence": "When you under-fund everything a little bit, because then people are forced to Claude-ify... If you have Claude, you can just use that to automate a lot of work",
+      "source_attribution": "Boris Cherny"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Don't box the AI model - give it tools and goals, let it figure out the approach",
+      "reasoning": "Traditional software development tries to control AI through strict workflows and orchestration, but AI works better when given autonomy with proper tools",
+      "context": "Building AI-powered products where developers try to over-engineer the AI's behavior",
+      "evidence": "Don't try to box the model in... almost always you get better results if you just give the model tools, you give it a goal, and you let it figure it out",
+      "applicability": "Any AI-powered product, especially agents and coding tools"
+    },
+    {
+      "insight": "Bring the product to where users already are rather than forcing new workflows",
+      "reasoning": "Products succeed by reducing friction in existing workflows rather than requiring users to learn entirely new processes",
+      "context": "Claude Code's success across terminal, desktop, mobile, and IDE integrations",
+      "evidence": "This is back to bringing the product to where the people are. You don't want to make people use a different workflow",
+      "applicability": "Developer tools, productivity software, any product requiring adoption"
+    },
+    {
+      "insight": "Use token abundance as a competitive advantage in early AI product development",
+      "reasoning": "The cost of tokens is small relative to engineering salaries, and unlimited access enables breakthrough innovations",
+      "context": "Companies trying to optimize AI costs too early in product development",
+      "evidence": "Don't try to optimize. Don't try to cost cut at the beginning. Start by just giving engineers as many tokens as possible",
+      "applicability": "Early-stage AI products, R&D teams, startup environments"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Exponential growth trajectory of Claude Code",
+      "details": "4% of all GitHub commits now authored by Claude Code, predicted to reach 20% by end of year. Growth rate continues to accelerate rather than plateau.",
+      "evidence": "4% of all commits in the world is just way more than I imagined... the crazy thing for me isn't even the number that we're at right now, but the pace at which we're growing",
+      "metrics_mentioned": [
+        "4% of GitHub commits",
+        "20% projected by end of year",
+        "200% productivity increase",
+        "$2 billion revenue for Claude Code",
+        "$15 billion Anthropic revenue"
+      ]
+    },
+    {
+      "topic": "Engineering productivity gains from AI coding",
+      "details": "Productivity per engineer increased 200% in terms of pull requests while team size grew 4x",
+      "evidence": "We probably 4X-ed the engineering team, or something like this. But productivity per engineer has increased 200% in terms of pull requests",
+      "metrics_mentioned": [
+        "200% productivity increase",
+        "4x team growth",
+        "10-30 pull requests per day per engineer"
+      ]
+    },
+    {
+      "topic": "Token usage scaling at enterprise level",
+      "details": "Some engineers now spending hundreds of thousands per month in tokens, approaching salary-level costs",
+      "evidence": "At Anthropic, we're starting to see some engineers that are spending hundreds of thousands a month in tokens",
+      "metrics_mentioned": [
+        "hundreds of thousands per month in tokens"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Cross-functional skills become critical as AI handles specialized tasks",
+      "context": "Observing the most effective team members as AI transforms traditional roles",
+      "evidence": "Some of the most effective engineers that I work with every day... they cross over disciplines. So, on the Claude Code team everyone codes",
+      "level": "general"
+    },
+    {
+      "lesson": "Mission-driven work is essential for personal fulfillment in high-impact roles",
+      "context": "His brief departure from and return to Anthropic after joining Cursor",
+      "evidence": "The thing that drew me to Anthropic was the mission... this mission-driven [culture] just really, really resonated with me",
+      "level": "executive"
+    },
+    {
+      "lesson": "Understanding the layer below your work is crucial for AI engineering",
+      "context": "Transitioning from traditional engineering to AI product development",
+      "evidence": "To do good work you really have to understand the layer under the layer at which you work... If you work in AI, you just really have to understand the model to some degree",
+      "level": "IC"
+    },
+    {
+      "lesson": "Speed and user feedback are the primary competitive advantages in AI products",
+      "context": "Building Claude Code in a competitive market with limited resources",
+      "evidence": "Our only advantage was speed. That's the only way that we could ship a product that would compete in this very crowded coding market",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI-First Safety Through Gradual Release",
+      "description": "Release AI products early internally, then to limited users, then broadly to study safety at each layer - alignment, evals, and real-world behavior",
+      "evidence": "We released Claude Code really early, because we wanted to study safety... we tried it internally for I think four or five months",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Convergent Role Evolution",
+      "description": "Traditional software roles (engineer, PM, designer) are converging as AI enables everyone to code and contribute across disciplines",
+      "evidence": "I think by the end of the year everyone is going to be a product manager, and everyone codes. The title software engineer is going to start to go away",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Technical Depth for AI Leadership",
+      "description": "Leaders in AI companies need hands-on technical experience with the models to make effective product decisions",
+      "evidence": "I spent one month hacking, and built a bunch of weird prototypes... Then I spent a month doing post-training. So, to understand the research side",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Minimal scaffolding around AI models",
+      "description": "Build the thinnest possible interface that lets the AI model shine rather than constraining it with heavy UX frameworks",
+      "evidence": "We said, 'The product is the model. We want to expose it. We want to put the minimal scaffolding around it'"
+    },
+    {
+      "principle": "Form factor flexibility for AI tools",
+      "description": "Provide the same AI capabilities across multiple interfaces (terminal, desktop, mobile, web) to meet users where they are",
+      "evidence": "Claude Code is available in the iOS and Android Claude app. It's available in the desktop app. It's available on the website. It's available as IDE extensions"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Coding is virtually solved - in 1-2 years, learning to code won't matter anymore",
+    "100% of code can be written by AI today for advanced users, not just assisted",
+    "Under-funding projects forces better AI adoption and innovation",
+    "The terminal was the best interface for an AI coding tool, not traditional IDEs",
+    "Most engineering productivity improvements historically are single-digit percentages, but AI enables 200%+ gains",
+    "Everyone will be a product manager in the future, not software engineers"
+  ],
+  "actionable_takeaways": [
+    "Use the most capable AI model available rather than optimizing for cost early on",
+    "Enable unlimited token usage for your team to encourage experimentation",
+    "Start AI coding tasks in plan mode before implementation",
+    "Look for users 'misusing' your product as signals for new product opportunities",
+    "Cross-train team members across disciplines (everyone should code)",
+    "Under-resource projects to force AI adoption and creative solutions",
+    "Build for where AI models will be in 6 months, not where they are today",
+    "Give AI tools and goals rather than rigid workflows",
+    "Release AI products early to study real-world safety and behavior",
+    "Monitor user feedback obsessively and fix issues within minutes"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Functional Programming in Scala",
+      "context": "Boris's top technical book recommendation for thinking elegantly about code and types"
+    },
+    {
+      "title": "Accelerando by Stross",
+      "context": "Sci-fi book that captures the accelerating pace of technological change we're experiencing"
+    },
+    {
+      "title": "The Wandering Earth by Liu Cixin",
+      "context": "Chinese sci-fi short stories offering a different perspective than Western science fiction"
+    },
+    {
+      "title": "The Bitter Lesson by Rich Sutton",
+      "context": "Foundational AI paper about why general approaches outperform specific ones"
+    },
+    {
+      "title": "Acquired Podcast",
+      "context": "Boris recommends starting with the Nintendo episode for business history insights"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__boris-cherny",
+    "input_tokens": 29813,
+    "output_tokens": 3008,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

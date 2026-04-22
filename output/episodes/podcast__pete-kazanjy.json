@@ -1,0 +1,191 @@
+{
+  "episode_title": "Founder-led sales | Pete Kazanjy (Founding Sales, Atrium)",
+  "episode_date": "2022-12-15",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Pete Kazanjy",
+    "role": "Founder and CEO at Atrium, Author of Founding Sales",
+    "expertise_areas": [
+      "founder-led sales",
+      "B2B sales",
+      "sales operations",
+      "sales management",
+      "startup sales"
+    ],
+    "background": "Started career in product marketing/management at VMware, founded recruiting software company TalentBin (acquired by Monster), wrote 'Founding Sales' book, created Modern Sales Pros community (30k members), founded Atrium (data-driven sales management software). Notable for teaching sales to founders without traditional sales background."
+  },
+  "core_topics": [
+    "founder-led sales and why founders must sell first",
+    "when and how to hire your first salespeople",
+    "modern sales vs traditional sales approaches",
+    "sales process optimization and leading indicators",
+    "B2B sales fundamentals and ICP development",
+    "remote work challenges for sales teams",
+    "sales hiring and onboarding best practices"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "The Sales While Loop",
+      "description": "A repeatable process for converting prospects into customers that can be packaged and taught to others",
+      "application": "Founders must develop this loop themselves before hiring salespeople - it's like code that runs reliably on your local machine before deploying to production",
+      "evidence": "You really just can't do that, not for the first couple dozen customers, it's just not tenable. You lose that feedback loop, you lose the learnings of whether or not your message fits the market",
+      "source_attribution": "Pete Kazanjy"
+    },
+    {
+      "name": "Leading vs Lagging Indicators Framework",
+      "description": "Focus on early-stage metrics that predict success rather than just final outcomes",
+      "application": "Track stage conversions, second meetings, email volume, and opportunity progression rather than just closed deals",
+      "evidence": "If somebody's not getting first meetings on the calendar, you know within a month, it's like, 'Cool, this isn't working out.'",
+      "source_attribution": "Pete Kazanjy"
+    },
+    {
+      "name": "Modern Sales Approach",
+      "description": "Data-driven, consultative selling focused on bringing supply to demand rather than manipulative tactics",
+      "application": "Sellers act as consultants with measurement, management, and improvement of behaviors using modern tools and analytics",
+      "evidence": "Think about the things that you do in your day-to-day that are like a pianist, like a piano player, playing scales... What is the version of that for selling?",
+      "source_attribution": "Pete Kazanjy"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Never mistake your lead generation for your business model",
+      "reasoning": "PLG and self-serve are great for initial adoption, but enterprise revenue requires human sales interactions. Companies that don't layer on sales cap their growth potential.",
+      "context": "Many PLG companies stagnate because they don't add sales motion for larger deals",
+      "evidence": "Dropbox has phenomenal early sales leadership... but the problem was is that the organization, from a product standpoint, never put all as many calories behind product development that would support the ability to sell to across an entire organization",
+      "applicability": "PLG and self-serve B2B products seeking to scale beyond individual users"
+    },
+    {
+      "insight": "Startups vs incumbents is a race between innovation getting to distribution vs distribution getting to innovation",
+      "reasoning": "Founders have deep product knowledge that's impossible to transfer to third parties early on. It's easier for founders to learn basic sales than for salespeople to become product experts.",
+      "context": "Early-stage B2B companies trying to decide whether to hire sales help immediately",
+      "evidence": "It's going to be easier for you to do that than it is for some third party to become as expert at the subject matter that you're tackling that you are",
+      "applicability": "Early-stage B2B startups with complex or novel products"
+    },
+    {
+      "insight": "Sales is essential for product development feedback loops",
+      "reasoning": "Direct customer interaction provides crucial insights for product development that get lost through abstraction layers",
+      "context": "Founders considering outsourcing sales to focus on product",
+      "evidence": "You can't outsource that behavior, the founder's got to do that stuff... You lose that feedback loop, you lose the learnings",
+      "applicability": "Pre-product-market-fit B2B companies"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Sales readiness benchmarks for hiring first salesperson",
+      "details": "15-25% win rate from first meetings to closed deals, with 50-100 attempts for statistical significance",
+      "evidence": "Generally speaking, it is to contingent on your sales motion, but it's going to be that you can reliably, at a pretty okay win rate, so maybe 15% or 20% or 25%, turn first meetings into eventual customers",
+      "metrics_mentioned": [
+        "15-25% win rate",
+        "50-100 first meeting attempts",
+        "10 first meetings per cohort"
+      ]
+    },
+    {
+      "topic": "Stage conversion tracking as leading indicators",
+      "details": "Monitor progression through sales stages - aim for 70% first to second meeting conversion, track email volume and opportunity progression",
+      "evidence": "Of all of our ten first meetings, how many gets to second meetings? It would be great... I want seven of them to get to the second meeting",
+      "metrics_mentioned": [
+        "70% first to second meeting conversion",
+        "multiple customer-facing meetings per day"
+      ]
+    },
+    {
+      "topic": "Sales rep performance timeline indicators",
+      "details": "Month 1: onboarding, Month 2: expect 10-20 first meetings with 50% second meeting rate, Month 3: proposals expected, Month 4-5: deals should close",
+      "evidence": "In the second month, we would expect them to have 10 first meetings or maybe 20 first meetings and we would expect 50% of those to get to the second meetings",
+      "metrics_mentioned": [
+        "10-20 first meetings in month 2",
+        "50% second meeting conversion rate"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Don't be afraid of sales - it's a learnable skill, not magic",
+      "context": "Overcoming founder reluctance to engage in sales activities",
+      "evidence": "Don't be afraid of sales. There's a lot of people out there who would love to tell you a story that it's magical or like, 'Oh, you've got to be a born seller,' things like that and it's really not",
+      "level": "founder"
+    },
+    {
+      "lesson": "Practice rapid rapport building as a foundational sales skill",
+      "context": "Developing comfort with meeting new people constantly in sales role",
+      "evidence": "Think about people that you interact with in the world who maybe are a little shields up... Think about how quickly you can become friends with them, how you can break that down",
+      "level": "IC"
+    },
+    {
+      "lesson": "Sales mindset requires shift from deep work to constant context switching",
+      "context": "Transitioning from product/engineering roles to customer-facing roles",
+      "evidence": "Salespeople have manager schedules, interestingly enough, where what you're doing is you're constantly contact switching, an ideal salesperson's calendar... is 2, 3, 4, maybe 5 customer-facing meetings a day",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Stage-gated sales team scaling",
+      "description": "Must progress through stages: founder sells → hire 2-3 early AEs → prove they can succeed → hire sales manager → scale to larger team",
+      "evidence": "If you jump stages, you're hosed... if you get those 2 successful, now you've earned the right to go to 4, 8, et cetera",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Early-stage seller profile over experienced VP",
+      "description": "Hire early-stage, scrappy sellers from successful companies rather than senior sales leaders who are removed from actual selling",
+      "evidence": "The great folks to look at are the deputies or those early-stage sellers... early-stage selling takes early-stage sellers or people who have been there",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "In-person sales team for early stage",
+      "description": "Remote work significantly hampers junior salesperson development due to slower feedback loops and reduced learning",
+      "evidence": "It's primarily bad for junior salespeople... having someone being able to sit side-by-side with your sellers, it's hard to beat",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Sales motion as continuously updated software",
+      "description": "Treat your sales process like code that gets constantly improved with each customer interaction",
+      "evidence": "The way to think of a sales motion... One helpful way to think about it is kind of like software and what you want to be doing is constantly updating it"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "100% of B2B companies eventually need sales teams, even those starting with PLG",
+    "VPs of sales are often fired because founders skip the founder-led sales stage",
+    "Remote work is particularly harmful for junior salespeople learning",
+    "57% of sales candidates won't complete a simple written screening exercise",
+    "Never hire just one salesperson - always hire 2-3 to start"
+  ],
+  "actionable_takeaways": [
+    "Practice striking up conversations with strangers to build rapid rapport skills",
+    "Create a repeatable sales motion before hiring any salespeople",
+    "Track leading indicators like meeting progressions, not just closed deals",
+    "Use written screens to filter serious sales candidates",
+    "Aim for 15-25% win rate from first meetings before scaling sales team",
+    "Always hire 2-3 salespeople initially, never just one",
+    "Create detailed documentation of your sales process before handing off to others",
+    "Focus on getting 7 out of 10 first meetings to second meetings",
+    "Look for early-stage sellers from successful companies, not senior VPs"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Founding Sales book",
+      "context": "Pete's comprehensive guide to founder-led sales, available free online at foundingsales.com"
+    },
+    {
+      "title": "The Goal by Eli Goldratt",
+      "context": "Systems thinking and process engineering book written as a novel, applicable to sales organizations as revenue factories"
+    },
+    {
+      "title": "The Score Takes Care of Itself by Bill Walsh",
+      "context": "Focus on leading indicators and high-quality actions rather than outcomes - if you do the process right, results follow"
+    },
+    {
+      "title": "Founder-led Selling presentation",
+      "context": "Available online, covers B2B maturity stages that must be completed in order"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__pete-kazanjy",
+    "input_tokens": 17042,
+    "output_tokens": 2779,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

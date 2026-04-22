@@ -1,0 +1,74 @@
+{
+  "episode_title": "Taking the week off",
+  "episode_date": "2023-04-04",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "newsletter publishing",
+      "solopreneurship"
+    ],
+    "background": "Product management expert who built a successful newsletter business and previously worked at Airbnb on growth"
+  },
+  "core_topics": [
+    "personal time off",
+    "work-life balance",
+    "solopreneur challenges",
+    "guest content strategy"
+  ],
+  "frameworks_and_mental_models": [],
+  "product_strategy_insights": [],
+  "growth_and_metrics": [
+    {
+      "topic": "guest post strategy for content creators",
+      "details": "Using guest posts as a way to maintain content quality during personal breaks, with guest posts being among the most popular content",
+      "evidence": "Many of my most popular posts were guest posts, and I've never put out a public call for submissions.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "solopreneurs lack traditional employment benefits like parental leave",
+      "context": "planning for paternity leave as a solo newsletter creator",
+      "evidence": "since I don't get parental leave (a downside of solopreneur life)",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "guest content as operational resilience",
+      "description": "building a system of guest contributors to maintain content flow during founder unavailability",
+      "evidence": "I'm putting out a call for guest posts... No prior writing experience required, but the bar is high.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "maintaining high content standards even when accepting submissions from writers with no prior experience"
+  ],
+  "actionable_takeaways": [
+    "create a formal PTO policy even as a solopreneur",
+    "build a pipeline of guest contributors before you need them",
+    "maintain content archives that readers can access during breaks",
+    "plan for major life events by developing operational backup systems"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The best of Lenny's newsletter collection",
+      "context": "recommended by Lenny as reading material during his time off"
+    },
+    {
+      "title": "Most viewed posts archive",
+      "context": "recommended by Lenny as alternative content during his break"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__taking-the-week-off",
+    "input_tokens": 1517,
+    "output_tokens": 686,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

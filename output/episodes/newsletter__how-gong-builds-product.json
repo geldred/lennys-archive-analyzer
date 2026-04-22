@@ -1,0 +1,190 @@
+{
+  "episode_title": "How Gong builds product",
+  "episode_date": "2024-01-23",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Eilon Reshef",
+    "role": "Co-founder and Chief Product Officer at Gong",
+    "expertise_areas": [
+      "product management",
+      "B2B SaaS",
+      "conversation intelligence",
+      "product organization",
+      "AI/ML products"
+    ],
+    "background": "Co-founder and CPO of Gong, one of the fastest SaaS companies to reach $100M ARR. Previously experienced in building product teams and scaling B2B products. Led Gong's product organization from founding through hypergrowth."
+  },
+  "core_topics": [
+    "Product team organization and autonomy",
+    "Planning processes and frameworks",
+    "Customer-centric product development",
+    "Hiring and interviewing practices",
+    "Product management tooling and processes",
+    "Cross-functional collaboration",
+    "New product development strategy"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "W-Framework for Annual Planning",
+      "description": "A planning process that starts top-down with company priorities, goes bottom-up with team capacity planning, then back up with detailed plans. Creates decreasing certainty over time horizons.",
+      "application": "Used for annual planning with good certainty for upcoming quarter, lower certainty for following quarter, and rough sketch for second half of year",
+      "evidence": "The annual process works along a 'W' shape... It starts at the top, with the Gong management team setting up top company priorities—usually three or four. Based on these priorities, product and engineering determine the capacity for the different products and product areas.",
+      "source_attribution": "Referenced from Lenny's previous framework recommendation"
+    },
+    {
+      "name": "M-Framework for Quarterly Planning",
+      "description": "A trimmed-down quarterly version of annual planning that often starts from product pods when there's no new top-down guidance",
+      "application": "Creates substantial quarterly documents (20+ pages) detailing plans and expected deliverables for the quarter",
+      "evidence": "Each quarter, we run a trimmed-down version of this process. Oftentimes, there isn't new top-down guidance, so the process looks more like an 'M,' starting from the product pods.",
+      "source_attribution": "Eilon Reshef / Gong"
+    },
+    {
+      "name": "Problem Area Organization",
+      "description": "Teams organized around problem areas or 'jobs to be done' rather than features or technical specializations",
+      "application": "Each pod focuses on a problem area (e.g., 'sales forecasting') aligned with persona jobs or business processes",
+      "evidence": "Each pod is focused on a problem area (for example, 'sales forecasting'), which roughly aligns with a set of 'jobs' that are carried out either by a given persona (e.g. a sales coach) or by multiple people doing a business process",
+      "source_attribution": "Eilon Reshef / Gong"
+    },
+    {
+      "name": "Slice Strategy for New Products",
+      "description": "Developing new products in progressive 'slices' with extended limited availability periods rather than rushing to general availability",
+      "application": "Features stay in limited availability for months until they provide expected impact, allowing hundreds of customers to get value while product iterates",
+      "evidence": "Once we identify a feature as worthy... we develop a first 'slice,' and make it available in what we call 'limited availability.'... We continue to iterate and may leave a feature in limited availability for months, until we feel it provides the expected impact.",
+      "source_attribution": "Eilon Reshef / Gong"
+    },
+    {
+      "name": "Almost-Real-Life Assignment Principle",
+      "description": "Interview process using ambiguous, real customer problems without right/wrong answers to simulate actual work conditions",
+      "application": "Candidates receive real customer pain points and conversations, spend ~10 hours preparing, then discuss their approach with a panel as if it were an internal brainstorm",
+      "evidence": "Conceptually, the idea is to give the candidate an assignment that, as much as possible, reflects their real-life work. This means that the assignment would by nature be ambiguous (like our day-to-day life) and it would not have a right or wrong answer.",
+      "source_attribution": "Eilon Reshef / Gong"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Extreme team autonomy leads to higher quality output and better team morale, but requires careful balance with top-down alignment",
+      "reasoning": "Autonomous teams can move faster without waiting for approvals and can pre-launch features and iterate. However, this creates challenges in avoiding duplicate work and ensuring consistency. The trade-off is managed through quarterly cross-product alignment meetings.",
+      "context": "Scaling product organizations where speed and quality matter more than perfect coordination",
+      "evidence": "We are relatively extreme in letting the teams autonomously drive their own agendas... This, however, is a two-edged sword. It lets the teams run much faster: a pod may pre-launch a feature, get feedback, and iterate without waiting for approvals.",
+      "applicability": "B2B SaaS companies with mature product teams and strong customer feedback loops"
+    },
+    {
+      "insight": "Engineers should own bug prioritization rather than PMs, as they have sufficient business context and most bugs take less time to fix than to prioritize",
+      "reasoning": "Engineers understand technical trade-offs better and can make faster decisions. The assumption is that fixing is faster than the overhead of PM prioritization. Only disproportionately large bugs get escalated to joint PM-engineering decisions.",
+      "context": "Product organizations looking to optimize PM time and reduce process overhead",
+      "evidence": "We've taken a pretty aggressive approach (some may say controversial) and decided that bugs would be handled by engineering, versus product. Our assumption is that engineers have enough business context to assess the severity and priority of each bug.",
+      "applicability": "Companies with experienced engineering teams and strong technical culture"
+    },
+    {
+      "insight": "Professional reporting chains (designers to design leaders, analysts to analytics leaders) create healthier tension and better career development than cross-functional reporting",
+      "reasoning": "People prefer reporting to someone who understands their profession and career path. The tension between PMs (focused on delivery) and other functions (focused on quality) is healthy and should be preserved rather than eliminated through reporting structure.",
+      "context": "Organizing product organizations with multiple disciplines",
+      "evidence": "I strongly believe that most knowledge professionals prefer reporting to someone with the same career path... I also believe that the tension between product managers and other functions is a healthy one.",
+      "applicability": "Mid to large-sized product organizations with specialized roles"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Layered metrics approach for new product launches",
+      "details": "Start with stability metrics (like connect rates for web dialer), progress to outcome metrics (meetings booked per seller), then operational metrics (time to customer launch), finally business metrics (attach rates, ARPU)",
+      "evidence": "For example, when we recently launched our sales engagement product, we initially looked at metrics such as connect rates for our web dialer (a stability metric). As we became convinced that the product is stable, we focused our attention more on outcome metrics.",
+      "metrics_mentioned": [
+        "connect rates",
+        "meetings booked per seller",
+        "time to customer launch",
+        "attach rates",
+        "ARPU"
+      ]
+    },
+    {
+      "topic": "Design partner feedback loops",
+      "details": "Every feature is developed with design partners who see their actual data in context, particularly important for AI/data products where mocks aren't sufficient",
+      "evidence": "Literally every feature we develop is being designed with a set of design partners—companies and users—with whom we jointly develop the feature. This is particularly important in our domain, which is built on data AI.",
+      "metrics_mentioned": [
+        "hundreds of customers in limited availability"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Hiring should simulate real work conditions as closely as possible, focusing on thought process and collaboration over 'correct' answers",
+      "context": "Building a customer-centric product team that can handle ambiguous, real-world problems",
+      "evidence": "We've hired candidates who we felt had a pretty poor solution but who we felt were going through the right steps but making inaccurate assumptions. And vice versa—people who came up with great product solutions but who we weren't certain could replicate it consistently",
+      "level": "manager"
+    },
+    {
+      "lesson": "Balance candidate evaluation with candidate experience - the interview process should help candidates understand if the company is a good fit for them too",
+      "context": "Creating hiring processes that serve both company and candidate needs",
+      "evidence": "The assignment and the process around it are meant (almost) as much to let the candidate experience what it is to work at Gong as for us to experience how the candidate works.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Customer-centric development with design partners",
+      "description": "Every feature is developed collaboratively with customer design partners who provide real data context and weekly feedback throughout the development process",
+      "evidence": "Rather than spec out a product, we reached out to half a dozen design partners who had this need. Over the course of a few months, we gave them access to early versions of the software in an embarrassing state",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Pod-based autonomous teams organized around outcomes",
+      "description": "Multi-skilled teams (PM, designer, engineers) own problem areas end-to-end rather than being organized by technical specialization or features",
+      "evidence": "we've continued to build autonomous multi-skill teams (pods) around product areas—what is now known as 'empowered product teams.' Each pod is focused on a problem area",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Quarterly cross-functional alignment without rigid frameworks",
+      "description": "Regular cross-product coordination meetings to identify overlaps and platform needs without heavy process overhead like OKRs",
+      "evidence": "We operationalize this via a quarterly meeting of all the product group leaders, in which each group leader highlights the areas that either require platform-wide support or areas that are applicable to additional teams.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Writing as part of UX discipline",
+      "description": "Product writing is organizationally placed within the UX team due to strong connection between writing and user experience",
+      "evidence": "We decided to put the writing function within the UX team. We felt that there was a strong connection between writing and the product's UX. At the end of the day, it's all about ensuring that end users understand what they need to do on a page"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Engineers, not PMs, should own bug prioritization and fixing",
+    "OKRs create more overhead than value and should be avoided on product teams",
+    "Scrum methodology drives artificial urgency rather than customer value and inhibits trade-offs",
+    "Product teams should have extreme autonomy even if it limits leadership visibility into timelines and content",
+    "Extended 'limited availability' periods (months) are preferable to rushing features to general availability"
+  ],
+  "actionable_takeaways": [
+    "Implement a 'W-framework' annual planning process starting with company priorities, then capacity planning, then detailed feature planning",
+    "Organize product teams around problem areas or 'jobs to be done' rather than features or technical specializations",
+    "Let engineers prioritize and fix their own bugs, only escalating disproportionately large issues to PMs",
+    "Create 'almost-real-life' interview assignments using actual customer problems and 10-hour preparation time",
+    "Develop every new feature with design partners using real customer data throughout the process",
+    "Use quarterly cross-functional meetings to identify overlaps and coordinate platform needs across teams",
+    "Implement professional reporting chains where specialists report to leaders in their same discipline",
+    "Create substantial quarterly planning documents (20+ pages) to communicate detailed plans across the organization"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Productboard",
+      "context": "Used by Gong's product team to collect and organize inbound customer requests from multiple channels"
+    },
+    {
+      "title": "Airtable",
+      "context": "Used heavily to organize high-level feature release plans and track full feature lifecycle from planning to launch"
+    },
+    {
+      "title": "Jira",
+      "context": "Used by engineering team for development lifecycle and bug tracking, though product team doesn't 'live' in it"
+    },
+    {
+      "title": "Lenny's W-framework for planning",
+      "context": "Referenced as the inspiration for Gong's annual planning process structure"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-gong-builds-product",
+    "input_tokens": 7544,
+    "output_tokens": 3146,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

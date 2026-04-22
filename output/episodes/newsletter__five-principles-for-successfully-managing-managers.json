@@ -1,0 +1,142 @@
+{
+  "episode_title": "Five principles for successfully managing managers",
+  "episode_date": "2025-05-20",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Saumil Mehta",
+    "role": "Former CPO and Head of Business at Square",
+    "expertise_areas": [
+      "product management",
+      "organizational scaling",
+      "general management",
+      "team leadership"
+    ],
+    "background": "Led Product Management, Marketing, and Partnerships at Square for 9 years, helping scale from pre-IPO to $3.6B annual gross profit. Former startup founder of LocBox (acquired by Square). Held various GM roles with full P&L responsibility including flagship Point of Sale business."
+  },
+  "core_topics": [
+    "Managing managers (skip leadership)",
+    "Organizational scaling",
+    "Management delegation and review",
+    "Team structure and hierarchy",
+    "Leadership development",
+    "Task-relevant maturity framework",
+    "Avoiding management pitfalls"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "API Endpoint Experiment",
+      "description": "A thought experiment where skip leads imagine having zero access to ICs and can only work through their direct-report managers to make decisions",
+      "application": "Forces new skip leads to develop skills for working through abstraction layers and relying on managers rather than going directly to ICs",
+      "evidence": "If I had zero access to any IC in my organization and could only push or pull information from my managers to make decisions, how would I go about being effective?",
+      "source_attribution": "Saumil Mehta"
+    },
+    {
+      "name": "Task-Relevant Maturity (TRM)",
+      "description": "A framework for matching projects with managers based on the specific requirements of each situation and the skills/experience of available managers",
+      "application": "Skip leads evaluate project characteristics (scope, risk, ambiguity) against manager capabilities to optimize delegation decisions",
+      "evidence": "Task-relevant maturity asks skip leads to evaluate the particulars of each project or situation—its scope, size, risk, duration, ambiguity, and so on—and then consider which manager is best suited based on their skills and experience",
+      "source_attribution": "Andy Grove (High Output Management)"
+    },
+    {
+      "name": "Impact vs Uncertainty Review Matrix",
+      "description": "A 2x2 matrix for determining review cadence after delegation based on project impact and uncertainty levels",
+      "application": "High impact + high uncertainty = frequent review; low impact + low uncertainty = minimal review; allows skip leads to allocate attention appropriately",
+      "evidence": "By clearly articulating the uncertainty of a project and the project's impact, skips can easily adapt their own review cadence after they initially delegate the project to a line manager",
+      "source_attribution": "Saumil Mehta"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "All manager challenges trace back to the skip lead (manager's manager)",
+      "reasoning": "The skip lead hires the manager, reviews their performance, and coaches them. If there are manager problems, it's because the skip lead failed in one of these responsibilities.",
+      "context": "Organizations struggling with middle management effectiveness and IC satisfaction",
+      "evidence": "I believe strongly that all manager challenges are either directly or indirectly about the skip lead. After all, the skip lead hires the manager. They review the manager's performance. They coach them—or fail to.",
+      "applicability": "Organizations with multiple management layers, particularly scaling tech companies"
+    },
+    {
+      "insight": "Managing managers requires fundamentally different skills than managing ICs",
+      "reasoning": "Working through abstraction layers, losing direct access to ground-truth information, and navigating manager-to-manager dynamics creates entirely new challenges",
+      "context": "Leaders promoted from line manager to manager of managers",
+      "evidence": "It's a very different responsibility set, because instead of directly working with ICs, who have all the context since they are doing the work themselves, the role requires working through an abstraction layer—the line manager",
+      "applicability": "Any organization promoting line managers to skip-level roles"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Organizational scaling metrics",
+      "details": "Square scaled from pre-IPO startup to $3.6 billion in annual gross profit under leadership spanning 800+ colleagues and 100+ managers",
+      "evidence": "he helped Square scale from a late-stage pre-IPO startup to $3.6 billion in annual gross profit, expand globally, and build out a full suite of products",
+      "metrics_mentioned": [
+        "$3.6 billion annual gross profit",
+        "800+ colleagues",
+        "100+ managers"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Personal sign-off on skip-level promotions ensures proper role transition",
+      "context": "Recognition that the line manager to skip lead transition is severely under-recognized organizationally",
+      "evidence": "I was so clear about the under-recognized nature of this problem that for years I insisted on personally signing off on each case of a line manager becoming a manager to other managers",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "Never undermine direct reports when talking to skip reports",
+      "context": "Skip leads naturally want to solve problems directly when talking to ICs, but this disempowers their managers",
+      "evidence": "off-the-cuff solutions and strong opinions actually undermine your direct-report managers in the management chain and disempower them in front of their own team",
+      "level": "manager"
+    },
+    {
+      "lesson": "Never cover for underperforming direct reports",
+      "context": "Natural instinct to protect struggling managers by doing their work, but this prevents necessary performance management",
+      "evidence": "the natural inclination is to quietly solve the issue themselves, pull double duty by taking on part of the line manager's job, and then provide cover for the direct-report manager's performance",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Skip-level regular communication",
+      "description": "Maintaining regular one-on-ones with skip reports and open office hours for organizational transparency and feedback",
+      "evidence": "At Square, I had recurring one-on-ones with dozens of skip reports, weekly office hours available for anyone in the 800-person org, and lots of ad hoc conversations",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Delegation with retained accountability",
+      "description": "Delegating projects while maintaining review responsibility and adjusting involvement based on project characteristics",
+      "evidence": "delegation does not mean abdicating responsibility. It is still the skip leader's job to ensure that they deeply review work on an ongoing basis—and micromanage when necessary",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "The learning curve from line manager to manager of managers is as steep or steeper than IC to manager transition",
+    "All manager problems are actually skip lead problems in disguise",
+    "Founder mode done well requires empowering the management chain, not bypassing it",
+    "New skip leads should imagine having zero access to ICs to develop proper management skills"
+  ],
+  "actionable_takeaways": [
+    "Conduct the API endpoint thought experiment: imagine you can only work through your managers, never directly with ICs",
+    "Set up regular one-on-ones with skip reports but never give direction without involving their direct manager",
+    "Use the impact vs uncertainty matrix to determine how closely to review delegated work",
+    "When delegating, match project characteristics with manager capabilities using task-relevant maturity",
+    "Report underperforming managers up the chain rather than covering for them",
+    "Personally sign off on line manager to skip lead promotions in your organization",
+    "Ask 'Who's the skip?' when someone complains about their manager"
+  ],
+  "recommended_resources": [
+    {
+      "title": "High Output Management by Andy Grove",
+      "context": "Referenced by Saumil as the source of the task-relevant maturity framework for delegation decisions"
+    },
+    {
+      "title": "Jeff Weiner's LinkedIn essay on casual feedback consequences",
+      "context": "Cited as explanation for why skip leads must be careful about undermining their direct reports when giving feedback"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__five-principles-for-successfully-managing-managers",
+    "input_tokens": 5786,
+    "output_tokens": 2037,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

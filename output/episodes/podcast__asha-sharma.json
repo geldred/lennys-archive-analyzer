@@ -1,0 +1,116 @@
+{
+  "episode_title": "How 80,000 companies build with AI: products as organisms, the death of org charts, and why agents will outnumber employees by 2026",
+  "episode_date": "2025-08-28",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Asha Sharma",
+    "role": "Chief Vice President of AI Platform at Microsoft",
+    "expertise_areas": [
+      "AI platform development",
+      "product strategy",
+      "organizational transformation",
+      "agent architectures",
+      "responsible AI"
+    ],
+    "background": "CVP of Product for Microsoft's AI platform overseeing AI infrastructure, foundation models and agent tool chains. Previously COO at Instacart and VP Product at Meta running Messenger and Instagram Direct. Board member at Home Depot and Coupang."
+  },
+  "core_topics": [
+    "AI platform development at scale",
+    "Products as organisms vs artifacts",
+    "Agentic society and organizational transformation",
+    "AI product planning and roadmapping",
+    "Enterprise AI adoption patterns"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Products as Organisms Framework",
+      "description": "A mental model for understanding AI-powered products as living systems that continuously learn and adapt rather than static artifacts",
+      "application": "Design products that get better through user interactions and feedback loops, treating them as evolving entities rather than fixed deliverables",
+      "evidence": "All of a sudden, these are these living organisms that just get better with the more interactions that happen. I think this is the new IP of every single company products that think and live and learn.",
+      "source_attribution": "Asha Sharma"
+    },
+    {
+      "name": "AI Development Seasons Framework",
+      "description": "A framework for understanding AI development in distinct phases or 'seasons' rather than linear progression",
+      "application": "Plan AI product roadmaps by identifying which 'season' you're in and what capabilities define that phase",
+      "evidence": "We think about it as what season are we in? Season one might've been prototyping of AI and then it was all around models and reasoning models, and now it's the advent of agents.",
+      "source_attribution": "Asha Sharma"
+    },
+    {
+      "name": "Org Chart to Work Chart Transformation",
+      "description": "A framework predicting how organizational structures will flatten as agents take on more work, transforming traditional hierarchies into work-flow based structures",
+      "application": "Redesign organizational structures to be more horizontal and task-focused rather than hierarchical as AI agents handle more operational work",
+      "evidence": "When all of that happens, the org chart starts to become the work chart. You just don't need as many layers.",
+      "source_attribution": "Asha Sharma"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The marginal cost of good output is approaching zero with AI, creating exponential demand for productivity",
+      "reasoning": "As AI makes high-quality output nearly free to produce, demand will scale exponentially, requiring agents to meet this demand rather than traditional scaling methods",
+      "context": "The fundamental economics of knowledge work and content creation are shifting with AI capabilities",
+      "evidence": "We're approaching this world in which the marginal cost of the good output is approaching zero. We're going to see exponential demand for productivity and outputs. The way that you scale to that is with agents.",
+      "applicability": "Any company producing digital outputs, content, or knowledge work products"
+    },
+    {
+      "insight": "Model tuning becomes critical as AI models become more effective",
+      "reasoning": "Generic models need customization for specific outcomes, making post-training optimization a key competitive advantage",
+      "context": "As foundation models reach high baseline performance, differentiation comes from customization",
+      "evidence": "Because these models are so effective at this point, you want to start to tune them to certain types of outcomes.",
+      "applicability": "Companies building AI-powered products that need domain-specific performance"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Scale of enterprise AI adoption at Microsoft",
+      "details": "Microsoft serves 80,000 companies building with AI through their platform",
+      "evidence": "How 80,000 companies build with AI",
+      "metrics_mentioned": [
+        "80,000 companies"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Learning from Satya Nadella's leadership approach",
+      "context": "Working closely with Microsoft's CEO on AI strategy and platform development",
+      "evidence": "her single biggest leadership lesson that she learned from Satya who she works closely with",
+      "level": "VP/executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Flattening organizational structures through agent integration",
+      "description": "Traditional hierarchical org charts are transforming into work-flow based structures as AI agents handle more operational tasks",
+      "evidence": "the org chart starts to become the work chart. You just don't need as many layers",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Code-native interfaces replacing traditional GUIs",
+      "description": "User interfaces are shifting from graphical to code-based as developers and power users prefer programmatic control",
+      "evidence": "GUIs are being replaced by code native interfaces"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Agents will outnumber employees by 2026",
+    "Post-training is more important than pre-training for AI models",
+    "Traditional org charts are becoming obsolete in favor of work charts",
+    "Products should be viewed as living organisms rather than static artifacts"
+  ],
+  "actionable_takeaways": [
+    "Start designing products as learning systems that improve through user interactions",
+    "Plan AI roadmaps by identifying which 'season' of AI development you're in",
+    "Consider how agents might replace traditional organizational layers in your company",
+    "Focus on model tuning and customization rather than just using generic foundation models",
+    "Prepare for exponential demand scaling through agent-based solutions"
+  ],
+  "recommended_resources": [],
+  "_meta": {
+    "custom_id": "podcast__asha-sharma",
+    "input_tokens": 2126,
+    "output_tokens": 1507,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

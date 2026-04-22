@@ -1,0 +1,200 @@
+{
+  "episode_title": "What world-class GTM looks like in 2026 | Jeanne DeWitt Grosser (Vercel, Stripe, Google)",
+  "episode_date": "2025-11-30",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Jeanne DeWitt Grosser",
+    "role": "COO at Vercel, formerly Chief Product Officer at Stripe",
+    "expertise_areas": [
+      "go-to-market strategy",
+      "sales operations",
+      "product strategy",
+      "revenue operations",
+      "AI-powered sales automation"
+    ],
+    "background": "Built world-class go-to-market teams at multiple unicorns including Stripe (where she built their early sales team from ground up) and now Vercel. Started career at Gmail in 2004, has 20+ years in tech sales and product. Known for building sales orgs that work seamlessly with engineering teams."
+  },
+  "core_topics": [
+    "Go-to-market strategy and operations",
+    "The rise of go-to-market engineers and AI automation",
+    "Building sales teams that work well with product/engineering",
+    "Customer segmentation frameworks",
+    "Product-led growth vs sales-led approaches",
+    "Pricing strategy and sales compensation",
+    "Consultative selling and discovery techniques"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Go-to-Market as Product Framework",
+      "description": "Treating the entire customer buying journey as a product experience, mapping out every touchpoint from awareness to retention and optimizing each interaction",
+      "application": "Map customer journey from first awareness to 5-year retained customer, design unique experiences at each stage rather than transactional interactions",
+      "evidence": "We buy a lot of things because of how we feel about them. The experience that you have of being sold to will increasingly actually differentiate a company and drive buying decisions if products are only different at the merchant.",
+      "source_attribution": "Jeanne DeWitt Grosser"
+    },
+    {
+      "name": "Multi-dimensional Segmentation Matrix",
+      "description": "Segmenting customers across multiple axes (size, growth potential, business model, traffic volume, workload type) to create targeted sales strategies",
+      "application": "Create X-Y axis with company size and growth potential, then layer additional dimensions like business model and traffic volume to inform targeted sales approaches",
+      "evidence": "So think of segmentation as a graph. So X-Access was size, so small, medium, large, y-access was growth potential. And that was important for Stripe because it was a consumption-based business.",
+      "source_attribution": "Jeanne DeWitt Grosser"
+    },
+    {
+      "name": "Risk-Reduction Selling Framework",
+      "description": "Focusing sales messaging on reducing customer risk rather than promoting upside potential, as most buyers are motivated by avoiding pain",
+      "application": "Frame product benefits around avoiding risks like missing revenue targets, competitive disadvantage, or brand damage rather than future possibilities",
+      "evidence": "80% of customers buy to avoid pain or reduce risk as opposed to increased upside, which is a good thing for startup founders to understand.",
+      "source_attribution": "Jeanne DeWitt Grosser"
+    },
+    {
+      "name": "GTM Engineer Workflow Automation",
+      "description": "Breaking down sales workflows into deterministic steps that can be automated by AI agents while keeping humans in the loop for quality control",
+      "application": "Shadow top performers, document their workflows, encode these into AI agents, maintain human oversight initially, then gradually increase automation",
+      "evidence": "We take a go to market engineer and we have them shadow the highest performing individual in that function... we let the agent make a call... It ultimately then does some deep research, pulls in a bunch of information from our databases and crafts a response, but we have a human review all of those.",
+      "source_attribution": "Jeanne DeWitt Grosser"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI has intensified the importance of go-to-market differentiation as product commoditization accelerates",
+      "reasoning": "With AI enabling rapid product development, multiple players can quickly pursue the same market opportunity, making go-to-market execution more strategically critical than pure technical differentiation",
+      "context": "Current AI-driven market where technical barriers to entry are lowering",
+      "evidence": "With AI, it's just intensified because you have 10 players pursuing the same market opportunity and so your ability to actually bring the product to market to differentiate yourself from the competition has become more strategically important than it was previously.",
+      "applicability": "AI-era startups and established companies facing new AI-powered competitors"
+    },
+    {
+      "insight": "Go-to-market should be viewed as any function that touches customers or generates revenue, not just sales and marketing",
+      "reasoning": "Different functions often have overlapping but imperfect strategies (segmentation frameworks, etc.) that need integration for optimal customer experience and business outcomes",
+      "context": "Traditional siloed approach to revenue functions",
+      "evidence": "For me, I think of it as any function that is going to touch a customer or make a dollar... marketing, sales, all of your technical sales roles... customer success, support, partnerships.",
+      "applicability": "Companies of all sizes looking to create integrated customer experiences"
+    },
+    {
+      "insight": "Forward-deployed engineering is becoming essential for consultative AI-era sales",
+      "reasoning": "Customers know they need to change but don't know what to change to, requiring deeper technical collaboration to understand possibilities and implement solutions",
+      "context": "AI transformation where customers are uncertain about implementation",
+      "evidence": "Everyone knows they need to change, but they don't necessarily know exactly what they need to change to... you're seeing a lot more of go-to-market orgs leaning into the art of the possible best practices, helping you actually think things through as if they were a consultant.",
+      "applicability": "B2B companies selling AI/technical solutions to enterprises"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI-powered SDR automation achieving 10x efficiency gains",
+      "details": "Reduced inbound SDR team from 10 people to 1 person using AI agents while maintaining conversion rates and reducing response times",
+      "evidence": "Before we did that move... we had 10 SDRs doing this inbound workflow and now we just have one that is effectively QA-ing the agent. The other nine we deployed on outbound.",
+      "metrics_mentioned": [
+        "10:1 reduction in SDR headcount",
+        "flat lead-to-opportunity conversion rate",
+        "reduced touches needed for conversion",
+        "$1,000 annual cost vs $1M+ in salaries"
+      ]
+    },
+    {
+      "topic": "Sales team time allocation optimization through AI",
+      "details": "Traditional benchmark shows salespeople spend only 30-40% of time with customers; AI agents can flip this to 70% customer-facing time",
+      "evidence": "For the 20 years I've been in sales, it's always been somewhere around 30% to 40%... if we can do an excellent job of translating all of that feedback into signal and then feeding that into the road map, we can be actually an extension of the product management org.",
+      "metrics_mentioned": [
+        "30-40% current customer-facing time",
+        "70% target with AI automation"
+      ]
+    },
+    {
+      "topic": "Pricing strategy impact on PLG growth",
+      "details": "Unbundling enterprise features into self-serve options drove significant PLG funnel growth by better aligning price with customer segments",
+      "evidence": "About half of the folks on the enterprise skew were startups... So we kicked a lot of that stuff out of the enterprise skew and made it so you could buy it self-serve online and what do you know, people are.",
+      "metrics_mentioned": [
+        "50% of enterprise customers were actually startups before pricing change"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Build sales teams with deep product knowledge to gain engineering credibility",
+      "context": "Creating sales orgs that work well with technical teams",
+      "evidence": "The litmus test I have always given my sales team is if you are an account executive in my org and I put you in front of 10 engineers at our company, it should take them 10 minutes to figure out you aren't a product manager.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Sales teams should function as R&D extensions, not just revenue drivers",
+      "context": "Maximizing the value of customer-facing teams beyond just closing deals",
+      "evidence": "I also believe that the best go-to-market orgs on the planet are equal parts revenue driving and R&D and D... if I have a 20-person sales team, think of the number of customers that we talk to in a week.",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "Hire diverse sales profiles including consultants and bankers, not just traditional salespeople",
+      "context": "Building more analytical and consultative sales capabilities",
+      "evidence": "I have always valued just sort of a diversified portfolio... consulting or banking background. Those folks are really good at more quantitative and analytical aspects of sales.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Stay connected to customers even after hiring first salesperson",
+      "context": "Founders transitioning from founder-led sales",
+      "evidence": "You want to enable the person who comes in... but also don't handle them over entirely. You want to stay connected to the customer because you still have a fair amount of R&D to do.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Early Revenue Operations Investment",
+      "description": "Bringing in analytical/ops capabilities earlier than typical to establish data-driven processes and insights into what's working",
+      "evidence": "I forever have given founders the advice that you often want to bring in revenue operations, which is basically the analytical arm of sales earlier than you think because having data, having process is actually what gives you insights.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "GTM Engineer as Founding Team Member",
+      "description": "Including technical talent specifically focused on automating and optimizing go-to-market processes from early stages",
+      "evidence": "I would argue just like it's a good idea to have that sooner than later, increasingly it'll probably be a good idea to have GTM engine and be looking to bring agents to bear on your process at the outset.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Build vs Buy for AI Tools",
+      "description": "Internal agent development often provides better ROI than procurement of multiple specialized tools due to context specificity",
+      "evidence": "I think there's real value in experimenting with your own internal agent development... you may find that it's meaningfully easier than you think and you get returns pretty quickly.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Value-adding touchpoints regardless of purchase outcome",
+      "description": "Design every customer interaction to provide value even if they don't buy, as they may return in future cycles",
+      "evidence": "Another principle... was just the idea of adding value at any touch point regardless of whether or not that customer bought. Because even if customers don't buy, you often find that if you miss them on that buying cycle, three or four years later when they're in another buying cycle, they do come back.",
+      "source_attribution": "Jeanne DeWitt Grosser"
+    },
+    {
+      "principle": "Collaborative discovery over transactional questioning",
+      "description": "Structure initial sales interactions as collaborative working sessions (like whiteboarding) rather than traditional discovery calls",
+      "evidence": "What we started to do at Stripe was that first session was a whiteboarding session, and we would actually get together and have you draw your architecture... the customer also learned a lot themselves because in many cases they'd never drawn their architecture diagram.",
+      "source_attribution": "Jeanne DeWitt Grosser"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Most companies should start with around $1M ARR before hiring their first dedicated salesperson, not earlier",
+    "PLG has a natural ceiling - companies will eventually need sales teams regardless of initial go-to-market approach",
+    "Sales compensation plans can make organizations less flexible and should be designed with more adaptability in mind",
+    "The best GTM engineers come from sales backgrounds, not engineering backgrounds",
+    "Traditional sales specialization (17+ different GTM roles) will collapse back into fewer, more integrated roles"
+  ],
+  "actionable_takeaways": [
+    "Shadow your top-performing salespeople to document their workflows before building AI automation",
+    "Implement a segmentation framework using company size and growth potential as primary axes, then layer additional relevant dimensions",
+    "Create unique insights about customer performance (benchmarking, best practices) to share during sales conversations",
+    "Train salespeople to ask follow-up questions about questions before immediately jumping to solutions",
+    "Invest in revenue operations earlier than you think - around 10 people is a good milestone",
+    "Use tools like Gong with AI agents to analyze lost deals and identify real reasons for losses vs. stated reasons",
+    "Design first sales calls as collaborative working sessions rather than traditional discovery",
+    "Hire diverse sales profiles including consultants and bankers alongside traditional salespeople",
+    "Create content like implementation guides and blueprints, not just documentation",
+    "Run weekly go-to-market 'sprints' to fix bugs in your sales process based on customer interaction analysis"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Gong (conversation intelligence platform)",
+      "context": "Recommended by Jeanne for running AI agents against sales transcripts to analyze lost opportunities and optimize ongoing deals in real-time"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__jeanne-grosser",
+    "input_tokens": 21622,
+    "output_tokens": 3350,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

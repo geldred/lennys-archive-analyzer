@@ -1,0 +1,108 @@
+{
+  "episode_title": "Lenny's holiday gift guide",
+  "episode_date": "2021-11-25",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "productivity",
+      "content curation"
+    ],
+    "background": "Former Airbnb growth PM turned newsletter author and product advisor, known for curating high-quality product and business content"
+  },
+  "core_topics": [
+    "productivity tools and apps",
+    "travel gear and services",
+    "book recommendations",
+    "home products",
+    "writing tools",
+    "charitable giving",
+    "product curation"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Personal Product Curation",
+      "description": "Curating and recommending products based on personal use and genuine love for the products rather than affiliate marketing",
+      "application": "Building trust with audience by only recommending products you actually use and believe in",
+      "evidence": "Below I've curated 50+ products that I absolutely love, which would also make great gifts",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Transparency about business relationships builds trust with audience",
+      "reasoning": "By clearly marking when he has investment or advisory relationships with companies, Lenny maintains credibility while still recommending products he genuinely uses",
+      "context": "Product recommendation and content monetization",
+      "evidence": "*If you see an asterisk, I'm an investor or advisor to the company. Mostly because I find a way to invest in the products I love most.*",
+      "applicability": "Content creators, newsletter authors, product influencers"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Charitable giving as brand building",
+      "details": "Monthly donations of job board revenue to nonprofits helping underrepresented groups, shared publicly",
+      "evidence": "Each month I've been donating a portion of my job board's revenue to a nonprofit that helps underrepresented groups learn tech skills",
+      "metrics_mentioned": [
+        "monthly percentage of revenue"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Invest in products you personally love and use",
+      "context": "Building a portfolio of investments based on personal product usage",
+      "evidence": "Mostly because I find a way to invest in the products I love most",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [
+    {
+      "principle": "Quality curation over quantity",
+      "description": "Focusing on genuinely useful products with personal testing rather than comprehensive coverage",
+      "evidence": "Below I've curated 50+ products that I absolutely love"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Investing in products you personally use as a strategy for building an investment portfolio"
+  ],
+  "actionable_takeaways": [
+    "Use Centered app with flow-inducing music for better focus and productivity",
+    "Try Taika Matcha Latte or Magic Mind as alternatives to coffee for sustained focus",
+    "Use Mailman Gmail plugin to batch emails and reduce distraction",
+    "Consider donating to nonprofits that help underrepresented groups learn tech skills",
+    "Be transparent about business relationships when making product recommendations",
+    "Invest in or advise companies whose products you genuinely love and use"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Centered",
+      "context": "Lenny's most-used productivity app combining task management with focus-inducing features"
+    },
+    {
+      "title": "The Cold Start Problem by Andrew Chen",
+      "context": "Recommended as an instant classic for founders and growth teams"
+    },
+    {
+      "title": "A Short History of Nearly Everything by Bill Bryson",
+      "context": "Lenny's current obsession for learning about the world"
+    },
+    {
+      "title": "On Writing Well by William Zinsser",
+      "context": "The book that taught Lenny the most about writing well"
+    },
+    {
+      "title": "BlackGirlsCode",
+      "context": "One of Lenny's favorite charities for building pathways for young women of color in tech"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__lennys-holiday-gift-guide",
+    "input_tokens": 5231,
+    "output_tokens": 1126,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

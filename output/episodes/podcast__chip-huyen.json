@@ -1,0 +1,174 @@
+{
+  "episode_title": "AI Engineering 101 with Chip Huyen (Nvidia, Stanford, Netflix)",
+  "episode_date": "2025-10-23",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Chip Huyen",
+    "role": "Author and AI Engineering expert, formerly at NVIDIA, Netflix, Stanford",
+    "expertise_areas": [
+      "AI Engineering",
+      "Machine Learning",
+      "AI Product Development",
+      "Technical Writing"
+    ],
+    "background": "Core developer on NVIDIA's NeMo platform, AI researcher at Netflix, taught ML at Stanford, two-time founder, author of bestselling AI books including 'AI Engineering'. Works with enterprises on AI strategies and gets visibility into what's actually happening across different companies."
+  },
+  "core_topics": [
+    "AI product development fundamentals",
+    "Pre-training vs post-training and fine-tuning",
+    "RAG (Retrieval-Augmented Generation)",
+    "Reinforcement learning and RLHF",
+    "Evals and measurement in AI products",
+    "AI productivity in engineering teams",
+    "Company AI adoption patterns"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "AI Product Development Reality Check Framework",
+      "description": "A framework contrasting what people think improves AI apps versus what actually improves them",
+      "application": "Instead of focusing on latest AI news, newest frameworks, or constantly evaluating models, focus on talking to users, building reliable platforms, preparing better data, optimizing workflows, and writing better prompts",
+      "evidence": "What people think will improve AI apps: staying up to date with the latest AI news, adopting the newest agentic framework... What actually improves AI apps: talking to users, building more reliable platforms, preparing better data",
+      "source_attribution": "Chip Huyen"
+    },
+    {
+      "name": "Test Time Compute Strategy",
+      "description": "Allocating more compute resources during inference rather than just pre-training to improve model performance",
+      "application": "Generate multiple answers and pick the best one, or spend more compute on reasoning tokens to think longer before providing final answers",
+      "evidence": "spending more compute on inference... generate four different answers and say okay, whichever is the best according to some standard or okay, I have four answers and then maybe three of them say 42 and one of them says 20",
+      "source_attribution": "Chip Huyen"
+    },
+    {
+      "name": "Productivity Measurement by Management Level",
+      "description": "Different management levels have different perspectives on AI productivity tools based on their scope and metrics",
+      "application": "When evaluating AI tools, ask managers if they'd prefer expensive AI subscriptions or extra headcount - managers choose headcount, VPs choose AI tools due to different business metrics they optimize for",
+      "evidence": "almost every one, the managers will say head count. But if you ask VP level or someone who manage a lot of teams, they would say, 'Want AI assistant.'",
+      "source_attribution": "Chip Huyen"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Data preparation is more important than vector database choice for RAG performance",
+      "reasoning": "The quality of how data is chunked, contextualized, and prepared for retrieval has a much bigger impact on answer quality than the specific database technology used",
+      "context": "Companies building RAG solutions often agonize over technical choices but miss the bigger impact areas",
+      "evidence": "in a lot of the companies that I have seen, that's the biggest performance, in their RAG solutions coming from better data preparations, not agonizing over what vector databases to use",
+      "applicability": "Any company building RAG-based AI products"
+    },
+    {
+      "insight": "Good enough with vibes can beat perfect with metrics for non-core features",
+      "reasoning": "When executives weigh the effort of building comprehensive evals against launching new features, the new features often provide more business value than incremental improvements",
+      "context": "The debate around whether AI products need extensive evaluation systems",
+      "evidence": "maybe two engineers... And the engineer would be like, 'Oh, maybe you can improve it from 80% to 82%, 85%.' And it was like, 'Okay, but that two engineers and we going to launch a new feature, then it could give me so much more improvement.'",
+      "applicability": "AI products where the feature is not a core competitive advantage"
+    },
+    {
+      "insight": "Pre-training models are becoming commoditized while post-training creates differentiation",
+      "reasoning": "Everyone has access to similar pre-training data from the internet, but post-training (fine-tuning, RLHF) is where companies can create unique model behaviors",
+      "context": "The current state of AI model development and where competitive advantages lie",
+      "evidence": "everyone have very similar pre-training data, is that post-training is where they make a big difference nowadays",
+      "applicability": "Companies considering building custom AI models or fine-tuning existing ones"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Engineering productivity measurement with AI tools",
+      "details": "A company ran a controlled experiment dividing 30-40 engineers into high/medium/low performers, giving half of each group access to Cursor, and measuring productivity differences",
+      "evidence": "The group that get the biggest performance boost... The biggest performance boost the senior engineer, the highest performing. So the highest performing engineer get the biggest boost out of it. And then the second group is the average performing.",
+      "metrics_mentioned": [
+        "productivity improvements by performance tier",
+        "30-40 engineer sample size"
+      ]
+    },
+    {
+      "topic": "Booking/sales chatbot conversion optimization",
+      "details": "Customer-facing chatbots in domains like hotel booking are popular because they have clear, measurable conversion rate outcomes compared to human operators",
+      "evidence": "booking or a sales chatbot, it's very clear. There was a conversion rate right now with that chatbot with human operators and what could be conversion rate with a chatbot",
+      "metrics_mentioned": [
+        "conversion rates",
+        "human vs AI operator performance comparison"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "System thinking becomes more valuable as AI automates individual skills",
+      "context": "As AI can handle discrete coding tasks, the ability to understand how components work together and debug complex interactions becomes the differentiating skill",
+      "evidence": "CS is about system thinking, using coding to solve actual problem and problem solving will never go away because what AI can automate more stuff. The problem is just get bigger.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Senior engineers should focus more on code review and process creation in an AI world",
+      "context": "Companies are restructuring to have senior engineers create guidelines and review code while junior engineers and AI produce the initial code",
+      "evidence": "they get more senior engineers should be more in the peer review because they get writing guidelines on what is a good engineering practices, what is the process would be like",
+      "level": "director"
+    },
+    {
+      "lesson": "Notice frustrations in your daily work to identify AI automation opportunities",
+      "context": "Many people struggle to come up with AI product ideas despite having powerful tools available",
+      "evidence": "go look from the last week. For a week, just pay attention to what you do and what frustrates you. And when something frustrates you, think about, is there anything we can do?",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Blurred function boundaries in AI-first organizations",
+      "description": "AI product development requires closer collaboration between previously distinct teams (engineering, product, marketing) because evals and metrics span multiple domains",
+      "evidence": "eval, it's not a separate problem. It's a system problem... So all of that you can sort it from you look into different component architectures... So because of a lot of things and eval is extremely important. So the kind of bring product team and engineering team, even marketing team like user acquisition, very close to each other",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "AI-driven organizational restructuring",
+      "description": "Companies are actively reorganizing teams based on what can be automated versus what requires human expertise",
+      "evidence": "teams, they would've told me, it's just like okay, this is good and you and me, but we have got rid of these functions for a lot of things like previously outsourced",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Emotional journey design in storytelling",
+      "description": "Managing user emotional experience across content by balancing hooks, climax, and relief to avoid emotional exhaustion",
+      "evidence": "when we write something we care about how users would feel across a story... we also don't want too much of drama because we'll get too tired because you're emotionally exhausted"
+    },
+    {
+      "principle": "Character likeability through vulnerability",
+      "description": "Making characters more relatable and engaging by showing setbacks and vulnerabilities rather than pure logical rationality",
+      "evidence": "How she makes that character more likable is that you put in some vulnerability sometimes it's like okay maybe it's person have setback because sometimes we can relate to it"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Don't focus on keeping up with the latest AI news - it's often not what actually improves AI apps",
+    "Some of the best AI companies don't use extensive evals, they just go on vibes for non-core features",
+    "The highest-performing engineers may get the biggest productivity boost from AI tools, not junior engineers",
+    "We're in an 'idea crisis' where people have powerful AI tools but don't know what to build",
+    "Data labeling companies may face economic challenges due to having few customers with high negotiating power"
+  ],
+  "actionable_takeaways": [
+    "Track your daily frustrations for a week and identify automation opportunities",
+    "Focus on data preparation and prompting rather than debating which AI tools to use",
+    "Write better prompts instead of constantly switching to newer models",
+    "Create contextual summaries and hypothetical questions for your RAG data chunks",
+    "Ask different management levels about AI tool preferences to understand true value",
+    "Build micro-tools to solve small, specific problems you encounter",
+    "Restructure engineering teams to have senior engineers focus on code review and guidelines",
+    "Design evals that cover the core user journey rather than trying to measure everything"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Selfish Gene",
+      "context": "Chip recommends this book for understanding how genes influence behavior and helped her think about life decisions including having children"
+    },
+    {
+      "title": "From Third World to First by Lee Kuan Yew",
+      "context": "Chip recommends this for learning systems thinking at a country level and understanding how to create policies that encourage beneficial behaviors"
+    },
+    {
+      "title": "AI Engineering by Chip Huyen",
+      "context": "Her recent book that has been the most read on the O'Reilly platform since launch, covering practical AI product development"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__chip-huyen",
+    "input_tokens": 22386,
+    "output_tokens": 2716,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

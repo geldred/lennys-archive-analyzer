@@ -1,0 +1,195 @@
+{
+  "episode_title": "My all-time favorite reads on product, growth, leadership, writing, investing, and much more",
+  "episode_date": "2021-10-05",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "content curation",
+      "startup advice"
+    ],
+    "background": "Former Airbnb growth PM turned newsletter author and product advisor, known for curating high-quality content and insights for product leaders"
+  },
+  "core_topics": [
+    "Content curation and recommendation",
+    "Growth strategies and frameworks",
+    "Startup fundamentals and company building",
+    "Product management best practices",
+    "Leadership development",
+    "Writing and communication skills",
+    "Angel investing principles"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Growth Loops Framework",
+      "description": "A framework that focuses on creating self-reinforcing cycles where outputs of a system feed back into inputs, creating sustainable growth",
+      "application": "Replace traditional funnels with loops where user actions create inputs for acquiring more users",
+      "evidence": "Growth loops are the new funnels by Brian Balfour",
+      "source_attribution": "Brian Balfour"
+    },
+    {
+      "name": "Four Fits Framework",
+      "description": "A framework identifying four critical alignments needed for $100M+ growth: market-product fit, product-channel fit, channel-model fit, and model-market fit",
+      "application": "Systematically evaluate and optimize each fit to achieve scalable growth",
+      "evidence": "Four fits for $100m+ growth by Brian Balfour",
+      "source_attribution": "Brian Balfour"
+    },
+    {
+      "name": "Jobs to be Done (JTBD)",
+      "description": "A framework for understanding customer motivations by focusing on the job customers are hiring a product to do",
+      "application": "Frame product decisions around understanding what progress customers are trying to make",
+      "evidence": "Jobs to be done (JTBD) by Alan Klement",
+      "source_attribution": "Clayton Christensen, popularized by Alan Klement"
+    },
+    {
+      "name": "SPADE Decision Framework",
+      "description": "A structured approach to making product decisions with defined roles and process",
+      "application": "Use for important product decisions requiring stakeholder alignment and clear accountability",
+      "evidence": "Gokul's S.P.A.D.E. Toolkit",
+      "source_attribution": "Gokul Rajaram"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Communication is the fundamental job of product management",
+      "reasoning": "Product managers succeed primarily through their ability to communicate effectively across stakeholders, not just through technical or analytical skills",
+      "context": "The reality of what makes product managers successful in practice",
+      "evidence": "Communication is the job by Boz",
+      "applicability": "All product management roles across all company stages"
+    },
+    {
+      "insight": "Product management is becoming increasingly specialized",
+      "reasoning": "As companies and products become more complex, generalist PMs are being replaced by specialists in areas like growth, platform, or specific verticals",
+      "context": "Evolution of the product management role in mature tech companies",
+      "evidence": "The growing specialization of product management by Adam Fishman and Keya Patel",
+      "applicability": "Mid-stage to mature companies with multiple product lines"
+    },
+    {
+      "insight": "Strategy requires saying no more than saying yes",
+      "reasoning": "Effective strategy is about making deliberate choices about what not to do, creating focus and resource allocation",
+      "context": "Strategic decision-making in resource-constrained environments",
+      "evidence": "Say no by Elad Gil",
+      "applicability": "Leadership roles at all company stages, particularly important for early-stage focus"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Product-led growth (PLG) as primary GTM motion",
+      "details": "Companies using their product as the primary driver of acquisition, activation, and expansion",
+      "evidence": "Introduction to PLG (product-led growth) by Sandhya Hegde",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Power user curve analysis",
+      "details": "Understanding user engagement distribution to identify product-market fit and growth opportunities",
+      "evidence": "The power user curve by Andrew Chen",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "SEO as scalable growth channel",
+      "details": "Search engine optimization as a primary driver for sustainable, long-term growth",
+      "evidence": "The SEO strategy Zapier used to reach $140M ARR by Ryan Berg",
+      "metrics_mentioned": [
+        "$140M ARR",
+        "30k monthly visits"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on stage of company, not name of company when choosing roles",
+      "context": "Career decision-making for product managers",
+      "evidence": "Stage of company, not name of company by Nikhyl Singhal",
+      "level": "general"
+    },
+    {
+      "lesson": "The transition from product manager to product leader requires crossing a canyon",
+      "context": "Career progression from individual contributor to leadership",
+      "evidence": "Crossing the canyon: Product manager to product leader by Fareed Mosavat and Casey Winters",
+      "level": "manager"
+    },
+    {
+      "lesson": "Executive communication requires military-like precision and clarity",
+      "context": "Communicating with senior leadership and stakeholders",
+      "evidence": "How to write email with military precision by Kabir Sehgal (HBR)",
+      "level": "VP/executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Founder-led sales transition",
+      "description": "The critical transition from founder-led sales to scalable sales processes and teams",
+      "evidence": "How I've approached founder-led sales by Alex Kracov",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Modern go-to-market evolution",
+      "description": "GTM strategies that combine product-led growth with traditional sales motions",
+      "evidence": "The modern GTM by Unusual Ventures",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Remote-first culture building",
+      "description": "Systematic approaches to building effective remote-first organizations",
+      "evidence": "GitLab's guide to all-remote",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design recognition through pattern identification",
+      "description": "Learning to identify good design through systematic evaluation of visual and functional elements",
+      "evidence": "How to identify good design in 6 steps by José Torre"
+    },
+    {
+      "principle": "User-centered design thinking",
+      "description": "Prioritizing user needs and behaviors in product design decisions",
+      "evidence": "The Design of Everyday Things by Don Norman"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Don't build dedicated growth teams - they can be counterproductive",
+    "Product managers should focus more on communication than analysis",
+    "Angel investing can be learned systematically with frameworks",
+    "Writing is a learnable skill that significantly amplifies career impact"
+  ],
+  "actionable_takeaways": [
+    "Save this curated list and reference specific categories when facing relevant challenges",
+    "Start with one subject area that's most relevant to your current needs",
+    "Use the templates and frameworks provided rather than creating from scratch",
+    "Nominate additional high-quality resources to expand the collection",
+    "Bookmark the full directory for ongoing reference",
+    "Focus on content with high signal-to-noise ratio rather than consuming everything"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Good Strategy Bad Strategy by Richard Rumelt",
+      "context": "Fundamental reading for understanding strategic thinking, recommended across multiple categories"
+    },
+    {
+      "title": "The Mom Test by Rob Fitzpatrick",
+      "context": "Essential guide for conducting effective customer interviews and user research"
+    },
+    {
+      "title": "INSPIRED by Marty Cagan",
+      "context": "Core product management methodology and best practices"
+    },
+    {
+      "title": "High Output Management by Andy Grove",
+      "context": "Foundational management principles for scaling teams and organizations"
+    },
+    {
+      "title": "On Writing Well by William Zinsser",
+      "context": "Fundamental guide to clear, effective business and technical writing"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__my-all-time-favorite-reads-on-product-growt_46a0bde1",
+    "input_tokens": 11974,
+    "output_tokens": 2195,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

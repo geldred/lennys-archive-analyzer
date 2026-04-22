@@ -1,0 +1,162 @@
+{
+  "episode_title": "Kickstarting supply in a labor marketplace",
+  "episode_date": "2021-07-13",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Various founders and early team members of successful labor marketplaces",
+    "expertise_areas": [
+      "Labor marketplaces",
+      "Supply growth",
+      "Marketplace strategy",
+      "Early-stage hiring platforms"
+    ],
+    "background": "Collection of insights from founders and early team members behind successful labor marketplaces including Clipboard Health, Thumbtack, Hired, Instawork, Incredible Health, The Mom Project, Roo, Vettery, and others"
+  },
+  "core_topics": [
+    "Labor marketplace supply acquisition",
+    "Early-stage growth tactics for marketplaces",
+    "Supply-constrained marketplace dynamics",
+    "Direct outreach and recruitment strategies",
+    "Word-of-mouth and referral programs",
+    "Paid advertising for talent acquisition",
+    "Geographic concentration strategies"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Four Primary Supply Growth Channels for Labor Marketplaces",
+      "description": "A framework identifying the four most common channels for driving supply growth in early-stage labor marketplaces: job boards, targeted direct outreach, word of mouth + paid referrals, and paid social advertising",
+      "application": "Labor marketplace founders should prioritize these four channels in order of effectiveness for their specific market, starting with job boards where their target supply already looks for work",
+      "evidence": "To answer your question, I researched about a dozen of today's most successful and fastest-growing labor marketplaces and found there are essentially four primary ways to drive your supply in the early days",
+      "source_attribution": "Lenny Rachitsky's synthesis from research of successful labor marketplaces"
+    },
+    {
+      "name": "Supply-Constrained Marketplace Dynamic",
+      "description": "Labor marketplaces are generally heavily supply-constrained, meaning their growth is bottlenecked by their lack of supply rather than demand",
+      "application": "Founders should focus primarily on supply acquisition strategies rather than demand generation in the early stages",
+      "evidence": "Labor marketplaces are generally heavily supply-constrained—meaning their growth is bottlenecked by their lack of supply—so it's crucial that founders of labor marketplaces nail their supply growth strategy",
+      "source_attribution": "Lenny Rachitsky's observation from marketplace research"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Labor marketplaces should go where their supply already looks for work rather than trying to create new behaviors",
+      "reasoning": "Supply acquisition is most efficient when you meet potential workers where they're already searching for opportunities, rather than trying to educate them about new platforms",
+      "context": "Early-stage labor marketplaces struggling to acquire initial supply",
+      "evidence": "Our customers tell us they use job boards when looking for work, so we go where our customers go: job boards (like Indeed). In the early days, we got a major portion of supply this way.",
+      "applicability": "All labor marketplaces, especially those targeting specific professional roles"
+    },
+    {
+      "insight": "Demand must be established before supply to create activation",
+      "reasoning": "Supply won't stay engaged without immediate opportunities to work, so having quality demand listed first attracts and retains supply interest",
+      "context": "Early marketplace chicken-and-egg problem",
+      "evidence": "We learned that to get the initial supply activated, we actually need to have some solid high-quality hospital shifts (demand) listed first to attract vet interest",
+      "applicability": "B2B labor marketplaces where supply expects immediate work opportunities"
+    },
+    {
+      "insight": "Geographic concentration is critical for establishing supply/demand density",
+      "reasoning": "Focusing on select geographies allows marketplaces to build critical mass and network effects before expanding",
+      "context": "Early-stage marketplace scaling strategy",
+      "evidence": "Focused heavily on a select set of geos and roles—this was key for establishing supply/demand density … which we could later leverage through lifecycle campaigns. I can't overstate this point enough.",
+      "applicability": "All labor marketplaces, particularly those with location-dependent work"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Job board effectiveness for supply acquisition",
+      "details": "Job boards like Indeed, ZipRecruiter, and Craigslist were the single most popular channel for early supply growth, with some companies getting 50% of their early supply this way",
+      "evidence": "Job boards like Indeed, ZipRecruiter, and others provided approximately 50% of our supply early on.",
+      "metrics_mentioned": [
+        "50% of early supply from job boards"
+      ]
+    },
+    {
+      "topic": "Referral program monetization",
+      "details": "Two-sided referral programs with specific payouts for activated supply referrals",
+      "evidence": "Later, we had a two-sided referral program where if supply referred new supply, we would pay them $50 for each activated pro (after completing their first gig). If they referred a restaurant we would give them something like $300.",
+      "metrics_mentioned": [
+        "$50 per activated pro referral",
+        "$300 per restaurant referral"
+      ]
+    },
+    {
+      "topic": "LinkedIn advertising effectiveness",
+      "details": "Paid social on LinkedIn was extremely effective, particularly Sponsored Updates and Text Ad placements with role/company targeting",
+      "evidence": "Paid social was extremely effective for us early on. Particularly LinkedIn Sponsored Updates and Text Ad placements, targeting by role/company/etc.",
+      "metrics_mentioned": [
+        "Low CAC from LinkedIn ads"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Do things that don't scale in the early days of marketplace building",
+      "context": "Founders manually recruiting supply through direct, often in-person outreach",
+      "evidence": "We acquired most of our early Pros through direct outreach, often in person. For example, we would visit San Francisco restaurants in the morning and in the late evening, waiting outside the back door to recruit cooks, dishwashers, and servers",
+      "level": "founder"
+    },
+    {
+      "lesson": "Manual onboarding can significantly improve conversion and user experience",
+      "context": "Early-stage marketplace trying to reduce friction for supply onboarding",
+      "evidence": "Candidates only had to submit partial information and then someone like me would build out their profile on a 20-minute call. After that, they did not have to do anything but accept interview requests.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Community-First Marketplace Development",
+      "description": "Building a community first before launching the marketplace product, using the existing network as initial supply",
+      "evidence": "For us, we started by building a community. We started as a meet-up like 6 years ago... Then we built the product for hiring from the community, which we'd been honing for 5 years.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Press-Driven User Acquisition",
+      "description": "Leveraging user stories in press coverage to drive viral acquisition at launch",
+      "evidence": "In the early days, we saw a lot of success pitching the stories of our users to press... overnight we acquired thousands of users as this article became syndicated across other outlets and mom blogs",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Message optimization through competitive research",
+      "description": "Using historical analysis of successful marketplace messaging to inform initial marketing copy and positioning",
+      "evidence": "We used the Wayback Machine and studied the messaging used by every known labor and non-labor marketplace … and tracked how the messaging changed over the years. So that helped make our first Facebook tests quite successful and cost-efficient"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Craigslist can be more effective than Indeed for certain labor marketplaces",
+    "Building a community for 5+ years before launching a marketplace product can be a viable strategy",
+    "Manual profile building by founders can be more effective than self-service onboarding",
+    "Job boards may restrict competitor advertising as marketplaces grow, requiring strategy pivots"
+  ],
+  "actionable_takeaways": [
+    "Research where your target supply currently looks for work and post generic roles on those job boards",
+    "Create a list of potential supply in your network and personally reach out to each with customized messaging",
+    "Set up referral programs with specific monetary incentives for activated supply referrals",
+    "Focus on 1-3 specific geographic markets initially rather than trying to launch nationally",
+    "Use LinkedIn's role and company targeting for paid social campaigns to reach professional supply",
+    "Study successful marketplace messaging using the Wayback Machine before creating your own copy",
+    "Establish some quality demand before heavily recruiting supply to ensure activation",
+    "Consider manual onboarding calls to reduce friction and improve profile quality"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Indeed.com job board",
+      "context": "Recommended by multiple marketplace founders as the most effective job board for early supply acquisition"
+    },
+    {
+      "title": "LinkedIn advertising platform",
+      "context": "Particularly Sponsored Updates and Text Ad placements with role/company targeting, recommended for B2B labor marketplaces"
+    },
+    {
+      "title": "Wayback Machine",
+      "context": "Used by Incredible Health founder to research historical messaging from successful marketplaces to optimize their own copy"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__kickstarting-supply-in-a-labor-marketplace",
+    "input_tokens": 7047,
+    "output_tokens": 2348,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

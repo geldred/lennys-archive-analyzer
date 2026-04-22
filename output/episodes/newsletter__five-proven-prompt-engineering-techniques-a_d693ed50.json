@@ -1,0 +1,151 @@
+{
+  "episode_title": "Five proven prompt engineering techniques (and a few more-advanced tactics)",
+  "episode_date": "2024-10-29",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Mike Taylor",
+    "role": "Full-time professional prompt engineer, author, course creator",
+    "expertise_areas": [
+      "prompt engineering",
+      "AI/LLM optimization",
+      "generative AI applications",
+      "technical writing"
+    ],
+    "background": "Professional prompt engineer who wrote an O'Reilly book on prompt engineering, created an AI course taken by 100,000 people, and runs AI engineering studio Brightpool. Expert in practical LLM optimization techniques."
+  },
+  "core_topics": [
+    "Prompt engineering techniques",
+    "AI/LLM optimization",
+    "Product management AI applications",
+    "Communication with AI systems",
+    "Advanced AI workflow design",
+    "Quality control for AI outputs"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Role-playing prompting",
+      "description": "Instructing AI to assume the persona of an expert, celebrity, or character to leverage its knowledge base and mimic specific styles and expertise",
+      "application": "Use template 'You are an expert in [field] known for [key adjective]. Help me [task].' to get domain-specific, tailored responses",
+      "evidence": "asking the AI to respond as a renowned scientist might yield more technical and research-oriented answers, while role-playing as a creative writer could result in more imaginative and narrative-driven responses",
+      "source_attribution": "Mike Taylor, backed by scientific research"
+    },
+    {
+      "name": "Style unbundling",
+      "description": "Breaking down key elements of an expert's style into discrete components, then using those characteristics to create new content with more nuanced control",
+      "application": "First prompt: 'Describe the key elements of [expert]'s style/skill in bullet points.' Second prompt: 'Do [task] in the following style: [style elements].'",
+      "evidence": "Instead of simply asking the AI to imitate someone, you prompt it to analyze and list the specific characteristics that make up that person's unique approach",
+      "source_attribution": "Mike Taylor"
+    },
+    {
+      "name": "Few-shot learning (in-context learning)",
+      "description": "Providing AI with examples of the desired task before asking it to perform a similar task, guiding understanding of format, style, or approach",
+      "application": "Template: 'Here are some examples of [task]. Generate a [task] for [new context].' Particularly useful for ambiguous tasks requiring specific structure",
+      "evidence": "By demonstrating the desired output through examples, you can often achieve more accurate and relevant results, especially for tasks that might be ambiguous or require a particular structure",
+      "source_attribution": "Mike Taylor, based on scientific research"
+    },
+    {
+      "name": "Chain-of-thought prompting",
+      "description": "Encouraging AI to break down complex problems into smaller, manageable steps by thinking through problems step-by-step",
+      "application": "Template: 'Think this through step-by-step: [describe problem].' Separate planning as its own step to vet the plan before proceeding",
+      "evidence": "This method is particularly effective for tasks that require reasoning, problem-solving, or multistep processes. It not only improves the quality of the final answer but also provides insight into the AI's reasoning process",
+      "source_attribution": "Mike Taylor, with technique built into models like OpenAI's o1-preview"
+    },
+    {
+      "name": "LLM-as-a-judge evaluation",
+      "description": "Using AI models to evaluate and rate the quality of outputs from itself or other sources, providing objective assessment of content quality",
+      "application": "Two-step process: 1) 'Generate [task].' 2) 'Please rate the output on a scale of 1 to 5 based on [criteria]: [output of task]. For each rating, provide a brief explanation.'",
+      "evidence": "Human feedback is expensive and slow, so it's common practice among AI practitioners to use an AI model to evaluate and rate the quality of outputs",
+      "source_attribution": "Mike Taylor, common practice among AI practitioners"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The quality of AI outputs is fundamentally limited by the quality of prompts, similar to how team communication affects human performance",
+      "reasoning": "Just as people can't read minds and need clear direction, AI requires specific guidance. Without clear prompting, AI defaults to generic responses representing the 'average of what's out there'",
+      "context": "Product managers struggling to get useful results from AI tools for tasks like feature announcements, user stories, and competitive analysis",
+      "evidence": "Much like how becoming a better communicator leads to better results from the people you work with, writing better prompts improves the responses you can get from AI",
+      "applicability": "Any product team using AI tools for content creation, analysis, or decision support"
+    },
+    {
+      "insight": "AI proficiency will become a competitive advantage in career advancement, not by replacing people but by enabling those who use it effectively",
+      "reasoning": "As AI capabilities expand, the differential advantage goes to those who can leverage AI tools effectively rather than those who avoid them",
+      "context": "Product professionals competing for promotions and job opportunities in an AI-enabled workplace",
+      "evidence": "While AI won't replace you directly, those who use AI effectively will have an advantage when going for that next promotion or applying for that next job",
+      "applicability": "Individual contributors and managers across all product roles and company stages"
+    },
+    {
+      "insight": "Complex AI tasks require systematic approaches with multiple steps rather than single-prompt solutions",
+      "reasoning": "Advanced AI applications need structured workflows that correct for common AI errors and leverage AI strengths while mitigating weaknesses",
+      "context": "Product teams trying to implement AI for complex analysis, decision-making, or content generation",
+      "evidence": "Rather than trying to do it all in one prompt, most professionals in the AI space build a system that corrects for the errors AI models commonly make",
+      "applicability": "Teams building AI-powered products or extensively using AI in product development workflows"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Invest time in learning AI prompt engineering as a core professional skill",
+      "context": "The growing importance of AI tools in product management workflows and career advancement",
+      "evidence": "While AI won't replace you directly, those who use AI effectively will have an advantage when going for that next promotion or applying for that next job",
+      "level": "general"
+    },
+    {
+      "lesson": "Dedicate regular time to experimenting with and staying current on AI techniques",
+      "context": "Mike's professional approach to maintaining expertise in rapidly evolving AI field",
+      "evidence": "Every week, I spend a full day researching and experimenting with the latest techniques",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [
+    {
+      "principle": "Specificity and context drive quality in AI interactions",
+      "description": "Just as with human communication, AI requires specific direction and context to produce high-quality, relevant outputs rather than generic responses",
+      "evidence": "you have to tell it what you want, as specifically as possible"
+    },
+    {
+      "principle": "Iterative refinement and systematic evaluation improve AI output quality",
+      "description": "Using techniques like LLM-as-a-judge and multi-step workflows to evaluate and improve AI-generated content through structured feedback loops",
+      "evidence": "the key is to experiment with these techniques and adapt them to your specific needs and contexts"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Adding emotional context or stakes to prompts can potentially elicit better AI responses, but can sometimes have the opposite effect",
+    "Today's latest models require less prompting tricks than older models, but guidance will always be necessary regardless of AI advancement",
+    "AI-generated examples can effectively bootstrap learning processes without requiring domain experts or extensive real-world data"
+  ],
+  "actionable_takeaways": [
+    "Use role-playing prompts with the template: 'You are an expert in [field] known for [key adjective]. Help me [task].'",
+    "Apply style unbundling by first asking AI to describe an expert's style in bullet points, then using those elements in subsequent prompts",
+    "Provide 2-3 examples of desired output format before asking AI to generate similar content (few-shot learning)",
+    "Add 'Think this through step-by-step' to complex problem-solving prompts to improve reasoning quality",
+    "Generate multiple AI examples using synthetic bootstrap when you lack real-world data for context",
+    "Use AI to evaluate its own outputs by rating them on specific criteria with explanations",
+    "Bookmark the article and practice these techniques regularly to build AI prompting skills",
+    "Include relevant documents or context in prompts when specialized knowledge is needed (RAG approach)"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Prompt Engineering for Generative AI (O'Reilly book)",
+      "context": "Mike Taylor's comprehensive book on prompt engineering techniques"
+    },
+    {
+      "title": "Brightpool AI engineering studio",
+      "context": "Mike Taylor's professional AI engineering service"
+    },
+    {
+      "title": "ArXiv papers on prompt engineering",
+      "context": "Referenced as source of hundreds of scientifically-proven prompt engineering techniques"
+    },
+    {
+      "title": "OpenAI's o1-preview model",
+      "context": "Example of AI model with chain-of-thought reasoning trained directly into the system"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__five-proven-prompt-engineering-techniques-a_d693ed50",
+    "input_tokens": 6407,
+    "output_tokens": 2368,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

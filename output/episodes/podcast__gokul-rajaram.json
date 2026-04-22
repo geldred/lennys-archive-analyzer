@@ -1,0 +1,161 @@
+{
+  "episode_title": "Gokul Rajaram on designing your product development process, when and how to hire your first PM, a playbook for hiring leaders, getting ahead in you career, how to get started angel investing, more",
+  "episode_date": "2022-06-13",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Gokul Rajaram",
+    "role": "Product leader at DoorDash, Board member at Coinbase, Pinterest, and Trade Desk",
+    "expertise_areas": [
+      "Product Management",
+      "Angel Investing",
+      "Company Building",
+      "Leadership Hiring",
+      "Product Development Processes"
+    ],
+    "background": "Product leader who has worked at Google (AdSense), Facebook, Square, and DoorDash. Board member at multiple public companies and prolific angel investor. Known for his product development frameworks and hiring playbooks."
+  },
+  "core_topics": [
+    "Product development processes",
+    "Hiring your first PM",
+    "Leadership hiring playbooks",
+    "Career advancement strategies",
+    "Angel investing fundamentals",
+    "Company culture and titles",
+    "Serendipity and career building"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Company DNA Framework",
+      "description": "Companies can achieve greatness through different dominant characteristics - technical excellence, growth focus, design focus, or operational excellence",
+      "application": "Founders should be authentic to their strengths and build companies that match their natural style rather than forcing inauthentic approaches",
+      "evidence": "Google would be technical... Facebook was very growth focused... Square was very design focused. DoorDash by nature is more operational... I think there are multiple paths to greatness",
+      "source_attribution": "Gokul Rajaram"
+    },
+    {
+      "name": "Organic Growth Rule",
+      "description": "40-50% of new customers should come from organic channels, with only 50% from paid acquisition",
+      "application": "Products need inherent remarkability that drives word-of-mouth growth rather than relying solely on paid marketing",
+      "evidence": "A good metric is that 40 to 50% of your new customers should ideally come from organic channels and 50% from paid. If 90% come from paid, that means at some point that the music is going to stop",
+      "source_attribution": "Gokul Rajaram"
+    },
+    {
+      "name": "Lieutenant Hiring Strategy",
+      "description": "When hiring leaders, target the lieutenants of leaders at best-in-class companies rather than the leaders themselves",
+      "application": "Identify top companies in your domain, map their org charts, and recruit the up-and-coming talent reporting to their leaders",
+      "evidence": "You don't hire the person, the head of marketing at these companies. You hire the person who's reporting to them, the lieutenant",
+      "source_attribution": "Gokul Rajaram"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The first PM should come from within the company, not externally hired",
+      "reasoning": "External PMs risk being rejected by the existing team culture. Internal candidates understand both founder expectations and engineering team dynamics, making cultural integration smoother.",
+      "context": "When startups are hiring their first product manager at 8-10 engineers",
+      "evidence": "The first PM at every company has been someone who's either been an analyst or an engineer or a designer who's worked there already and they just move from their role to being a PM",
+      "applicability": "Early-stage startups with 8-10 engineers looking to hire their first PM"
+    },
+    {
+      "insight": "Product strategy emerges separately from company strategy as teams grow",
+      "reasoning": "At very early stages, product and company strategy are identical. As companies scale, they need distinct strategies for different functions while maintaining alignment.",
+      "context": "Transition from startup to scale-up phases",
+      "evidence": "As a very young company, you don't have a separate product strategy from a company strategy. The product and company strategy are the same. As you start growing, you have a go-to market strategy, product strategy",
+      "applicability": "Companies transitioning from 25 to 50+ people"
+    },
+    {
+      "insight": "Products need remarkability along key dimensions even if worse in others",
+      "reasoning": "In a crowded market with expensive customer acquisition, products must be demonstrably better on dimensions that matter most to drive organic growth and word-of-mouth.",
+      "context": "Building products in competitive markets with high acquisition costs",
+      "evidence": "the product itself ideally needs to have some remarkability... it needs to be better than anything else that solves that pain point along a few dimensions that really matter, even if it's worse along other dimensions",
+      "applicability": "Consumer products and competitive B2B markets"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Organic vs Paid Customer Acquisition Balance",
+      "details": "Companies should maintain a 40-50% organic, 50% paid customer acquisition split to ensure sustainable growth",
+      "evidence": "A good metric is that 40 to 50% of your new customers should ideally come from organic channels and 50% from paid",
+      "metrics_mentioned": [
+        "40-50% organic acquisition",
+        "50% paid acquisition"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Serendipity and curiosity create career opportunities more than linear progression",
+      "context": "Gokul's discovery of AdSense while walking around Google offices after hours",
+      "evidence": "it's very important to do a core job really well at any company, but it's equally important to have curiosity and be open to serendipity",
+      "level": "general"
+    },
+    {
+      "lesson": "Founders should spend 2 hours daily on hiring: 1 hour on outreach, 1 hour on meetings",
+      "context": "Sustainable hiring process for busy founders",
+      "evidence": "a founder of a young company should spend I think two hours a day hiring... one hour a day doing the reach outs... The second hour should be devoted to actually meeting one or two people",
+      "level": "founder"
+    },
+    {
+      "lesson": "Build your brand through content creation, not just your company role",
+      "context": "Establishing differentiation for angel investing and career growth",
+      "evidence": "My rule of thumb is when they do a search for you on Google, if your LinkedIn profile is the first thing that comes up, you've probably done something wrong",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Weekly to Quarterly Planning Evolution",
+      "description": "Planning granularity evolves from weekly (pre-PMF) to quarterly (post-PMF) to annual (scaling)",
+      "evidence": "At the very early stage, it needs to be a weekly plan... once you become much bigger, you get to annual planning, which then leads to quarterly goals",
+      "stage": "general"
+    },
+    {
+      "pattern": "Feature Factory Anti-Pattern",
+      "description": "Teams become proud of shipping features without measuring customer behavior impact",
+      "evidence": "that leads to the culture of what is called a feature factory, where product teams basically are very proud of shaping feature after feature without truly knowing how much impact the feature has",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Title Inflation Prevention",
+      "description": "Delay giving director and VP titles as long as possible to avoid future organizational constraints",
+      "evidence": "If you give the VP engineering title at 25 people, how the heck are you ever going to have upgrade that person, upgrade that role?",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Problem-First Product Development",
+      "description": "Present problems to teams rather than dictating solutions, empowering them to brainstorm and choose approaches",
+      "evidence": "The biggest one I think is, the founder becomes too tactical and disempowers their team... They help them brainstorm solutions and try to work with the team to understand why we chose a certain solution"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Join mid-stage companies (300-500 people) rather than very early stage for better mentorship and skill building",
+    "Hire PMs only when you have 8-10 engineers, and promote from within rather than hiring externally",
+    "Focus on founder authenticity over market size when angel investing",
+    "Avoid director and VP titles as long as possible to prevent organizational constraints"
+  ],
+  "actionable_takeaways": [
+    "Spend 2 hours daily on hiring: 1 hour on LinkedIn outreach, 1 hour on candidate meetings",
+    "Target companies with 300-500 employees for career moves to get mentorship and growth",
+    "Build your online brand through writing and content rather than relying on LinkedIn profiles",
+    "When hiring leaders, map org charts of best-in-class companies and recruit their lieutenants",
+    "Use simple spreadsheets for project management rather than complex tools",
+    "Maintain 40-50% organic customer acquisition to ensure sustainable growth",
+    "Ask interview question: 'What accomplishment are you most proud of?' to understand impact measurement"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Playing to Win: How Strategy Really Works",
+      "context": "Gokul's most recommended book for product leaders"
+    },
+    {
+      "title": "Coinbase Wallet app",
+      "context": "Gokul's current favorite app for exploring crypto ecosystem"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__gokul-rajaram",
+    "input_tokens": 19180,
+    "output_tokens": 2361,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "episode_title": "Customer-led growth | Georgiana Laudi (Forget The Funnel)",
+  "episode_date": "2022-09-29",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Georgiana Laudi",
+    "role": "Co-founder at Forget The Funnel",
+    "expertise_areas": [
+      "customer research",
+      "jobs-to-be-done",
+      "product marketing",
+      "SaaS growth",
+      "customer journey mapping"
+    ],
+    "background": "20+ years in marketing, led marketing at Unbounce for 5 years, now runs consultancy helping B2B SaaS companies unlock growth through customer-led approach. Co-founded Forget The Funnel with Claire Suellentrop in 2017."
+  },
+  "core_topics": [
+    "Customer-led growth methodology",
+    "Jobs-to-be-done framework",
+    "Customer journey mapping",
+    "Messaging and positioning optimization",
+    "Product onboarding and activation",
+    "Research-driven growth strategies",
+    "Post-acquisition experience optimization"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Customer Journey Mapping (Forget The Funnel approach)",
+      "description": "A customer-centric alternative to traditional funnels that maps the complete customer experience through struggle, evaluation, and growth phases with 6 key milestones",
+      "application": "Break down into struggle phase (problem, interest), evaluation phase (first value, value realization), and growth phase (continued value, expansion)",
+      "evidence": "It was a customer journey that was focused on the customer. So versus that pirate metrics problem or that the typical buyer's journey problem that I was talking about earlier, it was the complete reverse of that.",
+      "source_attribution": "Georgiana Laudi and Claire Suellentrop (Forget The Funnel)"
+    },
+    {
+      "name": "Jobs-to-be-Done (JTBD) for Growth",
+      "description": "Focus on understanding what customers are trying to accomplish (their desired outcome) rather than demographic data, using this to drive product and marketing decisions",
+      "application": "Survey best customers to understand their struggle, what they're looking for in a solution, and their desired outcome. Use this to prioritize which customer job to focus on first.",
+      "evidence": "people don't buy your product, they buy the better version of themselves",
+      "source_attribution": "Bob Moesta (original architect)"
+    },
+    {
+      "name": "Best Customer Identification Criteria",
+      "description": "Focus research and optimization on customers who get high value, pay, are happy, low maintenance, and remember life before your product (3-6 months)",
+      "application": "Use these criteria to identify which customers to survey and learn from, rather than trying to optimize for all customers",
+      "evidence": "what I mean by best customers is those that get a ton of value from your product as of exist today, pay obviously. They're happy. They're low maintenance. And very importantly, they signed up for your product recently enough that they remember what life was like before.",
+      "source_attribution": "Georgiana Laudi"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product onboarding is often 'no man's land' with unclear ownership between marketing and product teams",
+      "reasoning": "Since there's no clear handoff between marketing (acquisition) and product (usage), the critical early experience gets neglected, leading to poor activation rates",
+      "context": "SaaS companies struggling with trial-to-paid conversion rates",
+      "evidence": "product onboarding in particular, and you've probably heard this too, it tends to be kind of like no man's land. Who owns that? Is it marketing? If it's freemium, in my opinion it should be marketing because freemium is a marketing tool",
+      "applicability": "B2B SaaS companies with freemium or trial models"
+    },
+    {
+      "insight": "Better qualified customers naturally convert better without touching the product experience",
+      "reasoning": "When messaging attracts customers who are a better fit for the product, they're more likely to find value and convert, even without product changes",
+      "context": "Social media tool case study where they focused on one specific job-to-be-done",
+      "evidence": "the trial-to-paid conversion rate increased 40%, and we didn't touch it. It was just because a more qualified, better fit customer was coming through the door",
+      "applicability": "Companies with broad messaging trying to serve multiple customer types"
+    },
+    {
+      "insight": "Most companies can dramatically improve conversion by aligning website messaging with customer research",
+      "reasoning": "Websites typically don't reflect how customers actually describe their problems and desired outcomes, missing opportunities for better qualification",
+      "context": "99% of companies Forget The Funnel works with have messaging gaps",
+      "evidence": "99 times out of a hundred, a company's website is not doing as much as it could do. It's not being as effective from a messaging and positioning standpoint as it could",
+      "applicability": "B2B SaaS companies at any stage"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Customer journey milestone metrics",
+      "details": "Create specific KPIs for each stage of customer journey - struggle phase (website visitors, conversion rate), evaluation phase (product activation metrics), growth phase (continued engagement)",
+      "evidence": "There should be a KPI for each of those stages in that customer journey",
+      "metrics_mentioned": [
+        "website conversion rate",
+        "first value completion",
+        "continued product usage frequency"
+      ]
+    },
+    {
+      "topic": "SparkToro conversion improvement",
+      "details": "Doubled trial-to-paid conversion by implementing research-driven onboarding checklist and email sequences focused on key product features (lists and exporting)",
+      "evidence": "their trial-to-paid doubled",
+      "metrics_mentioned": [
+        "100% improvement in trial-to-paid conversion"
+      ]
+    },
+    {
+      "topic": "Social media tool website optimization",
+      "details": "Shortened trial from 30 to 7 days while improving messaging, resulting in both better website conversion and trial-to-paid rates",
+      "evidence": "The conversion on the website went up with this new messaging by 89%. But the thing that I love the most about that particular story is that we didn't even touch anything after the signup experience. We hadn't even gotten there and the trial-to-paid conversion rate increased 40%",
+      "metrics_mentioned": [
+        "89% website conversion improvement",
+        "40% trial-to-paid improvement"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Partnership in business provides crucial sustainability and complementary skills",
+      "context": "Georgiana's partnership with Claire Suellentrop combining customer research and marketing strategy backgrounds",
+      "evidence": "Having that partnership in business, I don't think I would've lasted this long",
+      "level": "founder"
+    },
+    {
+      "lesson": "Time blocking and communication protocols are essential for small team productivity",
+      "context": "Managing focus and productivity in a consulting business",
+      "evidence": "we put a little code in all of our messages that's either like, 'You don't have to listen to this before the end of the day,' or, 'It's timely,' or, 'It's no rush,' so that we know when we need to mentally process messages",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Research-driven alignment across teams",
+      "description": "Using customer journey mapping and jobs-to-be-done creates shared language and understanding between marketing, product, and customer success teams",
+      "evidence": "it made communicating with especially the product team and the engineering team a lot easier for me. So we were using a shared language",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Customer experience ownership clarity",
+      "description": "Explicitly defining who owns different parts of the customer journey, especially the critical handoff between marketing and product",
+      "evidence": "If it's freemium, in my opinion it should be marketing because freemium is a marketing tool, but not everybody subscribes to that",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Visual customer journey documentation",
+      "description": "Create illustrated, emotionally-aware customer journey maps that anyone can understand at a glance, including milestones and touchpoints",
+      "evidence": "It was illustrated. The emotional journey was part of it. The role that Airbnb played as a direct touchpoint and also indirect, what was going on in the person's life that had nothing to do outside of Airbnb"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Traditional funnels and pirate metrics are fundamentally flawed because they put the business at the center instead of the customer",
+    "Demographic personas are less useful than understanding customer jobs-to-be-done",
+    "Research doesn't have to take months - meaningful customer insights can be gathered in 2-3 weeks with surveys",
+    "Product onboarding should be owned by marketing teams, not product teams, especially for freemium products"
+  ],
+  "actionable_takeaways": [
+    "Survey your best customers (high value, recent signups within 3-6 months) to understand their pre-purchase struggle and desired outcomes",
+    "Map your customer journey in 6 stages: problem, interest, first value, value realization, continued value, and growth",
+    "Create specific KPIs for each stage of your customer journey to identify where customers drop off",
+    "Use customer language from research in your website messaging rather than internal product descriptions",
+    "Implement proactive re-engagement campaigns for customers who don't hit key milestones",
+    "Add urgency codes to team Slack messages (timely, end of day, no rush) to protect focus time"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Obviously Awesome by April Dunford",
+      "context": "Georgiana considers this required reading for founders, calling it 'foundational' for positioning"
+    },
+    {
+      "title": "Hooked by Nir Eyal",
+      "context": "Recommended as one of the few marketing books Georgiana found valuable"
+    },
+    {
+      "title": "Demand-Side Sales by Bob Moesta",
+      "context": "Recommended for learning jobs-to-be-done methodology from one of its original architects"
+    },
+    {
+      "title": "jtbd.info",
+      "context": "Good website resource for learning jobs-to-be-done framework"
+    },
+    {
+      "title": "4000 Weeks",
+      "context": "Recent read that Georgiana found valuable for perspective on time and priorities"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__gia-laudi",
+    "input_tokens": 18221,
+    "output_tokens": 2632,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

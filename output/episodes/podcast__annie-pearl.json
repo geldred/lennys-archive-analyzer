@@ -1,0 +1,182 @@
+{
+  "episode_title": "Behind the scenes of Calendly's rapid growth | Annie Pearl (CPO)",
+  "episode_date": "2023-02-26",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Annie Pearl",
+    "role": "Chief Product Officer at Calendly",
+    "expertise_areas": [
+      "Product Strategy",
+      "Product Management",
+      "Growth",
+      "PLG to Sales-Led Transition",
+      "Enterprise Product Development"
+    ],
+    "background": "Former CPO at Glassdoor and Director of Product Management at Fox. Transitioned from law to product management, joining an early-stage startup founding team. Has experience scaling product teams from 15 to 60 people and leading companies through PLG to sales-led growth transitions."
+  },
+  "core_topics": [
+    "Product strategy and prioritization frameworks",
+    "Calendly's growth mechanics and viral loops",
+    "Transitioning from PLG to sales-led growth",
+    "Building and structuring product teams",
+    "Breaking into product management",
+    "Product development lifecycle and planning",
+    "Company culture and focus"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Playing to Win Strategy Framework",
+      "description": "Strategy as an integrated set of choices that outline how you're going to win in whatever marketplace you choose",
+      "application": "Answer questions like: what's your winning aspiration, where are you going to play, what markets/segments/personas will you target, and how will you win with that audience",
+      "evidence": "Strategy is really just an integrated set of choices that outline how you're going to win in whatever marketplace you choose. And so, a good product strategy is going to answer questions like what's your winning aspiration? But maybe more importantly, where are you going to play?",
+      "source_attribution": "Playing to Win book"
+    },
+    {
+      "name": "Three Horizons Resource Allocation",
+      "description": "Dividing product work into three time horizons and allocating resources with specific percentages that shift over time",
+      "application": "Year 1: 70% horizon 1, 30% horizon 2, 0% horizon 3. Year 2: 50/50 split between horizon 1 and 2. Year 3: 30% horizon 1, 60% horizon 2, 10% horizon 3",
+      "evidence": "In year two, it shifted. We went to a 50/50 split between horizon one and horizon two, but still, no explicit investments in Horizon three. And then, as we're entering to year three now, we've significantly scaled back the investment in horizon one, that's about 30% and then we've got 60% in horizon two and call it 10 in horizon three.",
+      "source_attribution": "Annie Pearl/Calendly"
+    },
+    {
+      "name": "Four-Phase Product Development Lifecycle",
+      "description": "Breaking product development into distinct phases with different commitment levels: Discovery, Solutioning, Build, Launch/Measure/Iterate",
+      "application": "Only commit to dates for work within your control. Commit to discovery timelines, then solutioning timelines, then build timelines - not end-to-end project dates six months out",
+      "evidence": "We've gotten a lot better at making the commitments around the work that's right in front of us versus making a commitment around a project six months out when we haven't even done enough discovery, enough design and ideation to have a real clear understanding of estimation.",
+      "source_attribution": "Annie Pearl/Calendly"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The biggest unlock for team efficiency is narrowing focus to specific target personas, even when it means saying no to other opportunities",
+      "reasoning": "Broad horizontal products create prioritization paralysis → Clear ICP definition enables better prioritization → Teams can build amazing products for specific people rather than average products for everyone",
+      "context": "Calendly served many horizontal users (freelancers, sales, recruiting, education) making prioritization difficult",
+      "evidence": "One of the most impactful things we did pretty early on in my tenure here was to hone in on our overall product strategy, but a poor piece of that being what's the actual market we're going after? What are the segments of that market? Who are the personas within the segments of that market?",
+      "applicability": "Companies serving broad horizontal markets who struggle with prioritization decisions"
+    },
+    {
+      "insight": "Product and design should report to the same leader to optimize for end-to-end user experience",
+      "reasoning": "Product managers prioritize problems → Designers create solutions → Single leader ensures integration → Better holistic user experience",
+      "context": "At scale, consolidating product and design under one leader becomes beneficial",
+      "evidence": "The real benefit of the structure is really to say at the end, we want to be thinking about everything we're doing through the lens of the end-to-end user experience.",
+      "applicability": "Scaled companies with significant product and design teams"
+    },
+    {
+      "insight": "Sales teams are a product manager's biggest asset for customer empathy, not a distraction",
+      "reasoning": "Sales talks to 10X more customers per week than PMs can → They provide voice of customer insights → This data is essential for building the right solutions",
+      "context": "Many product teams view sales as bothersome rather than helpful",
+      "evidence": "Seeing the sales team and the go-to-market team as this really great asset that can help you as a product manager get closer to the customer... they're talking to, 10X of them were customers that I was able to ever talk to within any given week",
+      "applicability": "Companies with both product and sales teams, especially B2B"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Viral loop drives majority of signups",
+      "details": "70% of Calendly signups come through viral loop - users send scheduling links, recipients see the product, sign up themselves",
+      "evidence": "Seventy percent of our signups come through that viral loop that you referred to.",
+      "metrics_mentioned": [
+        "70% of signups from viral loop"
+      ]
+    },
+    {
+      "topic": "Sales-led growth becoming fastest growing segment",
+      "details": "Started from 0% sales-led ARR two years ago, now represents 20% of total ARR and growing fastest",
+      "evidence": "Our sales led growth motion now represents about 20% of our ARR and it's actually the fastest growing segment of the business.",
+      "metrics_mentioned": [
+        "20% of ARR from sales-led growth",
+        "99% PLG ARR two years ago"
+      ]
+    },
+    {
+      "topic": "Team usage growth outpacing solo users",
+      "details": "Multi-user team business growing much faster than solo user business, representing future growth direction",
+      "evidence": "Our team's business, so multiple users in an organization who want to collaboratively schedule together is growing much faster than our solo user business.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "The best way to transition into product management is to partner closely with PMs and start doing product work before getting the title",
+      "context": "Advising people on breaking into product management from other functions",
+      "evidence": "Some of the best PMs that I've brought over to product from other functions, they really start by expressing interest in product and then start partnering closely with the product manager and maybe even doing a little bit of product work before they make that transition.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Ask the right questions to understand the 'why' behind customer requests rather than just building what they ask for",
+      "context": "Learning from enterprise product management experience at Box",
+      "evidence": "Learning how to ask the right questions to understand the actual problem and then build the solution that's going to be most scalable to that problem set across lots of customers was probably my biggest learning from Box.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Building formal programs like APM requires significant investment and intentionality to be successful",
+      "context": "Experience creating APM program at Box",
+      "evidence": "If you're going to do it, you want to do it really well and you want to create an environment where you can help the associate product managers be successful... it takes a lot of intentionality and for us, it took a lot of work.",
+      "level": "director"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "PLG-first companies need different sales hire profiles when adding sales-led motion",
+      "description": "Early sales hires should be 'growers' not 'hunters' - handling inbound leads and PQLs rather than heavy outbound prospecting",
+      "evidence": "When you're making that transition from PLG to adding in the sales led motion, because you're starting from PLG, it's tends to be much more inbound in nature... that's a very different profile of a sales team member than you might need after you need to pursue more of a heavy outbound motion",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Culture of focus becomes critical for product prioritization at scale",
+      "description": "Embedding 'focus wisely' as a core principle and reinforcing it through templates, reviews, and documentation",
+      "evidence": "One of Calendly's actually core principles is focus wisely. It's pretty deeply embedded into our culture. And so, I think one of the reasons that I've been successful in being able to create the clarity around who the target personas are is because I think it's embedded into the culture",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Reduce recipient burden in scheduling tools through progressive disclosure",
+      "description": "Open the door for recipients to share availability first, then offer your scheduling link as an easier alternative, plus include available times directly in email",
+      "evidence": "I usually start the email with something like looking forward to connecting, feel free to share, sometimes you're available or if easier, you can choose to find time on my calendar using the Calendly link here."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Most people think Calendly is primarily a solo scheduling tool, but team usage is actually growing much faster",
+    "Sales teams should be viewed as a product manager's biggest asset for customer empathy, not a distraction",
+    "It's better to build amazing products for specific people rather than average products for everyone",
+    "Making the entire product free initially (even out of necessity due to inability to build billing) can be a powerful growth strategy"
+  ],
+  "actionable_takeaways": [
+    "When sending Calendly links, first ask recipients to share their availability before offering your link",
+    "Use Calendly's 'add times to email' feature to reduce friction by including available times directly in the message",
+    "Create internal 'subject matter expert' programs to help non-PMs transition into product roles",
+    "Search Glassdoor for 'associate product manager' roles to find APM programs at various companies",
+    "Implement regular PM-only meetings for debating problems and opportunities without leadership present",
+    "Use competitive war gaming exercises where teams adopt competitors for a quarter and present findings",
+    "Structure product development commitments around phases you can control (discovery, solutioning, build) rather than end-to-end project timelines",
+    "Create templates that reinforce target customer focus in all product documentation and reviews"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Playing to Win (book)",
+      "context": "Referenced by Annie as the source of her product strategy framework for defining where to play and how to win"
+    },
+    {
+      "title": "Good to Great (book)",
+      "context": "Recommended by Annie in lightning round as one of her top book recommendations"
+    },
+    {
+      "title": "Hooked (book)",
+      "context": "Recommended by Annie in lightning round as one of her top book recommendations"
+    },
+    {
+      "title": "Skip Community on LinkedIn",
+      "context": "Community for CPOs and heads of product at Series B+ companies, created by Nikhyl (former CPO of Credit Karma, now VP at Meta)"
+    },
+    {
+      "title": "20VC Podcast",
+      "context": "Recommended by Annie as her favorite podcast, hosted by Harry Stebbings"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__annie-pearl",
+    "input_tokens": 19046,
+    "output_tokens": 3001,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "episode_title": "Strategy Blocks: An operator's guide to product strategy",
+  "episode_date": "2025-02-25",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Chandra Janakiraman",
+    "role": "Product leader at VRChat, former Meta and Headspace",
+    "expertise_areas": [
+      "product strategy",
+      "company building",
+      "product management",
+      "cross-functional leadership"
+    ],
+    "background": "Senior product leader with 10+ years experience crafting strategy at scale, having led strategic initiatives at Headspace, Meta (working with executives like Sheryl Sandberg and Chris Cox), and VRChat. Known for developing the Strategy Blocks framework used across multiple high-stakes contexts."
+  },
+  "core_topics": [
+    "Product strategy frameworks",
+    "Strategy development process",
+    "Cross-functional collaboration",
+    "Strategic planning timelines",
+    "Long-term vision vs near-term execution",
+    "Organizational alignment",
+    "Strategy operationalization"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Strategy Blocks Framework",
+      "description": "A comprehensive two-part framework for product strategy consisting of small 's' strategy (2-year, problem-focused) and big 'S' strategy (3/5/10-year, aspirational). Includes structured processes, timelines, and stakeholder involvement.",
+      "application": "Used over 8-12 weeks for small 's' strategy with 5 steps: Preparation, Strategy Sprint, Design Sprint, Document Writing, and Rollout. Big 'S' strategy runs over 6 months with focus on future scenarios and prototyping.",
+      "evidence": "Over the past 10 years, I've used Strategy Blocks in six different high-stake contexts, at companies large and small, including Headspace, Meta, and VRChat. It has helped in gaining alignment on complex topics with senior leaders at Meta (Sheryl Sandberg, Chris Cox, and Andrew Bosworth)",
+      "source_attribution": "Chandra Janakiraman"
+    },
+    {
+      "name": "Strategic Pillar Selection Scoring",
+      "description": "A four-dimensional scoring system for evaluating opportunity areas: Expected impact, Certainty of impact, Clarity of levers, and Uniqueness of levers. Problems are clustered, flipped to opportunities, then scored to identify top strategic pillars.",
+      "application": "Applied during Day 2 of strategy sprint to systematically evaluate 10-15 opportunity areas and bubble up the top 3 as strategic pillars through quantitative scoring and ranking.",
+      "evidence": "Next, score each opportunity area along four key dimensions: Expected impact, Certainty of impact, Clarity of levers, Uniqueness of levers... Once these scores are generated across the 10 to 15 opportunity areas, a simple sum of scores and a sort based on totals helps automatically bubble up the top three opportunity areas.",
+      "source_attribution": "Chandra Janakiraman"
+    },
+    {
+      "name": "Bridge Building Metaphor for Strategy",
+      "description": "Strategy development as building a bridge from both sides - combining present-forward (small 's') problem-solving with future-backward (big 'S') aspirational thinking to create a complete strategic vision.",
+      "application": "Product roadmaps are built through parallel execution of both strategic approaches, ensuring both near-term problem resolution and long-term vision achievement.",
+      "evidence": "The product roadmap and plan is built through a combination of small 's' (present-forward) and big 'S' (future-backward) work, which can run in parallel. This is akin to building a bridge from both sides of a river.",
+      "source_attribution": "Chandra Janakiraman"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product strategy serves as the critical bridge between high-level mission/vision and tactical roadmaps",
+      "reasoning": "There's a steep drop in elevation between aspirational company direction and specific project plans. Without strategy, teams lack the 'why' behind their work, leading to confusion and unproductive debates about what to build.",
+      "context": "Teams having established roadmaps and success metrics but still being confused about project rationale",
+      "evidence": "At Headspace back in 2016, we had established our product roadmap and success metrics and our mission and vision, but teams were still confused about why we were working on the projects we chose. Without that clarity, teams weren't able to get several projects off the ground and had unproductive debates on what to build.",
+      "applicability": "All product teams and companies, especially those experiencing confusion about project prioritization"
+    },
+    {
+      "insight": "Strategy must force disciplined choices about resource deployment rather than trying to do everything",
+      "reasoning": "Resources and capacity are always constrained relative to the universe of possible work. Strategy's core function is making these critical trade-off decisions for maximum impact.",
+      "context": "Resource allocation and prioritization decisions in product development",
+      "evidence": "Strategy exists to force a disciplined choice to deploy scarce resources for maximum impact. Regardless of the size of a company, the resource pool and capacity to get work done is always constrained relative to the universe of work that could be done",
+      "applicability": "All companies and teams regardless of size, as resource constraints are universal"
+    },
+    {
+      "insight": "Good strategy requires explicit articulation of what NOT to focus on",
+      "reasoning": "Defining areas to avoid is as important as defining focus areas because it prevents resource dilution and maintains strategic clarity.",
+      "context": "Strategic planning and communication to ensure clear boundaries and focus",
+      "evidence": "A good strategy articulation typically includes three components: 3 to 5 areas for the company or the team to focus on, which we will henceforth refer to as strategic pillars, Several areas that should explicitly not be the focus, A clear set of explanations for why these choices were made",
+      "applicability": "All strategic planning contexts where focus and trade-offs are critical"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Strategic pillar scoring methodology",
+      "details": "Four-dimensional scoring system evaluating Expected impact (number of people, frequency, pain level), Certainty of impact (proven vs speculative), Clarity of levers (understanding of what to build), and Uniqueness of levers (differentiated advantages)",
+      "evidence": "Next, score each opportunity area along four key dimensions: Expected impact: Think about the number of people impacted by the problem, the frequency of impact, and the relative pain that people experience in that area. Certainty of impact: Establish if the need is well-proven or more speculative at this stage.",
+      "metrics_mentioned": [
+        "3-5 strategic pillars",
+        "10-15 opportunity areas",
+        "50-150 problem statements"
+      ]
+    },
+    {
+      "topic": "Strategy development timeline optimization",
+      "details": "Structured 8-12 week process for comprehensive strategy development, with specific time allocations: 3-5 weeks preparation, 1 week strategy sprint, 1 week design sprint, 1-2 weeks documentation, 2-3 weeks rollout",
+      "evidence": "Crafting the small 's' strategy requires about 8 to 12 weeks to produce a high-quality output. The weeks are split into five distinct steps: Preparation, Strategy Sprint, Design Sprint, Document Writing, Rollout",
+      "metrics_mentioned": [
+        "8-12 weeks total",
+        "2-3 weeks fully dedicated time",
+        "2-week fast-track option as last resort"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Product leaders should proactively plan strategy work as part of their onboarding",
+      "context": "Starting in a new product leadership role and needing to establish strategic direction",
+      "evidence": "The product leader should proactively plan ahead for strategy work, by including both small 's' and big 'S' work as part of their onboarding plans in a new role. They should communicate these plans ahead of time to key stakeholders (CEO/founders/the board) and gain alignment.",
+      "level": "director"
+    },
+    {
+      "lesson": "Most effective strategists move fluidly between process and content rather than being dogmatic about either",
+      "context": "Managing tensions between process-oriented and content-oriented team members during strategy development",
+      "evidence": "Instead, the most effective people can move fluidly between process and content, wielding each as powerful tools to achieve a certain objective. These people embrace a process as a philosophical approach to bring the team together, rather than as a rigid rule book.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Strategy leaders need grit, optimism, and synthesis skills to overcome inevitable difficulties",
+      "context": "Managing team fatigue, entropy, and moments of futility during intensive strategy development",
+      "evidence": "While this is a deeply satisfying exercise at the end, expect a healthy dose of difficulties, frustrations, and dead ends along the way... The person driving the effort has to have grit, optimism, and strong synthesis skills to overcome these odds.",
+      "level": "director"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Cross-functional strategy working groups",
+      "description": "Assemble core teams including product, engineering, design, and data leads, with additional functions as available. Each member gets specific action items aligned with their expertise (behavioral insights, UX research, competitive analysis, etc.)",
+      "evidence": "The product leader should assemble a core strategy working group, at a minimum, consisting of an engineering lead, a design lead, and a data lead, besides the product lead themselves. Other functions could be added depending on availability/resourcing",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Leadership interview process for strategy input",
+      "description": "Structured interviews with founders/CEO to unearth wisdom and desires that inform strategic direction. Questions focus on success/failure definitions, success measures, principles, past lessons, and favorite ideas.",
+      "evidence": "Key leaders like founders/CEO have really important nuggets of wisdom tucked away in their back pockets, which structured leadership interviews can unearth. And I've found that these leaders typically enjoy engaging in these kinds of conversations as a creative outlet",
+      "stage": "general"
+    },
+    {
+      "pattern": "Parallel execution of no-regrets work during strategy development",
+      "description": "Continue execution work on obvious opportunities while strategy development is ongoing, rather than gating all work on strategy completion. Identifies quick wins that can be pursued regardless of strategic direction.",
+      "evidence": "Don't gate execution work on the availability of strategy. Get started on execution in parallel with 'no-regrets' work that can unlock quick wins.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Illustrative concepts over production-ready designs in strategy work",
+      "description": "Design sprints should produce concepts that bring strategy to life visually without being 'shovel-ready' for engineering. The goal is helping stakeholders understand strategic direction, not creating implementable designs.",
+      "evidence": "These illustrative concepts are not intended to be 'shovel-ready' for engineering to build on. Instead, they're meant to help the reader understand the strategy document better. The strategy working group design lead heads up the design sprint"
+    },
+    {
+      "principle": "Concept car approach to future prototyping",
+      "description": "Create prototypes for long-term strategy that are like concept cars - never commercialized directly but spark inspiration and contain components that may eventually reach production.",
+      "evidence": "Think of these prototypes as concept cars. Concept cars are never commercialized, but they spark inspiration, and there are certain components or technologies that make it into mainstream production down the road."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Strategy work should include explicit articulation of what NOT to focus on, not just priorities",
+    "The 'strategy vs execution' framing is fundamentally flawed - they should work in symbiotic relationship",
+    "Fast-following competitors can be a valid strategy where there's extreme time urgency and proven direction",
+    "Strategy has no intrinsic business value - it's only as good as the results it produces through execution",
+    "Leadership interviews are often forgotten but contain critical strategic insights that founders enjoy sharing"
+  ],
+  "actionable_takeaways": [
+    "Use the 4-dimensional scoring framework (Expected impact, Certainty, Clarity of levers, Uniqueness) to evaluate strategic opportunities",
+    "Assemble a cross-functional strategy working group with clear action item assignments for each member",
+    "Conduct structured leadership interviews asking about success/failure definitions, measures, principles, and past lessons",
+    "Generate 50-150 problem statements, cluster into 10-15 themes, then score to identify top 3 strategic pillars",
+    "Create a 2-year winning aspiration by imagining future newspaper headlines about your success",
+    "Roll out strategy through 1:1 gatekeeper reviews, group stakeholder alignment, and team roadshows",
+    "Run big 'S' strategy in parallel with small 's' strategy to balance problem-solving with aspiration",
+    "Don't gate execution on strategy - identify and pursue 'no-regrets' work immediately"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Strategy Blocks template document",
+      "context": "Plug-and-play template for documenting the complete strategy output, recommended by Chandra for structuring the final strategy document"
+    },
+    {
+      "title": "Good Strategy Bad Strategy",
+      "context": "Foundational strategy book that Strategy Blocks framework builds upon, mentioned as key strategy wisdom"
+    },
+    {
+      "title": "Playing to Win",
+      "context": "Core strategy framework that informs the Strategy Blocks approach, cited as foundational strategy wisdom"
+    },
+    {
+      "title": "Google Ventures Design Sprint",
+      "context": "Recommended methodology for running the design sprint portion of the strategy process"
+    },
+    {
+      "title": "Michael Porter's 'What is Strategy'",
+      "context": "Foundational strategy thinking that underpins the Strategy Blocks framework"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__strategy-blocks-an-operators-guide-to-produ_31cba007",
+    "input_tokens": 8103,
+    "output_tokens": 3416,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

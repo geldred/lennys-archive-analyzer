@@ -1,0 +1,121 @@
+{
+  "episode_title": "Why now?",
+  "episode_date": "2021-07-21",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "startup strategy",
+      "fundraising",
+      "growth"
+    ],
+    "background": "Former Airbnb growth PM who now writes extensively on product strategy and startup building, synthesizing insights from extensive investor and founder network"
+  },
+  "core_topics": [
+    "startup fundraising strategy",
+    "investor pitch preparation",
+    "market timing and opportunity",
+    "competitive advantage creation",
+    "technology trend analysis",
+    "venture capital decision making"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Two Sources of Why Now Advantage",
+      "description": "A strong 'why now' creates competitive advantage through either enabling 10x better products or creating new untapped market needs",
+      "application": "Evaluate your startup's timing advantage by identifying which category your opportunity falls into - product capability unlock or market need creation",
+      "evidence": "A strong why now—a change in the world—opens up one of two major advantages for your startup: 1. It can unlock the ability to provide a 10x better product 2. It can create a new untapped market need",
+      "source_attribution": "Lenny Rachitsky synthesis"
+    },
+    {
+      "name": "Markets as Currents Framework",
+      "description": "Think of markets like currents rather than static bodies of water - the stronger the current, the higher your chance of success",
+      "application": "Evaluate market opportunities by identifying and riding macro currents like cloud migration, creator economy trends, or other structural shifts",
+      "evidence": "I think of markets like currents, not whether or not they are big bodies of water. The stronger the current, the higher your chance of success. 'Why now' is often a description of a current— a macro one.",
+      "source_attribution": "Sarah Tavel, Benchmark"
+    },
+    {
+      "name": "Five Sources of Why Now",
+      "description": "Framework identifying the different categories where timing advantages can emerge for startups",
+      "application": "Use these five sources to identify or articulate your startup's timing advantage when fundraising or strategizing",
+      "evidence": "There are five sources of why now",
+      "source_attribution": "Lenny Rachitsky (full details in paid version)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "You can build massive businesses without an immediate 'why now' through exceptional execution",
+      "reasoning": "Many successful companies like SpaceX, Airbnb, Pinterest, DoorDash, Facebook, and Instacart had no strong why now when they started, yet succeeded through founder determination and great execution in large markets",
+      "context": "Addresses founders who worry they lack a compelling timing story for investors",
+      "evidence": "Many successful companies had no strong why now when they got started, and instead succeeded mostly through the sheer will of their founders and great execution: SpaceX, Airbnb, Pinterest, DoorDash, Facebook, Instacart, GitLab, Cameo, Duolingo, TripActions, Netflix (DVD version)",
+      "applicability": "Startups in large markets with strong execution capabilities but unclear timing advantages"
+    },
+    {
+      "insight": "Technology platform releases can unlock 10x better product capabilities",
+      "reasoning": "New APIs, hardware capabilities, or platform features enable entirely new product experiences that weren't previously possible",
+      "context": "Understanding how to leverage technology shifts for competitive advantage",
+      "evidence": "WebGL in browsers: Figma; Adoption of fast broadband in homes: Netflix, Twitch, YouTube; Smartphones with accurate GPS, 3G, and release of Google Maps API: Uber and Lyft; Good enough camera on smartphones: Instagram; Release of Gmail APIs: Superhuman",
+      "applicability": "B2B and consumer products that can leverage new platform capabilities"
+    },
+    {
+      "insight": "Your why now can emerge later in a company's lifecycle",
+      "reasoning": "Companies can succeed initially without strong timing then ride new trends that emerge, like Netflix moving from DVD to broadband streaming",
+      "context": "Companies that start without clear timing advantages but adapt to new opportunities",
+      "evidence": "you still have a shot at building a big business, but know that you'll need to work even harder... in many cases succeeded because they rode a new trend later in their life (e.g. Netflix and broadband)",
+      "applicability": "Existing companies looking to pivot or expand into new market opportunities"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Venture capital success probability assessment",
+      "details": "VCs look for why now because it increases expected returns and justifies early unprofitability by creating later huge opportunities and early-mover advantages",
+      "evidence": "The importance of the 'why now' has a lot to do with the reason venture capital exists. Venture capital works because there is justification for being an unprofitable company at the outset because the opportunity later on is so huge, compounded by the fact that getting in early enables the startup to gain advantage.",
+      "metrics_mentioned": [
+        "expected return",
+        "success probability"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Don't despair if you lack a strong why now - focus on exceptional execution instead",
+      "context": "Founders worried about their fundraising pitch lacking a compelling timing story",
+      "evidence": "Bottom line, if there isn't a great reason why your startup is only possible now, don't despair—you still have a shot at building a big business, but know that you'll need to work even harder.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Riding Trends vs Creating Them",
+      "description": "Companies can succeed either by having tight timing requirements (literally couldn't exist before) or by riding broader trends that amplify their success",
+      "evidence": "Of course any startup benefits from the tightest definition of why now—if the company literally couldn't have existed without the 'why now.' Platform, technology, regulatory shifts are all examples of this... But great companies can also just ride one or more trends to success. The company clearly could've existed without these trends but wouldn't have been nearly as successful.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "You can build massive businesses without a strong 'why now' - many successful companies like SpaceX, Airbnb, Pinterest succeeded without clear timing advantages",
+    "Having an amazing 'why now' doesn't guarantee success - execution still matters more than timing"
+  ],
+  "actionable_takeaways": [
+    "Research your industry for recent technology platform releases or regulatory changes that could unlock 10x product improvements",
+    "Identify macro trends creating new market needs in your space (like COVID accelerating remote work)",
+    "If you lack a strong why now, focus on exceptional execution in a large market rather than forcing a timing narrative",
+    "Look for emerging trends you could ride later even if they weren't core to your initial launch",
+    "When fundraising, frame your why now in terms of either product capability unlocks or new market need creation"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Twitter thread on why now examples",
+      "context": "Referenced as source for collecting why now examples from the investor community"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__why-now-2",
+    "input_tokens": 2662,
+    "output_tokens": 1847,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

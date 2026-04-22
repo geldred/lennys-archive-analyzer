@@ -1,0 +1,177 @@
+{
+  "episode_title": "The most important consumer subscription metrics to track",
+  "episode_date": "2021-01-05",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product metrics",
+      "subscription businesses",
+      "growth",
+      "consumer products"
+    ],
+    "background": "Former Airbnb growth PM who now advises startups and writes a popular product management newsletter. Known for synthesizing frameworks and benchmarks for product teams."
+  },
+  "core_topics": [
+    "Consumer subscription metrics",
+    "B2C subscription business models",
+    "Product activation and engagement",
+    "Subscription conversion and retention",
+    "Growth and acquisition metrics",
+    "Profitability metrics for subscription businesses"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Six Pillars of Consumer Subscription Success",
+      "description": "A framework breaking down the essential areas consumer subscription businesses must nail: acquire users sustainably, get users to experience value quickly, maintain value perception, convert to paid, retain paying users, and deliver profitably",
+      "application": "Use this as a comprehensive diagnostic tool to identify which area of your subscription business needs the most attention",
+      "evidence": "to succeed, a consumer subscription business needs to nail six things: 1. Acquire new users sustainably 2. Get enough new users to quickly experience your value 3. Make sure enough users continue to find value 4. Make sure enough users decide to pay 5. Make sure enough users continue to pay 6. Be able to deliver the product/service profitably",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Three-Category B2C Subscription Framework",
+      "description": "Categorizes consumer subscription businesses into Content, Software, and Physical Goods, with different success factors for each category",
+      "application": "Tailor your metric focus based on your category: activation for Software, engagement for Content, delivery profitability for Physical Goods",
+      "evidence": "B2C subscription businesses come in many shapes and sizes, but you can roughly break them down into three categories: Content, Software, and Physical Goods... [Most important for Software] [Most important for Content] [Most important for Physical Goods]",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "L7/L30 Power User Curve",
+      "description": "A metric measuring the intensity of engagement by calculating the ratio of users active 7 days per month to users active in the last 30 days",
+      "application": "Use to measure how engaged your most active users are and identify power user behaviors",
+      "evidence": "Intensity of engagement: L7/L30 for software, time spent for content",
+      "source_attribution": "Andreessen Horowitz (a16z)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Different types of consumer subscription businesses should prioritize different core metrics based on their business model",
+      "reasoning": "Software subscriptions need quick value realization (activation), content subscriptions need sustained engagement, and physical goods need profitable delivery. Each model has different friction points and value delivery mechanisms.",
+      "context": "When determining which metrics to focus on for a consumer subscription business",
+      "evidence": "Get enough new users to quickly experience your value [Most important for Software] Make sure enough users continue to find value [Most important for Content] Be able to deliver the product/service profitably [Most important for Physical Goods]",
+      "applicability": "All consumer subscription businesses, but specific focus depends on business model"
+    },
+    {
+      "insight": "Activation rate is the most critical metric for software subscription businesses",
+      "reasoning": "Software subscriptions often have high switching costs and complex onboarding. Users need to quickly experience core value or they'll abandon the product before converting to paid.",
+      "context": "Prioritizing metrics for software-based consumer subscriptions",
+      "evidence": "Software subscription businesses: 1. Activation rate: The percentage of free/trial users who hit a valuable milestone in the first X days after signing up",
+      "applicability": "Consumer software subscription businesses like Calm, Duolingo, productivity apps"
+    },
+    {
+      "insight": "Second-order retention is a critical early indicator for physical goods subscriptions",
+      "reasoning": "Physical goods subscriptions have high logistics costs and the first experience quality determines long-term viability. If users cancel after the first order, the unit economics don't work.",
+      "context": "Measuring early success signals for physical goods subscription businesses",
+      "evidence": "Physical goods subscription businesses: 1. Second-order retention: The percentage of users who don't cancel after their first order",
+      "applicability": "Physical goods subscription businesses like Stitch Fix, subscription boxes, meal kits"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Free user growth benchmark",
+      "details": "Month-over-month growth in free/trial users as a key acquisition metric",
+      "evidence": "Free user growth: MoM growth in free/trial users [Over 20% is great]",
+      "metrics_mentioned": [
+        "20% MoM growth"
+      ]
+    },
+    {
+      "topic": "Payback period benchmark",
+      "details": "Time to recover customer acquisition cost from subscription revenue",
+      "evidence": "Payback period: How long it takes to recover the cost of acquiring a new customer from their subscription revenue [Under 6 months is great]",
+      "metrics_mentioned": [
+        "Under 6 months"
+      ]
+    },
+    {
+      "topic": "Virality coefficient benchmark",
+      "details": "Average number of new users an existing user drives through referrals",
+      "evidence": "Virality: The average number of new users an existing user drives [Over 1.0 is great]",
+      "metrics_mentioned": [
+        "Over 1.0"
+      ]
+    },
+    {
+      "topic": "Return on advertising spend (ROAS) benchmark",
+      "details": "Revenue generated per dollar spent on advertising, measured by channel",
+      "evidence": "ROAS: Return on advertising spend, by channel [Over 4:1 is great]",
+      "metrics_mentioned": [
+        "Over 4:1"
+      ]
+    },
+    {
+      "topic": "Cohort retention benchmark",
+      "details": "Percentage of paid users still paying after specific time periods",
+      "evidence": "Cohort retention: The percentage of paid users who are still paying X months later [Over 70% at 6 months is great]",
+      "metrics_mentioned": [
+        "Over 70% at 6 months"
+      ]
+    },
+    {
+      "topic": "Subscriber growth benchmark",
+      "details": "Month-over-month growth in new subscribers",
+      "evidence": "Subscriber growth: MoM growth in new subscribers [Over 20% is great]",
+      "metrics_mentioned": [
+        "Over 20% MoM growth"
+      ]
+    }
+  ],
+  "career_and_leadership": [],
+  "company_building_patterns": [
+    {
+      "pattern": "Metric Hierarchy by Business Model",
+      "description": "Consumer subscription businesses should organize their metric tracking around their specific business model constraints and value delivery mechanisms",
+      "evidence": "Whether you're in B2B or B2C, subscription businesses are so hot right now. And it makes sense — recurring revenue is hard to beat. Instead of starting from $0 each month, you start each month essentially at the peak of your previous revenue.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Value milestone definition for activation",
+      "description": "Define clear, valuable actions that indicate a user has experienced core product value (e.g., meditate, watch a show, listen to a song, find a match, sync a folder)",
+      "evidence": "Activation rate: The percentage of free/trial users who hit a valuable milestone in the first X days after signing up (e.g. meditate, watch a show, listen to a song, find a match, sync a folder, etc.)"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Physical goods subscriptions should prioritize second-order retention over first-order conversion",
+    "Different consumer subscription categories (Content, Software, Physical Goods) require fundamentally different metric priorities rather than using the same KPIs across all subscription businesses"
+  ],
+  "actionable_takeaways": [
+    "Identify which of the three consumer subscription categories (Content, Software, Physical Goods) your business falls into and prioritize metrics accordingly",
+    "For software subscriptions, focus on activation rate as your north star metric and define what 'valuable milestone' means for your product",
+    "For content subscriptions, track cohort engagement to see if users continue finding value over time",
+    "For physical goods subscriptions, measure second-order retention to ensure users don't cancel after their first experience",
+    "Set up tracking for L7/L30 ratio to measure engagement intensity for software products",
+    "Benchmark your metrics against the provided standards: >20% MoM user growth, <6 months payback period, >1.0 virality coefficient, >4:1 ROAS, >70% retention at 6 months",
+    "Track both monthly and annual subscription splits to understand customer preferences and optimize pricing"
+  ],
+  "recommended_resources": [
+    {
+      "title": "10 Factors To Consider When Evaluating Consumer Subscriptions by Nikhil Basu Trivedi",
+      "context": "Recommended for further study on consumer subscription evaluation"
+    },
+    {
+      "title": "Hierarchy of Engagement by Sarah Tavel",
+      "context": "Recommended for understanding engagement frameworks"
+    },
+    {
+      "title": "Consumer Subscription Software Insights by GP. Bullhound",
+      "context": "Industry research report for consumer subscription benchmarks"
+    },
+    {
+      "title": "The Internet Subscription Startup is Winning by Tomasz Tunguz",
+      "context": "Analysis of subscription business trends"
+    },
+    {
+      "title": "Mixpanel Product Benchmarks Report",
+      "context": "Referenced for activation rate benchmarks"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__the-most-important-consumer-subscription-me_1e72bde6",
+    "input_tokens": 5507,
+    "output_tokens": 2476,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

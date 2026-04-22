@@ -1,0 +1,150 @@
+{
+  "episode_title": "How should you monetize your AI features?",
+  "episode_date": "2024-07-30",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Palle Broe",
+    "role": "Pricing strategy advisor, former Uber strategy and product roles",
+    "expertise_areas": [
+      "pricing strategy",
+      "monetization",
+      "SaaS pricing",
+      "B2B and B2C pricing models"
+    ],
+    "background": "Former early team member at Uber in San Francisco and UK, spent 5 years in operational, strategy, and product roles at Uber. Led pricing strategy at Uber (B2C) and Templafy (B2B SaaS), has advised 20+ fast-growing tech startups on monetization strategy"
+  },
+  "core_topics": [
+    "AI feature monetization strategies",
+    "Direct vs indirect monetization",
+    "AI pricing models and structures",
+    "Product bundling for AI features",
+    "AI pricing benchmarks and market analysis",
+    "Value-based pricing for AI products",
+    "Competitive pricing strategies"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Direct vs Indirect Monetization Framework",
+      "description": "Two broad methods for monetizing AI features: direct (charging for the AI feature directly or increasing product price) vs indirect (integrating into existing bundle without price change or offering free)",
+      "application": "Choose direct when you have high variable costs and clear customer value; choose indirect when AI features boost usage, conversion, or retention significantly",
+      "evidence": "Direct monetization is likely the right choice if your company has: 1. High variable costs: The variable costs associated with gen AI are significant and cannot be absorbed by indirect revenue gains... 2. Clear customer value: Customers clearly recognize the added value that gen AI features bring them",
+      "source_attribution": "Palle Broe"
+    },
+    {
+      "name": "70% Usage Rule for Bundling",
+      "description": "A benchmark for deciding whether to bundle a feature or offer as add-on based on expected user adoption",
+      "application": "If over 70% of users are likely to utilize the feature, bundle it in a standard package. If usage is expected below 70%, consider an add-on approach",
+      "evidence": "In most companies I have worked with, the benchmark for whether or not to include a feature in a bundle or as an add-on is: If over 70% of users are likely to utilize the feature, it is advisable to bundle it in a standard package",
+      "source_attribution": "Palle Broe"
+    },
+    {
+      "name": "AI Feature Portfolio Positioning Matrix",
+      "description": "A 2x2 framework plotting AI features based on broad vs specific audience usage (y-axis) and willingness to pay/value creation (x-axis)",
+      "application": "Use to determine if AI feature should be a 'leader' (bundled with price increase), 'add-on', 'filler' (bundled without price increase), or reconsidered",
+      "evidence": "Consider the following questions: 1. Will this feature be widely used by a broad audience? Or does it cater to specific personas [y-axis below]? 2. Will a critical mass of people want to pay for this feature [x-axis below]?",
+      "source_attribution": "Palle Broe"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The majority of companies (59%) bundle AI features into existing packages as an interim strategy before optimizing monetization",
+      "reasoning": "Companies use bundling to launch quickly and gather usage data before making more strategic monetization decisions. This provides market feedback while avoiding complex pricing changes",
+      "context": "Early AI feature launches where companies need to balance speed to market with learning about user adoption and value",
+      "evidence": "Adding AI features to an existing bundle can be used as an interim strategy to launch quickly and before thinking more carefully about monetization as more data is gathered around usage of the AI feature",
+      "applicability": "Companies launching their first AI features or those with large existing customer bases"
+    },
+    {
+      "insight": "AI pricing should be closely aligned with measurable productivity gains and ROI rather than cost-plus models",
+      "reasoning": "Companies charging premium prices for AI (like Microsoft Copilot at $30/user) justify this through documented productivity improvements, making value-based pricing more defensible than cost-based pricing",
+      "context": "Mature AI features that can demonstrate clear productivity or efficiency gains",
+      "evidence": "Microsoft Copilot increases productivity by up to 70% and coders reported that they complete tasks 55% faster with GitHub Copilot. These examples illustrate the importance of aligning your pricing strategy with the perceived value of your AI features",
+      "applicability": "AI features with measurable productivity or efficiency impacts"
+    },
+    {
+      "insight": "Per-user pricing remains dominant over usage-based pricing despite underlying AI costs being usage-driven",
+      "reasoning": "Companies prioritize adoption ease and competitive positioning over cost structure alignment, choosing simpler pricing models that customers understand",
+      "context": "Current AI market where adoption and competitiveness are prioritized over optimal cost recovery",
+      "evidence": "For almost all of the 44 companies we reviewed, a per-user monthly fee was the preferred way to charge. While the underlying cost structures are generally based on usage, the companies have chosen a per-user-based pricing structure rather than translating the internal costs to customer-facing prices",
+      "applicability": "Most AI feature implementations in the current market phase"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI pricing benchmarks across 44 tech companies",
+      "details": "AI add-on pricing ranges from 25% of base package price (Adobe) to 4.75x the standard SaaS product cost (GitHub). Monthly per-user prices span $4-$30, with AI products generally priced lower than non-AI add-ons",
+      "evidence": "The pricing for AI add-ons varies significantly, ranging from 25% of the base package price (Adobe) to as much as 4.75 times the cost of the standard SaaS product (GitHub). In absolute terms, the monthly price per user for these AI products spans from $4 to $30",
+      "metrics_mentioned": [
+        "25% minimum pricing ratio",
+        "4.75x maximum pricing ratio",
+        "$4-$30 monthly per-user range",
+        "59% use bundling strategy",
+        "23% use add-on strategy",
+        "18% use standalone strategy"
+      ]
+    },
+    {
+      "topic": "Productivity impact metrics for premium AI pricing",
+      "details": "High-priced AI features justify costs through documented productivity gains - Microsoft Copilot shows 70% productivity increase, GitHub Copilot enables 55% faster task completion",
+      "evidence": "Microsoft Copilot increases productivity by up to 70% and coders reported that they complete tasks 55% faster with GitHub Copilot",
+      "metrics_mentioned": [
+        "70% productivity increase",
+        "55% faster task completion",
+        "$30 per user monthly pricing",
+        "$19 per user GitHub pricing"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on rapid testing and iteration of monetization strategies rather than getting pricing perfect initially",
+      "context": "The nascent AI market where optimal pricing models are still emerging and companies need to adapt quickly",
+      "evidence": "So far, very few companies are likely to get it right the first time around. In the coming years, we expect to see a lot of changes to both how AI is integrated into products and what their price points are... rapid testing and iteration of monetization strategies with users is likely the best path toward successful long-term results",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Interim bundling strategy for AI feature launches",
+      "description": "Companies initially bundle AI features into existing plans to launch quickly and gather data, then optimize monetization based on usage patterns and customer feedback",
+      "evidence": "Adding AI features to an existing bundle can be used as an interim strategy to launch quickly and before thinking more carefully about monetization as more data is gathered around usage of the AI feature",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Tiered AI feature distribution across product packages",
+      "description": "Rather than putting all AI functionality in one package, companies strategically distribute different AI use cases across various price tiers to create upsell paths and optimize costs",
+      "evidence": "Rather than adding all functionalities to a single one, evaluate the various use cases and the different levels of customer willingness to pay in order to sprinkle the features across various packages with different price points. This strategic approach ensures that the features are effectively aligned with customer needs and maximizes revenue potential",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Despite AI having usage-based cost structures, most companies choose per-user pricing over usage-based pricing for customer-facing models",
+    "AI features are generally priced lower than traditional non-AI add-ons despite potentially higher value creation",
+    "Indirect monetization (giving AI features away free) is usually the less attractive choice long-term, contrary to common freemium wisdom"
+  ],
+  "actionable_takeaways": [
+    "Use the 70% usage rule: if over 70% of users will use the AI feature, bundle it; if under 70%, consider an add-on",
+    "Map your AI feature on the usage vs. value matrix to determine optimal bundling strategy",
+    "Start with direct monetization (add-on or bundled with price increase) to understand willingness to pay and cost structures",
+    "Price AI features based on measurable productivity gains and ROI rather than just covering costs",
+    "Analyze your five closest competitors' AI pricing to stay within the same ballpark",
+    "Consider distributing AI features across multiple product tiers rather than putting everything in one package",
+    "Plan for pricing iteration - few companies get AI monetization right initially"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Rule of Thumb newsletter by Palle Broe",
+      "context": "Recommended by Lenny for tangible pricing advice to operators"
+    },
+    {
+      "title": "Intercom's Fin pay-per-resolution model",
+      "context": "Cited by Palle as one of the few examples of pricing model innovation in AI, where customers pay only when the AI achieves desired outcomes"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-should-you-monetize-your-ai-features",
+    "input_tokens": 5641,
+    "output_tokens": 2534,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "episode_title": "Dylan Field live at Config: Intuition, simplicity, and the future of design",
+  "episode_date": "2024-06-30",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Dylan Field",
+    "role": "CEO and co-founder at Figma",
+    "expertise_areas": [
+      "product design",
+      "design tools",
+      "AI in design",
+      "product leadership",
+      "startup founding"
+    ],
+    "background": "Co-founder and CEO of Figma, the collaborative design platform that has become the industry standard for design teams. Built Figma from the ground up and has led it through massive growth and adoption across the design community."
+  },
+  "core_topics": [
+    "AI in design and its impact on craft",
+    "Product intuition and taste development",
+    "Simplicity in product design",
+    "Design tool evolution",
+    "Community building in design",
+    "Future of product management"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Intuition as Hypothesis Generator",
+      "description": "Product intuition serves as a mechanism for generating hypotheses about user needs and product direction rather than being treated as absolute truth",
+      "application": "Use intuition to form initial hypotheses, then validate through user research and data",
+      "evidence": "how intuition is a hypothesis generator",
+      "source_attribution": "Dylan Field"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "In a world where AI creates more software, design becomes a key differentiator through craft and uniqueness",
+      "reasoning": "As AI democratizes software creation, the quality and uniqueness of design will separate products → human craft and attention to detail become more valuable → design is a competitive advantage",
+      "context": "The emergence of AI tools that can generate software and designs automatically",
+      "evidence": "in a world of more software being created by AI, what does that mean and the impact on craft and the impact on quality and the need to have more unique design and how design is a differentiator",
+      "applicability": "All software products, especially those in competitive markets where AI tools are becoming prevalent"
+    },
+    {
+      "insight": "AI design tools should aim to provide obvious solutions in obvious forms as a starting point",
+      "reasoning": "Rather than trying to be overly creative, AI should handle the mundane and obvious design tasks → this frees humans to focus on the nuanced and creative aspects → better division of labor between AI and humans",
+      "context": "Development of AI-powered design features and tools",
+      "evidence": "This is going to give you the most obvious thing in the most obvious form possible",
+      "applicability": "Design tools and platforms integrating AI capabilities"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Community building is a key success factor for design platforms",
+      "context": "Reflecting on Config conference and Figma's community engagement",
+      "evidence": "The highlight is the community and just the incredible, incredible people here at Config. Y'all are awesome... it's just the most amazing community to be part of and I feel so lucky",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Conference as Community Catalyst",
+      "description": "Using company conferences to strengthen community bonds and drive important industry conversations",
+      "evidence": "I was really pleased with the conversation, I think, that's getting started at Config around AI",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Embrace the debate between AI automation and human craft",
+      "description": "Actively encourage discussion about the tension between AI-generated design and human creativity rather than avoiding the controversy",
+      "evidence": "I think some people are saying, 'I agree with that.' Some people are saying, 'That I disagree with that', and that's exactly the bounds of what the conversation I imagined would emerge"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI design tools should deliberately aim for obvious, basic solutions rather than trying to be creative",
+    "The rise of AI in software creation will make human design craft more valuable, not less"
+  ],
+  "actionable_takeaways": [
+    "Use product intuition as a starting point for hypothesis generation, not as final decision-making criteria",
+    "When building AI-powered design tools, focus on handling obvious, mundane tasks rather than trying to replace human creativity",
+    "Invest in community building as a key differentiator for design platforms and tools",
+    "Embrace and facilitate debates about controversial topics in your industry rather than avoiding them"
+  ],
+  "recommended_resources": [
+    {
+      "title": "websim",
+      "context": "Dylan mentions this as his favorite AI tool, though details are not provided in this transcript excerpt"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__dylan-field",
+    "input_tokens": 2397,
+    "output_tokens": 1194,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

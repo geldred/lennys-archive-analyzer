@@ -1,0 +1,187 @@
+{
+  "episode_title": "The art of building legendary brands",
+  "episode_date": "2022-08-18",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Arielle Jackson",
+    "role": "Marketer in Residence at First Round Capital",
+    "expertise_areas": [
+      "brand strategy",
+      "product marketing",
+      "positioning",
+      "startup marketing",
+      "naming"
+    ],
+    "background": "9 years at Google helping grow Gmail, early marketer at Square where she launched Square Stand, has worked with 100+ early stage companies on branding and marketing including Patreon, Loom, Front, Eero, Maven"
+  },
+  "core_topics": [
+    "naming products and companies",
+    "brand development framework",
+    "product positioning",
+    "hiring marketers",
+    "startup PR strategy",
+    "brand personality development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "3P Brand Development Framework",
+      "description": "A systematic approach to building brand strategy with three core components: Purpose (why you exist), Positioning (how people understand your product), and Personality (how you show up in the world)",
+      "application": "Start with purpose on a 10-year timeframe, then positioning on 18-month cycles, then personality attributes. Use this to inform all marketing decisions and creative briefs",
+      "evidence": "Your brand is who people think you are and developing a brand strategy is what do you want to be? What do you want people to think you are? And what are you going to do to help shape that perception?",
+      "source_attribution": "Arielle Jackson"
+    },
+    {
+      "name": "Classic Positioning Statement Framework",
+      "description": "A four-part mad-libs style statement: 'For [target audience] who [statement of need], our [product] is a [category] that [benefit], unlike [alternative] our product [differentiator]'",
+      "application": "Use after defining audience, problem, current solutions, and desired user testimonial. Should result in language people would actually use at a bar",
+      "evidence": "That statement is for target audience who there's a statement of need or opportunity. And then you say our product name is a category that has a benefit, unlike the old thing they were doing, our product works this other way.",
+      "source_attribution": "Classic marketing framework, 40-50 years old"
+    },
+    {
+      "name": "Seven Criteria for Naming",
+      "description": "Trademark availability, domain availability, distinctiveness, timelessness, relevance to messaging, sound/pronunciation, and visual appearance. Rate each red/yellow/green",
+      "application": "Apply after brainstorming hundreds of names. Use to filter shortlist to 3-5 contenders before trademark search",
+      "evidence": "The seven are trademark... Domain availability... distinctiveness. Is it memorable?... Is it timeless? So there's a lot of naming trends... sound and ease of pronunciation... appearance",
+      "source_attribution": "Arielle Jackson"
+    },
+    {
+      "name": "Five Dimensions of Brand Personality",
+      "description": "Based on Jennifer Aker's research: Sincerity (down-to-earth), Excitement (spirited), Competence (reliable), Sophistication (charming/upper-class), Ruggedness (outdoorsy/tough). Strong brands spike in 2 of 5",
+      "application": "Choose two dimensions to spike in, then define five specific attributes as 'We are X but not Y' statements to create tension",
+      "evidence": "The five dimensions that she found were sincerity... excitement... competence... sophistication... and rugged... Mountain Dew is rugged and exciting, Rolex is sophisticated and competent",
+      "source_attribution": "Jennifer Aker academic research"
+    },
+    {
+      "name": "Bar Test for Positioning",
+      "description": "Role-play being your target customer at a bar explaining your product to a friend. Must sound natural and conversational, not corporate-speak",
+      "application": "After drafting positioning, literally say it out loud as if you're a customer recommending the product to someone else",
+      "evidence": "You pretend to be someone in your target, having drinks with someone else in your target at a bar and you have to be able to say, hey, I just started using product name. It's this really great category, that benefit.",
+      "source_attribution": "Arielle Jackson"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Positioning must be done before any other marketing work, including product development",
+      "reasoning": "Without clear positioning, teams can't make consistent decisions about features, messaging, or go-to-market strategy. It's the foundation that informs everything else",
+      "context": "Early stage companies often jump straight into building without clearly defining their market position",
+      "evidence": "I'll never write a line of code without doing positioning first. And that was music to my ears. I think positioning comes first",
+      "applicability": "All product companies, but especially critical for early-stage startups"
+    },
+    {
+      "insight": "A good name helps but a bad name won't kill a good company",
+      "reasoning": "Great companies imbue their names with meaning over time through consistent brand building and marketing. Disney, Volvo, Apple were just names that became meaningful",
+      "context": "Founders often get paralyzed trying to find the 'perfect' name",
+      "evidence": "Disney means magic today. Volvo means safety. Those names are not good. If I just put it in a spreadsheet or one of those lists, no one would pick it... a bad name with a really great company with great company strategy, great marketing is going to be great over time",
+      "applicability": "All stages, but particularly important for early-stage companies to not over-optimize on naming"
+    },
+    {
+      "insight": "Target audience should be narrow enough to dominate but big enough to build a large business",
+      "reasoning": "Early stage companies don't have resources to be everything to everyone. Better to get significant market share in a focused segment than small share everywhere",
+      "context": "Founders often fear being too niche will limit their market",
+      "evidence": "When you are an early stage company, the worst thing you can do is try to be everything to everyone because you don't have enough runway... find an audience that is big enough, that if you got your significant market share among that audience, you'd be a giant business",
+      "applicability": "Early-stage companies pre-PMF and during initial scaling"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Customer testimonial as positioning validation",
+      "details": "The benefit you define should be exactly what you want a customer to tell another customer about your product. This becomes your H1 homepage copy",
+      "evidence": "Great benefits if you've defined your benefit really, really well will actually be the thing that will be the H1 on your homepage and will be the thing that you want someone to tell someone else",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "PR timing and approach for early stage",
+      "details": "Don't announce funding alone - use it as news hook for larger story. Run exclusives not embargoed multi-outlet launches. Don't expect dictated timing anymore",
+      "evidence": "These days for early stage startups, we're almost always running the launch announcement as an exclusive... don't do a straight funding announcement... we'll use that funding announcement as a news hook to tell a larger story",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Use your own product to deeply understand the customer experience",
+      "context": "Arielle used Square as a jewelry seller at craft fairs, which helped her understand merchant needs and led to her getting hired",
+      "evidence": "I used to take PayPal invoices and be on my computer and send someone an invoice and they'd get it. It was painful. All the reasons that people use Square, I experienced it",
+      "level": "general"
+    },
+    {
+      "lesson": "Volunteer for projects outside your role to gain new skills and prove capability",
+      "context": "Volunteered to run Square Stand launch as first-time product marketer while doing event marketing",
+      "evidence": "I was running event marketing at the time... I volunteered to run the launch of this product as a product marketer for the first time. And it was just so fun",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Value-add investment services create competitive advantage",
+      "description": "First Round provides marketing, HR, pricing and other expertise as part of investment, creating significant value for portfolio companies",
+      "evidence": "Everything we're talking about... is stuff we offer to First Round company, we offer my services as part of the investment... A naming firm I like the best... it's $47,000 for a name",
+      "stage": "seed"
+    },
+    {
+      "pattern": "Hire specialists when you have repeatable processes to optimize",
+      "description": "Don't hire marketers until you have clear problems they can solve or multiple agencies/freelancers becoming hard to manage",
+      "evidence": "When you have a lot of problems that you're trying to solve that would be better solved by someone who knew what they're doing, or when you have a bunch of freelancers and agencies that are becoming too hard to manage",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Visual identity should emerge from brand strategy, not drive it",
+      "description": "Logo, fonts, and colors are expressions of your brand, not the brand itself. Strong brands can have boring visual elements",
+      "evidence": "Your brand is who people think you are... that is a visual expression of your brand, but it's not actually your brand... if you looked at their [Volvo's] style guide... It would not help you understand Volvo as a brand"
+    },
+    {
+      "principle": "Names should be suggestive or evocative rather than purely descriptive",
+      "description": "Names that make sense once you know what the company does are more memorable and flexible than literal descriptions",
+      "evidence": "I personally tend to like those kinds of names that are suggestive or evocative, where when I tell you what the company does, you're like, oh, that makes sense. But it's not that what the name is tells you exactly what the company does"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "A bad name won't hurt a good company - companies imbue names with meaning over time",
+    "Don't try to get the .com domain - many successful companies operate on variants",
+    "Avoid naming trends as they make your company sound dated in 10-20 years",
+    "Local press is often better than tier-1 publications for early stage companies",
+    "Use ridiculous code names during incorporation so you won't get attached to them"
+  ],
+  "actionable_takeaways": [
+    "Write a naming brief with 7 criteria before brainstorming: trademark, domain, distinctiveness, timelessness, messaging relevance, sound, appearance",
+    "Do positioning exercise: define audience → problem → current solution → your solution → positioning statement",
+    "Test positioning with 'bar test' - role play explaining your product as a customer to another customer",
+    "Create brand personality with 5 'we are X but not Y' statements after choosing 2 of 5 personality dimensions",
+    "For PR: don't announce funding alone, use as news hook for product launch or partnership announcement",
+    "Use concentric circles to define target audience: TAM → segments → target audience → model persona",
+    "Write purpose as 'we exist to [blank]' that works as conference introduction and website header"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Positioning: The Battle for Your Mind (book)",
+      "context": "Arielle's favorite marketing book from 1980, still relevant for understanding positioning fundamentals"
+    },
+    {
+      "title": "Alchemy by Rory Sutherland (book)",
+      "context": "Recommended for behavioral science and psychology applied to business"
+    },
+    {
+      "title": "First Round Review articles on positioning and brand strategy",
+      "context": "Contains detailed frameworks and exercises for positioning and naming"
+    },
+    {
+      "title": "Nick Sharma's weekly newsletter",
+      "context": "Growth marketing focused, especially good for CPG/DTC marketing"
+    },
+    {
+      "title": "A Hundred Monkeys naming firm",
+      "context": "Professional naming firm Arielle recommends when she gets stuck on naming projects"
+    },
+    {
+      "title": "Maven course on startup brand strategy",
+      "context": "Arielle's 2-week cohort course covering all brand development frameworks with hands-on feedback"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__arielle-jackson",
+    "input_tokens": 22768,
+    "output_tokens": 3110,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

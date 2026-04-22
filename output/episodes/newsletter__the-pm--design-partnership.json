@@ -1,0 +1,142 @@
+{
+  "episode_title": "The PM 🤝 Design Partnership",
+  "episode_date": "2021-03-23",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Katie Dill",
+    "role": "Head of Design at Stripe (formerly Lyft, Airbnb)",
+    "expertise_areas": [
+      "product design",
+      "design leadership",
+      "PM-design collaboration",
+      "team building"
+    ],
+    "background": "Led product design at Airbnb, then design at Lyft, now Head of Design at Stripe. Expert in building effective cross-functional partnerships between product and design teams."
+  },
+  "core_topics": [
+    "PM-designer collaboration",
+    "Design partnership best practices",
+    "Cross-functional team dynamics",
+    "Design process and workflow",
+    "Product development collaboration",
+    "Team leadership and coordination"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "PM as Conductor Framework",
+      "description": "The PM acts like an orchestra conductor who doesn't play all instruments but coordinates different players to create harmony",
+      "application": "PMs should clarify context, define problems/goals/constraints, facilitate communication, and help coordinate team members while leveraging their individual expertise",
+      "evidence": "It reminds me of a conductor in an orchestra. The conductor doesn't play all the instruments, but they have a grasp of what the different players contribute and they help coordinate them such that the ensemble is harmonious.",
+      "source_attribution": "Katie Dill"
+    },
+    {
+      "name": "North Star Vision Framework",
+      "description": "A picture of your future product that serves as a guiding light to align teams and show how pieces fit together",
+      "application": "Create visions with defined scope, fidelity, time horizon, and buy-in requirements based on problem complexity",
+      "evidence": "A north star is a picture of your future product... A north star is a guiding light that helps align a team on the plan for the product, showing how the pieces will fit together.",
+      "source_attribution": "Katie Dill"
+    },
+    {
+      "name": "Maker vs Manager Schedule",
+      "description": "Creative work requires uninterrupted blocks of time for flow, unlike managerial work that can be chopped up",
+      "application": "Designers need meeting-free time to get into creative flow and produce quality work",
+      "evidence": "when you're operating on the maker's schedule, meetings are a disaster. A single meeting can blow a whole afternoon, by breaking it into two pieces each too small to do anything hard in.",
+      "source_attribution": "Paul Graham"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Design goals are actually business goals at different zoom levels",
+      "reasoning": "Things labeled as 'design goals' like consistency, usability, accessibility, and delight actually drive use, conversion, and loyalty, which are critical business outcomes. The distinction creates false hierarchy.",
+      "context": "Teams often separate design goals from business goals, undermining design's importance",
+      "evidence": "Some of the things people call design goals are consistency, usability, accessibility, and delight. Guess what. All of these things drive use, conversion, and loyalty. All things that are critical to the success of the business.",
+      "applicability": "All product teams working with designers"
+    },
+    {
+      "insight": "Including designers early saves time and money despite seeming resource-intensive",
+      "reasoning": "Designers provide user voice, catalyze innovation with creative ideas, and develop better intuition with context, leading to higher quality execution faster",
+      "context": "Temptation to use waterfall approach when resources are tight",
+      "evidence": "You'll get richer solutions, more quickly, if you include your expert partners early.",
+      "applicability": "Teams at all stages, especially those with resource constraints"
+    },
+    {
+      "insight": "Vision work prevents product fragmentation and enables innovation",
+      "reasoning": "Without north star vision, teams miss innovation opportunities, neglect long-term thinking, and create disjointed products lacking consistency",
+      "context": "PMs worried that vision work takes time away from urgent tasks",
+      "evidence": "Without it, you're liable to miss the opportunity to innovate, are likely to neglect the long-term, and are probably turning your product into a disjointed Frankenstein lacking consistency.",
+      "applicability": "Teams building complex products or undergoing major changes"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Design impact measurement",
+      "details": "Design work often has indirect but measurable impact on conversion, loyalty, and efficiency",
+      "evidence": "These skills are important to your company and are instrumental in driving conversion, loyalty, and efficiency in your business.",
+      "metrics_mentioned": [
+        "conversion",
+        "loyalty",
+        "efficiency"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Trust your team members' expertise in their domain",
+      "context": "Working with creative team members whose work is non-linear and difficult to measure",
+      "evidence": "Assuming your company hired well and you're working with a skilled designer who is well-informed about the user, the problem and goals, you should defer to them in their area of expertise: the user experience.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Language creates hierarchy and affects collaboration",
+      "context": "How PMs refer to their design partners",
+      "evidence": "stop saying 'my designer.' This phrase sets up a false and unuseful hierarchy. While a subtle change, the phrase 'my design partner' makes a world of difference that sounds far more inclusive and better enables collaboration.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Quarterly UX improvement allocation",
+      "description": "Companies set aside time every quarter and/or require a percentage of roadmap be devoted to user experience improvements",
+      "evidence": "Many companies set aside time every quarter and/or require a percentage of the roadmap be devoted to the user experience improvements that contribute indirectly to the bottom line.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Quality comes from attention to detail",
+      "description": "High-quality, trustworthy, simple products require strong attention to detail, even in things users don't consciously notice",
+      "evidence": "when you think about a product that feels high-quality, trustworthy, and simple you'll see strong attention to detail. While a user is not going to take the time to report a lack of consistency in the button types, and may not abandon your product right away, these gaps will start to make them wonder about where else you fail—Safety? Security?"
+    },
+    {
+      "principle": "Creative work requires special conditions",
+      "description": "Design work is non-linear, requires exploration and failure, and needs uninterrupted time for flow",
+      "evidence": "the process to get there requires user research, exploration, and a good deal of failure to land on the right answer. Moreover, this time needs to be high quality—uninterrupted—to allow for focus and flow."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Waterfall approaches are tempting when resources are tight but actually waste time and money",
+    "Vision work that seems like it takes time away from urgent work actually prevents long-term technical debt",
+    "Design goals and business goals are the same thing at different levels of abstraction"
+  ],
+  "actionable_takeaways": [
+    "Replace 'my designer' with 'my design partner' in all communications",
+    "Include designers in planning meetings from the beginning",
+    "Block out meeting-free time for designers to work uninterrupted",
+    "Define north star vision scope, fidelity, time horizon, and buy-in needs based on problem complexity",
+    "Have explicit conversations about how you'll work together and check in frequently",
+    "Connect design sub-goals to business goals when discussing priorities",
+    "Set up bi-weekly or regular reviews for complex vision work"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Maker's Schedule, Manager's Schedule by Paul Graham",
+      "context": "Referenced by Katie to explain why designers need uninterrupted time blocks for creative work"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__the-pm--design-partnership",
+    "input_tokens": 6871,
+    "output_tokens": 2007,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

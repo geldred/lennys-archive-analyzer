@@ -1,0 +1,207 @@
+{
+  "episode_title": "An inside look at Deel's unprecedented growth",
+  "episode_date": "2023-08-27",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Meltem Kuran Berkowitz",
+    "role": "Head of Growth at Deel",
+    "expertise_areas": [
+      "Growth strategy",
+      "SEO",
+      "Content marketing",
+      "Team building",
+      "B2B marketing",
+      "Paid advertising",
+      "Community engagement"
+    ],
+    "background": "Employee #19-20 at Deel, joined as second marketing hire in July 2020 when company had less than $1M ARR. Specialized in 'cheaper growth channels' and helped scale Deel to $295M ARR while maintaining EBITDA positive status. Previously worked at companies where her team created content that the IRS officially linked to."
+  },
+  "core_topics": [
+    "Cheap growth channels and community engagement",
+    "SEO strategy and content operations",
+    "Team building and hiring practices",
+    "Company culture and remote work",
+    "Paid advertising and growth prioritization",
+    "Product-market fit and customer focus"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Traffic Light Keyword System",
+      "description": "A content prioritization framework that categorizes up to 700 keywords by search intent: Green (high intent to buy), Yellow (medium intent), Red (low intent). Keywords are ranked by volume within each category and content is created starting with green, high-volume keywords first.",
+      "application": "Used to decide which content to publish and when, ensuring resources focus on keywords that will drive actual customers rather than just traffic",
+      "evidence": "We have this framework that we call the traffic light system. Essentially we go, whenever the team is going to do a content series, they will go and find up to 700 keywords...then you go one by one...what is the intent of someone searching this keyword?",
+      "source_attribution": "Deel content team"
+    },
+    {
+      "name": "Build the Skeleton Before the Makeup",
+      "description": "A growth prioritization framework that emphasizes getting basics right before investing in advanced tactics. Steps: 1) Do you have a website that's fast? 2) Can search engines find it? 3) Can people find it? 4) Only then consider paid advertising.",
+      "application": "Used for early-stage growth prioritization to ensure foundational elements work before scaling spending",
+      "evidence": "early days, it's very important to just go back to the basics, build the skeleton before you put on the makeup. So the first question I would ask is, do you have a website? Is it fast? Do the search engine knows that it exists?",
+      "source_attribution": "Meltem Kuran Berkowitz"
+    },
+    {
+      "name": "Is the Search Over Test",
+      "description": "A content quality framework that evaluates whether an article fully answers a user's search query. If someone reads your content after Googling something, do they need to go back to Google to continue searching, or is their question completely resolved?",
+      "application": "Used to create SEO content that satisfies user intent and performs better in search rankings",
+      "evidence": "is the Google search over? If someone reads your content, if they typed in something to Google, and then they read the article that you've published, are they going back to Google to continue reading more or is the Google search over?",
+      "source_attribution": "Meltem Kuran Berkowitz"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "B2B businesses should focus on bottom-funnel demand before awareness campaigns",
+      "reasoning": "B2B companies are typically started to solve active problems, so there's existing demand to tap into. Awareness campaigns take time, don't always hit, and waste resources when the core messaging isn't figured out yet. Better to capture ready-to-convert users first.",
+      "context": "Early-stage B2B companies deciding between awareness marketing and demand capture",
+      "evidence": "I'm not a huge fan of early awareness campaigns for B2B businesses specifically...it'll probably take you six to eight months minimum to tap into that bottom of the funnel of people that are ready to convert today before you have to start doing awareness ads out there",
+      "applicability": "B2B businesses in early stages, particularly those solving active problems"
+    },
+    {
+      "insight": "Value-first community engagement drives cheap, scalable growth",
+      "reasoning": "People don't want to be sold to, they want their problems solved. By providing genuine answers to questions in communities where people are seeking help, you build trust and awareness without advertising costs. This scales because digital answers persist and help multiple people.",
+      "context": "Early-stage companies looking for cost-effective growth channels",
+      "evidence": "when you go out to the market and try to answer people's questions, people don't want to be sold to, they want their problem solved. So those cheaper channels are often places where people are just trying to get an answer to their question",
+      "applicability": "B2B businesses with expertise that can help solve customer problems"
+    },
+    {
+      "insight": "Partnership effectiveness depends on trust, not just audience overlap",
+      "reasoning": "Shared audience isn't enough for successful partnerships. The partner needs to be someone the audience actually trusts for guidance on your type of solution. VCs work well for Deel because startups ask VCs for vendor recommendations, but another tech company with the same audience might not be trusted for that advice.",
+      "context": "B2B companies evaluating potential partnership opportunities",
+      "evidence": "just because you share an audience doesn't mean your audience goes to your partner for guidance when they have this problem...it's important to not only recognize the importance of an audience overlap as well as whether or not those people are seen as a trusted resource",
+      "applicability": "B2B businesses considering partnership strategies"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Reddit community engagement strategy",
+      "details": "Set up keyword alerts for questions related to HR, international hiring, and compliance. Team members (including founders) personally respond with valuable answers first, then mention Deel as a solution. Tracked which subreddits had relevant audiences and estimated upper limits of potential customers.",
+      "evidence": "I set up that little keyword tracking within the first day of me starting my role at Deel...we still do this by the way. We still provide answers across Reddit, Quora communities",
+      "metrics_mentioned": [
+        "Started as 15% of funnel",
+        "Now less than 5% as other channels grew",
+        "Focus on subreddits with 50K-100K people, expect 10% conversion"
+      ]
+    },
+    {
+      "topic": "SEO content production scale",
+      "details": "Content team of 8 people produces 5 new articles and 5 article updates per week across multiple languages. Uses operational framework with traffic light system for keyword prioritization and fact-checking for regulatory changes.",
+      "evidence": "We used to put out about 10 articles a week, that's net new. Whereas now we are doing more of five new articles and five article updates",
+      "metrics_mentioned": [
+        "10 articles per week initially",
+        "5 new + 5 updates currently",
+        "Team of 8 people",
+        "Multiple languages"
+      ]
+    },
+    {
+      "topic": "Revenue growth trajectory",
+      "details": "Deel grew from less than $1M ARR when Meltem joined (July 2020) to $295M ARR by 2023 start, while maintaining EBITDA positive status throughout the growth.",
+      "evidence": "when I joined Deel, actually that was around July, 2020, we were less than a million dollars in ARR...we started off this year with $295 million in ARR. And what we're particularly proud of is that we've been EBITDA positive",
+      "metrics_mentioned": [
+        "<$1M ARR July 2020",
+        "$4M ARR January 2021",
+        "$57M ARR end of 2021",
+        "$100M ARR April 2022",
+        "$295M ARR start of 2023"
+      ]
+    },
+    {
+      "topic": "Growth channel distribution",
+      "details": "Approximately 50% of growth comes from non-paid channels (partnerships, SEO, community engagement) today, down from 80-90% in early days as paid channels scaled up.",
+      "evidence": "roughly about I would say 50% of our growth continues to come from what we would consider non-paid channels...So early on that was more close to 80% to 90%",
+      "metrics_mentioned": [
+        "50% non-paid channels currently",
+        "80-90% non-paid channels early on"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Hire people who commit to revenue metrics, not just lead metrics",
+      "context": "Building growth teams and evaluating candidates who understand business impact",
+      "evidence": "one of the first questions I would ask people is, what are the KPIs that you're willing to commit to? So if someone's only willing to commit to lead numbers, that's not good enough. They need to be able to commit to closed one revenue KPRs",
+      "level": "manager"
+    },
+    {
+      "lesson": "Avoid hiring from big companies unless they joined early and built with constraints",
+      "context": "Common mistake when scaling teams is hiring people used to unlimited resources",
+      "evidence": "if you're a team of 35 people, and you're trying to hire the director of whatever from a huge company, you need to ask the question of, when did this person join that huge company?...they're not used to operating with 10% of the resources that they had",
+      "level": "manager"
+    },
+    {
+      "lesson": "Test for 'little hands' mentality - willingness to do detailed work regardless of seniority",
+      "context": "Cultural fit assessment for startup environments where everyone needs to contribute to execution",
+      "evidence": "at Deel we have this concept called 'little hands'...no matter who you are, where you sit within the organization, you need to be willing to get into the little things and do the nitty-gritty work and not shy away from it",
+      "level": "general"
+    },
+    {
+      "lesson": "Use case study interviews to test resource constraint thinking",
+      "context": "Interview technique to evaluate candidates' ability to scale with company growth",
+      "evidence": "asking someone to come up with a strategy with $0, with $10,000 and maybe a hundred thousand dollars to see if they're going to be able to scale with you",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Functional vs Regional Team Structure",
+      "description": "Split teams into functional experts (product marketing, content, paid ads) who can work globally, and regional teams who provide local expertise. Regional teams collaborate with functional teams rather than having their own specialists.",
+      "evidence": "we have regional teams and functional teams. The functional teams are basically subject matter experts...And then we have regional teams. Because we are selling into a lot of different regions, we need to make sure that we have local expertise as well",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Hire One Leader Then Grow",
+      "description": "Always hire one person to lead a function, prove out the hypothesis, then let them build their team. Avoid hiring multiple people based on unproven hypotheses to prevent layoffs.",
+      "evidence": "we always seek to bring in one leader to manage a part of the organization and then let them grow their teams. We don't love the idea of hiring people based off of a hypothesis that something is going to work",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Product-Heavy Early Team Composition",
+      "description": "Prioritize product and engineering hires in early stages, then build supporting functions around a solid product foundation. This signals product quality commitment.",
+      "evidence": "When I joined Deel, most of the team was product and engineers. So that told me that the core of this business was going to be solid. And then we built out those supporting things like marketing, like sales, like data to surround the product",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Avoid generic B2B copy that could apply to any business",
+      "description": "Make messaging so specific to your solution that it couldn't work for competitors. Avoid statements like 'we do the complex things so you can focus on what you do best' that could apply to 90% of B2B businesses.",
+      "evidence": "In the B2B world, it's very easy to come up with statements that could so easily be applied to another business and it would work just as well on their website...if your one-liner can also work for another business, please don't let that be your one-liner"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Not every company should do SEO - it only works if people are actually searching for solutions to the problem you solve",
+    "Hiring a data analyst as the third person on a growth team is worth it, despite seeming early",
+    "SEO requires accepting it will always be time-consuming - trying to cut corners or automate leads to poor quality content",
+    "Brand awareness campaigns are usually a waste of time for early B2B companies - focus on bottom-funnel first",
+    "Reading fiction is important for business leaders to stay creative and avoid always being in 'learning mode'"
+  ],
+  "actionable_takeaways": [
+    "Set up keyword alerts on Reddit for questions related to your product area and personally respond with helpful answers",
+    "Create a traffic light system for your content: categorize 700 keywords by intent (green/yellow/red) and volume",
+    "Ask 'Is the search over?' for every piece of content you create - would someone need to Google again after reading it?",
+    "Test your website loading speed and basic SEO before investing in paid advertising",
+    "In interviews, ask candidates what KPIs they're willing to commit to and what their siblings would say about them",
+    "Structure your team with functional experts who work globally plus regional leads who provide local expertise",
+    "Focus on long-tail advertising channels that individually seem small but add up to 30% of leads",
+    "Track revenue outcomes from each marketing channel, not just lead volume, using real-time dashboards"
+  ],
+  "recommended_resources": [
+    {
+      "title": "How Will You Measure Your Life by Clay Christensen",
+      "context": "Recommended by Meltem as taking business learnings and applying them to personal life decisions"
+    },
+    {
+      "title": "Clearscope",
+      "context": "SEO tool used by Deel's content team to optimize articles and ensure proper reading level"
+    },
+    {
+      "title": "Any fiction books",
+      "context": "Meltem advocates for reading fiction to stay creative and avoid always being in learning/productivity mode"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__meltem-kuran",
+    "input_tokens": 21662,
+    "output_tokens": 3585,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "episode_title": "The Godmother of AI on jobs, robots & why world models are next | Dr. Fei-Fei Li",
+  "episode_date": "2025-01-16",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Dr. Fei-Fei Li",
+    "role": "Co-founder of World Labs, Professor at Stanford, Co-director of Human-Centered AI Institute",
+    "expertise_areas": [
+      "Computer Vision",
+      "AI/Machine Learning",
+      "Spatial Intelligence",
+      "World Models",
+      "Human-Centered AI"
+    ],
+    "background": "Known as the 'godmother of AI', spearheaded ImageNet creation which sparked modern AI revolution, former chief AI scientist at Google Cloud, director of Stanford's AI Lab (SAIL), co-creator of Stanford's Human-Centered AI Institute"
+  },
+  "core_topics": [
+    "History of AI and ImageNet breakthrough",
+    "World models and spatial intelligence",
+    "AI's impact on humanity and jobs",
+    "Robotics and embodied AI",
+    "Launch of Marble product",
+    "Career and leadership in AI",
+    "Human-centered AI development"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "The Big Data Learning Hypothesis",
+      "description": "AI models need massive amounts of clean, labeled data to achieve human-level performance, similar to how humans learn through extensive experience",
+      "application": "Create large-scale datasets like ImageNet to train neural networks effectively",
+      "evidence": "In order to train computers with tens and thousands of object concepts, you really need to show it millions of examples.",
+      "source_attribution": "Dr. Fei-Fei Li (ImageNet project)"
+    },
+    {
+      "name": "The Three Pillars of Modern AI",
+      "description": "Modern AI breakthroughs require the combination of big data, neural networks, and GPU computing power",
+      "application": "Focus on scaling all three components simultaneously rather than just one",
+      "evidence": "That combination of the trio technology, big data, neural network, and GPU was kind of the golden recipe for modern AI.",
+      "source_attribution": "Dr. Fei-Fei Li"
+    },
+    {
+      "name": "Spatial Intelligence as AI Foundation",
+      "description": "Visual and spatial understanding is fundamental to intelligence, complementing language models for complete AI systems",
+      "application": "Develop world models that can create, reason about, and interact with 3D spatial environments",
+      "evidence": "I chose to look at artificial intelligence through the lens of visual intelligence because humans are deeply visual animals.",
+      "source_attribution": "Dr. Fei-Fei Li"
+    },
+    {
+      "name": "The Bitter Lesson",
+      "description": "Simpler models with massive amounts of data consistently outperform complex models with less data",
+      "application": "Focus on scaling data rather than building increasingly complex algorithms",
+      "evidence": "If you look at the history, especially the algorithmic development of AI, it turns out simpler model with a ton of data always win at the end of the day instead of the more complex model with less data.",
+      "source_attribution": "Richard Sutton (referenced by Dr. Li)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Launch early with frontier technology to discover unexpected use cases",
+      "reasoning": "Users will find applications the creators never imagined, and early feedback guides product development direction",
+      "context": "World Labs launching Marble to see how creators, designers, and researchers actually use world models",
+      "evidence": "We already have researchers reaching out and wanting to use Marble to create those synthetic environments. We also have unexpected user outreach... For example, a psychologist team called us to use Marble to do psychology research.",
+      "applicability": "Deep tech and AI products where the full scope of applications isn't initially clear"
+    },
+    {
+      "insight": "Focus on horizontal platforms rather than narrow applications for transformative technologies",
+      "reasoning": "World modeling has broad applicability across industries, creating more value than single-use applications",
+      "context": "World Labs building foundational world modeling technology rather than specific game or VFX tools",
+      "evidence": "We do believe that world modeling is very horizontal, but we're already seeing some really exciting use cases, virtual production for movies... game developers... robotic simulation... psychology research.",
+      "applicability": "Foundational AI and deep tech companies"
+    },
+    {
+      "insight": "AI product success requires both deep technical research and product integration from the start",
+      "reasoning": "Separating research and product development leads to slower innovation cycles and missed opportunities",
+      "context": "World Labs structure combining frontier model research with product development",
+      "evidence": "We actually really believe that we want to create a company that's anchored in the deep tech of spatial intelligence, but we are actually building serious products. So we have this integration of R&D and productization.",
+      "applicability": "AI companies building foundational models"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Production efficiency gains from AI tools",
+      "details": "Virtual production using Marble reduced production time dramatically for video creation",
+      "evidence": "They were saying, this has cut our production time by 40X.",
+      "metrics_mentioned": [
+        "40X production time reduction"
+      ]
+    },
+    {
+      "topic": "AI adoption timeline acceleration",
+      "details": "The shift from AI being a 'dirty word' to essential branding happened in less than a decade",
+      "evidence": "In the middle of 2015, middle of 2016, some tech companies avoid using the word AI because they were not sure if AI was a dirty word. 2017-ish was the beginning of companies calling themselves AI companies.",
+      "metrics_mentioned": [
+        "2015-2017 transformation period"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Intellectual fearlessness is essential for making breakthrough contributions",
+      "context": "Taking risks like restarting tenure clock to join Stanford, becoming youngest female director of SAIL",
+      "evidence": "I'm an intellectually very fearless person, and I have to say when I hire young people, I look for that because I think that's a very important quality if one wants to make a difference.",
+      "level": "executive"
+    },
+    {
+      "lesson": "Focus on mission alignment over optimizing every variable when choosing opportunities",
+      "context": "Advice for young AI talent who over-analyze job decisions",
+      "evidence": "Sometimes I do want to encourage young people to focus on what's important... maybe the most important thing is where's your passion? Do you align with the mission? Do you believe and have faith in this team?",
+      "level": "general"
+    },
+    {
+      "lesson": "Individual responsibility is crucial when working on civilization-level technologies",
+      "context": "The responsibility that comes with developing AI that will impact all of humanity",
+      "evidence": "People should be responsible individuals no matter what we do... everybody today should care about AI because it is going to impact your individual life.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Research-Product Integration",
+      "description": "Combine frontier research with product development from day one rather than separating them",
+      "evidence": "We have a team of 30-ish people now, and we are predominantly researchers and research engineers, but we also have designers and product.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Talent Competition in AI",
+      "description": "The AI landscape has intense competition for talent with rapidly escalating costs",
+      "evidence": "I'm surprised, and it puts me into paranoia sometimes that how intensely competitive AI landscape is from the model, the technology itself, as well as talents.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Delightful user experience through intentional visualization",
+      "description": "Adding visualization features that help users understand the underlying process can create unexpected delight",
+      "evidence": "The dots that lead you into the world was an intentional feature visualization... we converged on the dot, and so many people, you're not the only one, told us how delightful that experience is."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI winter lasted much longer than people realize - as recently as 2016, 'AI' was considered a potentially dirty word by tech companies",
+    "The bitter lesson (simple models + big data beats complex models) may not fully apply to robotics due to the mismatch between training data and required outputs",
+    "World models and spatial intelligence may be more important than language models for achieving human-level AI",
+    "Every person, regardless of profession, has a role to play in AI development and governance"
+  ],
+  "actionable_takeaways": [
+    "Test AI products with early users to discover unexpected use cases beyond your original vision",
+    "When hiring for breakthrough work, prioritize intellectual fearlessness over traditional qualifications",
+    "Focus on mission alignment and team quality when making career decisions rather than optimizing every variable",
+    "For AI development, integrate research and product teams from the beginning rather than separating them",
+    "Participate actively in AI governance and policy discussions regardless of your technical background",
+    "Use world models like Marble for creative projects, virtual production, game development, or research simulations"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Marble (World Labs product)",
+      "context": "World's first large world model for creating navigable 3D environments - marble.worldlabs.ai"
+    },
+    {
+      "title": "ImageNet dataset",
+      "context": "The foundational dataset that sparked modern AI revolution, created by Dr. Li and team"
+    },
+    {
+      "title": "Stanford Human-Centered AI Institute (HAI)",
+      "context": "For research, education, and policy work on human-centered AI development"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__dr-fei-fei-li",
+    "input_tokens": 17429,
+    "output_tokens": 2422,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

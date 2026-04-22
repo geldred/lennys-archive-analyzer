@@ -1,0 +1,174 @@
+{
+  "episode_title": "How today's top consumer brands measure marketing's impact",
+  "episode_date": "2023-07-18",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Guests",
+    "role": "Michael Kaminsky (co-founder of Recast, former Harry's data team lead) and Mike Taylor (founder of Vexpower, former growth marketing agency founder)",
+    "expertise_areas": [
+      "marketing measurement",
+      "attribution",
+      "incrementality",
+      "marketing mix modeling",
+      "data analytics",
+      "growth marketing"
+    ],
+    "background": "Michael Kaminsky previously built the data team at Harry's and co-founded marketing analytics firm Recast. Mike Taylor founded training platform Vexpower and previously built a 50-person growth marketing agency called Ladder. Both are recognized experts in attribution and incrementality measurement."
+  },
+  "core_topics": [
+    "Marketing measurement and attribution",
+    "Multi-touch attribution (MTA)",
+    "Marketing mix modeling (MMM)",
+    "Conversion lift studies (CLS)",
+    "Incrementality measurement",
+    "Triangulation methodology",
+    "Consumer brand measurement strategies"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Triangulation Framework",
+      "description": "Using all three measurement methods (MTA, MMM, CLS) in conjunction to zero in on the truth of marketing effectiveness by combining their strengths and mitigating individual weaknesses",
+      "application": "Use MTA for daily optimizations, MMM for budget allocation forecasting, and CLS for periodic validation and calibration",
+      "evidence": "Over 40% of the brands in the database are using at least two methods together, and around 20% use all three. The goal of triangulation is to determine how many of your sales are 'incremental,' meaning they wouldn't have happened had you not invested in marketing.",
+      "source_attribution": "Michael Kaminsky and Mike Taylor"
+    },
+    {
+      "name": "The Three Pillars of Marketing Measurement",
+      "description": "Three main measurement approaches: Digital tracking/MTA (browser-based attribution), MMM (statistical modeling), and CLS (controlled experiments)",
+      "application": "Each method addresses different measurement challenges - MTA for online tracking, MMM for offline channels and aggregate analysis, CLS for true incrementality validation",
+      "evidence": "There are three main ways that brands measure marketing effectiveness: 1. Digital tracking/multi-touch attribution (MTA), 2. Marketing mix modeling (MMM), 3. Testing/conversion lift studies (CLS)",
+      "source_attribution": "Michael Kaminsky and Mike Taylor"
+    },
+    {
+      "name": "Incrementality vs Attribution",
+      "description": "The distinction between correlation (attribution) and causation (incrementality) in marketing measurement, where incrementality asks whether additional spend drives additional sales",
+      "application": "Focus on measuring whether marketing activities drive incremental sales rather than just correlating marketing touches with purchases",
+      "evidence": "The most important problem in marketing is this: If we spend an additional $1,000 on some marketing activity, how many additional sales would we drive? Marketers sometimes refer to this concept as 'incrementality.'",
+      "source_attribution": "Michael Kaminsky and Mike Taylor"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Marketing measurement is never 100% accurate, but combining multiple methods can get you surprisingly close to the truth",
+      "reasoning": "Each measurement method has blind spots and limitations, but when used together they provide different perspectives that collectively reveal more accurate insights about marketing performance",
+      "context": "The challenge of measuring marketing effectiveness in a complex, multi-channel environment where traditional tracking is increasingly limited",
+      "evidence": "Although it's true you can never achieve 100% clarity in marketing measurement, you'd be surprised at how close you can get by combining the right techniques.",
+      "applicability": "All companies doing multi-channel marketing, especially those with significant marketing budgets"
+    },
+    {
+      "insight": "iOS 14 and privacy changes have made marketing mix modeling strategically essential for future-proofing measurement",
+      "reasoning": "Traditional digital tracking relies on cookies and identifiers that are becoming less reliable due to privacy restrictions, making aggregate statistical methods like MMM more valuable",
+      "context": "The shift toward privacy-first digital platforms reducing the effectiveness of traditional attribution methods",
+      "evidence": "Recent consumer privacy initiatives (e.g., Apple's announcement of no-IDFA in iOS 14) further underscores the strategic importance of future-proofing any marketing measurement game plan with MMM.",
+      "applicability": "All digital-first brands, especially those heavily reliant on mobile app marketing"
+    },
+    {
+      "insight": "Attribution battles can become counterproductive organizational politics rather than growth drivers",
+      "reasoning": "Different attribution models make different channels look better, which can cause internal competition for budgets rather than focusing on overall marketing effectiveness",
+      "context": "Organizations with siloed marketing teams where attribution becomes a zero-sum budget allocation game",
+      "evidence": "Some teams look at MTA as a way to re-slice the pie... It kind of makes one channel look better, or one team look better... but the pie doesn't get bigger. The key is to use multi-touch attribution to make the pie bigger.",
+      "applicability": "Medium to large organizations with multiple marketing teams and channels"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Marketing Mix Modeling ROI",
+      "details": "MMM optimization can achieve significant improvements in marketing efficiency when properly implemented",
+      "evidence": "The optimization efforts have achieved a 20% increase in revenue with the same blended cost per acquisition.",
+      "metrics_mentioned": [
+        "20% increase in revenue",
+        "same blended cost per acquisition"
+      ]
+    },
+    {
+      "topic": "Conversion Lift Study Results",
+      "details": "Controlled experiments can reveal the true incremental impact of marketing channels, sometimes showing significant fraud or waste",
+      "evidence": "We measure a 6.57% decrease of conversions (statistically significant) when UAC spend is suspended... they were the victim of a $100 million fraud in ad spend",
+      "metrics_mentioned": [
+        "6.57% decrease in conversions",
+        "$100 million fraud"
+      ]
+    },
+    {
+      "topic": "Channel Incrementality Variation",
+      "details": "Marketing channel incrementality can change dramatically over time, requiring regular testing to maintain accuracy",
+      "evidence": "I've seen some scenarios where a channel that was found to be 90% incremental previously ended up being less than 20% incremental only four months later",
+      "metrics_mentioned": [
+        "90% incremental",
+        "20% incremental",
+        "four months"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Marketing measurement expertise requires understanding both statistical rigor and business practicality",
+      "context": "The challenge of building measurement systems that are both technically sound and actionable for marketing teams",
+      "evidence": "MMM has the joint goal of being accurate but also explainable: a model is useless if it can't tell you which channel contributed to sales historically, or help you forecast out what to spend in each channel.",
+      "level": "director"
+    },
+    {
+      "lesson": "Building custom measurement solutions requires significant time investment and statistical expertise",
+      "context": "The decision between building in-house measurement capabilities versus using vendor solutions",
+      "evidence": "If you plan to go for a completely custom build, plan in anything from an additional three months to two years, which is how long it took us to exit our R&D phase at Recast.",
+      "level": "VP/executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Data Infrastructure as Marketing Foundation",
+      "description": "Companies need clean, centralized data infrastructure before they can effectively implement sophisticated marketing measurement",
+      "evidence": "Data collection and formatting might take you 40% to 60% of this time, particularly if you don't have your house in order already. Tech startups that already have all their data in a data warehouse will accelerate through this phase, whereas legacy businesses that operate in silos might take a significant amount of time.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Open Source Marketing Measurement",
+      "description": "Leading tech companies are open-sourcing their marketing measurement tools to advance the industry and establish standards",
+      "evidence": "Meta's open source Robyn library has made MMM more accessible... Uber has been a large proponent of this in releasing their open source library Orbit... Meta's team open-sourced GeoLift",
+      "stage": "mature"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Sophisticated companies like DoorDash still use last-touch attribution despite its known limitations because it's simple and interpretable",
+    "Modern MMM techniques can be updated 2-4 times per month rather than the traditional once or twice per year",
+    "Incrementality of marketing channels can change by 70+ percentage points in just four months"
+  ],
+  "actionable_takeaways": [
+    "Start with a tracking plan that details what you want to track and when it occurs before implementing any measurement system",
+    "Use Google Tag Manager or Segment to record data once and push it to multiple platforms",
+    "Test Meta's open source Robyn library as a baseline before investing in custom MMM solutions",
+    "Run conversion lift studies quarterly for major channels (80%+ of budget) and annually for smaller channels",
+    "Use lift study results to calibrate and validate your MMM models by ensuring they agree on incrementality",
+    "Allocate budget using MMM insights, then use MTA for daily campaign optimizations",
+    "Set up a data warehouse with marketing spend data integration before attempting sophisticated measurement"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Database of 42 top consumer brand measurement methods",
+      "context": "Comprehensive collection of case studies from brands like Uber, Amazon, and Airbnb showing their measurement approaches"
+    },
+    {
+      "title": "Meta's Robyn (open source MMM library)",
+      "context": "Democratized MMM for companies without data science teams, good baseline for testing more sophisticated techniques"
+    },
+    {
+      "title": "Meta's GeoLift library",
+      "context": "Open source tool for running statistically valid geo-region experiments to test marketing incrementality"
+    },
+    {
+      "title": "Google's LightweightMMM",
+      "context": "Alternative open source MMM solution alongside Meta's Robyn"
+    },
+    {
+      "title": "Uber's Orbit model",
+      "context": "Open source MMM library with time-varying coefficients, though technically sophisticated and not a full solution"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-todays-top-consumer-brands-measure-mark_f3b4eb0f",
+    "input_tokens": 9501,
+    "output_tokens": 2582,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

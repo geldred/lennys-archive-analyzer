@@ -1,0 +1,161 @@
+{
+  "episode_title": "The most important bottom-up SaaS metrics to track (and how to best visualize them)",
+  "episode_date": "2020-10-20",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "Product management",
+      "Growth",
+      "SaaS metrics",
+      "Data analysis"
+    ],
+    "background": "Former Airbnb PM turned newsletter author and product advisor, synthesizing insights from founder network and primary research on SaaS metrics"
+  },
+  "core_topics": [
+    "Bottom-up SaaS metrics",
+    "Early-stage startup measurement",
+    "Revenue tracking and growth",
+    "User retention and engagement",
+    "Virality and organic growth",
+    "Metrics visualization and tooling",
+    "Monetization tracking"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three-Stage SaaS Metrics Framework",
+      "description": "Prioritizes metrics into pre-revenue, post-revenue, and additional tracking buckets with clear hierarchical ordering",
+      "application": "Start with highest priority metrics in your stage and gradually add more sophisticated tracking as you grow",
+      "evidence": "Below are the most important metrics ranked in priority order, divided into three buckets: pre-revenue, post-revenue, and additional metrics to track. You don't need to track all of these immediately — pick a few to start with and add more over time.",
+      "source_attribution": "Lenny Rachitsky synthesized from founder research"
+    },
+    {
+      "name": "L7/L30 Retention Model",
+      "description": "Measures user engagement by tracking number of days users are active per week/month rather than just binary retention",
+      "application": "Track how many days out of 7 or 30 your users are actually engaging with the product",
+      "evidence": "L7/L30 retention: Number of days that users are active per week/month",
+      "source_attribution": "Andreessen Horowitz (a16z)"
+    },
+    {
+      "name": "Organizational Virality Tracking",
+      "description": "Measures how products spread within organizations through invite rates, conversion rates, and virality factors",
+      "application": "Track invite rate, invite conversion rate, and virality factor to understand bottom-up adoption patterns",
+      "evidence": "Invite rate: % of new users who sent at least one invite in the first X days, Invite conversion rate: % of users who receive an invite that sign-up in the next X days, Virality factor: % of new users who have come from an invite",
+      "source_attribution": "Lenny Rachitsky synthesized from SaaS founder research"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Retention should be the #1 priority metric for pre-revenue bottom-up SaaS companies",
+      "reasoning": "Before you can monetize effectively, you need to prove that users and organizations find lasting value in your product, making retention the foundation for all future growth",
+      "context": "Early-stage bottom-up SaaS companies before they have revenue",
+      "evidence": "Pre-revenue: 1. Retention - User retention: % of new users who are still active 3-6 months later, Logo retention: % of new companies who are still active 3-6 months later",
+      "applicability": "Pre-revenue bottom-up SaaS startups"
+    },
+    {
+      "insight": "Organizational virality is more important than individual user virality for bottom-up SaaS",
+      "reasoning": "Bottom-up SaaS succeeds by spreading within organizations, so tracking how users invite colleagues and how those invites convert is critical for understanding growth mechanisms",
+      "context": "Bottom-up SaaS products that rely on organic adoption within companies",
+      "evidence": "Virality within an organization - Invite rate: % of new users who sent at least one invite in the first X days, Invite conversion rate: % of users who receive an invite that sign-up in the next X days",
+      "applicability": "Bottom-up SaaS companies at all stages"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Quick Ratio for SaaS Health",
+      "details": "Measures the health of MRR growth by comparing positive revenue movements to negative ones",
+      "evidence": "Quick ratio: (New MRR + Expansion MRR) / (Contraction MRR + Churned MRR)",
+      "metrics_mentioned": [
+        "New MRR",
+        "Expansion MRR",
+        "Contraction MRR",
+        "Churned MRR"
+      ]
+    },
+    {
+      "topic": "Net Dollar Retention as Key Post-Revenue Metric",
+      "details": "Tracks how much revenue each customer cohort generates at 12 months compared to initial revenue",
+      "evidence": "Net Dollar Retention: MRR of each cohort at 12 months",
+      "metrics_mentioned": [
+        "MRR",
+        "12 months"
+      ]
+    },
+    {
+      "topic": "L7/L30 Retention for Engagement Depth",
+      "details": "Measures engagement quality by tracking how many days per period users are active rather than just whether they returned",
+      "evidence": "L7/L30 retention: Number of days that users are active per week/month",
+      "metrics_mentioned": [
+        "7 days",
+        "30 days"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Start simple with metrics tracking and add complexity over time",
+      "context": "Founders often get overwhelmed by the number of possible metrics to track",
+      "evidence": "You don't need to track all of these immediately — pick a few to start with and add more over time.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Crowdsourced Knowledge Synthesis",
+      "description": "Leverage network effects and community input to create comprehensive resources rather than relying solely on individual expertise",
+      "evidence": "Not having run a SaaS startup myself, I came at this question from a few directions: crowdsourcing the answer, asking my smartest founder friends, and doing a bit of primary research.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Tool Simplicity Over Sophistication",
+      "description": "Early-stage companies often use simple tools like Google Sheets rather than complex analytics platforms",
+      "evidence": "Surprisingly (though not that surprisingly) Google Sheets was by far the most used tool, followed by Profitwell and Google Data Studio",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Progressive Metric Complexity",
+      "description": "Design metrics tracking systems that start simple and allow for gradual sophistication as the company matures",
+      "evidence": "You don't need to track all of these immediately — pick a few to start with and add more over time."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Google Sheets is the most commonly used tool for SaaS metrics tracking, even over specialized analytics platforms",
+    "Organizational virality metrics should be prioritized over traditional user acquisition metrics for bottom-up SaaS"
+  ],
+  "actionable_takeaways": [
+    "Start with retention metrics (user retention, logo retention, L7/L30) as your first priority before revenue metrics",
+    "Track organizational virality through invite rate, invite conversion rate, and virality factor",
+    "Use Google Sheets initially for metrics tracking rather than investing in complex tools early on",
+    "Focus on 3-6 month retention periods rather than shorter timeframes for meaningful signal",
+    "Measure Net Dollar Retention at 12 months for post-revenue companies",
+    "Track velocity of virality by measuring median days from 1 to N seats at a company",
+    "Calculate Quick Ratio to understand MRR health: (New MRR + Expansion MRR) / (Contraction MRR + Churned MRR)"
+  ],
+  "recommended_resources": [
+    {
+      "title": "A16Z Power User Curve (L30/L7)",
+      "context": "Referenced for understanding engagement depth metrics beyond basic retention"
+    },
+    {
+      "title": "Baremetrics SaaS Quick Ratio Guide",
+      "context": "Referenced for understanding how to calculate and interpret the Quick Ratio metric"
+    },
+    {
+      "title": "Profitwell",
+      "context": "Mentioned as one of the top tools used by SaaS founders for metrics tracking"
+    },
+    {
+      "title": "Google Data Studio",
+      "context": "Highlighted as a popular visualization tool that sits on top of Google Sheets data"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__the-most-important-bottom-up-saas-metrics-t_8a5e6e48",
+    "input_tokens": 3051,
+    "output_tokens": 2175,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

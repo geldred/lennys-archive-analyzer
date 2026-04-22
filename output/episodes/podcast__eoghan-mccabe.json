@@ -1,0 +1,227 @@
+{
+  "episode_title": "How Intercom rose from the ashes by betting everything on AI | Eoghan McCabe (founder and CEO)",
+  "episode_date": "2025-08-21",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Eoghan McCabe",
+    "role": "Founder and CEO of Intercom",
+    "expertise_areas": [
+      "AI transformation",
+      "product strategy",
+      "company culture",
+      "SaaS business models",
+      "founder leadership"
+    ],
+    "background": "Co-founder and CEO of Intercom, a customer communication platform. Left CEO role in 2020 due to health issues, returned when company was struggling with declining growth, and successfully pivoted the business to AI-first with their agent 'Fin' achieving 300%+ growth"
+  },
+  "core_topics": [
+    "AI transformation of established SaaS businesses",
+    "Founder-led organizational change and culture reshaping",
+    "Pricing strategy evolution from complex to outcome-based",
+    "Product-market fit with AI agents in customer service",
+    "Leadership through crisis and business turnaround",
+    "Future of work and human-AI collaboration",
+    "Building great product organizations"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Wartime Company Framework",
+      "description": "A mindset shift where a company operates with extreme urgency and focus when facing existential threats, requiring top-down decision making and aggressive resource allocation",
+      "application": "Used when facing AI disruption - cutting costs, focusing strategy on single lane (customer service), betting heavily on AI with $100M investment",
+      "evidence": "I said, we need to become a wartime company. If we don't fight for this, we are dead.",
+      "source_attribution": "Eoghan McCabe"
+    },
+    {
+      "name": "Culture as Sharp Knife Framework",
+      "description": "Deliberately designing company values and performance systems to cut out ineffective parts of the organization through clear behavioral expectations and consequences",
+      "application": "Rewrote company values emphasizing resilience, high standards, hard work, and shareholder value with quarterly performance processes that automatically remove underperformers",
+      "evidence": "I rewrote the values designed to be a sharp knife to cut out the parts of the company that I just knew wouldn't be effective.",
+      "source_attribution": "Eoghan McCabe"
+    },
+    {
+      "name": "First Principles Methodology",
+      "description": "Breaking down complex problems into fundamental components and building solutions from the ground up, creating frameworks for every business function",
+      "application": "Applied to everything from events to product strategy - asking who it's for, what's the goal, what's the mechanism, how to define success, what alternatives exist",
+      "evidence": "We would create frameworks for everything. It's like, okay, we want to do these events. Who are the events for? What is the ultimate goal of the event?",
+      "source_attribution": "Intercom culture (McCabe/Traynor)"
+    },
+    {
+      "name": "Employee-Founder-Product Market Fit",
+      "description": "Beyond traditional product-market fit, ensuring alignment between the type of employees, the founder's vision, and the product being built for optimal performance",
+      "application": "Recognizing that different company stages and strategies require different employee types - hiring 'founder types' for early stage, more stable employees for mature operations",
+      "evidence": "There's such a thing as product market fit. There's a thing as founder market fit, there's a thing as founder, product market fit... but there's also such a thing as employee, founder, product market fit.",
+      "source_attribution": "Eoghan McCabe"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI disruption requires complete commitment - you cannot thread the needle between old and new business models",
+      "reasoning": "Half-measures in AI transformation fail because AI fundamentally changes value delivery and competitive dynamics. Companies trying to sustain old business while adding AI features lose to those going all-in",
+      "context": "Established SaaS companies facing AI disruption across all categories",
+      "evidence": "You don't have a choice. AI is going to disrupt in the most aggressive violent ways. If you're not in it, you're about to get kicked out of all of it.",
+      "applicability": "Any established business facing AI disruption in their category"
+    },
+    {
+      "insight": "Outcome-based pricing creates perfect alignment between customer value and revenue",
+      "reasoning": "Traditional seat-based SaaS pricing becomes misaligned when AI agents deliver better outcomes than humans. Charging per resolved ticket (99 cents) aligns revenue directly with customer success",
+      "context": "Transition from traditional SaaS pricing to AI-powered service delivery",
+      "evidence": "We charge 99 cents to resolve tickets, customer problems, and we have a higher resolution rate than anyone else... we wanted our revenue to be 100% aligned with the value that they attained",
+      "applicability": "AI-powered services where outcomes can be clearly measured and delivered"
+    },
+    {
+      "insight": "Strategic focus requires painful revenue sacrifice in the short term",
+      "reasoning": "Unfocused strategy leads to complex pricing and customer confusion. Simplifying even at the cost of $50M in ARR creates better long-term customer relationships and internal clarity",
+      "context": "Late-stage SaaS companies with diluted strategy trying to serve everyone",
+      "evidence": "We actually have already given away something like $50 million in ARR. We've reduced the prices for a lot of customers just to give them way simpler pricing",
+      "applicability": "Multi-product companies with complex pricing struggling with focus"
+    },
+    {
+      "insight": "AI agents deliver superior 'personal' service compared to human agents",
+      "reasoning": "Customers prefer instant, consistent, expert help available 24/7 over waiting days for inconsistent human responses. AI's reliability and availability creates more personal experience",
+      "context": "Customer service industry traditionally focused on human touch",
+      "evidence": "Providing a customer with a highly engaged, instantly available expert, consistent, fast, charismatic, funny, friendly, personal agent available for literally every single customer every minute of the day around the clock is so much more personal than making them wait 2, 3, 4 days for a crappy canned response",
+      "applicability": "Any customer service or support function where consistency and availability matter"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI business growth trajectory",
+      "details": "Fin grew from 1 to 12 million ARR in first year, now growing 300%+ annually, will hit 100M ARR in under 3 quarters",
+      "evidence": "Fin, which is our AI agent... It's growing north of 300%. It took off really fast like all these other AI companies you hear of the first year, it grew from one to 12 million ARR... we'll pass 100 million ARR with Fin in less than three quarters",
+      "metrics_mentioned": [
+        "300%+ growth",
+        "1-12M ARR in year 1",
+        "100M ARR target",
+        "15th percentile among public software companies"
+      ]
+    },
+    {
+      "topic": "Business turnaround metrics",
+      "details": "Company went from near-zero net new ARR to 15th percentile growth among 120+ public software companies within 2+ years",
+      "evidence": "We were about to hit $0 net new ARR, which means we would've been in negative growth territory... Currently across the business we benchmark ourselves against all public software companies. There's like 120 something B2B software companies. We're like in the 15th percentile for ARR growth",
+      "metrics_mentioned": [
+        "$0 net new ARR",
+        "15th percentile",
+        "120+ public software companies",
+        "low single digit to low double digit growth"
+      ]
+    },
+    {
+      "topic": "AI unit economics improvement",
+      "details": "Initially lost money on every transaction (charging 99 cents, costing $1.20), but costs decreased significantly while maintaining pricing",
+      "evidence": "We charge 99 cents to resolve tickets... early on we started to sense that people just wouldn't value the digital work as much as the human work... The cost is our problem. We just had this sense and intuition early on that this thing will get cheaper and it got a lot cheaper",
+      "metrics_mentioned": [
+        "99 cents per ticket",
+        "$1.20 initial cost",
+        "$20-30 per ticket industry standard"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Great leaders must be willing to make brave, hard, unilateral decisions and own the results completely",
+      "context": "Taking over a struggling company and implementing dramatic organizational change",
+      "evidence": "The way that greatness is created is that you find a CEO who's willing to make brave hard decisions and own the results... If I make decisions that propel the company... I get rewards and kudos... If I don't, I get fired and I should get fired",
+      "level": "executive"
+    },
+    {
+      "lesson": "Therapy and self-work make leaders more effective, not softer",
+      "context": "12 years of weekly therapy while running a startup",
+      "evidence": "Great, great therapy and it has to be great, is a recipe for brilliant leadership in my opinion... it takes your edges off, but they're all edges that are super counterproductive. All the edges that made you an asshole, got you triggered, miscommunicated",
+      "level": "executive"
+    },
+    {
+      "lesson": "Ego death through failure creates better leadership than success",
+      "context": "Being forced to step down, facing criticism, and having to rebuild",
+      "evidence": "If you can survive it, what you end up with on the other side is all of those insecure, a lot of the insecurities and all that ego bullshit that made you super ineffective, jealous, or triggered for all sorts of different reasons, it's gone",
+      "level": "founder"
+    },
+    {
+      "lesson": "Founder-led companies significantly outperform professional CEO-led companies",
+      "context": "Comparing performance indexes of different leadership types",
+      "evidence": "The founder led companies perform substantially better because they have the moral authority and the willingness to take the risks that the professional CEOs don't have the remit for",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Radical Culture Transformation Through Values",
+      "description": "Using deliberately designed values and performance systems to systematically reshape organizational culture by removing misaligned employees",
+      "evidence": "I designed these quarterly performance processes where not only would you get a mark or a grade for your performance against your goals that quarter, but you'd also get a score for your behavior against the values... if people got below a certain mark, respectfully and lovingly, we would say, thank you for your service",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Emergency Resource Reallocation",
+      "description": "Aggressive cost cutting and project cancellation when facing existential threats, followed by concentrated investment in the key strategic bet",
+      "evidence": "I cut a lot of costs aggressively. Canned a bunch of different projects... I jumped hard on AI and announced that we were going to spend nearly $100 million of our own cash on that",
+      "stage": "mature"
+    },
+    {
+      "pattern": "Hiring Founder-Types for Innovation",
+      "description": "Deliberately recruiting entrepreneurial individuals who think like founders, giving them mini-CEO autonomy, knowing they may eventually leave to start companies",
+      "evidence": "My pitch to people was always come to Intercom, figure out how great companies are built and build it with us and then go on to start your own... we hired founder types... They were better founders. I'm not a good employee",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "First Principles Framework Creation",
+      "description": "Creating systematic frameworks for every business function by asking fundamental questions about purpose, mechanism, success metrics, and alternatives",
+      "evidence": "We create these complex systems to try and approach everything, but the net effect was we'd have really joined up considered strategy and it's everywhere"
+    },
+    {
+      "principle": "Product Culture as Foundational Element",
+      "description": "Making product innovation and design core to company culture through founder involvement and giving PMs mini-CEO authority",
+      "evidence": "Our culture is a very producty culture. So, myself and Des... We're product guys... we had PMs that got to act like mini CEOs"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI agents provide more 'personal' service than humans in customer support",
+    "Working 12 hours a day, 365 days a year is necessary to compete in AI (for now)",
+    "Great therapy makes leaders more effective, not softer or less decisive",
+    "40% employee turnover can be positive when transforming company culture",
+    "Giving away $50M in ARR for pricing simplicity was the right strategic choice",
+    "Professional CEOs are told 'don't mess things up' while founders are bored if they're not taking risks",
+    "Young AI companies will win because older companies won't work as hard as 20-somethings"
+  ],
+  "actionable_takeaways": [
+    "If facing AI disruption, go all-in rather than trying to thread the needle with hybrid approaches",
+    "Design company values explicitly to cut out ineffective team members",
+    "Implement quarterly performance reviews that score both goals and cultural values",
+    "Switch to outcome-based pricing when possible to align revenue with customer value",
+    "Hire 'founder types' and give them mini-CEO autonomy to develop strong product leaders",
+    "Create frameworks for every business function using first principles thinking",
+    "Bring in actual AI talent, not just existing engineers learning AI",
+    "Be willing to sacrifice short-term revenue for strategic focus and pricing clarity",
+    "Use anonymous employee surveys to track culture transformation progress",
+    "Build prototypes within 6 weeks of major technological shifts to test viability"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Nuclear War: A Scenario (book)",
+      "context": "Recent book Eoghan read, though he warns it's scary bedtime reading"
+    },
+    {
+      "title": "28 Years Later (movie)",
+      "context": "Recent movie by Danny Boyle that Eoghan enjoyed, calling it 'the most nineties movie made since the nineties'"
+    },
+    {
+      "title": "Fellow (coffee products)",
+      "context": "Consumer hardware products that Eoghan appreciates for their exceptional level of taste and craft"
+    },
+    {
+      "title": "Yosi Amram (therapist/coach)",
+      "context": "Therapist who worked specifically with tech CEOs and helped Eoghan with 12 years of weekly therapy"
+    },
+    {
+      "title": "The AI Age and the Transformation of Customer Service (book)",
+      "context": "Book by Paul Adams (Intercom's Chief Product Officer) with frameworks for thinking about AI"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__eoghan-mccabe",
+    "input_tokens": 20137,
+    "output_tokens": 3680,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

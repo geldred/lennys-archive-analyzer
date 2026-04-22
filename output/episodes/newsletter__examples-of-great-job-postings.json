@@ -1,0 +1,133 @@
+{
+  "episode_title": "Examples of great job postings",
+  "episode_date": "2021-02-23",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "hiring",
+      "company building",
+      "growth"
+    ],
+    "background": "Former Airbnb growth PM who writes a popular newsletter for product leaders, focusing on practical advice for product management, hiring, and company building"
+  },
+  "core_topics": [
+    "job posting design and optimization",
+    "hiring and recruitment",
+    "company branding through job descriptions",
+    "talent acquisition strategy",
+    "communication and storytelling in hiring"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Job Posting Investment Framework",
+      "description": "Treating job postings as high-ROI investments worthy of the same attention given to product features like sign-up flows",
+      "application": "Founders should spend significant time crafting job postings since they drive more applications, better applicants, and strengthen company brand",
+      "evidence": "Founders often say that hiring is their #1 job, but it's rare that you find a founder who spends as much time on their job postings as they do on, say, their product's sign-up flow. This feels like a missed opportunity.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Show Don't Tell Principle",
+      "description": "Using concrete examples, screenshots, and evidence rather than abstract descriptions to communicate value",
+      "application": "Include product screenshots, link to customer testimonials, provide specific examples of technical work, and use transparency around salary and process",
+      "evidence": "How might you use screenshots or videos to show, not tell?",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Job postings are underutilized brand and recruitment assets that can significantly impact hiring quality",
+      "reasoning": "Most job postings are boring and generic, creating an opportunity for companies that invest in remarkable job descriptions to break through noise → better job postings attract more and better candidates → strengthens company brand",
+      "context": "The challenge of standing out in a crowded hiring market where most job descriptions are templated and unmemorable",
+      "evidence": "Job postings that stand out drive more applications, better applicants, and strengthen your company's brand. I have zero data to back this up, but I'm certain it's true.",
+      "applicability": "All companies, especially startups and scale-ups looking to attract top talent"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Job posting optimization for application volume and quality",
+      "details": "Creating remarkable job postings that break through noise by being worth remarking about, leading to more applications from better candidates",
+      "evidence": "You don't have many opportunities to break through the noise, and considering the meh'ness of most job postings, putting extra effort into creating a remarkable (i.e. worth remarking about) job posting is a high ROI investment.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Hiring is a founder's primary responsibility that deserves the same attention as core product features",
+      "context": "The observation that founders claim hiring is their top priority but don't invest proportional effort in job postings",
+      "evidence": "Founders often say that hiring is their #1 job, but it's rare that you find a founder who spends as much time on their job postings as they do on, say, their product's sign-up flow.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Transparent Communication in Hiring",
+      "description": "Being upfront about salary, interview process, company challenges, and who the role is NOT for, rather than hiding these details",
+      "evidence": "Transparency — salary, link to the employee handbook",
+      "stage": "general"
+    },
+    {
+      "pattern": "Culture Through Voice and Personality",
+      "description": "Communicating company culture through tone, language, formatting, and personality rather than just listing values",
+      "evidence": "How might you communicate your company's culture and values without simply itemizing your culture and values?",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Conversational and Human Communication",
+      "description": "Using humor, emojis, conversational language, and non-standard formatting to create warmth and personality",
+      "evidence": "Playfulness and warmth through the use of emojis, language, and non-standard formatting"
+    },
+    {
+      "principle": "Narrative Structure Over Lists",
+      "description": "Using storytelling and narrative flow instead of bullet-pointed job requirements to engage readers",
+      "evidence": "Tells a (great) story... The role is explained without using a bulleted list"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Job postings should explicitly state who the role is NOT for, not just who it's for",
+    "Companies should include a 'Why you may NOT be excited about us' section",
+    "Founders should spend as much time on job postings as they do on key product features"
+  ],
+  "actionable_takeaways": [
+    "Describe your product and business in just a couple of compelling sentences at the top of job postings",
+    "Include screenshots or videos of your product to show rather than tell",
+    "Add a section explaining who this role is NOT for to help candidates self-select",
+    "Be transparent about salary, interview process, and company handbook",
+    "Use storytelling and narrative instead of bulleted lists to explain roles",
+    "Inject personality through conversational language, emojis, and non-standard formatting",
+    "Provide specific examples of the type of work someone would do rather than generic requirements",
+    "Include evidence to back up bold claims about your company (customer testimonials, investor perspectives)"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Superhuman job posting examples",
+      "context": "Referenced as an example of compelling product explanation and evidence-backed claims"
+    },
+    {
+      "title": "Basecamp head of marketing job posting",
+      "context": "Highlighted for storytelling approach and transparency"
+    },
+    {
+      "title": "DelightChat backend engineer posting",
+      "context": "Example of humor, personality, and detailed interview process"
+    },
+    {
+      "title": "Mighty engineering job posting",
+      "context": "Shows succinct product explanation and technical work examples"
+    },
+    {
+      "title": "Levels head of marketing posting",
+      "context": "Features clear role summary and 'why you may NOT be excited' section"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__examples-of-great-job-postings",
+    "input_tokens": 4315,
+    "output_tokens": 1706,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

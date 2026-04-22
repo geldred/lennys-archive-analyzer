@@ -1,0 +1,68 @@
+{
+  "episode_title": "Taking the week off (and thank you!)",
+  "episode_date": "2023-12-26",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "newsletter publishing"
+    ],
+    "background": "Author of Lenny's Newsletter, one of the most popular product management publications, former growth PM at Airbnb"
+  },
+  "core_topics": [
+    "gratitude and community building",
+    "newsletter monetization",
+    "content curation"
+  ],
+  "frameworks_and_mental_models": [],
+  "product_strategy_insights": [],
+  "growth_and_metrics": [
+    {
+      "topic": "newsletter monetization through physical products",
+      "details": "Creating a print version of newsletter content with proceeds going to charity as a community-building and monetization strategy",
+      "evidence": "you can pre-order the first-ever print version of this newsletter: The Best of Lenny's Newsletter: Volume 1. It contains nearly two dozen of the most beloved and popular pieces, and all proceeds will go to charity (GiveInternet and Black Girls Code). We've already sold over $40,000 in books",
+      "metrics_mentioned": [
+        "$40,000 in book sales"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "expressing gratitude strengthens community bonds",
+      "context": "holiday message to newsletter subscribers",
+      "evidence": "Thank you for subscribing, thank you for reading, and thank you for being motivated enough to spend the time reading a newsletter like this. The fact that you're reading this right now says a lot about you.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [],
+  "actionable_takeaways": [
+    "Consider creating physical products from digital content as a monetization and community-building strategy",
+    "Use charitable giving as a way to add purpose to product launches",
+    "Regularly express gratitude to your audience to strengthen community bonds"
+  ],
+  "recommended_resources": [
+    {
+      "title": "How to get press | Jason Feifer (editor in chief of Entrepreneur magazine)",
+      "context": "Recommended by Lenny as one of the most underrated podcast episodes of the year"
+    },
+    {
+      "title": "How to tell better stories | Matthew Dicks (Storyworthy)",
+      "context": "Recommended by Lenny as one of the most underrated podcast episodes of the year"
+    },
+    {
+      "title": "How to drive word of mouth | Nilan Peiris (CPO of Wise)",
+      "context": "Recommended by Lenny as one of the most underrated podcast episodes of the year"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__taking-the-week-off-and-thank-you",
+    "input_tokens": 1814,
+    "output_tokens": 736,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

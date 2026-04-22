@@ -1,0 +1,115 @@
+{
+  "episode_title": "What jury duty taught me about product management",
+  "episode_date": "2023-04-25",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "leadership",
+      "company building"
+    ],
+    "background": "Former Airbnb growth PM who now writes a popular product management newsletter and advises companies. Known for synthesizing practical frameworks from real-world experiences."
+  },
+  "core_topics": [
+    "Leadership and influence",
+    "Meeting management and stakeholder alignment",
+    "Team composition and selection",
+    "Communication frameworks",
+    "Product management soft skills"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Aristotelian Triptych (Tell-Tell-Tell)",
+      "description": "A three-part presentation structure: tell them what you'll tell them, tell them, then tell them what you told them",
+      "application": "Use this framework when making arguments to executives or in important presentations to improve clarity and retention",
+      "evidence": "Tell them what you'll tell them → tell them → tell them what you told them",
+      "source_attribution": "Often attributed to Aristotle, though origins unclear; connects to the Minto pyramid principle"
+    },
+    {
+      "name": "Influence = Evidence + Trust",
+      "description": "Influence fundamentally comes down to having convincing evidence and building trust with stakeholders",
+      "application": "When having trouble influencing someone, focus on strengthening your evidence and building trust rather than assuming they have something against you",
+      "evidence": "how much of your ability to influence others really boils down to two things: (1) how convincing your evidence is and (2) how much people trust you, your evidence, and others on your side",
+      "source_attribution": "Lenny Rachitsky, synthesized from jury trial experience"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Spend significant time selecting who's in the room before executing on projects or meetings",
+      "reasoning": "Just as attorneys spend 1/3 of trial time on jury selection, the people involved in decisions are as important as the decision-making process itself",
+      "context": "Team formation, meeting planning, leadership team composition",
+      "evidence": "The prosecution and the defense spent as much time picking who they were pitching as doing the actual pitching",
+      "applicability": "All product teams and companies, especially when forming project teams or planning important meetings"
+    },
+    {
+      "insight": "Hunt for misalignment continuously and push everyone back into alignment quickly",
+      "reasoning": "Misalignment creates major problems that compound over time, similar to how contradictory witness testimony can derail a legal case",
+      "context": "Cross-functional team management and stakeholder alignment",
+      "evidence": "An important habit of highly effective product managers is to be endlessly hunting for misalignment—and quickly pushing everyone back into alignment",
+      "applicability": "Product managers at all levels, especially those managing cross-functional teams"
+    },
+    {
+      "insight": "Do pre-work to avoid surprises in important meetings",
+      "reasoning": "Lawyers never ask questions they don't know the answer to because they do extensive preparation; similarly, important meetings should have predictable outcomes",
+      "context": "High-stakes decision meetings and stakeholder management",
+      "evidence": "Don't go into important decision meetings not knowing how key stakeholders will feel. Meetings should be low-drama and full of non-surprises",
+      "applicability": "Product managers and leaders preparing for executive reviews, roadmap approvals, or other critical decisions"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Be selective about who you spend your working days with",
+      "context": "Career advice about choosing the right environment for growth",
+      "evidence": "Think carefully about who you want to spend your days with. Is the place you work full of people who are better than you, or do you constantly need to pull everyone along?",
+      "level": "general"
+    },
+    {
+      "lesson": "Focus on behind-the-scenes influence rather than dramatic confrontation",
+      "context": "Leadership approach and stakeholder management",
+      "evidence": "Be less Tom Cruise, passionately arguing your case, and more Obi-Wan, pulling strings behind the scenes",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Pre-meeting alignment building",
+      "description": "Schedule individual conversations with key stakeholders before important meetings to build consensus and avoid surprises",
+      "evidence": "The meetings before the meeting: Schedule 15-minute pre-meetings with key stakeholders ahead of the meeting, to convince them of your case, and if nothing else, to get a sense of where they stand",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Spend as much time selecting who's in the room as you do on the actual work - similar to how jury selection takes 1/3 of trial time",
+    "Meetings should be low-drama and full of non-surprises, contrary to the common expectation of dynamic decision-making sessions"
+  ],
+  "actionable_takeaways": [
+    "Before your next project, carefully evaluate who should be on the team and who might derail progress",
+    "Use the tell-tell-tell structure in your next executive presentation: preview your argument, make it, then summarize what you said",
+    "Schedule 15-minute pre-meetings with key stakeholders before important decisions",
+    "Create and maintain a source-of-truth document that captures goals, problems, assumptions, and key decisions",
+    "In standups, listen for signs of misalignment and immediately ask clarifying questions",
+    "When reviewing designs, always bring the conversation back to 'What problem are we trying to solve?'",
+    "If you're having trouble influencing someone, focus on strengthening your evidence and building trust"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Minto Pyramid Principle",
+      "context": "Referenced as connecting to the tell-tell-tell framework for structuring presentations"
+    },
+    {
+      "title": "Jury Duty (reality show on Amazon)",
+      "context": "Entertainment recommendation that relates to the article's theme"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__what-jury-duty-taught-me-about-product-management",
+    "input_tokens": 4724,
+    "output_tokens": 1587,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

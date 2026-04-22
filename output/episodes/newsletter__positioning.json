@@ -1,0 +1,147 @@
+{
+  "episode_title": "Positioning",
+  "episode_date": "2021-01-26",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "April Dunford",
+    "role": "Author of Obviously Awesome, positioning consultant",
+    "expertise_areas": [
+      "product positioning",
+      "go-to-market strategy",
+      "product marketing"
+    ],
+    "background": "Author of the best-selling book 'Obviously Awesome', worked as marketing executive across seven successful startups and six big companies that acquired them, specializes in helping companies nail their positioning"
+  },
+  "core_topics": [
+    "Product positioning fundamentals",
+    "Positioning methodology and framework",
+    "Market category selection",
+    "Competitive differentiation",
+    "Customer segmentation",
+    "Common positioning mistakes"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "5-Component Positioning Framework",
+      "description": "A systematic approach to positioning that breaks it into five interconnected components that must be worked through in sequence",
+      "application": "Start with competitive alternatives, identify differentiated features, determine customer value, segment target customers, and select market category",
+      "evidence": "We start with competitive alternatives, or what customers would do if our solution didn't exist. Once we have that, we can ask ourselves, 'What do we have that the alternatives do not?' That gives us a list of differentiated features or key unique attributes. We can then go down that list and ask ourselves, 'So what for customers?'",
+      "source_attribution": "April Dunford"
+    },
+    {
+      "name": "Positioning as Context Setting",
+      "description": "Positioning functions like the opening scene of a movie - it orients customers and sets assumptions about competition, features, target customers, and pricing",
+      "application": "Good positioning sets off assumptions about your product that are true, while bad positioning creates false assumptions that sales and marketing must overcome",
+      "evidence": "Good positioning sets off a set of assumptions about my product that are true. Bad positioning sets off a set of assumptions about my product that aren't true—leaving your sales and marketing teams to do the work of undoing the damage your positioning has already done.",
+      "source_attribution": "April Dunford"
+    },
+    {
+      "name": "Customer-Centric Starting Point",
+      "description": "Always begin positioning work by understanding what customers would do if your solution didn't exist, rather than starting with features or competitors",
+      "application": "Ask 'What would a customer do if our offering didn't exist?' This could be using spreadsheets, manual processes, or doing nothing at all",
+      "evidence": "Eventually, Clayton Christensen solved this problem for me. I was reading everything I could get my hands on about the Jobs to Be Done theory, and I had the realization that the starting point had to be competitive alternatives.",
+      "source_attribution": "April Dunford, inspired by Clayton Christensen"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Most products can be successfully positioned in multiple different market categories, and the choice dramatically impacts success",
+      "reasoning": "The same product with identical features can succeed or fail based solely on how it's positioned, as demonstrated by the Microsoft Access killer that became a successful embeddable database for mobile devices",
+      "context": "When products are struggling in their current market positioning",
+      "evidence": "Instead of killing the product straight away, they decided to take a shot at repositioning our 'Microsoft Access killer' as an 'embeddable database for mobile devices.' The product took off.",
+      "applicability": "Any product that has capabilities that could serve different market needs or customer segments"
+    },
+    {
+      "insight": "Existing market categories are usually safer bets than creating new ones for most startups",
+      "reasoning": "90% of tech companies that went public in the last 5 years positioned in existing markets rather than creating new categories. Category creators often lose to later entrants who benefit from the market education work already done.",
+      "context": "When deciding whether to position in an existing category or create a new one",
+      "evidence": "90% of tech companies that have gone public over the past five years have been positioned in existing markets rather than creating new ones. Many of the examples of category creators started out positioning themselves in existing markets before they later stretched the boundaries of that category.",
+      "applicability": "Early-stage startups and companies without significant marketing budgets"
+    },
+    {
+      "insight": "The status quo (doing nothing) is often your biggest competitor, not other products",
+      "reasoning": "In enterprise software, 25% of deals are lost to 'no decision,' meaning customers choose to stick with their current way of solving the problem",
+      "context": "When defining competitive landscape and positioning strategy",
+      "evidence": "In enterprise software, we typically lose 25% of deals to 'no decision.' Your positioning needs to position you against the status quo if you want to convince customers to act.",
+      "applicability": "B2B software products and any solution replacing manual processes"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Revenue impact of repositioning",
+      "details": "Janna Systems grew from under $2M to close to $80M in 18 months after repositioning from generic enterprise CRM to CRM for Investment Banks",
+      "evidence": "This shift in positioning allowed us to grow very quickly over the next 18 months, from under $2M to close to $80M.",
+      "metrics_mentioned": [
+        "$2M to $80M in 18 months",
+        "$1.3B acquisition"
+      ]
+    },
+    {
+      "topic": "Product adoption rates based on positioning",
+      "details": "A mispositioned product had 94% of customers who barely remembered purchasing it, while 6% found it transformational for their business",
+      "evidence": "In the end, I talked to 100 customers: 94 didn't even know they had it, 6 had transformed their business with it.",
+      "metrics_mentioned": [
+        "94% non-users",
+        "6% power users",
+        "200 copies sold initially"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Direct customer conversations can reveal fundamental misunderstandings about product positioning and market fit",
+      "context": "April's experience calling customers before discontinuing a product revealed it was actually valuable but mispositioned",
+      "evidence": "'Your product made me the hero of the sales team!' the customer shouted... 'We're doubling sales! That SQL feature was a game changer for us!' he raved.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Repositioning Before Pivoting",
+      "description": "Before killing a struggling product, first explore whether it's simply mispositioned rather than fundamentally flawed",
+      "evidence": "Instead of killing the product straight away, they decided to take a shot at repositioning our 'Microsoft Access killer' as an 'embeddable database for mobile devices.' The product took off.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Customer Research for Positioning Discovery",
+      "description": "Systematic customer interviews can reveal hidden value propositions and better target segments",
+      "evidence": "Working with that customer helped us understand that the value of our feature was that companies could get insight into interpersonal relationships, which sales teams could use to start new sales conversations and understand who might have influence over a deal in process.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Positioning statements (Mad Libs style templates) are not only pointless but potentially dangerous",
+    "Companies that create new market categories often lose in the long run to companies that enter after the category is established",
+    "Most successful public tech companies positioned in existing markets rather than creating new categories",
+    "Your biggest competitor is often 'do nothing' rather than other products"
+  ],
+  "actionable_takeaways": [
+    "Use the 5-component framework: start with competitive alternatives, identify differentiated features, determine customer value, segment target customers, select market category",
+    "When defining competitive alternatives, ask 'What would customers do if our solution didn't exist?' rather than listing all possible competitors",
+    "Talk directly to customers who use your product to understand the real value they get from it",
+    "Before creating a new market category, consider positioning in an existing category first",
+    "Focus on 'phantom competitors' only when you actually start losing deals to them",
+    "Position against the status quo if customers frequently choose to do nothing rather than buy"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Obviously Awesome by April Dunford",
+      "context": "Definitive book on positioning recommended by Lenny, with accompanying templates available"
+    },
+    {
+      "title": "Jobs to Be Done theory by Clayton Christensen",
+      "context": "Helped April realize that competitive alternatives must be the starting point for positioning"
+    },
+    {
+      "title": "April Dunford's positioning templates",
+      "context": "Practical templates to accompany the Obviously Awesome methodology"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__positioning",
+    "input_tokens": 7887,
+    "output_tokens": 2197,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

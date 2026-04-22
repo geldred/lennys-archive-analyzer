@@ -1,0 +1,154 @@
+{
+  "episode_title": "When NOT to run an experiment – Issue 54",
+  "episode_date": "2020-12-01",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "experimentation",
+      "growth",
+      "startup strategy"
+    ],
+    "background": "Former Airbnb growth PM who now writes a popular product management newsletter and advises companies on product strategy and experimentation"
+  },
+  "core_topics": [
+    "A/B testing and experimentation strategy",
+    "When to skip experiments",
+    "Statistical significance and sample sizes",
+    "Risk assessment for product changes",
+    "Experimentation frameworks",
+    "Product decision making at different company stages"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three-Case Framework for Skipping Experiments",
+      "description": "A decision framework identifying three specific scenarios where experiments should be skipped: when results will take too long, when downside risk is low relative to effort, and when launching something completely new",
+      "application": "Evaluate each potential experiment against these three criteria before deciding whether to run it",
+      "evidence": "there are three cases where you should probably skip the experiment and just ship the change: 1. It'll take too long to get actionable results 2. The downside risk of the change is low (and the effort is high) 3. You're launching something completely new",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Risk/Reward Decision Matrix for Experiments",
+      "description": "A set of five questions to assess whether an experiment is worth running based on risk, effort, and potential learnings",
+      "application": "Ask these questions before each experiment: Is it a best practice? Can you detect negative impact other ways? What's the worst case? What will you do with results? How long does setup take?",
+      "evidence": "Before running an experiment, answer these questions: 1. Is your change a best practice and already worked well for others? 2. Will you be able to detect significant negative impact in other ways? 3. What's the most negative impact you've ever seen from an experiment like this? 4. What will you concretely do with experiment results once you have them? 5. What's been the typical time for your team to set-up and analyze experiments?",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Sample Size Reality Check",
+      "description": "Using statistical calculators to determine if you have enough traffic to get meaningful results within a reasonable timeframe",
+      "application": "Calculate required sample size before starting any experiment to determine if it's feasible given your traffic levels",
+      "evidence": "Say you wanted to measure the conversion impact of a copy change on the last step of your sign-up flow, which is currently converting at 10%. How many users would need to go through this step in order for you to notice a 5% change in conversion? It turns out you'd need over 60,000 unique users (per variation!) before you could draw a confident conclusion.",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Company stage determines experimentation approach - large companies experiment everything, small startups experiment nothing, mid-size companies need strategic choice",
+      "reasoning": "Large companies have enough data and need to prove impact, while small startups lack sufficient data for meaningful results. The strategic decision point is in the middle stage where you have some data but limited resources.",
+      "context": "Product teams deciding whether to run experiments on product changes",
+      "evidence": "If you work at a large company, every change you make is likely run as an experiment – partly because you need to demonstrate your impact, and partly because even small changes can have large unintended consequences. If you work at a small startup, nothing is run as an experiment because there just isn't enough data. So this question is really for people who work at companies in that in-between phase.",
+      "applicability": "Mid-stage companies with moderate traffic but limited experimentation resources"
+    },
+    {
+      "insight": "The biggest risk in experimentation is often the opportunity cost of running the experiment, not the risk of the change itself",
+      "reasoning": "Teams have limited time and resources. Sometimes the effort required to set up and analyze an experiment could be better spent on higher-impact work, especially for low-risk changes.",
+      "context": "Resource allocation decisions in product development",
+      "evidence": "What's the bigger risk: Making this change without an experiment, or taking your team's time from higher-impact work?",
+      "applicability": "Teams with limited experimentation resources or complex experiment setup processes"
+    },
+    {
+      "insight": "Investing in experimentation infrastructure can be more valuable than running individual experiments",
+      "reasoning": "The easier it is to run experiments, the more experiments you'll run and the more you'll learn. Time spent improving the experimentation process compounds over time.",
+      "context": "Deciding how to allocate engineering and product resources",
+      "evidence": "The key variable in this formula is the time it takes to run and analyze experiments. The easier that process is, the more often you'll end up running experiments, and the more you'll learn. So if anything, spend time making that process easier.",
+      "applicability": "Teams that find experimentation setup and analysis time-consuming"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Statistical significance requirements and confidence intervals",
+      "details": "For fast-moving teams, lowering confidence interval to 85% can be acceptable to move faster, with the understanding that you'll occasionally ship slightly negative experiments",
+      "evidence": "When you're moving fast and are feel OK about shipping slightly negative experiments occasionally, lowering your confidence interval to something like 85% (h/t Yair Livne for the advice) isn't a terrible idea. Then, as you scale up and the stakes increase, you can increase the confidence interval.",
+      "metrics_mentioned": [
+        "85% confidence interval",
+        "60,000+ users per variation",
+        "5% conversion change detection"
+      ]
+    },
+    {
+      "topic": "Sample size requirements for meaningful experiments",
+      "details": "Example given of needing over 60,000 users per variation to detect a 5% change in conversion on a 10% converting flow",
+      "evidence": "Say you wanted to measure the conversion impact of a copy change on the last step of your sign-up flow, which is currently converting at 10%. It turns out you'd need over 60,000 unique users (per variation!) before you could draw a confident conclusion. That's 120,000 users going through the flow before you can move on.",
+      "metrics_mentioned": [
+        "60,000 users per variation",
+        "120,000 total users",
+        "10% baseline conversion",
+        "5% change detection"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "As companies grow, individual impact gets increasingly measured by quantifiable experiment results",
+      "context": "Career progression and performance evaluation in scaling companies",
+      "evidence": "As your company grows, and your individual impact is judged based on quantifiable results from experiments, skipping experiments becomes tougher. That's normal.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Experimentation Strategy by Company Stage",
+      "description": "Large companies experiment everything due to scale and impact requirements, small startups skip experiments due to insufficient data, mid-size companies need strategic experimentation decisions",
+      "evidence": "If you work at a large company, every change you make is likely run as an experiment – partly because you need to demonstrate your impact, and partly because even small changes can have large unintended consequences. If you work at a small startup, nothing is run as an experiment because there just isn't enough data.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Avoid awkward user experiences from experiments",
+      "description": "Experiments can introduce poor user experiences or legal risks that outweigh the learning benefits",
+      "evidence": "Experiments can introduce awkward user-experiences or legal risk"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "You should sometimes skip experiments entirely, even when you could run them",
+    "Lowering statistical confidence to 85% can be acceptable for fast-moving teams",
+    "The effort to improve experimentation infrastructure may be more valuable than running individual experiments",
+    "Most startups shouldn't bother with experiments due to insufficient traffic"
+  ],
+  "actionable_takeaways": [
+    "Use sample size calculators to determine if an experiment is feasible before starting",
+    "Calculate how long an experiment will take to reach statistical significance and decide if waiting is worth it",
+    "Ask five key questions before each experiment: best practice status, alternative detection methods, worst-case impact, intended use of results, and setup time",
+    "Consider investing time in improving experimentation infrastructure instead of running marginal experiments",
+    "For fast-moving teams, consider lowering confidence intervals to 85% to move faster",
+    "Skip experiments for completely new product launches and set independent success criteria instead"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Optimizely's sample size calculator",
+      "context": "Tool to calculate required sample sizes for A/B tests before starting experiments"
+    },
+    {
+      "title": "Evan Miller's sample size calculator",
+      "context": "Alternative tool for calculating A/B test sample size requirements"
+    },
+    {
+      "title": "Please, please don't A/B test that by Tal Raviv",
+      "context": "Additional reading on when not to run experiments, written by community member"
+    },
+    {
+      "title": "The hypothesis prioritization canvas",
+      "context": "Framework for prioritizing which experiments to run"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__when-not-to-run-an-experiment---issue-54",
+    "input_tokens": 5147,
+    "output_tokens": 2397,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

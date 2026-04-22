@@ -1,0 +1,123 @@
+{
+  "episode_title": "What Buddhism Taught Me About Product Management",
+  "episode_date": "2019-06-14",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "team leadership",
+      "mindfulness"
+    ],
+    "background": "Former growth PM at Airbnb, now product advisor and newsletter author, exploring applications of Buddhist teachings to product management and leadership"
+  },
+  "core_topics": [
+    "Buddhist philosophy applied to product management",
+    "Suffering and problem-solving in product work",
+    "Impermanence and managing change",
+    "Ego management and team leadership",
+    "Mindfulness practices for product managers"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "The Three Marks of Existence for Product Management",
+      "description": "Applying Buddhism's three core teachings (suffering/Dukkha, impermanence/Anicca, no-self/Anatta) to product management challenges",
+      "application": "Use these principles to better handle team dynamics, product changes, and leadership challenges",
+      "evidence": "Below I look at the three core teachings within Buddhism, and share how I've applied them to my job as a product manager.",
+      "source_attribution": "Buddhist teachings, adapted by Lenny Rachitsky"
+    },
+    {
+      "name": "Problem-Solving vs Problem-Prevention Mindset",
+      "description": "Finding fulfillment in solving problems rather than trying to prevent all problems from arising",
+      "application": "Accept that problems will always exist, focus energy on solving them effectively rather than preventing them entirely",
+      "evidence": "Find your fulfillment in solving problems, not in forever keeping problems from arising.",
+      "source_attribution": "Lenny Rachitsky, derived from Buddhist teaching on suffering"
+    },
+    {
+      "name": "Level 5 Leadership",
+      "description": "Leadership where ambition is first for the cause and organization, not for oneself",
+      "application": "Place team success above personal recognition, deflect credit to strengthen team efficacy",
+      "evidence": "the most successful companies were led by leaders whose 'ambition is first and foremost for the cause, for the organization and its purpose, not themselves.'",
+      "source_attribution": "Jim Collins from Good to Great"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product managers should accelerate good ideas and kill bad ideas, not try to save every product they own",
+      "reasoning": "Attachment to our own ideas/products/strategies creates suffering and poor business outcomes. The longer you keep a bad idea alive, the worse it becomes for both you and the business.",
+      "context": "When PMs feel personally responsible for making every product succeed regardless of merit",
+      "evidence": "Often times the hardest things to let go of are our own ideas/products/strategies. We identify with them, and we get attached to them. That is exactly the problem.",
+      "applicability": "All product managers, especially those early in their careers who may over-identify with their products"
+    },
+    {
+      "insight": "Change should be welcomed and anticipated rather than fought",
+      "reasoning": "In hyper-growth companies, change is constant through re-orgs, priority shifts, and team rotations. Fighting change often stems from fear rather than necessity.",
+      "context": "Fast-growing technology companies with frequent organizational changes",
+      "evidence": "Nothing, no matter how well it's working, is going to last. Welcome change. Anticipate change. Use the change to your advantage.",
+      "applicability": "Product managers in high-growth or rapidly changing organizations"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Giving presentation opportunities and credit to team members strengthens team effectiveness more than taking credit yourself",
+      "context": "As a PM, you're often the default choice to present work and get credit when things go well",
+      "evidence": "In my experience, whenever I've instead given those opportunities to other team members, or deflected credit, the team and its efficacy has gotten stronger.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Keep your ego in check to become a more effective leader",
+      "context": "Product management roles often put you in positions to receive recognition and credit",
+      "evidence": "Though we all know that the most effective leaders place the team above themselves, we forget this in practice, especially when our ego has a chance to shine.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Accepting organizational impermanence",
+      "description": "In hyper-growth companies, constant change through re-orgs, priority shifts, and team rotations is the natural state",
+      "evidence": "At Airbnb, as with every hyper-growth company, change is ever-present. With regular re-orgs, shifts in priorities, rotating team-members, etc., you are constantly in a state of flux.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Natural selection optimized us to spread genes, not to be happy - this affects how we approach work satisfaction",
+    "The sense of control we have over our actions is a construct - we're observers, not CEOs of our lives",
+    "It's wrong to think your job as a PM is to make sure every product survives no matter what"
+  ],
+  "actionable_takeaways": [
+    "Accept that problems will always arise at work - find fulfillment in solving them rather than preventing them",
+    "When organizational changes occur, examine whether you're fighting necessary change or just fighting because you fear change",
+    "Give presentation opportunities and credit to team members instead of taking them yourself",
+    "Practice letting go of attachment to your own product ideas and strategies",
+    "Regularly check if your ego is driving decisions rather than what's best for the team",
+    "Start a meditation practice to experientially understand these concepts"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Why Buddhism is True by Robert Wright",
+      "context": "Recommended by Lenny as an accessible introduction to Buddhist concepts backed by science"
+    },
+    {
+      "title": "Mindfulness in Plain English by Henepola Gunaratana",
+      "context": "Recommended as a practical guide to meditation practice"
+    },
+    {
+      "title": "Good to Great by Jim Collins",
+      "context": "Referenced for the concept of Level 5 Leadership - leaders who prioritize cause over self"
+    },
+    {
+      "title": "10% Happier Podcast",
+      "context": "Suggested as online listening resource for Buddhism and meditation"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__what-buddhism-taught-me-about-product-management",
+    "input_tokens": 5281,
+    "output_tokens": 1673,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

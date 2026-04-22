@@ -1,0 +1,74 @@
+{
+  "episode_title": "Taking the week off",
+  "episode_date": "2022-10-04",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "career development"
+    ],
+    "background": "Former Airbnb growth PM who now writes one of the most influential product management newsletters and advises startups"
+  },
+  "core_topics": [
+    "work-life balance",
+    "PTO policy",
+    "content curation"
+  ],
+  "frameworks_and_mental_models": [],
+  "product_strategy_insights": [],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Taking regular time off is important for recharging and maintaining productivity",
+      "context": "Lenny taking a week off and referencing his established PTO policy",
+      "evidence": "I'm taking this week off to recharge (per my PTO policy)",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Establishing and following a clear PTO policy",
+      "description": "Having a documented approach to taking time off that can be referenced and followed consistently",
+      "evidence": "I'm taking this week off to recharge (per my PTO policy)",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [],
+  "actionable_takeaways": [
+    "Establish a clear PTO policy for yourself or your team",
+    "Curate past content to provide value during breaks",
+    "Take regular time off to recharge and maintain long-term productivity"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Minto Pyramid Principle and the SCR Framework",
+      "context": "Recommended as valuable reading during the break"
+    },
+    {
+      "title": "Product management career ladders",
+      "context": "Recommended as valuable reading during the break"
+    },
+    {
+      "title": "Increasing team velocity",
+      "context": "Recommended as valuable reading during the break"
+    },
+    {
+      "title": "Content-driven growth",
+      "context": "Recommended as valuable reading during the break"
+    },
+    {
+      "title": "On taking time off",
+      "context": "Recommended as valuable reading during the break, relevant to the theme of taking breaks"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__taking-the-week-off-9",
+    "input_tokens": 1447,
+    "output_tokens": 656,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "episode_title": "How to accelerate growth by focusing on the features you already have",
+  "episode_date": "2024-04-16",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Ken Rudin",
+    "role": "Former SVP of Products and Engineering at Salesforce, former growth leader at Facebook, Google, Zynga, and ThoughtSpot",
+    "expertise_areas": [
+      "product growth",
+      "analytics",
+      "feature optimization",
+      "behavioral science",
+      "product-led growth"
+    ],
+    "background": "First SVP of Products and Engineering at Salesforce, led Growth and Analytics at Zynga, was one of the earliest senior execs on Facebook's legendary growth team, led growth at Google (including search, ads, cloud), and helped ThoughtSpot transition to product-led growth"
+  },
+  "core_topics": [
+    "Feature optimization vs new feature development",
+    "The ARIA framework for increasing feature engagement",
+    "Data-driven feature prioritization",
+    "Reducing friction in existing features",
+    "Contextual feature introduction strategies",
+    "User assistance and guidance patterns"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "ARIA Framework",
+      "description": "Four-step framework for increasing engagement with existing features: Analyze (identify key features correlated with growth), Reduce (friction in using features), Introduce (features to users in context), and Assist (users in successfully using features)",
+      "application": "Use as an ongoing, iterative process to systematically improve adoption of existing key features rather than constantly building new ones",
+      "evidence": "ARIA has four key principles: Analyze, Reduce, Introduce, and Assist... This isn't a one-and-done process, however. The intent is not to choose a feature, go through the four principles once, and then move on to the next feature. Instead, it's meant to be an ongoing process",
+      "source_attribution": "Ken Rudin"
+    },
+    {
+      "name": "Key Features Identification",
+      "description": "Focus resources on features that have the highest correlation with acquisition, monetization, retention, or expansion metrics",
+      "application": "Use correlation analysis to identify which features drive growth, then measure their adoption, completion, and success rates to find optimization opportunities",
+      "evidence": "you need to identify your 'key features'—that is, those features that have the highest correlation with acquisition, monetization, retention, or expansion. Increasing adoption of those features will have the biggest impact on growing your business",
+      "source_attribution": "Ken Rudin"
+    },
+    {
+      "name": "Three-Stage Feature Adoption Measurement",
+      "description": "Measure feature engagement across three stages: Awareness (users who know the feature exists), Trial (users who try the feature at least once), and Adoption (users who use the feature regularly)",
+      "application": "Track metrics at each stage to identify where users drop off and focus optimization efforts on the biggest bottlenecks",
+      "evidence": "When analyzing usage, it's helpful to look at the different stages of feature adoption: [Awareness, Trial, Adoption stages listed]",
+      "source_attribution": "Ken Rudin"
+    },
+    {
+      "name": "Contextual Feature Introduction",
+      "description": "Introduce features to users at the moment when they're most likely to need and value that feature, rather than during generic onboarding flows",
+      "application": "Instead of relying on new-user onboarding or 'What's New' pop-ups, introduce features when users encounter situations where the feature would be helpful",
+      "evidence": "The right time to introduce a feature is to introduce it in context, which means at a point when the user is most likely to want to use it. Compared with a user who is simply told about a feature, a user who is told about a feature when they need it is much more likely to use that feature and remember it",
+      "source_attribution": "Ken Rudin"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Most product growth comes from optimizing existing features rather than building new ones",
+      "reasoning": "The most important features are usually built first. New features often target subsets of users or adjacent use cases. Existing features typically haven't been fully optimized - about 80% works well but 20% doesn't, causing users to get 0% value or use features less than they could.",
+      "context": "Product teams over-index on building new features while under-investing in optimizing existing key features",
+      "evidence": "you can drive significantly more growth by focusing on getting users to engage more with your existing key features and user flows... most product teams significantly over-index on building new features",
+      "applicability": "All product stages, but especially important in resource-constrained environments and for products past initial feature set"
+    },
+    {
+      "insight": "Feature optimization should focus on completion and success rates, not just adoption rates",
+      "reasoning": "Many features require multiple steps, and users often drop off before completing flows. Additionally, even completed features may not achieve successful outcomes for users, reducing their likelihood to use the feature again.",
+      "context": "Product teams often measure feature adoption but miss the full funnel of feature engagement",
+      "evidence": "If using the feature requires multiple steps (which is true for most features), then you also want to measure completion rates... One final important metric to measure is success rate. This doesn't apply to every feature, but many features have a concept of a successful outcome for the user",
+      "applicability": "Any product with multi-step features or features with measurable success outcomes"
+    },
+    {
+      "insight": "Correlation analysis is the best practical method for identifying growth-driving features despite not implying causation",
+      "reasoning": "While correlation doesn't prove causation, it provides the highest likelihood indicator for which features drive growth, making it the most practical approach for resource allocation decisions.",
+      "context": "Product teams need to prioritize which existing features to optimize given limited resources",
+      "evidence": "(You might be thinking, 'But correlation doesn't imply causation!' That's true, but it's still the best way to identify features with the highest likelihood of driving growth.)",
+      "applicability": "Any product with sufficient data to run correlation analysis between feature usage and growth metrics"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Google Search engagement optimization case study",
+      "details": "Google identified that searches with frequently changing results (sports scores, weather, movie times) were stickiest but only 15% of users were aware of these search types. By focusing on raising awareness and engagement with existing search capabilities rather than building new features, they nearly doubled usage of these search types.",
+      "evidence": "Our analysis showed that searches whose results changed frequently (e.g. sports scores, weather, or movie times) were the stickiest searches—users who did those searches would repeat them often. But only about 15% of users were aware of these types of searches... we focused on building ways to raise awareness and engagement with the searches we already had. We used several approaches (discussed in the sections below), which together nearly doubled the number of users who did these types of searches—and translated into millions of dollars of incremental ad revenue",
+      "metrics_mentioned": [
+        "12 searches per month average per US Google user",
+        "15% awareness rate for sticky search types",
+        "nearly doubled usage",
+        "millions of dollars incremental ad revenue"
+      ]
+    },
+    {
+      "topic": "Roblox Avatar Shop optimization",
+      "details": "Analysis showed avatar changes correlated with retention, especially for new users. 20% of Avatar Shop visits were unsuccessful (users left without changing avatar). Adding sort functionality and search capabilities increased success rates and improved new-user retention.",
+      "evidence": "our analysis showed that making frequent changes to your avatar was strongly correlated with user retention, particularly for new users. But we saw that about 20% of visits to the Avatar Shop were 'unsuccessful'—users would leave the shop without changing their avatar. By adding the ability to sort clothing and accessories to show newest or best-selling items first, and adding simple search capabilities, we were able to increase the success rate of these Avatar Shop visits significantly, increasing the frequency of avatar changes, and ultimately increasing new-user retention by a couple percent",
+      "metrics_mentioned": [
+        "20% unsuccessful Avatar Shop visits",
+        "couple percent improvement in new-user retention"
+      ]
+    },
+    {
+      "topic": "Feature adoption stage metrics",
+      "details": "Track three key stages of feature adoption: Awareness (knowledge of feature existence), Trial (first-time usage), and Adoption (regular usage). Also measure completion rates for multi-step features and success rates where applicable.",
+      "evidence": "When analyzing usage, it's helpful to look at the different stages of feature adoption: [lists Awareness, Trial, Adoption stages]... If using the feature requires multiple steps (which is true for most features), then you also want to measure completion rates... One final important metric to measure is success rate",
+      "metrics_mentioned": [
+        "awareness percentage",
+        "trial percentage",
+        "adoption percentage",
+        "completion rates",
+        "success rates"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on business impact over feature shipping when driving product growth",
+      "context": "Ken's experience across multiple major tech companies showed that optimization of existing features consistently drove more growth than new feature development",
+      "evidence": "I can confidently say that product teams frequently, or even usually, drive more growth by optimizing engagement with existing key features than by launching new ones",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "Use data analysis to guide product decisions rather than intuition about feature importance",
+      "context": "Product managers often want to work on all their features but need to prioritize based on actual correlation with growth metrics",
+      "evidence": "As product people, our features are our creations. We're proud of all of them, and we'd like to see them all thrive... But given that you always have limited resources, you need to identify your 'key features'—that is, those features that have the highest correlation with acquisition, monetization, retention, or expansion",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Growth through systematic feature optimization",
+      "description": "Major tech companies prioritize optimizing every aspect of their product through consistent experimentation and measurement, rather than just building new features",
+      "evidence": "Every major tech company, including Facebook, Amazon, Netflix, Airbnb, LinkedIn, Uber, TikTok, and—as we've seen in recent newsletter issues—Duolingo, has long prioritized optimizing every square inch of their product",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Resource constraint driving optimization focus",
+      "description": "Economic pressures and budget cuts make feature optimization even more critical as companies need to get more impact from work already completed",
+      "evidence": "And in an economic environment where engineering budgets and projects are being cut, getting more impact from work that's already been done is even more critical",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Edit rather than create from scratch",
+      "description": "Reduce user effort by providing good starting points that users can modify rather than asking them to create content from nothing",
+      "evidence": "You know how it's usually easier to start with content that's close to what you want and edit it than it is to create new content from scratch? That's true for your users as well, which means that where possible, providing users with a good starting point for any kind of content creation can reduce friction and increase engagement"
+    },
+    {
+      "principle": "Click/tap over typing when possible",
+      "description": "Reduce friction by allowing users to select from options rather than requiring them to type, especially on mobile devices",
+      "evidence": "Asking the user to enter information by typing is an overlooked but very real source of friction. You need to know exactly what to type... and you have to deal with typos. Also, this friction is magnified if the typing needs to be done on a small mobile screen. Instead, explore where you can have users select something from a list with a click/tap"
+    },
+    {
+      "principle": "Empty states as guidance opportunities",
+      "description": "Use empty states to explain features, highlight benefits, provide clear calls to action, and offer learning resources rather than showing blank pages",
+      "evidence": "All that space can be used to explain what the feature is, the benefits of using it, provide a clear call to action so users know where to start, and provide resources or links for them to learn more"
+    },
+    {
+      "principle": "Helpful error messages that guide to success",
+      "description": "When users make mistakes, use error messages as opportunities to guide them to successful outcomes by explaining what caused the error and how to fix it",
+      "evidence": "When a user makes a mistake and sees an error message, use that as an opportunity to guide them to a successful outcome. In your error message, focus on what caused the error (without blaming the user) and, most importantly, tell them how to correct it"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Most product growth comes from optimizing existing features rather than building new ones, despite teams' bias toward new feature development",
+    "The average Google Search user only did 12 searches per month in 2015, showing how much room existed for engagement optimization",
+    "About 80% of newly launched features work well but 20% doesn't, meaning users often get 0% value from features due to friction in that remaining 20%",
+    "Correlation analysis is sufficient for identifying growth-driving features despite not proving causation"
+  ],
+  "actionable_takeaways": [
+    "Run correlation analysis between feature usage and your key growth metrics to identify which features to optimize",
+    "Measure feature engagement across three stages: awareness, trial, and adoption rates",
+    "For multi-step features, measure completion rates to identify where users drop off",
+    "Count every click, tap, and type action as a step and look for opportunities to reduce the total number",
+    "Replace typing with click/tap selection wherever possible, especially on mobile",
+    "Use smart defaults to pre-fill values instead of asking users to enter information from scratch",
+    "Introduce features in context when users are most likely to need them, not during generic onboarding",
+    "Transform empty states into guidance opportunities with clear explanations and calls to action",
+    "Create templates that help users achieve successful outcomes with your features",
+    "Write error messages that explain what went wrong and how to fix it",
+    "Segment feature usage analysis by user tenure (0-30, 31-90, 91+ days) to understand adoption patterns"
+  ],
+  "recommended_resources": [
+    {
+      "title": "How to do linear regression and correlation analysis by Olga Berezovsky",
+      "context": "Ken recommends this Lenny's Newsletter post as a great primer for conducting correlation analysis to identify key features"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-accelerate-growth-by-focusing-on-the_cd479967",
+    "input_tokens": 6520,
+    "output_tokens": 3531,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

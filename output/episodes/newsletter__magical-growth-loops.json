@@ -1,0 +1,136 @@
+{
+  "episode_title": "Magical growth loops",
+  "episode_date": "2020-11-17",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "growth",
+      "product strategy",
+      "marketplace dynamics",
+      "virality"
+    ],
+    "background": "Former Airbnb growth PM who now writes about product management and growth strategies, with deep expertise in marketplace and platform dynamics"
+  },
+  "core_topics": [
+    "Growth loops",
+    "Marketplace dynamics",
+    "Platform growth strategies",
+    "User acquisition through existing users",
+    "Supply and demand interactions",
+    "Viral growth mechanisms",
+    "Network effects"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Magical Growth Loops",
+      "description": "Growth loops where most of your new users come directly from existing users, rather than the company having to recruit each new user directly",
+      "application": "Identify and design mechanisms where users recruit new users automatically as part of using the product",
+      "evidence": "magical growth loops: growth loops where most of your new users come directly from existing users...your users grow your business for you. THEY recruit your new users. Magical!",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Four Types of Magical Growth Loops",
+      "description": "A taxonomy of user-driven growth: (1) Supply driving demand, (2) Demand driving supply, (3) Demand driving demand, (4) Supply driving supply",
+      "application": "Analyze your product to identify which type of magical loop might be possible based on your user dynamics",
+      "evidence": "1. Supply driving demand 2. Demand driving supply 3. Demand driving demand (e.g. virality) 4. Supply driving supply",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Active vs Passive Growth Loops",
+      "description": "Growth loops can work through deliberate user action (actively inviting others) or as a byproduct of normal product usage (passively exposing the product to others)",
+      "application": "Design both intentional invitation mechanisms and passive exposure opportunities within your product experience",
+      "evidence": "There are two ways this loop works, actively and passively...Passively: New demand discovers the product as a by-product of using it",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The most powerful growth loops leverage existing user motivations rather than requiring artificial incentives",
+      "reasoning": "Users are more likely to drive growth when it directly benefits their core use case (sharing designs in Figma, promoting their restaurant on DoorDash) rather than when offered external rewards",
+      "context": "Building sustainable user-driven growth mechanisms in products",
+      "evidence": "The key is that your supply has a clear motivation to bring you demand",
+      "applicability": "Marketplaces, platforms, and collaborative tools where users have natural reasons to involve others"
+    },
+    {
+      "insight": "Marketplaces can focus recruitment efforts on one side when the other side will follow organically",
+      "reasoning": "If supply naturally brings demand (like restaurants bringing customers to DoorDash), the company can concentrate resources on supply acquisition rather than splitting efforts",
+      "context": "Resource allocation in marketplace businesses",
+      "evidence": "With this loop, Cameo can focus most of its efforts into recruiting celebrities, knowing that much of the other side of the marketplace will come along for free",
+      "applicability": "Two-sided marketplaces where one side has strong motivation to attract the other"
+    },
+    {
+      "insight": "Collaborative and sharing features create natural virality without explicit referral programs",
+      "reasoning": "When core product functionality requires multiple users (document sharing, meeting invites, folder access), growth happens as a byproduct of normal usage",
+      "context": "Building viral mechanics into core product functionality",
+      "evidence": "User creates document and shares it with co-worker. Co-worker signs up to view it",
+      "applicability": "SaaS tools, collaboration platforms, and any product where sharing or collaboration adds value"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "User-driven acquisition vs company-driven acquisition",
+      "details": "Contrasts traditional acquisition (company finds every user) with magical loops (users find other users)",
+      "evidence": "Normally, to grow your business, YOU need to go find every new users or customer...However, if you're building a product like DoorDash, Faire, Substack, Dropbox, Eventbrite...your users grow your business for you",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Marketplace supply-demand dynamics",
+      "details": "Supply can drive demand when they have economic incentive to promote the platform to their existing customers",
+      "evidence": "The restaurant tells their customers about DoorDash so that they can order delivery from them",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [],
+  "company_building_patterns": [
+    {
+      "pattern": "Focus resources on the side that drives the other",
+      "description": "In marketplaces with magical growth loops, concentrate acquisition efforts on the user type that naturally brings the other side",
+      "evidence": "With this loop, Cameo can focus most of its efforts into recruiting celebrities, knowing that much of the other side of the marketplace will come along for free",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Design core features to naturally expose the product",
+      "description": "Build sharing, collaboration, or invitation mechanisms into the fundamental product experience rather than as add-on features",
+      "evidence": "User sents a meeting invite to co-worker with Zoom link. Co-worker signs up for Zoom",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Embed growth in core user workflows",
+      "description": "The most effective viral features are built into the primary user journey rather than tacked on as separate referral programs",
+      "evidence": "User creates and shares a folder with friend. Friend signs up for Dropbox to see shared folder"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Virality is just one type of magical growth loop - there are many other mechanisms where users drive acquisition",
+    "The most powerful growth loops don't require incentives or referral programs - they work through natural user behavior",
+    "Supply-driving-demand can be more powerful than traditional demand generation in marketplaces"
+  ],
+  "actionable_takeaways": [
+    "Audit your product to identify which of the four magical growth loop types might apply to your user dynamics",
+    "Look for existing user motivations that could naturally lead them to invite or expose others to your product",
+    "Design sharing and collaboration features into your core product experience rather than as separate referral programs",
+    "If you're building a marketplace, determine which side has stronger motivation to attract the other and focus resources accordingly",
+    "Build passive exposure mechanisms (signatures, branded links, embed codes) that spread awareness through normal product usage",
+    "Study the 30+ examples provided to find patterns that might apply to your specific product category"
+  ],
+  "recommended_resources": [
+    {
+      "title": "LinkedIn organic content algorithm guide by Julian Shapiro",
+      "context": "Recommended for learning how LinkedIn ranks organic content"
+    },
+    {
+      "title": "Product Hunt algorithm guide by Julian Shapiro",
+      "context": "Recommended for understanding how Product Hunt ranks submissions"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__magical-growth-loops",
+    "input_tokens": 5846,
+    "output_tokens": 1894,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

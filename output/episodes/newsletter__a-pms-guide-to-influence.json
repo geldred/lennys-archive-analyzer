@@ -1,0 +1,171 @@
+{
+  "episode_title": "A PM's guide to influence",
+  "episode_date": "2024-10-01",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Jules Walter",
+    "role": "Product leader at Google working on Gemini",
+    "expertise_areas": [
+      "Product management",
+      "Stakeholder influence",
+      "Growth and monetization",
+      "Team leadership"
+    ],
+    "background": "10+ years leading products at YouTube, Slack, and Google Gemini. Co-founded Black Product Managers network. Known for aligning difficult stakeholders on complex projects. Key contributor to Slack's 10x growth and launched YouTube Primetime Channels with NFL Sunday Ticket."
+  },
+  "core_topics": [
+    "Stakeholder influence tactics",
+    "Decision-making intelligence gathering",
+    "Strategic framing and messaging",
+    "Meeting preparation and management",
+    "Emotional management in negotiations",
+    "Executive communication"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Decision Intelligence Framework",
+      "description": "A systematic approach to understanding how each stakeholder makes decisions by gathering intel on their values, goals, decision process, and influencers",
+      "application": "Set up one-on-ones with key stakeholders to ask specific questions about their goals, OKRs, decision processes, key decision makers, and concerns",
+      "evidence": "What are the top goals and OKRs of your team? What projects do you think will contribute the most to these goals? What's your process for deciding what to take on each quarter? Who are the key decision makers? What do they each care about?",
+      "source_attribution": "Jules Walter"
+    },
+    {
+      "name": "POV Reframing Strategy",
+      "description": "Reframe proposals from the stakeholder's perspective rather than your own, speaking their language and demonstrating how your proposal helps them reach their goals",
+      "application": "Frame proposals around what stakeholders already care about, using their values and metrics rather than emphasizing your team's goals",
+      "evidence": "Negotiation is the art of letting the other side have your way. It's often more effective to speak their language and demonstrate how my proposal will help them reach their goals, not mine",
+      "source_attribution": "Chris Voss (quoted by Jules Walter)"
+    },
+    {
+      "name": "Meeting Before the Meeting",
+      "description": "Prepare key attendees before decision meetings by priming both detractors and champions to build a coalition of supporters",
+      "application": "Meet with detractors to understand concerns and potentially convert them, then work with champions to secure their active support during the meeting",
+      "evidence": "My goal is to walk into the room with a coalition of supporters. I see myself as the conductor continuously moving people closer to alignment, even before the decision-making moment happens",
+      "source_attribution": "Jules Walter"
+    },
+    {
+      "name": "Steelmanning Arguments",
+      "description": "Identify the strongest possible version of a detractor's argument to prepare effective rebuttals",
+      "application": "When unable to convert detractors, steelman their argument to come up with strong counter-arguments for the meeting",
+      "evidence": "I can steelman their argument, i.e. identify the strongest possible version of it, and use that to come up with a rebuttal",
+      "source_attribution": "Jules Walter (referencing Tara Seshan)"
+    },
+    {
+      "name": "Progressive Alignment Technique",
+      "description": "Secure alignment incrementally throughout meetings rather than waiting until the end, by synthesizing conversations and confirming understanding",
+      "application": "Use statements to play back what people said, synthesize conversations, and confirm alignment at various points during meetings",
+      "evidence": "I seek various points in meetings to synthesize the conversation to make various people feel heard and to ensure that everyone is following along and on the same page",
+      "source_attribution": "Jules Walter"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Don't assume others will agree your project is a business priority - be prepared to justify impact against competing projects",
+      "reasoning": "PMs naturally think their projects are strategic, but stakeholders have their own priorities and limited resources. You need to provide concrete impact assessments and help with tradeoff decisions.",
+      "context": "Competing for partner team resources at YouTube where they had a long backlog of requests",
+      "evidence": "This experience was a good reminder that I shouldn't assume that others will agree that my project is a priority for the business—a tendency we PMs have—and instead be prepared to think through the right framing for my ask and provide impact assessments",
+      "applicability": "Any PM working with partner teams or competing for shared resources"
+    },
+    {
+      "insight": "Frame controversial monetization changes around user benefits rather than revenue impact",
+      "reasoning": "User-centric leaders are more receptive to proposals that create value for users rather than extract value from them. This framing also motivates cross-functional teams better.",
+      "context": "Proposing controversial monetization experiments at Slack to a user-driven CEO",
+      "evidence": "Since he was intensely user-driven, I framed the entire proposal around the benefits it would have for users (the CEO's POV) rather than emphasizing the revenue impact of the project (our team's goal)",
+      "applicability": "Companies with user-centric cultures, particularly when proposing monetization or growth initiatives"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Monetization strategy shift results",
+      "details": "Experimented with new approach to free-to-paid conversion at Slack, resulting in significant revenue increase and strategic direction change",
+      "evidence": "After we tested two iterations of our monetization experiment, we landed on a version that resulted in a significant increase in revenue for Slack (a 20% increase in teams paying for Slack)",
+      "metrics_mentioned": [
+        "20% increase in teams paying for Slack",
+        "10% of purchases happen on first day"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Influence becomes more essential as you advance in your career - it can move your career forward or keep you stuck",
+      "context": "Reflecting on career progression and the increasing importance of stakeholder alignment at senior levels",
+      "evidence": "As a product manager, or basically any leader, your ability to influence others can move your career forward or keep you stuck. And as I've advanced in my career, influence has only become more essential",
+      "level": "general"
+    },
+    {
+      "lesson": "Practice influence tactics in low-stakes situations before high-stakes meetings",
+      "context": "Advice for developing influence skills without risking important outcomes",
+      "evidence": "If some of these tactics feel daunting or outside your comfort zone, find a low-stakes situation to practice them and get feedback from colleagues before trying them out in high-stakes situations later",
+      "level": "general"
+    },
+    {
+      "lesson": "People won't listen to you until they feel you've fully heard them",
+      "context": "Managing emotions and defensiveness in stakeholder meetings",
+      "evidence": "People often won't listen to you until they feel that you've fully heard them. When people don't think you deeply understand their POV, they often become obsessed with repeating their points more forcefully instead of hearing yours",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Executive Notes Documentation",
+      "description": "Keep a running notes document tracking what executives say in meetings, the questions they ask, and feedback they give to identify patterns and anticipate future reactions",
+      "evidence": "I keep a notes doc where I write down the questions execs ask and the feedback they give. This helps me identify their patterns and anticipate questions and reactions for future discussions",
+      "stage": "general"
+    },
+    {
+      "pattern": "Small Attendance for CEO Reviews",
+      "description": "Keep meeting attendance minimal when presenting to senior executives to enable more candid conversations and faster decision-making",
+      "evidence": "During reviews with Slack's CEO, we would keep attendance as small as possible to enable a more candid conversation and faster decision-making",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Use straightforward and concise language in executive communications",
+      "description": "Communicate as if talking to a teenager with no context in your area to help everyone follow along and ramp up quickly",
+      "evidence": "To help everyone follow along and ramp up on context quickly, I use straightforward and concise language (e.g. as if I'm talking to a teenager with no context in my area)"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Make people feel heard before trying to influence them - reciprocity is required for effective influence",
+    "Skip context slides with fast-processing executives and get to the crux immediately",
+    "Use memos instead of decks with executives, having them read and add questions in the first 10 minutes of meetings"
+  ],
+  "actionable_takeaways": [
+    "Set up one-on-ones with key stakeholders before major initiatives to understand their decision-making process, goals, and concerns",
+    "Keep a notes document tracking executive questions and feedback to identify patterns",
+    "Schedule 'meeting before the meeting' sessions with both detractors and champions",
+    "Start meetings with explicit desired outcomes and use time management phrases to redirect tangential conversations",
+    "Practice playing back stakeholder statements in your own words to make them feel heard",
+    "Frame proposals around stakeholder goals rather than your team's objectives",
+    "Prepare 14+ stakeholder meetings before major strategy presentations or decisions"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Never Split the Difference by Chris Voss",
+      "context": "Referenced for negotiation tactics and the quote about letting others have your way"
+    },
+    {
+      "title": "The Minto Pyramid Principle",
+      "context": "Recommended for communicating with executives"
+    },
+    {
+      "title": "Pathwise Leadership",
+      "context": "Group coaching on influence in the workplace"
+    },
+    {
+      "title": "Eigenquestions: The Art of Framing Problems",
+      "context": "Further reading on problem framing"
+    },
+    {
+      "title": "How to communicate tradeoffs so leaders will listen by Tara Seshan",
+      "context": "Referenced for steelmanning arguments technique"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__a-pms-guide-to-influence",
+    "input_tokens": 5291,
+    "output_tokens": 2534,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

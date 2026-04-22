@@ -1,0 +1,163 @@
+{
+  "episode_title": "Prioritizing at startups",
+  "episode_date": "2022-01-04",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "startup strategy",
+      "prioritization",
+      "growth"
+    ],
+    "background": "Former Airbnb growth PM who now writes extensively about product management and startup strategy, curating insights from successful founders and operators"
+  },
+  "core_topics": [
+    "startup prioritization frameworks",
+    "product-market fit for B2B startups",
+    "common prioritization pitfalls",
+    "customer segment identification",
+    "early-stage product strategy"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "SUSS Framework",
+      "description": "A four-step prioritization approach: Segment (narrowly define target customers), Understand (identify major pain points through customer conversations), Solve (build product to reduce specific pain), Stay focused (resist adjacent problems)",
+      "application": "Used by early-stage pre-PMF startups to maintain focus on core customer needs",
+      "evidence": "SUSS it out: Segment, Understand, Solve, and Stay focused.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "10 Very Happy Customers Rule",
+      "description": "Early-stage startups should focus entirely on making 10 customers very happy rather than trying to serve many customers adequately",
+      "application": "All prioritization decisions should serve this single goal before scaling broader",
+      "evidence": "your single goal as an early-stage pre-PMF startup should be to make 10 customers very happy. Everything you prioritize should be in service of this goal.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Three-Bucket Resource Allocation",
+      "description": "Allocate startup resources across three areas: 80% increasing product value, 10% improving onboarding, 10% creating delight",
+      "application": "Provides structure for resource allocation while maintaining focus on core value creation",
+      "evidence": "Put most of your resources into reducing your users' pain, saving them time, and helping them do better work... Though most of your time should be spent increasing the value of your product, there's also value in making it easier for new users to experience that value",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Most prioritization frameworks don't work for pre-PMF startups because they lack the data, momentum, and margin for error that established companies have",
+      "reasoning": "Early-stage startups are like newly lit fires - fragile and requiring different approaches than established companies with PMF, word-of-mouth flywheels, and growing markets",
+      "context": "Addressing why traditional prioritization advice fails early-stage B2B startups",
+      "evidence": "Most of the prioritizing advice out there is not actually useful for early-stage pre-PMF companies... A startup is like a newly lit fire: exciting but fragile. Make a few wrong moves, and it ceases to be.",
+      "applicability": "Pre-PMF B2B startups specifically"
+    },
+    {
+      "insight": "Focus on solving pain points rather than building what users explicitly request",
+      "reasoning": "Users often suggest solutions without fully understanding the root problem, leading to suboptimal products that miss simpler, more elegant solutions",
+      "context": "How to interpret and act on customer feedback",
+      "evidence": "Don't rely on what your users tell you to build. They will (unknowingly) deceive you. Instead, focus on their pain points. Then think deeply about the best way to make that pain go away.",
+      "applicability": "All early-stage product development"
+    },
+    {
+      "insight": "Build painkillers, not vitamins - solve significant problems that make products essential rather than nice-to-have",
+      "reasoning": "In B2B, large businesses require solving problems significant enough that customers can't do their job well without the solution",
+      "context": "Distinguishing between viable and non-viable startup opportunities",
+      "evidence": "Too many founders spend their time building 'vitamins'—products that solve small problems and make life just a bit easier. In B2B, you're unlikely to build a big business if you aren't solving significant pain.",
+      "applicability": "B2B startups especially, but applies broadly"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Statistical significance requirements for early-stage experimentation",
+      "details": "Early startups lack sufficient data for meaningful A/B testing - need over 5,000 users to detect a 10% improvement in 20% conversion rate",
+      "evidence": "For example, if you want to increase conversion by 10% and it's currently at 20%, you'll need over 5,000 users to experience that change.",
+      "metrics_mentioned": [
+        "5,000 users",
+        "10% improvement",
+        "20% conversion rate"
+      ]
+    },
+    {
+      "topic": "Retention as the ultimate happiness metric",
+      "details": "Cohort retention numbers provide the clearest signal of product-market fit and customer satisfaction",
+      "evidence": "Retention is the ultimate sign of happiness. When people churn, use the opportunity to identify what's missing.",
+      "metrics_mentioned": [
+        "cohort retention"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Hands-on bug fixing and customer support builds credibility and insight in early stages",
+      "context": "Christina Cacioppo's approach at Vanta with rotating support roles",
+      "evidence": "When it was just us two founders, I spent much of my time fixing bugs that early users wrote in about. Those got fixed as quickly as I could fix them... As soon as the team was four engineers, we had a rotating 'support on call' role",
+      "level": "founder"
+    },
+    {
+      "lesson": "Regular pitch revision based on evolving customer understanding drives clarity",
+      "context": "Rujul Zaparde's weekly practice at Zip of updating pitches",
+      "evidence": "We'd revisit our customer pitch and investor pitch (in a simple Google Doc) on a weekly basis and modify it as our understanding of the problem/solution evolved.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Portfolio approach to feature development",
+      "description": "Allocate team resources between building new features for stickiness versus optimizing existing features, with blockers taking priority",
+      "evidence": "We generally prioritize any serious 'blockers' with existing features over new feature development. Beyond that, we take a portfolio approach of allocating a certain percentage of the team to building new features (i.e. making the product stickier), over optimizing existing features.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Problem-first roadmapping",
+      "description": "Build roadmaps based on core problems the product solves, then map every customer request against these problems to decide build vs skip",
+      "evidence": "We then wrote out what we believed to be the core problems Zip solves, logged every single request that any prospect or customer had, and then mapped each one to the list of problems to decide whether we should build or skip.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Power user video call analysis for product positioning",
+      "description": "Repeatedly reviewing and hand-writing quotes from power user calls to identify patterns and articulate core value propositions",
+      "evidence": "We had a folder where we put all of our power-user video calls. When we were coming up with how to articulate the core value proposition (which became 'AI writing assistant for teams'), I would re-listen to them over and over, hand-write out the exact clutch quotes"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Don't try to be data-driven at early stage - you simply don't have enough data points for statistical significance",
+    "Ship more, strategize less - too much theory and not enough building kills startups",
+    "Resist doing everything users ask for - they will unknowingly deceive you about what to build"
+  ],
+  "actionable_takeaways": [
+    "Use Optimizely's sample size calculator to check if you have enough data for meaningful experiments",
+    "Create a concrete customer segment definition using the provided template",
+    "Interview 100+ people from your target segment to identify major pain points",
+    "Implement weekly customer pitch and investor pitch revision sessions",
+    "Set up rotating support roles where engineers directly handle customer issues",
+    "Create a folder of power user video calls and regularly re-listen for insights",
+    "Map every customer request against your core problem list to decide build vs skip",
+    "Allocate 80% of resources to increasing product value, 10% to onboarding, 10% to delight"
+  ],
+  "recommended_resources": [
+    {
+      "title": "How to prioritize features by Emmett Shear",
+      "context": "Further study on feature prioritization from Twitch co-founder"
+    },
+    {
+      "title": "How to balance focus on one customer at a time versus new features for many by Kevin Hale",
+      "context": "YC partner guidance on customer focus vs feature breadth"
+    },
+    {
+      "title": "Users you don't want by Michael Seibel",
+      "context": "YC guidance on customer selection"
+    },
+    {
+      "title": "Optimizely sample size calculator",
+      "context": "Tool to check if you have sufficient data for meaningful experiments"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__prioritizing-at-startups",
+    "input_tokens": 5363,
+    "output_tokens": 2405,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

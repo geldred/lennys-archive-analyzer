@@ -1,0 +1,158 @@
+{
+  "episode_title": "This Week #9: Breaking into growth, leading with influence, and (not) stepping on toes",
+  "episode_date": "2020-01-07",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Brian Balfour",
+    "role": "Founder at Reforge, former VP Growth at HubSpot",
+    "expertise_areas": [
+      "Growth",
+      "Experimentation",
+      "Product-led Growth",
+      "Growth Loops"
+    ],
+    "background": "Founded Reforge, a leading growth education company that trains hundreds of people annually. Previously VP Growth at HubSpot. Recognized expert in growth methodology and experimentation frameworks."
+  },
+  "core_topics": [
+    "Breaking into growth roles",
+    "Leading through influence in large organizations",
+    "Managing ambiguous organizational structures",
+    "Growth team structure and culture",
+    "Bureaucracy management",
+    "Product ownership boundaries",
+    "Cross-functional team organization"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Growth Loops vs Funnels",
+      "description": "A framework for understanding how products grow through self-reinforcing loops rather than linear funnels",
+      "application": "Form a point of view on how the product grows using growth loops methodology when interviewing or analyzing growth opportunities",
+      "evidence": "At Reforge, we believe this is best done in the form of growth loops, not funnels",
+      "source_attribution": "Brian Balfour / Reforge"
+    },
+    {
+      "name": "Foundational Growth Tools Framework",
+      "description": "Three core capabilities for growth: data analysis (qualitative and quantitative), user psychology, and experiment-driven methodology",
+      "application": "Focus on demonstrating strength in these foundational tools rather than listing tactical ideas when pursuing growth roles",
+      "evidence": "A simple version of these foundational tools is the ability to use data analysis (qual and quant) along with user psychology within an experiment-driven methodology",
+      "source_attribution": "Brian Balfour"
+    },
+    {
+      "name": "Application vs Credentials Philosophy",
+      "description": "The value of demonstrating practical application of skills through meaningful work rather than collecting credentials or certifications",
+      "application": "Build a portfolio of growth work, take a portfolio approach to showcasing abilities rather than relying on resumes or LinkedIn badges",
+      "evidence": "We talk internally at Reforge a lot about 'application, not credentials.' It might sound weird coming from an education company, but we believe the value of credentials is diminishing fast",
+      "source_attribution": "Brian Balfour / Reforge"
+    },
+    {
+      "name": "Outcomes vs Features Team Organization",
+      "description": "Organizing cross-functional teams around measurable outcomes rather than product features or surface areas",
+      "application": "Structure teams to own outcomes like 'Increase user engagement' rather than features like 'Dashboard' to avoid silos and optimize for impact",
+      "evidence": "One of the best decisions the Airbnb founders made early-on was to build cross-functional teams around 'Outcomes', not 'Product Features'",
+      "source_attribution": "Airbnb / Jonathan Golden"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Understanding what growth means to each specific company is critical before pursuing growth roles",
+      "reasoning": "Every company defines growth teams differently - some as cross-functional product teams, others as marketing sections, others as market expansion. The cultures and approaches vary significantly across companies.",
+      "context": "Job seekers often fail in growth roles because they don't understand the company's specific definition and approach to growth",
+      "evidence": "Every company has defined its growth team differently. In some orgs it is a cross-functional product team, in other orgs it is a section of their marketing team, and others it is their market expansion team",
+      "applicability": "Anyone seeking growth roles at any company stage"
+    },
+    {
+      "insight": "Impact should take priority over ownership boundaries in product organizations",
+      "reasoning": "Companies can miss big opportunities when people are too worried about stepping on toes. The highest impact work should get done regardless of perfect ownership clarity.",
+      "context": "Scaling organizations with ambiguous ownership structures where multiple teams could tackle important initiatives",
+      "evidence": "You never want your company to miss a big opportunity just because you're worried about hurting someone's feelings. You want to create a culture of impact > ownership",
+      "applicability": "Medium to large companies with multiple product teams and unclear ownership boundaries"
+    },
+    {
+      "insight": "Some level of bureaucracy is essential and unavoidable in large organizations",
+      "reasoning": "Big companies have many moving parts, people, teams, and workstreams that need coordination. Processes and systems are necessary to keep things running smoothly at scale.",
+      "context": "Product managers frustrated with bureaucratic processes in large organizations",
+      "evidence": "A big company has a lot of moving parts, with many people, teams, and workstreams that need to stay coordinated. There are probably a dozen other PMs hoping to get their 2-minute fix prioritized too. To scale, leaders have to put in processes and systems to keep things running smoothly",
+      "applicability": "Large, established companies with complex organizational structures"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Growth team effectiveness depends on structure and culture alignment",
+      "details": "Growth teams vary in structure (cross-functional product teams vs marketing sections vs market expansion teams) and culture (aggressive vs reserved approaches). Understanding both is crucial for success.",
+      "evidence": "Then within that structure, the cultures of growth teams vary a lot across companies in how they approach the practice of growth. Some take a more aggressive approach, others a little more reserved",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on demonstrating problem-solving process rather than solution ideas when interviewing",
+      "context": "Growth role candidates who try to impress with tactical ideas face an information disadvantage and likely suggest already-tried solutions",
+      "evidence": "I see candidates try to impress by listing off a lot of tactical ideas they have for the product. Your chance of success with this is minimal. You are at massive information disadvantage about what is working, what isn't working, and what has been tried at the company",
+      "level": "IC"
+    },
+    {
+      "lesson": "Leading through influence requires identifying the real decision-maker and focusing efforts there",
+      "context": "Getting things done in bureaucratic organizations where requests get ping-ponged between multiple stakeholders",
+      "evidence": "Who makes the final call on what's prioritized? Focus your efforts on that person. If that person says they will defer to someone else, focus on that other person",
+      "level": "manager"
+    },
+    {
+      "lesson": "Taking initiative to highlight systemic problems can drive organizational improvement",
+      "context": "When small tasks consistently take too long due to bureaucratic processes",
+      "evidence": "I'd suggest taking initiative and shining a mirror to the org. Put together a short doc or deck that collects this and every other example of small things that took way too long to do. Then, add your recommendations for how to fix this problem",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Communicate then Proceed",
+      "description": "Give stakeholders a heads up about initiatives in ambiguous areas with a specific deadline for objections, then proceed if no pushback is received",
+      "evidence": "A healthier approach that I'd recommend is to simply communicate to leadership and associated teams that you plan to tackle a project in an ambiguous area, and ask them to let you know by a specific date if they disagree. If you don't hear anything, just go for it",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Ownership Spreadsheet System",
+      "description": "Create a simple matrix assigning every product area to a team during re-orgs, even if assignments aren't perfect, to avoid ownership gaps",
+      "evidence": "Every time you re-org, create a simple spreadsheet with all of the product areas that exist as individual rows, and each of the teams as columns. Then, assign every product area to a team. Even if it doesn't fit perfectly, give it to someone anyway",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Growth teams should be organized as cross-functional product teams rather than sections of marketing teams",
+    "Companies should sometimes fire non-target customers who demand features they'll never build",
+    "Credentials and certifications are diminishing in value compared to demonstrated application of skills",
+    "Some level of bureaucracy is essential and beneficial for scaling organizations",
+    "It's better to make an ownership decision than to make the perfect ownership decision"
+  ],
+  "actionable_takeaways": [
+    "Research how each specific company defines and structures their growth team before applying",
+    "Build a portfolio showcasing growth problem-solving process rather than relying on resume credentials",
+    "Create fake case studies analyzing growth problems for products you use if you lack professional growth experience",
+    "Identify the real decision-maker for your requests and focus influence efforts on that person",
+    "Set artificial deadlines for decisions to prevent requests from dragging on indefinitely",
+    "Create an ownership spreadsheet during re-orgs mapping all product areas to specific teams",
+    "Collect examples of bureaucratic inefficiencies and present solutions to leadership",
+    "Communicate initiative plans with a specific objection deadline, then proceed if no pushback"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Power of the Elastic Product Team by Jonathan Golden",
+      "context": "Recommended by Lenny for learning about organizing teams around outcomes rather than features, based on Airbnb's approach"
+    },
+    {
+      "title": "Reforge growth education programs",
+      "context": "Mentioned by Brian Balfour as the premier destination for learning foundational growth tools and methodologies"
+    },
+    {
+      "title": "I coached 101 CEOs, founders, VCs and other executives in 2019: These are the biggest takeaways by Leo Widrich",
+      "context": "Featured in Lenny's weekly reading recommendations"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__this-week-9-breaking-into-growth-leading-wi_a109e848",
+    "input_tokens": 5037,
+    "output_tokens": 2483,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

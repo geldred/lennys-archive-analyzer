@@ -1,0 +1,182 @@
+{
+  "episode_title": "AI prompt engineering in 2025: What works and what doesn't",
+  "episode_date": "2025-01-19",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Sander Schulhoff",
+    "role": "Founder of Learn Prompting and HackAPrompt",
+    "expertise_areas": [
+      "prompt engineering",
+      "AI red teaming",
+      "AI security",
+      "prompt injection",
+      "adversarial AI"
+    ],
+    "background": "Created the first prompt engineering guide before ChatGPT launched, partnered with OpenAI on the largest AI red-teaming competition, co-authored The Prompt Report analyzing 1,500+ papers, works with frontier AI labs on AI security research"
+  },
+  "core_topics": [
+    "Prompt engineering techniques and best practices",
+    "AI red teaming and prompt injection attacks",
+    "Conversational vs product-focused prompting",
+    "AI security and defense mechanisms",
+    "Future risks of agentic AI systems",
+    "Debunking prompt engineering myths"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Few-Shot Prompting",
+      "description": "Giving the AI examples of what you want it to do rather than just describing the task",
+      "application": "Include examples of inputs and outputs, or just examples of good outputs, using consistent formatting like XML or Q&A structure",
+      "evidence": "So maybe you wanted to write an email in your style, but it's probably a bit difficult to describe your writing style to an AI. So instead, you can just take a couple of your previous emails, paste them into the model, and then say, 'Hey, write me another email.'",
+      "source_attribution": "Classical NLP and machine learning"
+    },
+    {
+      "name": "Decomposition",
+      "description": "Breaking complex tasks into subproblems before solving the main problem",
+      "application": "Ask the AI 'what are some subproblems that would need to be solved first?' then solve each one sequentially",
+      "evidence": "You give it this task and you say, 'Hey, don't answer this.' Before answering it, tell me what are some subproblems that would need to be solved first?",
+      "source_attribution": "Sander Schulhoff/The Prompt Report"
+    },
+    {
+      "name": "Self-Criticism",
+      "description": "Having the AI review and improve its own output through iterative feedback",
+      "application": "Ask the model to check its response, then implement the suggested improvements",
+      "evidence": "You ask the LLM to solve some problem. It does it, great, and then you're like, 'Hey, can you go and check your response, confirm that's correct, or offer yourself some criticism.'",
+      "source_attribution": "Sander Schulhoff/The Prompt Report"
+    },
+    {
+      "name": "Mixture of Reasoning Experts",
+      "description": "Using multiple different prompting approaches or models to solve the same problem, then taking the most common answer",
+      "application": "Send the same problem to different models or the same model with different roles/approaches, then select the consensus answer",
+      "evidence": "You might ask them, I don't know, how many trophies does Real Madrid have? And you might say to one of them, okay, you need to act as an English professor and answer this question. And then another one, you need to act as a soccer historian",
+      "source_attribution": "Colleague at Stanford"
+    },
+    {
+      "name": "Artificial Social Intelligence",
+      "description": "The skill of communicating effectively with AIs, similar to social intelligence with humans",
+      "application": "Understanding how to talk to AIs, interpret their responses, and adapt prompts accordingly",
+      "evidence": "We have recognized the need for a similar thing, but with communicating with AIs and understanding the best way to talk to them, understanding what their responses mean, and then how to adapt, I guess, your next prompts to that response.",
+      "source_attribution": "Sander Schulhoff"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product-focused prompt engineering provides much higher ROI than conversational prompting",
+      "reasoning": "In conversational settings, you see the output immediately and can correct it. In product settings, millions of users interact with prompts you can't monitor, requiring much higher reliability and performance.",
+      "context": "Distinguishing between casual ChatGPT usage versus prompts embedded in products",
+      "evidence": "The most important places to use those techniques is the product-focused prompt engineering. That is the biggest performance boost.",
+      "applicability": "Any company building products on top of LLMs"
+    },
+    {
+      "insight": "Studies show prompt quality can determine success or complete failure",
+      "reasoning": "Bad prompts can reduce performance to 0% while good prompts can achieve 90% accuracy on the same task",
+      "context": "Justifying investment in prompt engineering capabilities",
+      "evidence": "Studies have shown that using bad prompts can get you down to 0% on a problem, and good prompts can boost you up to 90%.",
+      "applicability": "Any application using LLMs for critical functionality"
+    },
+    {
+      "insight": "AI security cannot be solved with traditional cybersecurity approaches",
+      "reasoning": "Unlike code bugs that can be patched definitively, AI vulnerabilities stem from the model's 'brain' which cannot be perfectly secured against social engineering",
+      "context": "Planning security for AI-powered products and agents",
+      "evidence": "You can patch a bug, but you can't patch a brain. With AI, you could find a bug where a particular prompt can elicit malicious information from the AI. You can go and train it against that, but you can never be certain with any strong degree of accuracy that it won't happen again.",
+      "applicability": "Any company deploying AI agents or AI-powered products"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Prompt engineering performance improvements",
+      "details": "Medical coding project saw 70% accuracy boost through better prompting techniques including examples and reasoning",
+      "evidence": "That boosted the accuracy on that task up by, I think, 70%. So massive, massive performance improvements by having better prompts and doing prompt engineering well.",
+      "metrics_mentioned": [
+        "70% accuracy improvement",
+        "0% to 90% performance range depending on prompt quality"
+      ]
+    },
+    {
+      "topic": "HackAPrompt competition scale",
+      "details": "Collected 600,000 prompt injection techniques in the first AI red teaming competition",
+      "evidence": "We ran this event and collected 600,000 prompt injection techniques. And this was the first data set and certainly the largest around that time that had been published.",
+      "metrics_mentioned": [
+        "600,000 prompt injection techniques",
+        "$100,000 in prizes"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Persistence is the most important quality for AI research and complex problem-solving",
+      "context": "Hiring decisions and personal development philosophy",
+      "evidence": "Persistence is the only thing that matters. I don't consider myself to be particularly good at many things. I'm really not very good at math, but I love math, and love AI research and all the math that comes with it. But boy, will I persist. I'll work on the same bug for months at a time until I get it.",
+      "level": "general"
+    },
+    {
+      "lesson": "Trial and error is the best way to learn prompt engineering",
+      "context": "Advice for people wanting to improve their AI interaction skills",
+      "evidence": "My best advice on how to improve your prompting skills is actually just trial and error. You will learn the most from just trying and interacting with chatbots, and talking to them, than anything else",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Crowdsourced security research",
+      "description": "Running competitions to discover AI vulnerabilities is more effective than contracted red teams because competitors are highly incentivized and continue optimizing solutions",
+      "evidence": "In this competition setting, people are massively incentivized. And even when they have solved the problem, we've set it up so you're incentivized to find shorter and shorter solutions. It's a game. It's a video game.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Educational content as business foundation",
+      "description": "Creating comprehensive educational resources (like Learn Prompting) builds authority and creates pathways to commercial services",
+      "evidence": "Through learn prompting, through Hackaprompt, we've been able to educate many, many of millions of people on prompt engineering and AI red teaming.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Context caching for cost optimization",
+      "description": "Put additional information at the beginning of prompts to enable caching and reduce API costs",
+      "evidence": "Usually I will put my additional information at the beginning of the prompt, and that is helpful for two reasons. One, it can get cached. So subsequent calls to the LM with that same context at the top of the prompt are cheaper",
+      "level": "product engineering"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Role prompting (telling AI it's a 'math professor' etc.) doesn't actually improve accuracy on modern models",
+    "Promising rewards or threatening punishment in prompts doesn't work",
+    "AI guardrails and most prompt-based defenses against injection are ineffective",
+    "Prompt injection is fundamentally unsolvable, unlike traditional cybersecurity vulnerabilities",
+    "Chain of thought prompting is less necessary with newer reasoning models but still valuable for reliability at scale"
+  ],
+  "actionable_takeaways": [
+    "Use few-shot prompting by including 2-3 examples of good outputs in your prompts",
+    "Ask 'what are some subproblems that would need to be solved first?' before complex tasks",
+    "Have the AI check its own work by asking 'can you review and improve your response?'",
+    "Include relevant background information at the beginning of prompts for better context",
+    "Stop using role prompting for accuracy-based tasks (but keep for style/tone)",
+    "Use consistent formatting like XML or Q&A structure for examples",
+    "For product prompts, run the same query through multiple approaches and take consensus",
+    "Cache context by putting stable information at the prompt beginning"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Prompt Report",
+      "context": "76-page comprehensive study of prompt engineering co-authored by OpenAI, Microsoft, Google, Princeton, Stanford analyzing 1,500+ papers with 200+ prompting techniques"
+    },
+    {
+      "title": "Learn Prompting (learnprompting.org)",
+      "context": "Educational platform for prompt engineering techniques and AI red teaming"
+    },
+    {
+      "title": "The River of Doubt",
+      "context": "Sander's favorite book about Theodore Roosevelt's journey through South America, demonstrating persistence and mental fortitude"
+    },
+    {
+      "title": "HackAPrompt Competition",
+      "context": "AI red teaming competition at hackaprompt.com with $100,000 in prizes for finding AI vulnerabilities"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__sander-schulhoff",
+    "input_tokens": 27425,
+    "output_tokens": 2782,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

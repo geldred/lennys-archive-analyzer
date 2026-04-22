@@ -1,0 +1,201 @@
+{
+  "episode_title": "Lessons from Airtable's unconventional growth strategy",
+  "episode_date": "2023-01-29",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Zoelle Egner",
+    "role": "Employee #11 at Airtable, now Head of Marketing and Growth at Block Party",
+    "expertise_areas": [
+      "B2B marketing",
+      "customer success",
+      "product-led growth",
+      "community building"
+    ],
+    "background": "Early employee at Airtable who led marketing and customer success teams, previously at Box, co-founded VaccinateCA nonprofit during COVID, now advises startups on marketing and growth"
+  },
+  "core_topics": [
+    "Airtable's unconventional growth strategy",
+    "Brand building for small companies",
+    "Customer success as marketing",
+    "Community-driven growth",
+    "Product education and templates",
+    "VaccinateCA case study",
+    "B2B marketing tactics"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Punching Above Your Weight",
+      "description": "Building brand trust and perceived scale far beyond actual company size through attention to detail and quality signals",
+      "application": "Small companies can compete with larger ones by providing polish in every customer touchpoint, from emails to landing pages to sample content",
+      "evidence": "Every single touchpoint a customer has from word of mouth or the ad that brings them in the door, landing pages, signup flows, customer service experiences. Every single one of those moments is building a brand that is adding or removing trust.",
+      "source_attribution": "Zoelle Egner"
+    },
+    {
+      "name": "Champions vs. Buyers Strategy",
+      "description": "Separate the champion (person who builds and evangelizes) from the buyer (person with budget) in B2B sales",
+      "application": "Focus on making champions successful first, then leverage their success to approach buyers later with proof of adoption",
+      "evidence": "The person who is going to sit down with a glass of wine on a Friday and build an Airtable base was not the person who had the budget who was going to pay for this thing.",
+      "source_attribution": "Zoelle Egner"
+    },
+    {
+      "name": "Customer Success = Marketing",
+      "description": "Both functions identify customer needs, help customers see product as solution, remove friction, encourage sharing, and translate insights into resources",
+      "application": "Combine or closely align these teams since they have identical goals but different tactics - marketing uses scalable approaches, CS uses high-touch",
+      "evidence": "Both of them have to do the same things. They have to identify customer needs. They have to help the customers see your product as a solution to those needs.",
+      "source_attribution": "Zoelle Egner"
+    },
+    {
+      "name": "Elevate Professions, Not Categories",
+      "description": "Instead of creating software categories, elevate and champion specific job roles or professions",
+      "application": "Build community around job identities rather than product categories because people fight for identities, not budget line items",
+      "evidence": "A job is an identity and people will fight for an identity. A category of software is a line item on your budget. No one is excited about that.",
+      "source_attribution": "Zoelle Egner"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Horizontal products need psychographic targeting, not just demographic",
+      "reasoning": "When your product can be used by anyone in any department, traditional demographic targeting fails. You need to identify personality types (like 'tinkerers') who are naturally inclined to champion new tools",
+      "context": "Airtable's challenge of being useful to every department but hard to message generically",
+      "evidence": "We tried to balance that vertical specific work that we did with also trying to find this type of person who we had discovered was going to be the best champion for us. And this is a tinkerer persona, someone who likes new technology",
+      "applicability": "Horizontal B2B tools, productivity software, platforms that enable building"
+    },
+    {
+      "insight": "Product education is as important as product functionality for complex tools",
+      "reasoning": "Users need to learn not just how to use the tool, but how to design workflows and systems. This requires different types of education and support",
+      "context": "Airtable's dual education problem - using the tool and designing workflows",
+      "evidence": "Airtable, unfortunately, has two education issues that it needs to solve. It's not just, 'How do I put the Lego blocks together?' It is also, 'How do I design a piece of software and a workflow?'",
+      "applicability": "Complex B2B tools, platforms, workflow software, development tools"
+    },
+    {
+      "insight": "Templates solve discovery and adoption problems, not necessarily acquisition",
+      "reasoning": "Templates help users understand how to apply a horizontal product to their specific use case, but don't automatically drive top-of-funnel traffic without SEO investment",
+      "context": "Common misconception about Airtable's template strategy",
+      "evidence": "People thought that templates were what drove Airtable's top of funnel. That is not the case... Where they were helpful, narrowing that surface area, helping with matching patterns",
+      "applicability": "Horizontal SaaS products, productivity tools, platforms with multiple use cases"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Psychographic Facebook targeting for B2B",
+      "details": "Identified personality clusters (tinkerers) and found associated interests to target on Facebook, then used lookalike audiences",
+      "evidence": "What you can do is you can say, 'That type of person often likes these types of media. We've heard that they often are really into these podcasts, so they're really into reading about this type of personal development.'",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Tracking customer career advancement as growth metric",
+      "details": "Informally tracked how many customers got promoted after using the product as a measure of customer success and future expansion",
+      "evidence": "One of my unofficial metrics for both marketing and customer success at Airtable, unofficial, was how many people we'd gotten promoted for using the product.",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Premium swag for word-of-mouth amplification",
+      "details": "Invested in high-quality branded items like AirPods that champions would show off, generating organic conversations",
+      "evidence": "We spent a hilarious amount of money on really fancy swag. I know this sounds silly, but branded AirPods level of fancy swag... if you gave people something really good, not a pen or a sticker, really good, they would show it off to absolutely everyone",
+      "metrics_mentioned": [
+        "couple hundred bucks"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Repeating key messages is essential for alignment at scale",
+      "context": "Leading hundreds of volunteers at VaccinateCA with diverse backgrounds and participation levels",
+      "evidence": "I think I repeated the same three talking points about why what we were doing mattered 5,000 times. Cannot overemphasize how many times I said the same stuff",
+      "level": "manager"
+    },
+    {
+      "lesson": "Simple, clear missions attract and motivate talent",
+      "context": "VaccinateCA's ability to quickly mobilize hundreds of volunteers with 'pick up phone, help save lives' messaging",
+      "evidence": "One of the reasons why VaccinateCA was so powerful and got so many people to help is everybody immediately understood why it would be useful and how they specifically could be making a difference.",
+      "level": "founder"
+    },
+    {
+      "lesson": "Strategic relationship mapping can unlock career opportunities",
+      "context": "Breaking into tech as a non-technical person by mapping industry influence networks",
+      "evidence": "I was literally drawing diagrams based on reading people's blog posts of who was influential in what way? Because I was non-technical... There's not clear ways to get into the industry as a non-technical person.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Customer Success Before Sales",
+      "description": "Hiring customer success team before sales team to focus on champion development rather than buyer acquisition",
+      "evidence": "Airtable had it before sales, which is a very unconventional approach, but early is worth it. It has huge dividends if you actually listen to them.",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Manual Champion Identification System",
+      "description": "Built automated system to identify and personally reach out to potential champions based on profile data",
+      "evidence": "We literally had a Slack integration that we pulled in a whole bunch of information about anyone who signed up for Airtable, including their title, the company that they worked at... had a little button in each of the records that would allow us to email them immediately",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Laughably Small MVP",
+      "description": "Starting with the absolute minimum viable solution to validate assumptions before building complexity",
+      "evidence": "In the beginning it was truly, basically, a spreadsheet, and phones, and that was it. Even that, for the first few weeks while we were getting the rest of the infrastructure really going, not only had tremendous impact... but also gave us so much information",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Contextual sample content builds trust",
+      "description": "Use industry-specific references in sample content rather than generic placeholders to show customer understanding",
+      "evidence": "Take the time to not have it be like Jane Doe 12 times in the name list. Have it be references to your industry so that people are like, 'Oh, hey. That's a joke about Steve Jobs. I'm a designer. This person is thinking about me.'",
+      "context": "Building perceived quality and customer connection in early-stage products"
+    },
+    {
+      "principle": "Quality signals in every touchpoint",
+      "description": "Ensure every customer interaction has appropriate polish and attention to detail",
+      "evidence": "Make sure someone rereads your email so that it sounds good. Invest in having a decent photo or a decent illustration... It's small stuff, but it tells that person, like, 'The people who worked on this were thinking about me as a customer'",
+      "context": "Small companies competing with larger ones through brand perception"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Category creation is often a waste of time - elevate professions instead of creating software categories",
+    "Event marketing sponsorships are usually ineffective - attend events but don't sponsor them",
+    "PR is not good for lead generation - use it for hiring and cold outbound credibility only",
+    "Templates don't drive top-of-funnel traffic without significant SEO investment",
+    "Customer success teams should be hired before sales teams",
+    "Facebook ads can work for B2B if you target psychographics, not demographics (though this era is over)"
+  ],
+  "actionable_takeaways": [
+    "Create a simple email template to talk to 3 customers per week with unstructured phone conversations",
+    "Build an automated system to identify and reach out to potential champions in your user base",
+    "Invest in one person to be the quality avatar who reviews all customer communications",
+    "Use industry-specific sample content and references in your product instead of generic placeholders",
+    "Track informal metrics like customer promotions to measure true customer success impact",
+    "Set up a process to convert customer success insights into scalable templates and content",
+    "Consider premium swag (not pens/stickers) for your strongest champions to amplify word-of-mouth",
+    "Focus PR efforts on hiring and sales credibility rather than lead generation",
+    "Build community around job roles and identities rather than software categories"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Computing Taste by Nick Seaver",
+      "context": "Academic perspective on tech culture and assumptions of people building recommendation algorithms, relevant for AI development"
+    },
+    {
+      "title": "Ancillary Justice series by Anne Leckie",
+      "context": "Fiction series about AI that provides different way of thinking about artificial intelligence"
+    },
+    {
+      "title": "MKT1 newsletter by Emily Kramer and Kathleen Estreich",
+      "context": "Best tactical marketing frameworks and templates for non-marketers, described as 'the Lenny's newsletter of marketing'"
+    },
+    {
+      "title": "Happiness Lab podcast",
+      "context": "Psychology-focused podcast recommended by Zoelle"
+    },
+    {
+      "title": "Gastropod podcast",
+      "context": "Food-focused podcast recommended by Zoelle"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__zoelle-egner",
+    "input_tokens": 23697,
+    "output_tokens": 3145,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

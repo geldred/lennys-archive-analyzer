@@ -1,0 +1,216 @@
+{
+  "episode_title": "How Ramp builds product",
+  "episode_date": "2023-05-23",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Geoff Charles",
+    "role": "VP of Product at Ramp",
+    "expertise_areas": [
+      "product management",
+      "product strategy",
+      "team organization",
+      "high-velocity development"
+    ],
+    "background": "VP of Product at Ramp, one of the fastest-growing SaaS companies that hit $100M ARR in two years and is valued at over $8 billion. Led product development through rapid scaling from pre-PMF to 500+ people."
+  },
+  "core_topics": [
+    "High-velocity product development",
+    "Product strategy frameworks",
+    "Team organization and structure",
+    "Product planning evolution from startup to scale",
+    "Hiring and talent density",
+    "Product review processes",
+    "OKRs vs product strategy approaches"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Ramp Product Strategy Framework",
+      "description": "A seven-part framework for developing product strategy: Goal, Hypothesis, Right to Win, Metric, Initiatives, Risks, and Long Term Outcomes",
+      "application": "Used for bottom-up product roadmap development, with teams closest to the problem developing their own roadmaps using this structure",
+      "evidence": "The way we write out a product strategy is as follows: Goal → What do you want to see in the world? Hypothesis → Why do you think this will work? Right to Win → Why are we uniquely positioned to do this? Metric → How will you measure that it does? Initiatives → What do we need to do to reach the goal? Risks → Why would we fail & what should we do about it? Long Term Outcomes → How will this work compound?",
+      "source_attribution": "Geoff Charles / Ramp"
+    },
+    {
+      "name": "Velocity-First Planning Evolution",
+      "description": "Planning horizon should evolve based on company stage: 2-week sprints pre-PMF, monthly/quarterly planning post-PMF, bi-annual strategic planning at scale",
+      "application": "Adjust planning depth and timeline based on coordination needs and business maturity while maintaining execution focus",
+      "evidence": "Any second you spend planning is a second you don't spend doing. The moment you are aligned in a direction, you don't need a high level of accuracy... we believe that doing is better than planning",
+      "source_attribution": "Geoff Charles / Ramp"
+    },
+    {
+      "name": "Financial Model Anchoring",
+      "description": "Product strategy must be directly tied to how the company makes money, with explicit understanding of monetization tradeoffs",
+      "application": "Align quarterly focus with financial priorities like operating margins, credit losses, or new revenue streams in partnership with finance team",
+      "evidence": "A product strategy that is not anchored on the reality of how the company needs to make money will not survive. We need to constantly understand how we will monetize, and the tradeoffs between innovation, monetization, and growth",
+      "source_attribution": "Geoff Charles / Ramp"
+    },
+    {
+      "name": "Farming for Dissent",
+      "description": "Instead of seeking approval through gatekeepers, publish work openly and invite feedback to accelerate decision-making",
+      "application": "Publish specs, designs, and decisions in project-specific Slack channels where anyone can read and provide input",
+      "evidence": "teams farm for dissent, not approval. Eliminating gatekeepers ensures that things keep moving forward",
+      "source_attribution": "Geoff Charles / Ramp"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Speed is a fundamental competitive advantage that reduces the cost of being wrong",
+      "reasoning": "High velocity enables rapid iteration and learning, making mistakes less costly since they can be quickly corrected. This allows teams to take more risks and move faster than competitors who over-plan.",
+      "context": "Scaling from startup to $100M ARR with fewer resources than typical companies",
+      "evidence": "If your speed of shipping is extremely high, the cost of being wrong is much lower",
+      "applicability": "Early-stage and high-growth companies where market conditions change rapidly"
+    },
+    {
+      "insight": "Product strategy should drive company strategy, not sales or marketing",
+      "reasoning": "Sustainable competitive advantage comes from building products that deliver unique customer value, which then drives business outcomes. Starting with sales/marketing priorities can lead to short-term thinking.",
+      "context": "Building a product-driven organization versus being sales or marketing-led",
+      "evidence": "To win in the market, you need to be product-strategy-driven, not sales- or marketing-driven. You need to believe that the product strategy will deliver value to the customer, and that in turn drives value to the business",
+      "applicability": "Technology companies where product differentiation is key to market success"
+    },
+    {
+      "insight": "Teams should be organized around business outcomes rather than features or user types",
+      "reasoning": "Outcome-focused teams have clearer accountability and motivation. They understand how their work connects to business success and are more likely to make trade-offs that optimize for results.",
+      "context": "Organizing product teams for maximum velocity and impact",
+      "evidence": "Teams are organized based on customer or business outcomes above all else. The team needs to be accountable for something big. That lights a fire behind a team and makes them want to run through walls",
+      "applicability": "Product organizations at any stage looking to increase accountability and focus"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Fastest SaaS growth trajectory",
+      "details": "Ramp achieved $100M run rate in two years and grew 4x in the past year to over $10B in annualized spending",
+      "evidence": "I believe they are also the fastest-growing SaaS company of all time, hitting a $100 million run rate in two years",
+      "metrics_mentioned": [
+        "$100 million ARR",
+        "$8 billion valuation",
+        "$10 billion annualized spending",
+        "4x growth year-over-year"
+      ]
+    },
+    {
+      "topic": "Efficiency in team scaling",
+      "details": "Maintained high leverage by restricting PM hiring until product became the clear bottleneck",
+      "evidence": "For the first two years at Ramp, we had fewer than five PMs and fewer than 50 engineers as we scaled to $100 million in ARR",
+      "metrics_mentioned": [
+        "5 PMs",
+        "50 engineers",
+        "$100 million ARR",
+        "14 PMs currently"
+      ]
+    },
+    {
+      "topic": "Outcome-driven team goals",
+      "details": "Set aggressive, specific targets for teams that connect directly to business metrics",
+      "evidence": "we gave a team the mandate to drive 50% of our sales qualified leads by automating outbound emails. And they did. We gave a team three months to build a competitor to Bill.com. And they did",
+      "metrics_mentioned": [
+        "50% of sales qualified leads",
+        "3 months timeline"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Hire for high slope (learning ability) over high intercept (current skills)",
+      "context": "Building teams that can scale with rapid company growth",
+      "evidence": "Because Ramp is growing fast, we need to hire people who are going to succeed six months from now when the scope is much bigger, not just today. This requires incredible learning ability and a growth mindset",
+      "level": "manager"
+    },
+    {
+      "lesson": "Product managers should personally sell their first customers to understand positioning and iteration needs",
+      "context": "Ensuring PMs deeply understand customer needs and can effectively position products",
+      "evidence": "I task my PMs to find, pitch, and close the first 5 to 10 customers for their products. This forces them to work with customers from the start and iterate until they get it right",
+      "level": "IC"
+    },
+    {
+      "lesson": "All managers should maintain some IC work to stay connected to the craft",
+      "context": "Preventing management from becoming disconnected from the actual work being done",
+      "evidence": "And all our managers, including me, own some workstreams as an IC to this day",
+      "level": "manager"
+    },
+    {
+      "lesson": "High agency comes from self-awareness, not ruthlessness",
+      "context": "Building teams that can operate autonomously and take ownership",
+      "evidence": "high agency doesn't come from ruthlessness. It comes from self-awareness: understanding and reshaping the limiting stories we tell ourselves of why something can't be done",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Embedded Platform Teams",
+      "description": "Keep platform teams embedded within product teams as long as possible to maintain business context and velocity",
+      "evidence": "Pure platform teams are often too far removed from the business context to make the right prioritization decisions and move with velocity. So we try to keep platform teams embedded in core product teams for as long as we can",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Single-Threaded Cross-Functional Pods",
+      "description": "Map entire organization around product goals, with dedicated resources from each function assigned to product teams",
+      "evidence": "each product 'pod' has a dedicated Product Marketer, Product Operator, Product Partnerships Lead, and Product Counsel. They are responsible for quarterbacking the product strategy within their respective organizations",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Talent Density Through Hiring Restraint",
+      "description": "Use a 4-step process (value, deflection, leverage, hire) to maximize output per person and maintain high talent density",
+      "evidence": "Every headcount that you add inherently slows down the rest of the organization because it increases the cost of communication and alignment within the organization. We see hiring as a last resort",
+      "stage": "general"
+    },
+    {
+      "pattern": "Tech-Unified Reporting Structure",
+      "description": "Have product, design, engineering, and data all report to the same tech-minded leader to force cooperation",
+      "evidence": "There is no better way to force a relationship to happen than by having each head report into the same leader—in our case, we all report into the CTO",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Simplify until intuitive for all user segments",
+      "description": "Sweat every pixel and cut complexity until customers from small businesses to large enterprises can intuitively use the product",
+      "evidence": "We sweat every pixel and cut complexity until all our customers, from small mom-and-pop shops to multinational companies, can intuitively understand how to successfully use Ramp. Why have two clicks when you need one? Better yet, no clicks"
+    },
+    {
+      "principle": "Product and design should be equals, not hierarchical",
+      "description": "Design needs its own agenda and discovery process to generate truly brilliant ideas, rather than being subordinate to product",
+      "evidence": "I tend to think that if design reports into Product, the UX suffers. Design needs to have some of their own agenda, their own discovery. This is where you come up with truly brilliant ideas"
+    },
+    {
+      "principle": "Build in the open for continuous feedback",
+      "description": "Publish all specs, designs, and decisions publicly within the organization to get input and accelerate iteration",
+      "evidence": "every spec, design, decision, progress, and status is published in project-specific Slack channels, and anyone is invited to read and opine"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "OKRs are often counterproductive and teams should start with strategy instead",
+    "Don't maintain backlogs in high-velocity environments - if it's important, do it now",
+    "Product managers should personally sell their first 5-10 customers",
+    "Hire individual contributors over managers - management skills can be learned",
+    "Speed of shipping is more important than accuracy in planning",
+    "Platform teams should stay embedded in product teams rather than being separate",
+    "Restrict PM hiring until product is clearly the bottleneck to force higher leverage"
+  ],
+  "actionable_takeaways": [
+    "Use the 7-part product strategy framework: Goal, Hypothesis, Right to Win, Metric, Initiatives, Risks, Long Term Outcomes",
+    "Organize teams around business outcomes rather than features or user journeys",
+    "Have product managers personally find and close their first 5-10 customers",
+    "Create project-specific Slack channels where anyone can provide input on decisions",
+    "Set up a weekly product/design jam session for high-risk decisions and alignment",
+    "Implement a 4-step hiring process: value, deflection, leverage, then hire",
+    "Anchor product strategy to financial model and align with finance team quarterly",
+    "Create team contracts with clear goals, strategy, roadmap, metrics, user flows, and stakeholders",
+    "Set up gratitude channels and rituals to reinforce values around risk-taking and teamwork"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Ramp Product Strategy Template",
+      "context": "Google Doc template provided by Geoff Charles for structuring product strategy using their 7-part framework"
+    },
+    {
+      "title": "How to increase product velocity article",
+      "context": "Article by Geoff Charles on Medium about speed as competitive advantage, referenced in the interview"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-ramp-builds-product",
+    "input_tokens": 8787,
+    "output_tokens": 3309,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

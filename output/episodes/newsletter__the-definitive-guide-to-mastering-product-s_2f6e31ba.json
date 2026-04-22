@@ -1,0 +1,163 @@
+{
+  "episode_title": "The definitive guide to mastering product sense interviews",
+  "episode_date": "2025-04-01",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Ben Erez",
+    "role": "PM interview coach, former Meta PM, startup founder",
+    "expertise_areas": [
+      "product management interviews",
+      "product sense frameworks",
+      "PM coaching",
+      "structured product thinking"
+    ],
+    "background": "Former Facebook PM who interviewed 50+ candidates, founded multiple startups, first PM at three different startups. Now coaches PMs on interview preparation and has helped dozens land $600K+ comp packages through structured frameworks."
+  },
+  "core_topics": [
+    "Product sense interview preparation",
+    "Structured product thinking frameworks",
+    "PM interview evaluation criteria",
+    "User segmentation and persona development",
+    "Problem identification and solution development",
+    "Interview communication strategies",
+    "Product strategy demonstration"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Five-Dimension Product Sense Framework",
+      "description": "A structured approach covering clear communication, product motivation, segmentation, problem identification, and solution development. Each dimension must achieve a passing score - excellence in one area cannot compensate for weakness in another.",
+      "application": "Use as a linear flow through the 45-minute interview, allocating 3-10 minutes per section with explicit waypointing between sections",
+      "evidence": "To pass, candidates need to achieve at least a passing score on each dimension within the time box: Clear communication, Product motivation, Segmentation, Problem identification, Solution development. Excellence in one area can't compensate for weakness in another.",
+      "source_attribution": "Ben Erez"
+    },
+    {
+      "name": "Waypointing Communication Strategy",
+      "description": "Explicit verbal signposts that help interviewers track your thinking, clearly distinguishing between process and conclusions",
+      "application": "Before each section, take 1-2 minutes to think, then walk the interviewer through your response and check in before proceeding",
+      "evidence": "Before each section, candidates should take a thinking pause to work for 1-2 minutes and come up with what they want to say. Once they're ready to share, candidates should walk the interviewer through their response for that section and check in with the interviewer before proceeding to the following section.",
+      "source_attribution": "Ben Erez"
+    },
+    {
+      "name": "Reach vs. Underserved Segmentation Matrix",
+      "description": "A prioritization framework for evaluating user segments based on two dimensions: how many users the segment represents (reach) and how poorly their needs are currently served (underserved degree)",
+      "application": "Place segments on a 2x2 grid with reach and underserved degree as axes, then prioritize segments in the high-reach, high-underserved quadrant",
+      "evidence": "Then evaluate these segments strategically using a reach vs. underserved degree framework to identify high-potential opportunities.",
+      "source_attribution": "Ben Erez"
+    },
+    {
+      "name": "Frequency vs. Severity Problem Prioritization",
+      "description": "A method for prioritizing user problems based on how often they occur and how much pain they cause when they do occur",
+      "application": "Evaluate each identified problem on both dimensions, then prioritize problems that score high on both frequency and severity",
+      "evidence": "prioritize one based on two key dimensions: severity (how much pain the problem causes when it occurs) and frequency (how often it happens for your target user)",
+      "source_attribution": "Ben Erez"
+    },
+    {
+      "name": "Impact vs. Effort Solution Evaluation",
+      "description": "A prioritization framework for evaluating solution approaches based on potential user impact and implementation effort required",
+      "application": "Generate multiple solutions, then evaluate each on a 2x2 grid of impact vs effort to identify high-value opportunities",
+      "evidence": "Then evaluate solutions using an impact vs. effort framework to identify high-value opportunities, providing clear reasoning for your assessment.",
+      "source_attribution": "Ben Erez"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product sense interviews are specific games with clear rules, not casual conversations",
+      "reasoning": "Interviewers operate under constraints (busy schedules, specific rubrics, need to collect specific signals efficiently) and candidates who understand this structure perform significantly better than those who approach it conversationally",
+      "context": "Candidates often struggle because they treat interviews as brainstorming sessions rather than structured evaluations",
+      "evidence": "The best candidates approach these interviews as a specific game with clear rules rather than a casual conversation.",
+      "applicability": "All product sense interviews across tech companies that have adopted structured evaluation frameworks"
+    },
+    {
+      "insight": "Mutual exclusivity is crucial for effective user segmentation",
+      "reasoning": "If users can belong to multiple segments simultaneously, the segmentation doesn't provide clear guidance for product decisions and prioritization becomes impossible",
+      "context": "Many candidates create overlapping segments that don't actually help focus product development",
+      "evidence": "A crucial test for effective segmentation is mutual exclusivity: each segment should represent users with distinctly different needs that couldn't simultaneously belong to multiple segments.",
+      "applicability": "Any product strategy work involving user segmentation and prioritization"
+    },
+    {
+      "insight": "Problems and needs are fundamentally different and must be distinguished",
+      "reasoning": "Needs are desires ('I want X') while problems are specific obstacles ('I struggle with Y because Z'). Focusing on problems leads to more meaningful solutions than addressing generic needs",
+      "context": "Product development where understanding root causes is essential for building effective solutions",
+      "evidence": "Remember that needs are desires ('I want beautiful flowers in my apartment'), while problems are specific obstacles ('It's challenging to find flowers that thrive in my apartment's limited lighting conditions').",
+      "applicability": "All product development work, especially problem discovery and solution validation phases"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Interview success rate improvement through structured preparation",
+      "details": "Candidates using Ben's frameworks have landed total compensation packages upward of $600,000, demonstrating significant improvement in interview performance",
+      "evidence": "I've been distilling these insights into a continually updated set of frameworks and templates that have helped dozens of candidates land total comp packages of upward of $600,000.",
+      "metrics_mentioned": [
+        "$600,000+ total compensation packages"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Teaching others is the best way to master a skill yourself",
+      "context": "Ben's experience coaching hundreds of candidates for interviews deepened his own understanding beyond his experience as an interviewer",
+      "evidence": "People say the best way to learn something is to teach it, and, through coaching, I've leveled up my own understanding of these interviews.",
+      "level": "general"
+    },
+    {
+      "lesson": "Structure and adaptability must be balanced in product leadership",
+      "context": "Product sense interviews mirror real PM work - you need frameworks but also the flexibility to respond to stakeholder input and changing conditions",
+      "evidence": "This balance between structure and flexibility demonstrates the adaptability that companies value in product managers.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Structured evaluation reduces interviewer bias and improves hiring quality",
+      "description": "Using consistent rubrics and frameworks across interviews allows organizations to make more objective hiring decisions and collect specific signals efficiently",
+      "evidence": "Since the interviewer's job is to efficiently collect specific signals to complete their evaluation, your job as a candidate is to generate clear, easy-to-identify signals.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design solutions that leverage existing company strengths and ecosystems",
+      "description": "The best product solutions tap into unique competitive advantages rather than building in isolation",
+      "evidence": "When developing solutions, consider approaches that leverage existing platform strengths and company capabilities"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Excellence in one interview dimension cannot compensate for weakness in another - you need solid scores across all dimensions rather than perfect scores in some areas",
+    "Most PM candidates fail not due to lack of product knowledge but due to poor interview structure and communication",
+    "Taking strategic thinking pauses during interviews signals strength rather than uncertainty",
+    "The best segmentation is based on motivations and behaviors, not demographics"
+  ],
+  "actionable_takeaways": [
+    "Practice stating 3-4 assumptions at the start of any product question to provide structure without limiting solution space",
+    "Create a standard game plan template that can be adapted for any product sense question",
+    "Always take 1-2 minute thinking pauses before each major section of your response",
+    "Test your user segments by asking 'Could someone belong to multiple segments simultaneously?' - if yes, refine the segmentation",
+    "Generate at least 3 different solution approaches before picking one to develop further",
+    "Connect every major decision back to your mission statement to create narrative coherence",
+    "Practice waypointing language like 'Now that I've established X, I'll move to Y' to help interviewers follow your structure"
+  ],
+  "recommended_resources": [
+    {
+      "title": "PM Interview Bootcamp with AI Copilot course",
+      "context": "Ben's two-week immersive course with live case discussions and personalized coaching, with code 'LENNYSLIST' for $100 off"
+    },
+    {
+      "title": "Lewis Lin's PM Question Bank",
+      "context": "Described as 'the best PM interview question bank, updated daily' for practicing product sense questions"
+    },
+    {
+      "title": "Claude Projects for interview practice",
+      "context": "Ben demonstrates how to use Claude Projects to practice product sense interviews in his free lightning lesson"
+    },
+    {
+      "title": "Product Sense Interview Template spreadsheet",
+      "context": "Ben's template for structuring practice responses to build muscle memory for the framework"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__the-definitive-guide-to-mastering-product-s_2f6e31ba",
+    "input_tokens": 14616,
+    "output_tokens": 2441,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

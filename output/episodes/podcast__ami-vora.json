@@ -1,0 +1,198 @@
+{
+  "episode_title": "Making an impact through authenticity and curiosity | Ami Vora (CPO at Faire, ex-WhatsApp, FB, IG)",
+  "episode_date": "2024-06-23",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Ami Vora",
+    "role": "Chief Product Officer at Faire",
+    "expertise_areas": [
+      "Product Strategy",
+      "Product Leadership",
+      "B2B Marketplaces",
+      "Messaging Products",
+      "Advertising Products",
+      "Team Building"
+    ],
+    "background": "Employee 150 at Facebook, launched first Facebook developer platform, led $55B global Facebook ads business, oversaw Instagram ads introduction, led product and design at WhatsApp, now CPO at Faire (largest B2B marketplace startup)"
+  },
+  "core_topics": [
+    "Authentic leadership and career development",
+    "Curiosity as a leadership superpower",
+    "Product reviews and organizational alignment",
+    "Metaphors and storytelling in product management",
+    "Execution vs strategy balance",
+    "Goal setting and team coordination",
+    "Transitioning between companies and roles"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Hill Climb Metaphor",
+      "description": "A framework for understanding the difference between local optimum and global optimum. Standing on a hill (current success) but seeing a mountain in the distance (bigger opportunity), requiring going down into a valley (temporary sacrifice) to climb higher.",
+      "application": "Use when making strategic decisions about major platform shifts, new markets, or fundamental product changes that require short-term sacrifice for long-term gain",
+      "evidence": "For me, the hill climb is all about the difference between the local optimum and a global optimum... the thing that gets me through the valley is remembering what the summit feels like.",
+      "source_attribution": "Ami Vora"
+    },
+    {
+      "name": "Dinosaur Brain Product Reviews",
+      "description": "Assume executives have limited cognitive capacity (like a 'little brontosaurus brain') and can only hold three facts at once. Structure reviews to provide clear recommendations rather than raw information dumps.",
+      "application": "When preparing product reviews, synthesize information into clear recommendations with supporting context rather than presenting all data for others to interpret",
+      "evidence": "Assume that executives have a little tiny dinosaur brain. We all have a little brontosaurus brain and we can really only hold three facts at the same time.",
+      "source_attribution": "Ami Vora"
+    },
+    {
+      "name": "Face-to-Face Communication Product Metaphor",
+      "description": "Design digital communication products to replicate the universal, intuitive nature of face-to-face conversation where users don't think about the tool but focus on the communication itself.",
+      "application": "Used at WhatsApp to create features like typing indicators (someone about to speak), read receipts (recognition of being heard), and joinable calls (people walking in/out of rooms)",
+      "evidence": "The most universal form of communication is face-to-face. When you talk to someone face-to-face, you're not thinking, how do I present? What tool do I have to learn? You just open your mouth and words come out, and that's the feeling that we wanted to create.",
+      "source_attribution": "Ami Vora"
+    },
+    {
+      "name": "Manager Owns Context, IC Owns Recommendation",
+      "description": "A role clarity framework where individual contributors bring recommendations based on deep analysis, while managers provide broader context and pattern matching rather than making detailed decisions.",
+      "application": "Structure working relationships to leverage complementary strengths - ICs do deep analysis and recommend, managers provide organizational context and cross-functional perspective",
+      "evidence": "My manager owns context, I own the recommendation... They have to be able to look at the exact same information and process it in the same way and come out with the same idea. Whereas if what they're doing is complimentary to me, then I can learn from everyone.",
+      "source_attribution": "Ami Vora"
+    },
+    {
+      "name": "Emulator Building",
+      "description": "Create mental models of different leaders/experts by studying their thinking patterns, then 'load' these emulators when facing problems to gain different perspectives on solutions.",
+      "application": "When stuck on a problem, ask 'What would [specific expert] say?' to access different analytical approaches and decision-making frameworks",
+      "evidence": "I like to build an emulator for different people in my head... I'd be like, okay, I see this thing. I don't know how to solve this problem. How would Eric describe this?",
+      "source_attribution": "Ami Vora"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Execution consistently beats strategy in importance and impact",
+      "reasoning": "Great strategy with poor execution teaches you nothing about what went wrong, while good strategy with great execution creates a learning machine that can iterate toward the right answer",
+      "context": "The tension between spending time on strategic planning versus building and shipping products",
+      "evidence": "When you have great strategy, perfect strategy but poor execution, you don't win because your strategy never makes it to the market. And what's even worse is that you have learned nothing.",
+      "applicability": "All product teams, especially those that over-index on planning at the expense of shipping"
+    },
+    {
+      "insight": "Product reviews should establish principles, not just make decisions",
+      "reasoning": "Making individual decisions doesn't scale the organization's decision-making capacity, but establishing principles allows teams to make consistent decisions independently",
+      "context": "How to structure product reviews to be more effective and scalable",
+      "evidence": "What you want is to come to a product review with one decision, but the goal of that decision is to walk out with principles about how to make these decisions in the future so that you don't have to come to product review.",
+      "applicability": "Product organizations at scale that need to increase decision-making velocity"
+    },
+    {
+      "insight": "Narrative and metaphors can replace detailed specifications for team alignment",
+      "reasoning": "When teams agree on a shared story or feeling, they naturally build consistent experiences without needing detailed individual guidance",
+      "context": "Scaling product teams while maintaining consistent user experience",
+      "evidence": "If we all agree that the feeling of something should be, I'm sitting in Dolores Park with my friends on a sunny Saturday, then people will just naturally build something that feels more consistent.",
+      "applicability": "Product teams building consumer experiences, especially at scale"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Avoiding 'Toddler Soccer' with goal decomposition",
+      "details": "Instead of giving every team the same high-level metric (like GMV), break down the customer journey into different components and assign teams to different parts of the funnel to avoid overlap and competition",
+      "evidence": "Sometimes when you give people direction, you're like, okay, everybody just go get revenue or everybody just go get GMV... that leads to what I call toddler soccer, where everybody just runs to the same surface.",
+      "metrics_mentioned": [
+        "GMV",
+        "revenue",
+        "conversion rates",
+        "customer visits",
+        "reorder rates"
+      ]
+    },
+    {
+      "topic": "Input metrics vs output metrics for team goals",
+      "details": "Goal teams on the underlying customer engagements that drive business outcomes rather than the business outcomes directly, to create clear ownership and avoid conflicts",
+      "evidence": "When you think about GMV, what are all the various engagements, customer engagements that lead to GMV? Can you goal on those input metrics, can you goal on number of people who visit, number of people who convert, number of people who reorder?",
+      "metrics_mentioned": [
+        "GMV per surface",
+        "number of visits",
+        "conversion rate",
+        "reorder rate"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Curiosity can transform disagreements into learning opportunities",
+      "context": "Overcoming the need to always be right and learning to genuinely engage with opposing viewpoints",
+      "evidence": "She could have the most profound disagreement in the world with somebody and they would say something that she thought was not just wrong, but crazy wrong, and she would respond, 'Fascinating, you have to tell me more why you think that.'",
+      "level": "general"
+    },
+    {
+      "lesson": "Senior leaders only see unsolvable problems, making all decisions suboptimal",
+      "context": "Understanding why leadership decisions often appear flawed from the outside",
+      "evidence": "As you get more senior, the only problems you'll see are ones that are fundamentally unsolvable because otherwise, someone would've solved it before they got to you.",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "Feedback for women often focuses on style over substance and requires careful interpretation",
+      "context": "Navigating gender-specific feedback patterns in leadership roles",
+      "evidence": "You get a different style of feedback and a lot of the ways to interpret that feedback. I think to this day, I get feedback that is about walking a very narrow tightrope.",
+      "level": "general"
+    },
+    {
+      "lesson": "Build new tools and skills rather than shrinking yourself to fit feedback",
+      "context": "How to respond to feedback about being 'too aggressive' or needing to be more likeable",
+      "evidence": "Don't dampen who you are and your strengths, just continue expanding. Whenever you run into a problem, just add more to the things that you can do, the tools that you have.",
+      "level": "general"
+    },
+    {
+      "lesson": "Trust your emotional response when evaluating job opportunities",
+      "context": "How to choose between career opportunities beyond spreadsheet analysis",
+      "evidence": "When I wake up in the morning, I'm like, what would it be like if I were doing this job? What would I think about on my commute? Who would I have lunch with? Do I like them?",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Healthy organizational tension recognition",
+      "description": "Acknowledge that different teams will naturally have different incentives and information, and this tension is healthy rather than problematic when properly managed",
+      "evidence": "Teams are going to have different incentives... that feels like something is going wrong when people disagree, but actually, that's just a sign of healthy tension and knowledge.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Cross-functional accountability in reviews",
+      "description": "Include both cross-functional leadership and cross-functional team representation in product reviews to ensure alignment and shared ownership",
+      "evidence": "I think it needs to be cross-functional. I think one of the things you want is cross-functional accountability. So we want it cross-functional at the leadership level and cross-functional at the team presenting level.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design for the feeling you want users to have, not just functionality",
+      "description": "Start with the emotional experience you want to create, then build features that naturally evoke that feeling",
+      "evidence": "I love this very tactical piece of advice when you're trying to come up with a metaphor or analogy, think about what you want your users to feel when you're using the product."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Mentorship advice for women is often counterproductive - creates another burden rather than acknowledging the support that already exists",
+    "Senior leaders get worse at everything because problems become fundamentally harder and less solvable",
+    "Having a detailed career plan can be limiting - following what feels right and energizing often leads to better outcomes",
+    "Product strategy should occupy only ~20% of time, with 80% focused on execution and customer feedback loops",
+    "Even senior executives should stay close to execution rather than becoming purely strategic"
+  ],
+  "actionable_takeaways": [
+    "When someone disagrees with you, pause and respond with genuine curiosity: 'Fascinating, tell me more about why you think that'",
+    "In product reviews, bring clear recommendations rather than information dumps - assume your audience has limited attention",
+    "Define the feeling you want your product to evoke, then use that as a north star for all design and product decisions",
+    "Break down high-level business metrics into component parts and assign different teams to different parts of the customer journey",
+    "Build 'emulators' of successful people by studying their thinking patterns and decision-making approaches",
+    "Spend 20% of time on strategy and 80% on execution and customer feedback",
+    "When evaluating job opportunities, imagine a day in the life and trust your emotional response to that scenario",
+    "Write quarterly 'hot takes' documents to provoke strategic discussions with leadership"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Year of Yes by Shonda Rhimes",
+      "context": "Recommended by Ami for finding your voice and saying yes to opportunities, especially for people who feel like they're 'the first or the only or the different'"
+    },
+    {
+      "title": "Harvard Business Review article on 'Monkeys on Your Back'",
+      "context": "Referenced as a framework for understanding delegation and keeping accountability with the right people"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__ami-vora",
+    "input_tokens": 23724,
+    "output_tokens": 3213,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

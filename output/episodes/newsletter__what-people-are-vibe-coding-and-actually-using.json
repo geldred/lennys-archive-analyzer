@@ -1,0 +1,159 @@
+{
+  "episode_title": "What people are vibe coding (and actually using)",
+  "episode_date": "2025-07-08",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "AI tools",
+      "vibe coding"
+    ],
+    "background": "Newsletter author who curated over 1,000 responses from his community about vibe coding projects, synthesizing patterns and insights about AI-powered rapid prototyping"
+  },
+  "core_topics": [
+    "Vibe coding and AI-powered development",
+    "No-code/low-code tool adoption",
+    "Personalized software solutions",
+    "AI tool preferences and usage patterns",
+    "Product creation for hyper-specific problems"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Vibe Coding Approach",
+      "description": "A development method where you describe what you want in plain English to AI tools, as if talking to a remote engineer, then iterate by describing changes",
+      "application": "Open AI tools and simply describe what you want, then iterate by describing changes as if speaking with a remote engineer",
+      "evidence": "try opening up one of the AI tools (or a few at a time) and simply describe what you want in plain English, as if you were talking to a remote engineer. Then, iterate by describing what you want to change about what you see, as if you're speaking with a remote engineer",
+      "source_attribution": "Lenny Rachitsky synthesizing community practices"
+    },
+    {
+      "name": "N-of-1 Personalized Software Era",
+      "description": "The trend toward creating hyper-specific software solutions for individual problems rather than mass-market applications",
+      "application": "Focus on solving your own specific problem rather than building for broad audiences",
+      "evidence": "Almost no examples are alike. Everyone is solving their own hyper-specific problem (e.g. group drafting app for your multi-sports fantasy league), or exploring a random idea they (or their kids) suggested (e.g. a cats and sushi browser-based video game). Welcome to the era of n-of-1 personalized software",
+      "source_attribution": "Lenny Rachitsky's analysis of community responses"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Personal problem-solving often creates products that scale to serve others organically",
+      "reasoning": "When people build solutions for their own specific needs, these often end up being valuable to others facing similar problems, leading to natural user adoption without traditional go-to-market efforts",
+      "context": "Community members sharing vibe coding projects they built for personal use",
+      "evidence": "Even though you're solving your own problem, many of the products end up being used by tens/hundreds/thousands of other people. Excellent sign!",
+      "applicability": "Early-stage products, side projects, niche markets"
+    },
+    {
+      "insight": "Browser-based solutions dominate because that's where users spend most of their time",
+      "reasoning": "People naturally build Chrome extensions and web apps because the browser is their primary work environment",
+      "context": "Analysis of what types of products people are building with AI tools",
+      "evidence": "You're creating a lot of Chrome extensions. This makes sense—we spend most of our time in the browser",
+      "applicability": "Productivity tools, workflow automation, work-related applications"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Vibe coding tool adoption patterns",
+      "details": "Cursor, Claude Code, Replit, and Lovable were the most popular tools, with v0, Bolt, and ChatGPT following",
+      "evidence": "Cursor, Claude Code, Replit, and Lovable were your favorite vibe-coding tools, followed by v0, Bolt, and ChatGPT. Honorable mentions to Gemini, n8n, Zapier Agent, Warp, and Windsurf",
+      "metrics_mentioned": [
+        "1,000+ responses",
+        "85K users",
+        "60-odd families"
+      ]
+    },
+    {
+      "topic": "Rapid development and deployment speed",
+      "details": "Users are building and shipping functional products in days rather than months",
+      "evidence": "I think it took three days from idea to shipping",
+      "metrics_mentioned": [
+        "3 days",
+        "15 minutes",
+        "1 day",
+        "2 weekends"
+      ]
+    },
+    {
+      "topic": "Gender diversity in vibe coding",
+      "details": "More balanced male-female participation in AI-powered development compared to traditional tech conversations",
+      "evidence": "Women are vibe-coding like crazy. The male-female ratio in the responses is more balanced than in most tech conversations. Another excellent sign!",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Non-technical people can build functional software products using AI tools",
+      "context": "Community members without coding backgrounds successfully building and shipping apps",
+      "evidence": "I have no coding background and vibe coded this as my first app with Cursor/Xcode + SwiftUI",
+      "level": "IC"
+    },
+    {
+      "lesson": "Teaching children to code through AI tools opens up creative possibilities",
+      "context": "Parents enabling their kids to build games and applications",
+      "evidence": "My 11-year-old just started her summer vacation and was getting bored, so I made her a Replit account and asked her to build a game. A few hours later, voila! She combined her two favorite things—cats and sushi—to make this game",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Personal Use First Product Development",
+      "description": "Building products initially for personal use that organically attract other users without traditional marketing",
+      "evidence": "I built this for myself because I hate updating my resume, and I think other people hate it too. Built it with Lovable and I use it weekly to track what I've accomplished",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Functional over polished for personal tools",
+      "description": "Vibe coders prioritize functionality and personal utility over professional polish",
+      "evidence": "I built a stupidly specific workout app for myself. It's pretty gross and not for anyone else, but I love it"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Building 'stupidly specific' and 'gross' apps for personal use can be more valuable than polished general-purpose tools",
+    "The best products often start as solutions to hyper-specific personal problems rather than broad market needs",
+    "Non-technical people can become effective product builders through AI tools without traditional coding skills"
+  ],
+  "actionable_takeaways": [
+    "Open an AI development tool and describe what you want in plain English, as if talking to a remote engineer",
+    "Start by solving a specific problem you personally face rather than trying to build for a broad market",
+    "Consider building browser extensions since that's where most people spend their time",
+    "Try tools like Cursor, Claude Code, Replit, or Lovable for rapid prototyping",
+    "Don't worry about polish - focus on functionality for your personal use case first",
+    "Track your own usage patterns to validate whether your solution is actually useful",
+    "Share your projects with others who might have similar problems"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Cursor",
+      "context": "Most mentioned AI coding tool for vibe coding projects"
+    },
+    {
+      "title": "Claude Code",
+      "context": "Popular choice for AI-assisted development"
+    },
+    {
+      "title": "Replit",
+      "context": "Frequently used platform for building and deploying vibe coded projects"
+    },
+    {
+      "title": "Lovable",
+      "context": "Popular no-code platform for rapid web app development"
+    },
+    {
+      "title": "v0",
+      "context": "Used for generating initial code and designs"
+    },
+    {
+      "title": "Bolt",
+      "context": "AI development tool mentioned by multiple community members"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__what-people-are-vibe-coding-and-actually-using",
+    "input_tokens": 8520,
+    "output_tokens": 2057,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

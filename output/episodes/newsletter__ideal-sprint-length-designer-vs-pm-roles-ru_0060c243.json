@@ -1,0 +1,178 @@
+{
+  "episode_title": "Ideal sprint length, designer vs. PM roles, running PM team meetings, running post-mortems, best product/executive coaches, and much more",
+  "episode_date": "2020-12-11",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Multiple Community Members",
+    "role": "Lenny's Newsletter Community - various product professionals",
+    "expertise_areas": [
+      "product management",
+      "engineering",
+      "design",
+      "leadership",
+      "agile methodology"
+    ],
+    "background": "Community-sourced wisdom from Lenny's Newsletter subscriber Slack community, curated by Kiyani"
+  },
+  "core_topics": [
+    "Sprint lengths and agile methodology",
+    "PM vs designer role boundaries",
+    "Running effective PM team meetings",
+    "Leadership team meeting best practices",
+    "Post-mortem and retrospective processes",
+    "Product and executive coaching recommendations"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "6-week development cycles with 2-week convergence",
+      "description": "8-week sprint structure: 6 weeks of development work followed by 2 weeks of testing and convergence with no new feature work",
+      "application": "Used by teams like Google Dart, iOS, and macOS development teams for complex work that needs focus",
+      "evidence": "I have lived with 6wks and it's the magical number. iOS and macOS are developed over 4 back to back sprints 8wks in size. 6wks of development with 2wks of convergence during which no feature work happens, it's all testing and fixing the work we did in the 6wks.",
+      "source_attribution": "Aadil Maan from Google Dart team, also used by Apple"
+    },
+    {
+      "name": "Co-design approach for PM-Designer collaboration",
+      "description": "Product and design work collaboratively rather than sequentially, with product bringing problem context and design owning experience solutions",
+      "application": "Product owns customer discovery, Design owns product discovery, but both participate in each other's sessions",
+      "evidence": "I like to think of it as co-design. Product brings the context of the problem we're solving and why it matters. Together with Design and Eng, a range of solutions are explored.",
+      "source_attribution": "Jeff"
+    },
+    {
+      "name": "BB Time (Brené Brown Time)",
+      "description": "Dedicated meeting time for vulnerability and removing the mask of 'everything is going smoothly'",
+      "application": "Regular section in team meetings asking 'what feels hard (harder than it should be)?' to discuss sticking points and blockers",
+      "evidence": "I have a manager friend who has instituted 'BB Time' (BB in honor of Brené Brown). The purpose of this time is to be vulnerable and let down the mien/mask of 'everything is going smoothly'.",
+      "source_attribution": "Alex Dou, inspired by Brené Brown"
+    },
+    {
+      "name": "Tactical vs Strategic meeting separation",
+      "description": "Leadership meetings split into weekly tactical meetings for quick decisions and monthly/quarterly strategic meetings for broader planning",
+      "application": "Weekly tactical for progress and immediate blockers, monthly strategic for 1-2 quarter focus, yearly for annual planning",
+      "evidence": "As a leadership team, you want to typically have 2 'types' of meetings: Tactical: Mainly for quick decisions/progress on key events that have been decided, icebergs that may have been spotted. These are typically weekly. Strategic: These are again broken into 2 types based on how you run the business.",
+      "source_attribution": "Aishwarya"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "At very small teams (2-3 people), formal sprint structures may add more overhead than value",
+      "reasoning": "Small teams have negligible overhead from coordination, so the administrative burden of sprint planning outweighs benefits. Teams should focus on continuous shipping rather than artificial time boundaries.",
+      "context": "Startup teams of 2-3 people considering sprint cadences",
+      "evidence": "I would go further and suggest that at this scale, perhaps you shouldn't worry about sprints at all. Just focus on continuously shipping features out when you feel like you have something. Teams don't realize that 2wk sprints aren't just 2wks of coding, there is a lot of planning and administrative work that needs to happen to get those sprints to sing.",
+      "applicability": "Early-stage startups and very small product teams"
+    },
+    {
+      "insight": "The primary purpose of leadership meetings should be alignment, not reporting",
+      "reasoning": "Leadership teams can easily become misaligned quickly, and precious in-person time should be used for decision-making rather than status updates which can be communicated asynchronously.",
+      "context": "Leadership teams struggling with unproductive meetings focused on progress reports",
+      "evidence": "The number one goal for a leadership meeting is alignment. Everyone in that group needs to be in lockstep - it is very easy to get misaligned very quickly.",
+      "applicability": "Leadership teams at all company stages"
+    },
+    {
+      "insight": "Product managers and designers should work collaboratively rather than sequentially with clear ownership boundaries",
+      "reasoning": "The best outcomes come from co-design where both roles contribute their expertise throughout the process, but with clear ownership - PM owns customer discovery and problem context, Design owns product discovery and experience solutions.",
+      "context": "Teams struggling with unclear PM-Designer role boundaries",
+      "evidence": "I like to think of it as co-design. Product brings the context of the problem we're solving and why it matters. Together with Design and Eng, a range of solutions are explored. Eng provides options that are feasible, Design owns the experience of that solution.",
+      "applicability": "Product teams with both PM and design roles"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Kanban adoption over Scrum for engineering productivity",
+      "details": "Multiple teams reported switching from 2-week Scrum sprints to Kanban for better alignment, fewer meetings, and more flexibility",
+      "evidence": "FWIW, we ditched Scrum in our 20 person engineering team (3-4 engineers per product team) and just do Kanban now. Everyone is more aligned, attends fewer meetings, and we have more flexibility than we ever did doing Scrum.",
+      "metrics_mentioned": [
+        "20 person engineering team",
+        "3-4 engineers per product team"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Creating psychological safety requires leaders to model vulnerability first",
+      "context": "Building trust within product teams and enabling open discussion of challenges",
+      "evidence": "One (similar) thing I did was start by opening it up for anyone to speak. It gave me a chance to model open listening and we could all practice responding without judgment. It built great trust.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Product managers often feel pressure to 'know everything' which can be counterproductive",
+      "context": "Managing the inherent pressures and expectations of the PM role",
+      "evidence": "I oftentimes feel pressure to 'know everything' (as an aside, one of the things I think is hard about PM is an implicit pressure/assumption to always 'be the guy/gal' nb. this is a specific manifestation of the Spotlight Effect).",
+      "level": "IC"
+    },
+    {
+      "lesson": "Focus on system failures rather than individual blame in post-mortems",
+      "context": "Running effective retrospectives and post-launch reviews",
+      "evidence": "To have a high-performing culture where people can do their best work it's important to examine the root cause of failure in a system not failures in people. It's not easy - we have a bias to hate the players instead of the game.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Blameless post-mortem culture",
+      "description": "Creating systems and processes that examine system failures rather than individual blame, supported by pre-work and structured facilitation",
+      "evidence": "A bad system will beat a good person every time (attributed to Edward Deming) and emphasize we're here to fix the system.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Progress reporting separation from strategic discussion",
+      "description": "Moving status updates to asynchronous formats (documents, Slack) to preserve meeting time for strategic alignment and decision-making",
+      "evidence": "We did a thing where we took all the progress report stuff out. It's sent on slack every week in a document format and people can ask questions/comment in the doc. The time with leaders in a room is precious, so there'd be one person who's running the meeting who'd decide on 1-2 topics for us to discuss and unblock.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Clear ownership boundaries while maintaining collaboration",
+      "description": "Product managers should not touch design tools but should collaborate closely on discovery and solution exploration",
+      "evidence": "I'm no longer allowed to use Figma. More seriously, we work side by side, we're both heavily focused on discovering and designing just different focus areas."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Very small teams (2-3 people) should abandon formal sprint structures entirely",
+    "Product managers should be explicitly banned from design tools to maintain clear role boundaries",
+    "Many engineering teams are moving away from 2-week sprints to Kanban or longer 6-week cycles",
+    "6-week development cycles are more effective than standard 2-week sprints for complex work"
+  ],
+  "actionable_takeaways": [
+    "For teams under 5 people, consider dropping formal sprints and focus on continuous shipping",
+    "Move status updates out of leadership meetings and into asynchronous documents",
+    "Add a 'what feels hard?' section to regular team meetings to surface blockers early",
+    "Send pre-work materials before post-mortems to make meetings more focused",
+    "Try 6-week development cycles with 2-week convergence periods for complex projects",
+    "Separate tactical weekly meetings from strategic monthly meetings for leadership teams",
+    "Start meetings with open listening time to build psychological safety",
+    "Limit leadership meeting agendas to 1-3 decision topics maximum"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Shape Up: Stop Running in Circles and Ship Work that Matters",
+      "context": "Recommended by Josh for understanding 6-week development cycles"
+    },
+    {
+      "title": "Lean from the Trenches",
+      "context": "Inspired Scott Stenback's Kanban implementation"
+    },
+    {
+      "title": "Traction by Gino Wickman",
+      "context": "Recommended by Brian Clare for entrepreneurial operating system and leadership meeting structure"
+    },
+    {
+      "title": "Primed to Perform (The Blame Bias chapter)",
+      "context": "Recommended by Walter Budzian for creating blameless culture in post-mortems"
+    },
+    {
+      "title": "Donna Lichaw - Leadership and Executive Coaching",
+      "context": "Recommended by Adam Waxman for VP of Product coaching"
+    },
+    {
+      "title": "stickies.io",
+      "context": "Recommended by Nishi Patel for remote retrospectives"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__ideal-sprint-length-designer-vs-pm-roles-ru_0060c243",
+    "input_tokens": 8496,
+    "output_tokens": 2809,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

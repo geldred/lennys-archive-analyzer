@@ -1,0 +1,146 @@
+{
+  "episode_title": "How people discover new products",
+  "episode_date": "2021-06-08",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth strategy",
+      "customer acquisition",
+      "go-to-market"
+    ],
+    "background": "Former growth PM at Airbnb, now writes influential product newsletter and advises companies on growth and product strategy"
+  },
+  "core_topics": [
+    "Customer acquisition channels",
+    "Product discovery mechanisms",
+    "Growth strategy framework",
+    "Channel selection methodology",
+    "Go-to-market planning",
+    "Brand awareness tactics",
+    "Marketing channel optimization"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Seven Product Discovery Channels",
+      "description": "A comprehensive framework categorizing all the ways people discover new products into seven distinct channels: friends/colleagues, organic online browsing, promoted online content, organic real-world encounters, real-world promotions, in-home promotions, and direct outreach",
+      "application": "Used to systematically evaluate and select customer acquisition channels based on product type, audience, and business model",
+      "evidence": "I posit that there are seven ways: 1. Friends or colleagues (e.g., an invite) 2. While browsing online, organically (e.g., SEO) 3. While browsing online and seeing a promotion (e.g., FB ads) 4. While out and about, organically (e.g., store shelf) 5. While out and about and seeing a promotion (e.g., billboard) 6. While at home, seeing a promotion (e.g., direct mail) 7. Someone reaching out to you (e.g., sales)",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Five-Step Channel Selection Process",
+      "description": "A systematic approach to choosing the right customer acquisition channels by identifying target users, mapping their behaviors, and optimizing for speed, cost, and differentiation",
+      "application": "Work through the steps sequentially to develop an effective go-to-market strategy",
+      "evidence": "Step 1: Who are your early adopters? Step 2: Where do they spend time? Step 3: What's the quickest way you can get in front of this group? Step 4: What's the cheapest way you can get in front of this group? Step 5: How can you stand out when you communicate with this group?",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Word-of-mouth is the cheapest and most effective growth channel, but only works for naturally remarkable products",
+      "reasoning": "Products that are inherently social, fun to share, or remarkable generate organic advocacy without paid promotion, making this the most cost-effective acquisition method",
+      "context": "Companies evaluating whether to invest in viral/referral growth strategies",
+      "evidence": "This is by far the cheapest and best way to grow if you can pull it off... Most products do not grow this way (and it's nearly impossible to layer on if the product isn't naturally suited for this), so don't be sad if you can't make this work.",
+      "applicability": "Products that are innately social, inherently shareable, or solve problems in remarkable ways"
+    },
+    {
+      "insight": "Channel selection should be driven by where customers naturally spend time, not where it's easiest to advertise",
+      "reasoning": "Effective customer acquisition requires meeting potential users in their existing habits and contexts rather than forcing them into new discovery patterns",
+      "context": "Planning go-to-market strategy and channel prioritization",
+      "evidence": "Step 2: Where do they spend time? e.g., a certain community, a certain newsletter, certain events, a certain physical location, etc.",
+      "applicability": "All products, but especially important for early-stage companies with limited marketing budgets"
+    },
+    {
+      "insight": "Paid online advertising works best for products that generate immediate revenue and serve customers who aren't actively searching",
+      "reasoning": "The ability to reinvest revenue into more ads creates a sustainable growth loop, while targeting non-searching customers allows you to create demand rather than compete for existing demand",
+      "context": "Evaluating whether to invest in Facebook ads, Google ads, and other paid digital channels",
+      "evidence": "This channel is most effective if: Customers aren't naturally looking for your product (e.g., Impact Gum), and thus you have to come to them; You generate revenue directly from new users (e.g., purchasing a product, subscribing to a service), which you can then use to fund more ads",
+      "applicability": "Consumer products, subscription services, and e-commerce businesses with strong unit economics"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Channel-specific growth optimization",
+      "details": "Different acquisition channels require different optimization approaches - organic channels focus on remarkability and natural sharing, paid channels focus on unit economics and targeting, and sales channels focus on high-value prospects",
+      "evidence": "You should invest in this channel if: Your product is innately better with friends or colleagues (e.g., Snapchat, Slack); Your product is innately fun to share (e.g., travel photos, homes for sale, crime nearby); Your product is remarkable—something worth remarking about.",
+      "metrics_mentioned": [
+        "AOV (average order value)",
+        "LTV (lifetime value)",
+        "cost of sales team"
+      ]
+    },
+    {
+      "topic": "Organic social media amplification",
+      "details": "Products can achieve significant growth through organic social sharing when they create naturally shareable moments or solve problems people want to discuss",
+      "evidence": "Products that grew primarily through this channel include Clubhouse (people on Twitter talking about it), e.l.f. Cosmetics (TikTok influencers raving about it), Zillow (press articles), Animal Crossing (people on Facebook posting about it).",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on understanding your audience before choosing tactics",
+      "context": "Common mistake of choosing marketing channels based on what's popular rather than where target customers actually spend time",
+      "evidence": "Step 1: Who are your early adopters? e.g., middle-aged men in the Midwest, new dog owners in cities, HR leaders at growth-stage companies, etc. Step 2: Where do they spend time?",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Channel-Stage Alignment",
+      "description": "Different growth channels are suited to different company stages and business models - early-stage companies should focus on direct outreach and organic channels, while scaling companies can invest in paid advertising and brand building",
+      "evidence": "This channel is best suited to products: That have high AOVs and high LTV (to support the cost of a sales team); That require hand-holding to be successful; That are just getting started and looking for their initial customers",
+      "stage": "general"
+    },
+    {
+      "pattern": "Multi-Channel Portfolio Approach",
+      "description": "Successful companies typically use multiple discovery channels rather than relying on a single method, with the mix evolving as the company scales",
+      "evidence": "OK, so there are seven broad channels to get people's attention. Where should you invest? In addition to the tips I've included throughout, I suggest working your way through these five steps",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Most products cannot achieve viral growth, and it's nearly impossible to layer on virality if the product isn't naturally suited for it",
+    "Direct mail has become a staple of DTC product growth strategies, despite being perceived as old-fashioned",
+    "Out-of-home advertising is traditionally hard to measure ROI but can build massive brand moats"
+  ],
+  "actionable_takeaways": [
+    "Map your early adopters and identify where they spend their time before choosing marketing channels",
+    "Test the quickest channel to reach your audience first, then optimize for the cheapest sustainable option",
+    "For B2B products with high AOV, invest in outbound sales rather than just inbound marketing",
+    "If your product isn't naturally viral, don't waste resources trying to force referral programs",
+    "For consumer products, consider direct mail as part of your DTC growth strategy",
+    "Use the five-step process to systematically evaluate each of the seven discovery channels for your specific product"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Founding Sales book",
+      "context": "Recommended by Lenny for founders doing outbound sales: 'If you're a founder, I can't recommend this book on doing sales highly enough'"
+    },
+    {
+      "title": "A Customer Acquisition Playbook for Consumer Startups",
+      "context": "Referenced as further reading on customer acquisition strategy"
+    },
+    {
+      "title": "The Racecar Growth Framework",
+      "context": "Listed as further study material for growth strategy"
+    },
+    {
+      "title": "How the biggest consumer apps got their first 1,000 users",
+      "context": "Referenced for B2C customer acquisition tactics"
+    },
+    {
+      "title": "How today's fastest-growing B2B businesses got their first 10 customers",
+      "context": "Referenced for B2B customer acquisition tactics"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-people-discover-new-products",
+    "input_tokens": 5852,
+    "output_tokens": 2338,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "episode_title": "How to build a powerful marketing machine | Emily Kramer (Asana, Carta, MKT1)",
+  "episode_date": "2022-09-11",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Emily Kramer",
+    "role": "Founder and Managing Partner, Market 1 Capital; Previously Head of Marketing at Asana, Carta, Ticketfly, and Astro",
+    "expertise_areas": [
+      "B2B marketing",
+      "marketing team building",
+      "product marketing",
+      "startup go-to-market",
+      "angel investing"
+    ],
+    "background": "First marketer hired at four companies (Asana, Carta, Ticketfly, Astro). Built marketing functions from scratch at early-stage B2B startups. Now runs MKT1 newsletter and Market 1 Capital fund focused on helping early-stage B2B companies build marketing."
+  },
+  "core_topics": [
+    "Hiring your first marketing person",
+    "Marketing team archetypes and roles",
+    "Product-marketing collaboration",
+    "Marketing effectiveness and measurement",
+    "Fuel vs. Engine marketing framework",
+    "Angel investing for functional experts",
+    "Marketing strategy and planning"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Fuel vs. Engine Framework",
+      "description": "Marketing activities divided into two categories: Fuel (content creation, positioning, messaging, design) and Engine (distribution, tracking, operations, channels)",
+      "application": "Before hiring a marketer, determine whether you need more fuel (content/positioning) or engine (distribution/ops). Most need fuel first before building distribution.",
+      "evidence": "Forget the product marketing content partner, demand and growth, forget all of it, and just think of marketing as you need a fuel and you need an engine. Goal is all the things that you're creating... An engine is how you get it out to the right people.",
+      "source_attribution": "Emily Kramer"
+    },
+    {
+      "name": "Pi-Shaped Marketer",
+      "description": "Hire marketers with expertise in one area, proficiency in a second area, and strategic knowledge across all marketing functions (like π symbol with two vertical lines)",
+      "application": "For first marketing hire, look for someone expert in one of three areas (content/community, growth/demand gen, product marketing), proficient in another, and able to set strategy across all.",
+      "evidence": "I use this thing that I made up which is you want to hire pi shaped marketers... you want the first marketer to be an expert in one of those three areas... And you want them to be proficient in another one, the second T.",
+      "source_attribution": "Emily Kramer"
+    },
+    {
+      "name": "GACCS Marketing Brief",
+      "description": "Pre-project framework covering Goals, Audience, Creative/unique angle, Channels for distribution, and Stakeholders/contributors",
+      "application": "Use before starting any major marketing project or campaign to get alignment and avoid rework. Share with cross-functional partners early for buy-in.",
+      "evidence": "This is just a marketing brief that I recommend you do before you make anything big in marketing... what are the goals? What's the audience? What's the creative or unique end goal?... The second C is the channels... And then the last few are the stakeholders.",
+      "source_attribution": "Emily Kramer"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Business model matters more than industry expertise when hiring marketers",
+      "reasoning": "Marketing activities vary dramatically based on whether you're doing top-down sales, bottom-up PLG, or have a freemium model. Industry knowledge can be learned quickly but business model experience is foundational.",
+      "context": "Founders often over-index on finding marketers with specific industry experience rather than the right business model experience",
+      "evidence": "having the right business model experience is almost more important than having industry experience or experience with that audience... the business model really dictates what marketing does in a big way.",
+      "applicability": "Any B2B startup hiring their first marketing person"
+    },
+    {
+      "insight": "Product-led growth is really product plus marketing, not just product",
+      "reasoning": "Companies need marketing to drive top-of-funnel growth since they don't have large sales teams. The 'product-led' naming often obscures the critical role of marketing.",
+      "context": "Common misconception that PLG companies don't need strong marketing functions",
+      "evidence": "I think that product led growth is a misnomer. I think people will do anything they can possibly do not call marketing marketing... product led growth really means not as much sales, which means product plus marketing.",
+      "applicability": "PLG and bottom-up growth companies"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Impact-focused vs activity-focused goals",
+      "details": "Marketing teams should focus on funnel metrics and conversion rates, not activity metrics like 'write 10 blog posts.' Goals should be outcomes like traffic, signups, or qualified leads with maintained conversion rates.",
+      "evidence": "If our goal is to write 10 blog posts this month. And I'm like, no, that's not a goal, that's maybe a tactic. But the goal should be traffic and the conversion rate from that traffic or the signups that come from that.",
+      "metrics_mentioned": [
+        "traffic",
+        "conversion rates",
+        "signups",
+        "qualified leads",
+        "activated users"
+      ]
+    },
+    {
+      "topic": "Full-funnel conversion tracking",
+      "details": "Marketing effectiveness requires tracking conversion rates at each stage, not just raw numbers. Can drive more signups but if they don't convert to activated users, it's not helpful.",
+      "evidence": "they're focused on signups with a conversion rate to activated user of the same or better than it is now. Because I can get a lot more people to sign up for a product, but they might be really shitty quality.",
+      "metrics_mentioned": [
+        "signup to activation conversion rate"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Early-stage experience is critical for startup marketing roles",
+      "context": "Common mistake of hiring senior marketers from large companies who lack startup building experience",
+      "evidence": "You don't want to go out and hire someone super senior who's only worked at a public company. That's the wrong person... they don't understand how all the marketing works together and they don't understand how they built the foundation.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Functional expertise creates unique angel investing opportunities",
+      "context": "Emily's experience building a successful angel investing practice based on marketing expertise",
+      "evidence": "I think there's a big need for investors that have functional expertise... there's not a lot of investors or even advisors from that function and they need help there... we get into every deal that we want to.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Areas of Responsibility (AOR) Lists",
+      "description": "Clear documentation of who owns what across the organization, beyond just job titles. Helps avoid confusion about who to go to for different decisions.",
+      "evidence": "we had a list of areas of responsibility which is just who owns what, it's not your job title. It's what are the things that you are the DRI for?... this made it really easy to know who to go to.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Cross-functional Roadmap Planning",
+      "description": "Regular open meetings before each quarter where teams share their roadmaps and get input from other functions. Prevents silos and enables better collaboration.",
+      "evidence": "we did something called Roadmap Week, which was before every quarter. Where we had of open meetings... I could sit in on the product road mapping for X as the head of marketing.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Marketers must be able to write",
+      "description": "All marketers, especially product marketers, need strong writing skills for both short-form and long-form content since they'll be the copywriter for a long time",
+      "evidence": "All marketers should some working knowledge in writing, but they need to know how to write. They are the copywriter for a long time. Tests that they can write, make sure they can write well, short form and long form."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Product-led growth is a misnomer - it's really product plus marketing, not just product",
+    "Industry expertise is less important than business model experience when hiring marketers",
+    "Content and growth marketing skills rarely exist in the same person - avoid looking for that combination",
+    "Marketing should own website conversion, not product teams in most cases"
+  ],
+  "actionable_takeaways": [
+    "Before hiring first marketer, assess whether you need more 'fuel' (content, positioning) or 'engine' (distribution, ops)",
+    "Test marketing candidates' writing ability with both short-form and long-form exercises",
+    "Look for marketers who worked at early-stage companies where they weren't siloed into one function",
+    "Create an AOR (Areas of Responsibility) document that clearly defines who owns what across teams",
+    "Set impact-focused goals (traffic, conversions) rather than activity goals (number of blog posts)",
+    "Use GACCS framework before starting any major marketing project to get early buy-in",
+    "Track conversion rates at each funnel stage, not just raw numbers",
+    "Avoid hiring senior marketers from large companies for early-stage startup roles"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Tipping Point",
+      "context": "Emily recommends classic marketing books that have stood the test of time"
+    },
+    {
+      "title": "Crossing The Chasm",
+      "context": "Classic marketing book recommendation from Emily"
+    },
+    {
+      "title": "Purple Cow by Seth Godin",
+      "context": "About having something that makes you stand out, recommended by Emily"
+    },
+    {
+      "title": "Obviously Awesome by April Dunford",
+      "context": "Becoming essential reading for marketers on positioning, recommended by Emily"
+    },
+    {
+      "title": "MKT1 Newsletter",
+      "context": "Emily's newsletter with marketing frameworks and templates at mkt1.substack.com"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__emily-kramer",
+    "input_tokens": 21409,
+    "output_tokens": 2542,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

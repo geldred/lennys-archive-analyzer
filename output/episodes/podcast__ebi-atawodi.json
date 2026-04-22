@@ -1,0 +1,225 @@
+{
+  "episode_title": "Crafting a compelling product vision | Ebi Atawodi (YouTube, Netflix, Uber)",
+  "episode_date": "2023-12-03",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Ebi Atawodi",
+    "role": "Director at YouTube (Google)",
+    "expertise_areas": [
+      "product vision",
+      "product strategy",
+      "product management craft",
+      "company culture",
+      "storytelling"
+    ],
+    "background": "Former GM and PM at Uber, worked at Netflix, now Director at YouTube. Known for expertise in vision crafting, product strategy, and building strong product cultures. Started as engineer, transitioned through design to product management."
+  },
+  "core_topics": [
+    "Product vision frameworks and storytelling techniques",
+    "The craft of product management (clarity and conviction)",
+    "Company culture's impact on product development",
+    "Vision development process (empathize, create, evangelize)",
+    "Strategic planning and narrative frameworks",
+    "Building product team culture and relationships",
+    "Career transitions into product management"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Vision Elements Framework",
+      "description": "A vision must be lofty (exciting but scary), realistic and attainable, devoid of current tech limitations, and grounded in a clear user problem",
+      "application": "Use these four criteria to evaluate and craft product visions that inspire teams while remaining achievable",
+      "evidence": "So four things. So it has to be lofty, it has to be realistic, it has to be devoid of any tech or limitations of today, and it has to be grounded in a very clear and potent problem. User problem.",
+      "source_attribution": "Ebi Atawodi"
+    },
+    {
+      "name": "Once Upon a Time Vision Framework",
+      "description": "A Mad Libs approach to vision storytelling: 'Once upon a time [problem state], and then [problem details], and because of that [consequences], and one day [your solution], and as a result [future state]'",
+      "application": "Use this template to craft compelling vision narratives that follow story structure",
+      "evidence": "Once upon a time, the thing that happened, then one day... And you can actually put the date in 2026. And because of that and because of that... And I usually like to end it with, and finally, this was the last thing you left the world with.",
+      "source_attribution": "Ebi Atawodi (learned at Uber)"
+    },
+    {
+      "name": "Three-Circle Evangelization Model",
+      "description": "Evangelize vision in three concentric circles: core team (who builds it), stakeholders (who need buy-in), and leadership (as high as possible)",
+      "application": "Structure your vision socialization starting with immediate team, expanding to adjacent teams, then presenting to senior leadership",
+      "evidence": "In terms of evangelizing, I think about three concentric circles. So the core of your vision is your team... Then I kind of go to this next layer, which is the stakeholders... And then finally, once you've got the feedback from stakeholders, you then go to leadership",
+      "source_attribution": "Ebi Atawodi"
+    },
+    {
+      "name": "Clarity and Conviction Framework",
+      "description": "Product management craft boils down to two elements: clarity (bringing transparency and simplicity to problems) and conviction (having a feeling about the right direction forward)",
+      "application": "Focus PM development on these two skills - getting crystal clear on problems and developing strong product intuition about solutions",
+      "evidence": "So I use, I want to say clarity and conviction. And that's what product management is. You bring clarity and you have conviction.",
+      "source_attribution": "Ebi Atawodi"
+    },
+    {
+      "name": "Top 10 Things You Should Know",
+      "description": "A living document of the 10 biggest problems users have with your product, updated quarterly and used across the team",
+      "application": "Create and maintain this document to ensure entire team alignment on core problems, use it to drive strategy discussions",
+      "evidence": "I call it top 10 things you should know. It's a living document... they literally put 10 things, like 10 problems you should know. And you revise it. Every quarter you update it",
+      "source_attribution": "Ebi Atawodi"
+    },
+    {
+      "name": "Insights-Strategy-Big Rocks Framework",
+      "description": "Structure strategic narratives with three components: insights (problems), strategy/approach (how to solve), and big rocks (3-5 key deliverables)",
+      "application": "Use this structure for strategic documents and planning sessions to bring clarity to why, how, and what",
+      "evidence": "I have a very simplistic framework... the framework I talked about which is the narrative, insights, strategy, big rocks. It brings clarity to why we're doing what we're doing, how we're going to do it and what we're going to do.",
+      "source_attribution": "Ebi Atawodi"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Vision should be a time-travel exercise to see the future state, not constrained by current limitations",
+      "reasoning": "If you're building a vision based on today's constraints, you're not really visioning the future. The whole point is to work backwards from an ideal future state to identify what needs to change now.",
+      "context": "When teams get stuck thinking about current technical or resource limitations while crafting vision",
+      "evidence": "the key thing is it needs to kind of be in a vacuum from the limitations of today because the whole point of going to the future and saying, [inaudible 00:07:15] time traveled five years out is to say, 'Okay, I've come back to tell you what we need to fix in order to get there'",
+      "applicability": "All product teams, especially when doing long-term strategic planning"
+    },
+    {
+      "insight": "Platform PMs need even stronger vision skills because they build foundations for unknown future products",
+      "reasoning": "Platform PMs build infrastructure that will support products that don't exist yet, so they need clear vision to make good foundational decisions without knowing specific use cases.",
+      "context": "When working on platform or infrastructure products that serve other product teams",
+      "evidence": "Platform PMs, you have to be an order of magnitude even more stronger I think at vision setting because you have to build the foundations of stuff you don't even know is coming.",
+      "applicability": "Platform teams, infrastructure teams, and foundational product areas"
+    },
+    {
+      "insight": "Infrastructure and tech debt are product problems, not just engineering problems",
+      "reasoning": "You cannot build great user experiences on shaky technical foundations, so technical debt directly impacts product outcomes and should be treated as product debt.",
+      "context": "When PMs try to avoid ownership of technical infrastructure issues",
+      "evidence": "infrastructure is the product. Period. People are like, 'Oh, tech debt.' I'm like, 'Yeah, it's a product debt.' I cannot build a skyscraper on a shaky foundation.",
+      "applicability": "All product teams, especially those with significant technical debt"
+    },
+    {
+      "insight": "Company culture directly shapes what products get built and how they're built",
+      "reasoning": "Culture defines the norms, beliefs, and decision-making processes that ultimately determine product choices. Different cultures enable different types of innovation and risk-taking.",
+      "context": "Understanding how organizational culture impacts product development",
+      "evidence": "You think about what Uber has done in the world... So just think of all the pieces that had to come together for that to work. And it was a super hands-on, zoom out, zoom in.",
+      "applicability": "All product teams, especially when joining new companies or during cultural transitions"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "User research should update mental models, not dictate decisions",
+      "details": "Research provides insights that inform PM judgment, but PMs should develop strong product sense and convictions rather than just implementing whatever research suggests",
+      "evidence": "If I could put all the research into Bard or ChatGPT and it could spit out a PRD, then you haven't done your job.",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Dog food and cat food your products",
+      "details": "Dog food means using your own product extensively. Cat food means using competitor products to understand the landscape and build product sense",
+      "evidence": "Dog food, meaning using your own product, absolutely a must. Cat food using your competitors or other people in the landscape's products.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on being loved rather than liked as a leader",
+      "context": "Defining leadership philosophy and approach to giving feedback and building relationships",
+      "evidence": "I do not believe in being liked. I believe in being loved, right? And that's a very, very different thing... love is the choice to extend yourself for the spiritual growth of oneself or another",
+      "level": "director"
+    },
+    {
+      "lesson": "Know your engineering manager's birthday and work anniversary to build real relationships",
+      "context": "Building strong working relationships with engineering partners",
+      "evidence": "Do you know your engineering manager's birthday? It's the day they showed up in the world. It's the most important day for them... Do you know why they're doing the job they're doing or what they want to be?",
+      "level": "general"
+    },
+    {
+      "lesson": "Start doing product management before you're a product manager",
+      "context": "Advice for people wanting to transition into product management",
+      "evidence": "already start product management, doing product management before you're a product manager. Open up your favorite apps. What are the top 10 problems you see? In your head, design what the world could look like if you fix them",
+      "level": "general"
+    },
+    {
+      "lesson": "Product managers need to develop product sense through constant exposure to great products",
+      "context": "Building the intuitive understanding of what makes products great",
+      "evidence": "You built some intuition from just exposing yourself to really good products. Every time you pick up your phone, what is it about the apps that you love?",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Informed Captain Decision-Making",
+      "description": "Assign clear decision ownership to one person who gathers all input but makes the final call, rather than seeking consensus from multiple people",
+      "evidence": "there's an informed captain... I'm in too many conversations where I'm like, 'Who is on the hook for this decision? Who cares if this decision is made?' It's not like six people with consensus. Who is the person?",
+      "stage": "general"
+    },
+    {
+      "pattern": "Cultural Evolution Through Intentionality",
+      "description": "Company culture will evolve with or without intention, so leaders must actively shape it by revisiting what behaviors are rewarded and which are condoned",
+      "evidence": "if you don't intentionally evolve the culture, it will evolve without you. So culture is always going to evolve... What are the good behaviors that you reward and the bad behaviors that you condone?",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Microcultures Within Macro Culture",
+      "description": "Large companies can have different cultures in different divisions while maintaining loose overarching cultural principles",
+      "evidence": "the culture almost becomes, it almost feels like a city, right? So I'm in Amsterdam and there's a culture in De Pijp and there's a culture in Amsterdam-Noord... So essentially what you then end up with is these microcultures",
+      "stage": "mature"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Start with low-fidelity sketches and iterate upward",
+      "description": "Begin vision work with post-it notes and hand sketches rather than waiting for design resources or perfect mockups",
+      "evidence": "Do not use, I don't have a designer, to be the excuse for why you don't bring it to life... So that mocking it up is just so you can actually bring that narrative and tell that story",
+      "context": "When crafting product visions and getting buy-in from teams"
+    },
+    {
+      "principle": "Working backwards from future headlines",
+      "description": "Write the TechCrunch article or app store description that would announce your successful product as a way to clarify the vision",
+      "evidence": "I write an article. I'll write in the headline because if the vision has come to pass, right? And it's gone well, someone's going to be writing hopefully some sexy headline about the thing that you've built.",
+      "context": "Clarifying and communicating product vision to stakeholders"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "I do not believe in being liked as a leader - focus on being loved instead, which means extending yourself for others' growth even when it's not nice",
+    "Infrastructure and tech debt are product problems, not just engineering problems - treat them as product debt",
+    "Don't wait for perfect research - develop strong product sense and conviction through constant exposure to great products",
+    "Vision exercises should be done in a vacuum from current technical limitations",
+    "Culture will evolve with or without your intention, so you must actively shape it"
+  ],
+  "actionable_takeaways": [
+    "Create a 'Top 10 Things You Should Know' living document for your product's biggest problems, update it quarterly",
+    "Use the once-upon-a-time framework to craft your next product vision story",
+    "Write a future TechCrunch headline announcing your product's success to clarify your vision",
+    "Sketch low-fidelity mockups of your vision using post-it notes or simple drawings",
+    "Learn your engineering manager's birthday and work anniversary to build stronger relationships",
+    "Regularly use both your own product and competitor products to build product sense",
+    "Write 2-page strategic documents using insights-strategy-big rocks framework instead of long decks",
+    "Evangelize vision in three circles: team first, then stakeholders, then leadership",
+    "Ask potential hires: 'Tell me your favorite product and why' to assess product sense",
+    "Practice product management before becoming a PM by analyzing apps and identifying their top problems"
+  ],
+  "recommended_resources": [
+    {
+      "title": "48 Laws of Power by Robert Greene",
+      "context": "Book recommendation from Ebi for understanding power dynamics and strategy"
+    },
+    {
+      "title": "The God of Small Things by Arundhati Roy",
+      "context": "Beautifully written book that Ebi finds inspiring"
+    },
+    {
+      "title": "Outliers by Malcolm Gladwell",
+      "context": "Helps understand patterns in success and the 10,000 hours concept Ebi references"
+    },
+    {
+      "title": "The Bear (TV show)",
+      "context": "Ebi's favorite recent show - 'It feels like being a PM, honestly'"
+    },
+    {
+      "title": "Sleep Cycle app",
+      "context": "Product Ebi recently discovered that progressively wakes you up and tracks sleep patterns"
+    },
+    {
+      "title": "Invictus poem by William Ernest Henley",
+      "context": "Ebi's life motto source - 'I am the master of my fate, I am the captain of my soul'"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__ebi-atawodi",
+    "input_tokens": 27163,
+    "output_tokens": 3775,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

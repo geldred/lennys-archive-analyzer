@@ -1,0 +1,90 @@
+{
+  "episode_title": "Taking the week off + a newsletter cadence update",
+  "episode_date": "2025-08-26",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "newsletter publishing",
+      "content strategy"
+    ],
+    "background": "Creator of Lenny's Newsletter, one of the most popular product management publications, with extensive experience in growth at Airbnb and as a product advisor"
+  },
+  "core_topics": [
+    "newsletter publishing strategy",
+    "content cadence optimization",
+    "creator sustainability",
+    "audience feedback integration"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Sustainable Content Cadence Framework",
+      "description": "Balancing audience needs with creator sustainability by reducing frequency while increasing depth and value",
+      "application": "Shift from high-frequency, varied content to lower-frequency, higher-value content based on audience feedback",
+      "evidence": "Cutting back on a few posts per year will allow me to create deeper, higher-value content while maintaining a pace I can sustain long-term",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Customer feedback should drive product iteration even when it means reducing output",
+      "reasoning": "The most common reader feedback indicated content overload, leading to a strategic decision to reduce frequency in favor of quality and sustainability",
+      "context": "Newsletter publishing where audience feels overwhelmed by content volume",
+      "evidence": "The most common feedback I get from readers is that there's too much content coming your way. I feel that.",
+      "applicability": "Content products, subscription services, any product where user engagement and satisfaction matter more than pure volume"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Newsletter cadence optimization",
+      "details": "Reducing from 3 paid + 1 free posts monthly to 2-4 paid posts with no free posts, and podcast from 1-2 weekly to 1 weekly in 2026",
+      "evidence": "The newsletter will shift from 3 paid posts + 1 free post monthly to 2-4 paid posts per month and no free posts. The podcast (still free) will be shifting from 1-2 episodes weekly to 1 episode weekly starting in 2026.",
+      "metrics_mentioned": [
+        "3 paid posts per month",
+        "1 free post per month",
+        "2-4 paid posts per month",
+        "1-2 episodes weekly",
+        "1 episode weekly",
+        "6+ years of content",
+        "$10k+ value"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Long-term sustainability requires making tough decisions to reduce output when it serves both creator and audience",
+      "context": "Managing a successful newsletter while balancing personal sustainability and audience needs",
+      "evidence": "It's also hard for me to sustain the current pace forever—and I really want to be doing this forever.",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Value-First Subscription Model",
+      "description": "Focus on increasing value through quality, community, and comprehensive offerings rather than just content volume",
+      "evidence": "with everything that now comes with your newsletter subscription (a thriving Slack community, 6+ years of evergreen content, hand-crafted podcast takeaways, 15+ free amazing products worth over $10k—and more coming soon), the value you get from it will only increase",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Reducing content frequency can increase value for subscribers",
+    "Creator sustainability should drive product decisions even when it means producing less"
+  ],
+  "actionable_takeaways": [
+    "Survey your audience regularly to understand if you're creating content overload",
+    "Consider reducing content frequency if it allows for higher quality and better sustainability",
+    "Bundle multiple value streams (community, archives, tools) to maintain subscription value while reducing content volume",
+    "Make strategic changes gradually and communicate transparently with your audience"
+  ],
+  "recommended_resources": [],
+  "_meta": {
+    "custom_id": "newsletter__taking-the-week-off--a-newsletter-cadence-update",
+    "input_tokens": 1557,
+    "output_tokens": 1071,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

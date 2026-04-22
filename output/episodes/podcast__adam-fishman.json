@@ -1,0 +1,187 @@
+{
+  "episode_title": "How to build a high-performing growth team | Adam Fishman (Patreon, Lyft, Imperfect Foods)",
+  "episode_date": "2022-10-13",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Adam Fishman",
+    "role": "Former CPO at Imperfect Foods, Former VP of Growth and Product at Patreon, Former Growth Lead at Lyft",
+    "expertise_areas": [
+      "growth strategy",
+      "product management",
+      "onboarding optimization",
+      "team building",
+      "company evaluation"
+    ],
+    "background": "First growth and marketing hire at Lyft, led product and growth at Patreon for 4+ years building a successful creator platform, served as CPO at Imperfect Foods. Now EIR at Reforge, runs advisory practice, and writes newsletter on growth and product strategy."
+  },
+  "core_topics": [
+    "Growth competency model for hiring and evaluating growth leaders",
+    "Onboarding optimization strategies and impact",
+    "Company evaluation framework (PMF for candidates)",
+    "Building high-performing growth teams",
+    "Career progression in growth roles",
+    "Product-led growth tactics",
+    "Strategic decision-making for growth leaders"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Growth Competency Model",
+      "description": "Four-quadrant framework with 12 specific skills across Growth Execution, Customer Knowledge, Growth Strategy, and Communication & Influence. Each quadrant contains 3 competencies to evaluate growth practitioners.",
+      "application": "Used for hiring, performance reviews, and building balanced growth teams. Not to find unicorns but to create well-rounded teams without skill gaps.",
+      "evidence": "The goal of the competency model is not to find a unicorn human being that is an 11 out of 10 on every one of these things, because frankly, that person doesn't exist... The goal is to create a well-rounded team so that you're hiring and balancing skills across your team.",
+      "source_attribution": "Adam Fishman, built on existing product management competency models"
+    },
+    {
+      "name": "PMF for Candidates",
+      "description": "Framework for evaluating companies to work at based on People, Mission, and Financials. Emphasizes being unapologetically rigorous about all three criteria.",
+      "application": "Used when evaluating job opportunities. Requires deep diligence on team dynamics, company mission impact, and fiscal discipline.",
+      "evidence": "Any time where I've shortcutted my criteria, where I've settled for two out of three, or thought one was great, when really it wasn't, has not ended well for me, for the company.",
+      "source_attribution": "Adam Fishman"
+    },
+    {
+      "name": "Opinionated Defaults",
+      "description": "Product design principle that makes it hard to do the wrong thing and easy to do the right thing, while not eliminating user choice entirely.",
+      "application": "Applied in onboarding flows and product setup experiences based on data-driven insights about what works best for most users.",
+      "evidence": "We made it difficult for them to do it. We put more friction in place when they were trying to change some of those defaults because we had learned across a universe of creators, hundreds of thousands of people what worked best.",
+      "source_attribution": "Adam Fishman at Patreon"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Onboarding is the only product experience that 100% of users touch and represents the first opportunity to deliver on your brand promise",
+      "reasoning": "Unlike any other feature, onboarding has universal reach → it's the first chance to meet expectations → misaligned expectations lead to disappointed customers → therefore onboarding is critical for retention",
+      "context": "Companies often neglect onboarding optimization despite its universal impact and role in habit formation",
+      "evidence": "Onboarding is the only part of your product experience that a hundred percent of people are ever going to touch. Good luck getting a hundred percent feature adoption of anything else in your product, right?",
+      "applicability": "All digital products and services, especially those requiring user setup or configuration"
+    },
+    {
+      "insight": "Good onboarding should sometimes decrease conversion if it improves retention by filtering out unqualified users",
+      "reasoning": "Lower conversion can indicate better qualification → better qualified users have higher retention → retention impact outweighs conversion impact → net positive for business metrics",
+      "context": "Teams often optimize solely for conversion without considering the retention trade-off",
+      "evidence": "I actually think if you're doing it right, sometimes conversion should actually decrease a little bit... because a lot of those people were probably not the right people for your product, which means they wouldn't have been engaged customers.",
+      "applicability": "Products with complex onboarding or specific user requirements, B2B products, creator platforms"
+    },
+    {
+      "insight": "Human intervention in onboarding can be productized once you understand what makes it effective",
+      "reasoning": "Humans can provide personalized guidance → measure impact of human touch → identify what humans do that works → build those patterns into product → achieve scale without losing effectiveness",
+      "context": "Scaling personalized onboarding experiences without infinite human resources",
+      "evidence": "What we realized through a lot of experimentation was the idea of connecting someone with a human being the right person at the right time would improve the first month of revenue or the second month of revenue that a creator made on the platform by 25%.",
+      "applicability": "Complex products with high-value users, B2B products, creator/professional tools"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Creator onboarding optimization at Patreon",
+      "details": "Connected high-potential creators with human support during onboarding, then productized the successful patterns into smart defaults for tier structure, pricing, and page setup",
+      "evidence": "We would improve the first month of revenue or the second month of revenue that a creator made on the platform by 25%. Why that mattered is because the second month that you processed payments on the platform was a key input into your LTV on the platform.",
+      "metrics_mentioned": [
+        "25% improvement in first/second month revenue",
+        "LTV improvement equivalent to revenue improvement"
+      ]
+    },
+    {
+      "topic": "Cohort retention curve improvements from onboarding work",
+      "details": "Focus on onboarding and activation can shift retention curves outward, especially important since churn is highest in early usage",
+      "evidence": "I have seen companies shift their curve outward by 10, 15, 20 percentage points from making those changes, especially when you consider that churn is most likely to happen in the very earliest usage of the product.",
+      "metrics_mentioned": [
+        "10-20 percentage point retention improvements"
+      ]
+    },
+    {
+      "topic": "Using proxy metrics to evaluate onboarding changes",
+      "details": "Instead of waiting for long-term retention data, use early velocity metrics and qualitative screening to predict success",
+      "evidence": "One of our proxies around the eventual success of a creator was how quickly they would reach certain dollar thresholds once they launched... your velocity to get to your first patron, your first a hundred dollars processed on the platform.",
+      "metrics_mentioned": [
+        "Time to first patron",
+        "Time to first $100 processed",
+        "Dollar threshold velocity"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Invest in advisors and external education when hiring junior growth people if you lack growth expertise",
+      "context": "Hiring smart, driven but inexperienced growth practitioners without proper support structure",
+      "evidence": "If you don't know what you're doing as the founder or the leader, it's hard. You're not going to be able to help them yourself. So you've got to be willing to invest in advisors like me, outside education, mentorship, coaching.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Look for execution skills and customer knowledge when hiring junior growth people, as these are hardest to teach",
+      "context": "Evaluating candidates for growth roles when they lack senior experience",
+      "evidence": "Teaching somebody how to execute is not that fun, right? That's a hard skill. The ability to execute is something like executive function skills and things like that. If you haven't developed those by the time you are an adult, I don't know that I'm going to be able to teach you.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Do back-channel references when evaluating companies, treating your time as more valuable than money",
+      "context": "Making career decisions about which companies to join",
+      "evidence": "When you're interviewing at a company, you are actually investing an even more scarce resource. You're investing your time. There is no way to get more time... You can always get more money.",
+      "level": "general"
+    },
+    {
+      "lesson": "Ask to observe executive meetings and team dynamics before accepting senior roles",
+      "context": "Evaluating company culture and leadership dynamics during interview process",
+      "evidence": "I would have tried to observe the inner workings of the C-Suite a little bit more closely before I accepted an offer to join the company. I would've attended an executive meeting or joined them on an offsite.",
+      "level": "executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Internal promotion over external hiring for growth roles",
+      "description": "Prefer moving existing employees into growth roles rather than external hires, as they already understand the customer and company context",
+      "evidence": "I tend to skew more towards internal hire to be perfectly honest, because I believe in creating opportunity inside a company... I think you have faster time to results. I think you know what you're getting better.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Balanced team composition over individual excellence",
+      "description": "Focus on building teams with complementary skills across all growth competencies rather than finding individual 'unicorns'",
+      "evidence": "The goal of the competency model is not to find a unicorn human being that is an 11 out of 10 on every one of these things... The goal is to create a well-rounded team so that you're hiring and balancing skills across your team.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Human-to-product learning loop",
+      "description": "Use human intervention to learn what works, then productize those learnings into scalable systems and defaults",
+      "evidence": "What is not scalable when you're using people becomes very scalable if you can replicate components of that with technology... we get back to that growth execution thing that I talked about and productizing learnings.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Brand promise must align with product delivery",
+      "description": "Your brand sets expectations that your product experience must fulfill, especially critical in onboarding",
+      "evidence": "I like to think of your brand is the promise that you're making and your product experience is your delivery of that promise. And those two things have to be in lockstep with each other, or you're going to have mismatched expectations and some really disappointed customers."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Good onboarding should sometimes decrease conversion rates if it improves retention by filtering out unqualified users",
+    "Internal hires are often better than external hires for growth roles, even if they lack growth experience",
+    "Don't redesign onboarding frequently - only when you have genuinely new insights about customers",
+    "Time is more valuable than money when evaluating job opportunities, so do extensive diligence on companies",
+    "Growth people shouldn't be expected to be unicorns - build balanced teams instead"
+  ],
+  "actionable_takeaways": [
+    "Use proxy metrics like velocity to key milestones instead of waiting for long-term retention data when evaluating onboarding changes",
+    "Ask interview candidates about past disagreements and how leadership teams resolved them to evaluate company culture",
+    "Contact former employees not on the interview circuit to get honest feedback about working at a company",
+    "Focus hiring on candidates strong in execution and customer knowledge, as these are hardest to teach",
+    "Implement opinionated defaults in onboarding based on data about what works for most users",
+    "Have dedicated time/team focus on onboarding optimization, even if not year-round",
+    "Ask for references from managers about what it's like working for them, even as an IC",
+    "Create qualification criteria during onboarding to connect high-potential users with human support"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Fishman AF Newsletter",
+      "context": "Adam's newsletter covering growth and product strategy insights, recommended for those interested in his frameworks and thinking - fishmanafnewsletter.com"
+    },
+    {
+      "title": "Reforge Programs",
+      "context": "Adam mentioned creating courses at Reforge for growth leadership development"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__adam-fishman",
+    "input_tokens": 17351,
+    "output_tokens": 3140,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "episode_title": "Why experts writing AI evals is creating the fastest-growing companies in history | Brendan Foody (CEO of Mercor)",
+  "episode_date": "2025-01-09",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Brendan Foody",
+    "role": "CEO and co-founder of Mercor",
+    "expertise_areas": [
+      "AI training data",
+      "labor marketplaces",
+      "company scaling",
+      "product-market fit",
+      "talent vetting"
+    ],
+    "background": "Youngest unicorn founder ever, built Mercor from $1M to $400M revenue run rate in 16 months (fastest growth in history). Started multiple companies since middle school, dropped out of college to focus on Mercor after bootstrapping to $1M ARR."
+  },
+  "core_topics": [
+    "The emergence and importance of AI evals",
+    "Post-training data and expert labor for AI models",
+    "Hypergrowth company building and scaling",
+    "Future of work and AI job displacement vs creation",
+    "Product-market fit discovery and market timing",
+    "High-performance company culture and values",
+    "AI training data landscape and competitive dynamics"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Evals as Product Requirements Documents",
+      "description": "If the model is the product, then the eval is the product requirement document - evals define what success looks like for AI models",
+      "application": "Used by AI labs to measure progress and by companies to demonstrate model capabilities to customers",
+      "evidence": "If the model is the product, then the eval is the product requirement document.",
+      "source_attribution": "Brendan Foody / Mercor"
+    },
+    {
+      "name": "Leading Indicators in Fast-Moving Markets",
+      "description": "Focus on new pockets of demand and leading indicators rather than established markets when building in rapidly changing industries",
+      "application": "Look for where the wealthiest customers are willing to pay whatever it takes, optimize for flagship customers in emerging markets",
+      "evidence": "Looking at the leading indicators in fast-moving markets... figuring out what are the new markets, the new pockets of demand that are changing very quickly where the wealthiest customers in the world are willing to pay whatever it takes",
+      "source_attribution": "Brendan Foody"
+    },
+    {
+      "name": "Market Pull vs Product Push",
+      "description": "Sometimes you need to listen to market pull rather than force product-market fit - be persistent on thesis but flexible on execution",
+      "application": "Be stubborn with your thesis about how the world will change, but open-minded about what form that takes and how your company fits",
+      "evidence": "Sometimes you just need to sheer it from the market and know that it's there, the poll, to know the right places to focus... some combination of being stubborn with respect to your thesis around how the world will change, but also very open-minded",
+      "source_attribution": "Brendan Foody"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The entire economy may become a training environment for AI models",
+      "reasoning": "As AI models need evals for every domain they can't handle, and there's unlimited demand for AI capabilities, the economy transforms into generating training data and evaluation criteria for models",
+      "context": "The shift from job displacement narrative to job creation in AI",
+      "evidence": "It's highly likely that the entire economy will become an aural environment machine, building out all of these worlds and contexts",
+      "applicability": "All companies and workers in the AI economy"
+    },
+    {
+      "insight": "Post-training data is more valuable than pre-training data for model improvement",
+      "reasoning": "Pre-training provides knowledge, but post-training through reinforcement learning teaches reasoning and prioritization, which is what customers actually want",
+      "context": "The evolution from supervised fine-tuning to reinforcement learning from AI feedback",
+      "evidence": "It's not going to be 10X more pre-training data that gets those capabilities. It's much more going to be all of the post-training data sets that are far more data-efficient and thoughtful",
+      "applicability": "AI companies and any business training custom models"
+    },
+    {
+      "insight": "Models are only as good as their evals",
+      "reasoning": "Without proper evaluation criteria, AI models cannot be effectively trained or improved, making evals the fundamental bottleneck to AI progress",
+      "context": "The shift in AI development focus from data quantity to evaluation quality",
+      "evidence": "One of my favorite quotes from customers is that, 'Models are only as good as their evals,' which has always held true",
+      "applicability": "Any organization implementing or developing AI systems"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Fastest revenue growth in history",
+      "details": "Mercor grew from $1M to $400M revenue run rate in 16 months, with no customer churn and 1,600%+ net retention",
+      "evidence": "We grew from 1 to 400 million in revenue run rate in 16 months, fastest ascent in history",
+      "metrics_mentioned": [
+        "$1M to $400M revenue run rate",
+        "16 months",
+        "0% customer churn",
+        "1,600%+ net retention",
+        "$95/hour median pay rate",
+        "$500/hour top rates"
+      ]
+    },
+    {
+      "topic": "Bootstrap to profitability before scaling",
+      "details": "Company was bootstrapped to $1M ARR and remained profitable throughout hypergrowth, never burning money",
+      "evidence": "We bootstrapped the company to a million dollar revenue run rate and have always remained super capital-efficient. We've never burned money. We were lifetime profitable",
+      "metrics_mentioned": [
+        "$1M ARR",
+        "lifetime profitable"
+      ]
+    },
+    {
+      "topic": "Word-of-mouth driven growth with no sales team",
+      "details": "Grew to hundreds of millions in revenue with no dedicated sales and marketing team, purely through customer obsession",
+      "evidence": "We've had no one in sales and marketing... we focused 100% of company resources on how do we build great products and experiences for our customers",
+      "metrics_mentioned": [
+        "0 sales team members",
+        "50%+ referral rate"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on strengths rather than fixing weaknesses in team management",
+      "context": "Managing teams while being dyslexic and running a hypergrowth company",
+      "evidence": "We focus much more on how we can leverage people's strengths rather than helping to improve weaknesses, because there's some things that I'm not great at and I'll never be the best in the world at",
+      "level": "executive"
+    },
+    {
+      "lesson": "Set ridiculously ambitious goals and the trajectory forms around them",
+      "context": "Going from $1.5M to $50M run rate prediction that seemed impossible",
+      "evidence": "We've always set these ridiculously ambitious goals, and then somehow the trajectory of the company forms around those goals",
+      "level": "executive"
+    },
+    {
+      "lesson": "Hire for talent density early, then optimize for speed at scale",
+      "context": "Scaling from 10 to 100+ employees at a hypergrowth company",
+      "evidence": "Once you know that there's so much more demand than you can handle, that's when you want to step on the gas and optimize for speed... until then, it's important to be patient, be disciplined",
+      "level": "executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Customer obsession over sales optimization",
+      "description": "Focusing 100% of resources on product and customer experience rather than building sales and marketing capabilities",
+      "evidence": "We focused 100% of company resources on how do we build great products and experiences for our customers. Just getting word of mouth",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Can-do attitude + High standards + Intensity culture",
+      "description": "Three-pillar culture combining ambitious goal-setting, exceptional hiring bar, and output-oriented intensity",
+      "evidence": "The first one is having a can-do attitude... The second thing is really high standards... And then the third one that we really lean on significantly is intensity",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Market timing over product perfectionism",
+      "description": "Success comes from finding the right market pocket at the right time rather than building the perfect product",
+      "evidence": "What matters a ton is actually figuring out what are the new markets, the new pockets of demand that are changing very quickly",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Automate human processes rather than replace human judgment",
+      "description": "Build systems that automate the mechanical aspects of work while leveraging human expertise for quality decisions",
+      "evidence": "Similar to how a human would review a resume, conduct an interview, and decided to hire. We automated all of those processes with LLMs"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AGI and superintelligence are much further away than most people think - we're looking at a longer road than 3-year predictions",
+    "The AI job displacement narrative misses the massive job creation happening in AI training and evaluation",
+    "Companies should fight for AI adoption rather than against it - those resisting will lose competitive advantage",
+    "The top 10% of contributors drive majority of model improvement, similar to company performance distributions",
+    "Speed in hiring becomes more important than perfection once you find strong product-market fit"
+  ],
+  "actionable_takeaways": [
+    "Build evals for your core business processes to measure how well AI can automate your value chain",
+    "Use AI tools in interviews and assessments rather than fighting against them - test what people can build with AI assistance",
+    "Focus hiring patience on the first 10 critical hires, then optimize for speed once you have proven demand",
+    "Look for markets with elastic demand where 10x productivity leads to 100x more work, not job displacement",
+    "Set ridiculously ambitious goals as they tend to shape company trajectory and performance",
+    "Spend time on leading indicators in fast-moving markets rather than optimizing for established competition"
+  ],
+  "recommended_resources": [
+    {
+      "title": "High Output Management",
+      "context": "Brendan's top book recommendation for running companies"
+    },
+    {
+      "title": "Zero to One",
+      "context": "Classic startup book recommended by Brendan"
+    },
+    {
+      "title": "Shoe Dog",
+      "context": "Inspirational business story recommended by Brendan"
+    },
+    {
+      "title": "Cursor (AI coding tool)",
+      "context": "Brendan's favorite recent product discovery for development work"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__brendan-foody",
+    "input_tokens": 18427,
+    "output_tokens": 2674,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

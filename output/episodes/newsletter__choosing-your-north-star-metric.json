@@ -1,0 +1,80 @@
+{
+  "episode_title": "Choosing Your North Star Metric",
+  "episode_date": "2021-06-16",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth metrics",
+      "strategy",
+      "north star metrics"
+    ],
+    "background": "Former Airbnb growth PM who now advises companies and writes extensively about product management and growth strategies"
+  },
+  "core_topics": [
+    "North Star Metrics selection",
+    "Product strategy alignment",
+    "Growth metrics framework",
+    "Company performance measurement"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "North Star Metric as Strategy Framework",
+      "description": "The concept that a company's North Star Metric directly reflects and embodies their core strategy",
+      "application": "Use your North Star Metric selection process as a strategic planning exercise to clarify company direction",
+      "evidence": "Your North Star Metric is your strategy, and your strategy is your North Star Metric.",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "North Star Metric selection is fundamentally a strategic decision that defines company direction",
+      "reasoning": "The metric you choose to optimize for becomes the lens through which all product and business decisions are made, making it inseparable from strategy",
+      "context": "Companies struggling to align teams and prioritize initiatives around a clear strategic direction",
+      "evidence": "Your North Star Metric is your strategy, and your strategy is your North Star Metric.",
+      "applicability": "Growth-stage companies that need clear strategic alignment across teams"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "North Star Metrics across successful companies",
+      "details": "Survey data collected from over 40 successful growth-stage companies showing their chosen North Star Metrics",
+      "evidence": "based on a survey of current and past employees at over 40 of today's most successful growth-stage companies",
+      "metrics_mentioned": [
+        "40+ companies surveyed"
+      ]
+    }
+  ],
+  "career_and_leadership": [],
+  "company_building_patterns": [
+    {
+      "pattern": "North Star Metric alignment across growth-stage companies",
+      "description": "Successful growth-stage companies use North Star Metrics to create organizational alignment and strategic focus",
+      "evidence": "based on a survey of current and past employees at over 40 of today's most successful growth-stage companies",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "North Star Metrics are not just measurement tools but are equivalent to company strategy itself"
+  ],
+  "actionable_takeaways": [
+    "Review the survey data from 40+ successful companies to benchmark potential North Star Metrics for your company",
+    "Read the full guide to get a systematic framework for choosing your North Star Metric",
+    "Evaluate whether your current North Star Metric truly reflects your company's strategy"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Choosing Your North Star Metric guide on Future (a16z)",
+      "context": "Comprehensive guide based on survey data from 40+ successful growth-stage companies, recommended by Lenny as his main resource for North Star Metric selection"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__choosing-your-north-star-metric",
+    "input_tokens": 1482,
+    "output_tokens": 866,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

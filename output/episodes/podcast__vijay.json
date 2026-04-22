@@ -1,0 +1,75 @@
+{
+  "episode_title": "An inside look at Mixpanel's product journey",
+  "episode_date": "2023-01-26",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Vijay Iyengar",
+    "role": "Head of Product at Mixpanel",
+    "expertise_areas": [
+      "product strategy",
+      "product portfolio management",
+      "analytics",
+      "engineering to product transitions"
+    ],
+    "background": "Started as engineering intern at Amazon, worked as engineer at Uber, became eng manager at Mixpanel, then transitioned to director of product and now head of product at Mixpanel. Notable for making the transition from engineering leadership directly to product leadership."
+  },
+  "core_topics": [
+    "Product portfolio management",
+    "Core product focus vs expansion",
+    "Resource allocation strategy",
+    "Engineering to product leadership transition",
+    "Analytics product strategy"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Invest Profits Not People Framework",
+      "description": "When expanding beyond core product, invest profits from the core into new ventures rather than moving people away from the core product",
+      "application": "Continue to out-invest everyone else in your core product, then use the profits generated to fund new initiatives rather than reallocating human resources",
+      "evidence": "Invest profits and not people, or venture capital, which is maybe net present value of profits or something to that effect. But don't take people away from the core to go to these other things because then you end up distracted.",
+      "source_attribution": "Vijay Iyengar / Mixpanel learnings"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Taking people away from core product to pursue new opportunities leaves you vulnerable to disruption in your main business",
+      "reasoning": "When you reallocate human resources from core to new initiatives, you reduce investment in your main competitive advantage → competitors can out-invest you in your core → you lose market leadership in your primary business",
+      "context": "Companies that are market leaders in a core product but want to expand into adjacent areas",
+      "evidence": "The issue for us at the time was that we took people away from the investment in our core product to go do those other things. We moved people, right? And so the trap there is that you leave yourself right for disruption in your core because someone else can out invests you in that core.",
+      "applicability": "Market-leading companies with profitable core products considering expansion"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Engineering managers can successfully transition to product leadership by leveraging technical depth and operational experience",
+      "context": "Vijay's career transition from eng manager directly to director of product at Mixpanel",
+      "evidence": "You don't often see people moving from an leadership role straight to director of product, so it was really interesting to hear what he took from his eng experience and brought into his approach to product leadership.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Core Product Refocus Strategy",
+      "description": "After expanding to multiple products, making the strategic decision to scale back and refocus on a single core analytics product",
+      "evidence": "made the hard decision to scale back to just a single core focused analytics product",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Don't move people from core product to new initiatives - invest profits instead of human resources in expansion efforts",
+    "Engineering managers can transition directly to senior product roles without traditional product management experience"
+  ],
+  "actionable_takeaways": [
+    "If you're a market leader in a core product, continue to out-invest competitors in that core rather than reallocating resources",
+    "When expanding into new products, fund them with profits from your core business rather than moving team members",
+    "Consider the disruption risk to your main business before pursuing adjacent opportunities"
+  ],
+  "recommended_resources": [],
+  "_meta": {
+    "custom_id": "podcast__vijay",
+    "input_tokens": 1815,
+    "output_tokens": 993,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

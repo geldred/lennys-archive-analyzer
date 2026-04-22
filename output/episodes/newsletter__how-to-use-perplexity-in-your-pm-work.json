@@ -1,0 +1,120 @@
+{
+  "episode_title": "How to use Perplexity in your PM work",
+  "episode_date": "2024-06-11",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth strategy",
+      "AI tools for PMs",
+      "product strategy"
+    ],
+    "background": "Product advisor and newsletter author who surveyed 300+ PMs and conducted 30 follow-up calls to understand how product managers use AI tools like Perplexity in their daily work"
+  },
+  "core_topics": [
+    "AI tools for product management",
+    "Perplexity use cases for PMs",
+    "Growth strategy research",
+    "Benchmark finding",
+    "Market research",
+    "Technical learning for PMs",
+    "Product management workflows"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Six-Category PM Research Framework",
+      "description": "A systematic approach to organizing PM research activities into six key areas: growth strategy, benchmarks, market research, best practices, tool evaluation, and technical understanding",
+      "application": "Use these categories to structure your AI-assisted research and ensure comprehensive coverage of PM responsibilities",
+      "evidence": "Understanding and crafting growth strategy, Finding benchmarks, Doing market research, Learning best practices, Evaluating popular tools, Understanding technical jargon",
+      "source_attribution": "Lenny Rachitsky (synthesized from survey data)"
+    },
+    {
+      "name": "AI-First PM Research Methodology",
+      "description": "Using AI chatbots as primary research tools for PM work, moving from traditional manual research to AI-assisted inquiry",
+      "application": "Start with specific, actionable prompts to gather information quickly rather than spending hours on manual research",
+      "evidence": "over 50% of PMs who responded are now using a chatbot daily. And 85% are using one weekly",
+      "source_attribution": "Survey data from Lenny's research"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI tools are becoming essential daily co-pilots for product managers, with majority adoption happening rapidly",
+      "reasoning": "Survey data shows over 50% of PMs use chatbots daily and 85% weekly, indicating this isn't just experimentation but core workflow integration",
+      "context": "The rapid adoption of AI tools in PM workflows represents a fundamental shift in how product work gets done",
+      "evidence": "over 50% of PMs who responded are now using a chatbot daily. And 85% are using one weekly 🤯",
+      "applicability": "All PM levels and company stages, as this represents a fundamental tooling shift"
+    },
+    {
+      "insight": "Perplexity excels at research-heavy PM tasks due to its ability to provide sourced, current information",
+      "reasoning": "The 27 use cases demonstrate Perplexity's strength in finding benchmarks, market research, and understanding best practices - all areas where PMs need reliable, current data",
+      "context": "PMs need quick access to benchmarks, competitor analysis, and industry best practices to make informed decisions",
+      "evidence": "Perplexity was the second most mentioned chatbot, behind ChatGPT",
+      "applicability": "Particularly valuable for PMs doing competitive research, benchmarking, and strategy work"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Benchmark research for growth metrics",
+      "details": "Using AI to quickly find industry benchmarks for key metrics like push notification open rates, retention rates, CSAT scores, and NPS scores",
+      "evidence": "What is the average open rate for push notifications on Android and iOS?",
+      "metrics_mentioned": [
+        "push notification open rates",
+        "retention rates",
+        "CSAT scores",
+        "NPS scores",
+        "DAU/MAU"
+      ]
+    },
+    {
+      "topic": "Growth strategy analysis",
+      "details": "Analyzing successful growth strategies from companies like Dropbox's referral program and understanding growth accounting principles",
+      "evidence": "Walk through the evolution of Dropbox's referral program. Why did it work?",
+      "metrics_mentioned": [
+        "conversion rate",
+        "referral program metrics",
+        "growth accounting"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Proactively experiment with new AI tools to prepare for the rapidly changing PM landscape",
+      "context": "The speed of AI tool adoption in PM work requires continuous learning and adaptation",
+      "evidence": "the best way to prepare for this fast-approaching future is to get your hands dirty. So go try one of these prompts for yourself",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Over 50% of PMs now use chatbots daily - this adoption rate is unprecedented for new PM tools",
+    "Perplexity is becoming as important as ChatGPT for PM work, particularly for research-heavy tasks"
+  ],
+  "actionable_takeaways": [
+    "Try the 27 specific Perplexity prompts provided to see immediate value in your PM work",
+    "Use Perplexity to find industry benchmarks instead of manually searching through reports",
+    "Research competitor go-to-market strategies using specific company-focused prompts",
+    "Get quick explanations of technical concepts you encounter in PM work",
+    "Compare product tools systematically using structured comparison prompts",
+    "Set aside time weekly to experiment with AI tools for PM workflows",
+    "Use the six-category framework to organize your AI-assisted research"
+  ],
+  "recommended_resources": [
+    {
+      "title": "How PMs use ChatGPT to do their work",
+      "context": "Lenny's previous post on AI tools for PMs, currently his fourth most viewed post"
+    },
+    {
+      "title": "Perplexity landing page for product managers",
+      "context": "Dedicated resource page created by Perplexity team with PM-specific use cases"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-use-perplexity-in-your-pm-work",
+    "input_tokens": 4341,
+    "output_tokens": 1514,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

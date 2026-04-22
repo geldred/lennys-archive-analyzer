@@ -1,0 +1,188 @@
+{
+  "episode_title": "The ultimate guide to AEO: How to get ChatGPT to recommend your product",
+  "episode_date": "2025-09-14",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Ethan Smith",
+    "role": "CEO of Graphite",
+    "expertise_areas": [
+      "SEO",
+      "Answer Engine Optimization (AEO)",
+      "Programmatic SEO",
+      "Growth Marketing",
+      "Search Algorithm Analysis"
+    ],
+    "background": "18-year SEO veteran who started in 2007 with programmatic SEO and commerce SEO. Expert in search algorithms and optimization strategies, now at the forefront of AEO research and implementation."
+  },
+  "core_topics": [
+    "Answer Engine Optimization (AEO) vs traditional SEO",
+    "Optimizing for ChatGPT and other LLMs",
+    "Citation optimization strategies",
+    "Reddit and YouTube optimization for AEO",
+    "AI-generated content analysis and effectiveness",
+    "Tracking and measuring AEO performance",
+    "Help center optimization for long-tail queries"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "AEO Head vs Tail Strategy",
+      "description": "The head (popular queries) requires different tactics than the tail (specific, long queries). Head needs maximum citation frequency, tail needs comprehensive question coverage.",
+      "application": "For head terms, focus on getting mentioned across multiple citations. For tail, create specific content answering unique questions that haven't been asked before.",
+      "evidence": "The head is different in that in order to win something like what's the best website builder? Even if Webflow's URL shows up number one on the citations, they're not going to win the answer because their URL showed up number one, but at Google they would win.",
+      "source_attribution": "Ethan Smith"
+    },
+    {
+      "name": "Citation Frequency Over Ranking Position",
+      "description": "In LLMs, being mentioned most frequently across citations matters more than ranking first in any single citation.",
+      "application": "Focus on getting mentioned across YouTube videos, Reddit threads, affiliate sites, and blogs rather than just optimizing for top search rankings.",
+      "evidence": "The LLM is summarizing many citations, and so you need to get mentioned as many times as possible. So usually when you ask something like, 'What's the best tool for X?' The first answer will be mentioned the most in the citations.",
+      "source_attribution": "Ethan Smith"
+    },
+    {
+      "name": "Information Gain Heuristic",
+      "description": "Content quality is measured by whether you add something new (information gain) and how typical/derivative your content is.",
+      "application": "Create content that says something others haven't said and avoid rewriting existing content. Focus on original research and unique domain expertise.",
+      "evidence": "How I would solve that would be, one concept would be information gain. So did you say something that somebody else didn't say? Two is how typical are you? Are you so typical that I think that you're a rewritten version of somebody else's content?",
+      "source_attribution": "Ethan Smith"
+    },
+    {
+      "name": "RAG vs Core Model Optimization",
+      "description": "Most AEO impact comes from Retrieval-Augmented Generation (search + summarization) rather than influencing the core training data.",
+      "application": "Focus optimization efforts on being found and cited in real-time search rather than trying to influence training data, which takes much longer to impact.",
+      "evidence": "Most of what I'm describing is about the RAG piece, not the core model piece. To influence the core model is probably extremely hard and maybe you'll see the impact a year later.",
+      "source_attribution": "Ethan Smith"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Early-stage companies can win at AEO immediately, unlike traditional SEO",
+      "reasoning": "Traditional SEO requires domain authority built over time, but AEO allows new companies to show up immediately through citations on Reddit, YouTube, or blogs.",
+      "context": "Addressing when startups should invest in search optimization",
+      "evidence": "Early-stage companies can win, they can win quickly. You can get mentioned by a citation tomorrow and start showing up immediately. You can have a Reddit thread, you can have a YouTube video.",
+      "applicability": "Early-stage companies, seed to Series A"
+    },
+    {
+      "insight": "LLM traffic converts 6X better than Google Search traffic",
+      "reasoning": "Users have built significant intent through conversational interactions and follow-up questions before clicking through.",
+      "context": "Evaluating the quality and value of AEO-driven leads",
+      "evidence": "Webflow saw a 6X conversion rate difference between LLM traffic and Google Search traffic. I think that's probably for a couple of reasons. Probably it's because you're so primed because you're having a conversation with multiple follow-ups.",
+      "applicability": "B2B SaaS, any product with measurable conversion funnels"
+    },
+    {
+      "insight": "Google Search isn't declining - the pie is getting bigger",
+      "reasoning": "New search surfaces (TikTok, Instagram, LLMs) add to total search behavior rather than replacing Google. Historical pattern repeats with each new platform.",
+      "context": "Common misconception about search market dynamics",
+      "evidence": "Google's slice of the pie stays the same. The pie gets bigger. Google published something recently, their VP of search explicitly said, 'I looked at the traffic that we're sending to publishers, and it is not down, it's up slightly.'",
+      "applicability": "All companies doing search marketing"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AEO traffic volume and impact",
+      "details": "AEO is becoming a substantial channel, representing 8% of signups for companies like Webflow",
+      "evidence": "Webflow, they get 8% of those signups from LLMs. It's now one of your top channels so it's large. It's not the largest channel, it's not the number one channel.",
+      "metrics_mentioned": [
+        "8% of signups from LLMs",
+        "6X conversion rate vs Google Search"
+      ]
+    },
+    {
+      "topic": "Long-tail query expansion in chat",
+      "details": "Chat queries average 25 words vs 6 words for Google searches, creating new optimization opportunities",
+      "evidence": "The average number of words, I think, Perplexity said this to somebody else, said that it was around 25 words, where versus Google words it's around six words. So the tail is just much, much larger.",
+      "metrics_mentioned": [
+        "25 words average for chat queries",
+        "6 words average for Google searches"
+      ]
+    },
+    {
+      "topic": "Content effectiveness analysis",
+      "details": "Only 1 out of 20 landing pages drive 85% of traffic, suggesting most content creation is wasted effort",
+      "evidence": "We did an analysis where one out of 20 landing pages drive roughly 85% of all your traffic. So 19 out of 20 landing pages drive little to no traffic.",
+      "metrics_mentioned": [
+        "1 in 20 pages drive 85% of traffic",
+        "19 out of 20 pages drive minimal traffic"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Master through intentional practice, not just intelligence or effort",
+      "context": "Life motto based on Outliers book and 10,000 hours concept",
+      "evidence": "My motto is essentially a combination of those things, which is that I'm not going to necessarily win because my brain is the largest brain or that I tried the hardest. It's because I'm going to be the most intentional about my practice.",
+      "level": "general"
+    },
+    {
+      "lesson": "Combine extreme intensity with zen craftsmanship",
+      "context": "Personal approach to work inspired by watching aggressive sports and climbing documentaries",
+      "evidence": "But this is how I approach my work, which is extreme intensity and aggressiveness, and then the zen craftsmanship, being present.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Build internal research capabilities for emerging channels",
+      "description": "Creating dedicated research teams to test hypotheses and publish findings rather than relying on industry best practices",
+      "evidence": "We have a whole research team hypothesizing and evaluating those hypotheses. So we publish, all the studies that I mentioned, we publish on our site.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Cross-functional team structure for AEO",
+      "description": "Combine SEO team for onsite optimization with community/marketing team for citation building",
+      "evidence": "It would basically be your SEO team, 'Please now do Answer Engine Optimization.' And then marketing community team, 'Please help me show up in more citations.'",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design your video calls as products",
+      "description": "Treating video call setup with intentional design choices including camera, lighting, and background elements",
+      "evidence": "I like to design things and you can design your video calls and you can make them amazing. You can have flowers in the background, over here, some sunflowers."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "AI-generated content completely fails - 100% AI content without human involvement doesn't work for SEO or AEO",
+    "There's more AI-generated content on the internet than human-generated content now",
+    "Early-stage companies should skip traditional SEO but definitely do AEO",
+    "Reddit's community moderation is what prevents LLM spam, not the LLMs themselves",
+    "AEO is the second-biggest change in SEO history, but not the biggest (Panda algorithm was larger)"
+  ],
+  "actionable_takeaways": [
+    "Start tracking your AEO performance with answer tracking tools to establish baseline",
+    "Convert your competitor's paid search keywords into questions using ChatGPT",
+    "Create authentic Reddit accounts, identify yourself and your company, and provide useful answers in relevant threads",
+    "Move help center content from subdomains to subdirectories and add extensive cross-linking",
+    "Make YouTube videos for specific B2B use cases that lack video content",
+    "Set up controlled experiments: test group gets interventions, control group unchanged, measure over time",
+    "Focus help center content on long-tail questions from sales calls and customer support",
+    "Pay tier-one affiliates to mention your product if budget allows"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Emotional Intelligence book",
+      "context": "Recommended by Ethan for understanding psychology research that informs growth strategies"
+    },
+    {
+      "title": "Robert Cialdini's Persuasion",
+      "context": "Framework for persuading people to sign up or buy, based on psychology research"
+    },
+    {
+      "title": "How to Measure Anything",
+      "context": "For measuring business metrics that aren't immediately obvious to measure"
+    },
+    {
+      "title": "Thinking, Fast and Slow",
+      "context": "Behavioral economics research applicable to growth experiments"
+    },
+    {
+      "title": "Surfer SEO's AI detector",
+      "context": "Tool used in research to identify AI-generated content with high accuracy"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__ethan-smith",
+    "input_tokens": 23045,
+    "output_tokens": 2811,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

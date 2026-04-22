@@ -1,0 +1,135 @@
+{
+  "episode_title": "The Minto Pyramid Principle and the SCR Framework",
+  "episode_date": "2021-03-30",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "strategy",
+      "communication frameworks"
+    ],
+    "background": "Former Airbnb growth PM who now writes one of the most popular product management newsletters, providing frameworks and insights to product leaders"
+  },
+  "core_topics": [
+    "Communication frameworks",
+    "Persuasive presentation structure",
+    "Business writing",
+    "Strategy documentation",
+    "Executive communication"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Minto Pyramid Principle",
+      "description": "A communication structure that starts with the recommendation/answer upfront, backs it up with supporting arguments, and supports each argument with data - forming a pyramid shape",
+      "application": "Used for crafting persuasive business arguments, presentations, and written communications by leading with conclusions rather than building up to them",
+      "evidence": "Start with the recommendation/answer/ask upfront, Back up that recommendation with a handful of supporting arguments, Back up each of those supporting arguments up with data",
+      "source_attribution": "Barbara Minto, former McKinsey consultant"
+    },
+    {
+      "name": "SCR Framework (Situation-Complication-Resolution)",
+      "description": "A narrative structure with three parts: Situation (current state of affairs), Complication (what has changed requiring action), and Resolution (proposed solution using Minto Pyramid style)",
+      "application": "Applied to emails, strategy docs, presentations to provide context before delivering recommendations",
+      "evidence": "Situation: What is the state of affairs today. Facts, data, and unambiguous background. Complication: What has changed that requires action. What is the problem? Resolution: What we need to do to resolve this complication.",
+      "source_attribution": "McKinsey consulting methodology, popularized by Barbara Minto"
+    },
+    {
+      "name": "Top-down vs Bottom-up Thinking",
+      "description": "The principle that while you think through problems from bottom-up (information → conclusions → recommendation), you should present from top-down (recommendation → supporting arguments → data)",
+      "application": "Used to structure all business communications by reversing the natural discovery process for more effective presentation",
+      "evidence": "you think from the bottom up, but you present from the top-down",
+      "source_attribution": "Barbara Minto"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Business audiences prefer conclusions upfront rather than narrative tension",
+      "reasoning": "Unlike entertainment where you build tension for a reveal, business colleagues are busy and want to get things done quickly. They aren't looking to be entertained but informed.",
+      "context": "Presenting product strategies, recommendations, or asks to managers and executives",
+      "evidence": "Your colleagues aren't looking to be entertained. They are busy. They want to get sh*t done. The solution: Start with the answer.",
+      "applicability": "All business communications, especially product strategy presentations and executive updates"
+    },
+    {
+      "insight": "Effective communication structures should minimize time spent on context and maximize time on solutions",
+      "reasoning": "Business audiences need just enough context to understand the problem but want to focus primarily on actionable solutions and their supporting rationale.",
+      "context": "Crafting product strategy documents and presentations",
+      "evidence": "Unlike a story, in a business context you'll want to spend a limited amount of time on the S and C, so that you can get to the Resolution as quickly as possible",
+      "applicability": "Product strategy documents, executive presentations, team communications"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Master structured communication frameworks to become more persuasive and efficient",
+      "context": "Learning from Barbara Minto's experience as the first female management consultant at McKinsey and her observation that people were awful at crafting persuasive arguments",
+      "evidence": "she noticed that people were awful at crafting persuasive arguments. They didn't know how to structure their arguments, and they spent too much time upfront building up their case with data and facts. By the time they got to their final recommendation, the audience had already tuned out",
+      "level": "general"
+    },
+    {
+      "lesson": "Use proven templates and frameworks rather than starting from scratch",
+      "context": "Providing ready-to-use templates for common business communication needs",
+      "evidence": "Leverage this 1-Pager template and Company strategy template (which build on the SCR format) vs. starting with a blank page",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Structured Strategy Documentation",
+      "description": "Using SCR framework in strategy templates where Mission/Vision represent Situation, the gap to achieving vision is the implied Complication, and Strategy/Strategic Pillars are the Resolution",
+      "evidence": "you can think of your Mission and Vision as your Situation, the Complication is implied in that you haven't yet achieved your Vision, and your Strategy and Strategic Pillars are your Resolution",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Lead with the answer in business communications",
+      "description": "Structure arguments by stating conclusions first, then providing supporting evidence, rather than building up to conclusions",
+      "evidence": "What Barbara realized is that unlike a movie, where you want to build tension and wait until the very end for the big reveal… in a business context you should do exactly the opposite: give away the punchline."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Present conclusions first rather than building up to them (opposite of natural storytelling)",
+    "The way you think through a problem (bottom-up) should be the reverse of how you present it (top-down)"
+  ],
+  "actionable_takeaways": [
+    "When crafting any business proposal, start with: Situation (current state), Complication (what changed), Resolution (recommendation with Minto Pyramid structure)",
+    "In presentations, encourage speakers to share context first, then the problem, then get right to recommendations",
+    "Use the provided 1-Pager and strategy templates instead of starting with blank documents",
+    "Structure emails with recommendations upfront followed by supporting arguments",
+    "Spend minimal time on situation and complication to maximize focus on resolution"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Barbara Minto video explanation",
+      "context": "Original creator explaining the Pyramid Principle concept - first 5 minutes recommended"
+    },
+    {
+      "title": "Thank you, Barbara Minto (Harrison Metal video)",
+      "context": "Excellent video explanation of the concept"
+    },
+    {
+      "title": "Executive Communication (Harrison Metal)",
+      "context": "Video on executive communication techniques"
+    },
+    {
+      "title": "Product 1-Pager template",
+      "context": "Lenny's favorite template that follows SCR format"
+    },
+    {
+      "title": "Company strategy template",
+      "context": "Lenny's favorite strategy template built on SCR framework"
+    },
+    {
+      "title": "How to Tell a Business Story Using the McKinsey SCR Framework",
+      "context": "Additional reading on the SCR framework"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__the-minto-pyramid-principle-and-the-scr-framework",
+    "input_tokens": 6499,
+    "output_tokens": 1850,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

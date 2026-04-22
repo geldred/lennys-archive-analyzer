@@ -1,0 +1,144 @@
+{
+  "episode_title": "Becoming a senior Product Manager",
+  "episode_date": "2021-02-09",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Jackie Bavaro",
+    "role": "Author of 'Cracking the PM Interview' and 'Cracking the PM Career'",
+    "expertise_areas": [
+      "Product management career development",
+      "PM interview preparation",
+      "Product strategy"
+    ],
+    "background": "Co-author of the definitive PM career guides, has researched product management career paths extensively over the past couple of years for her books"
+  },
+  "core_topics": [
+    "PM career progression milestones",
+    "Senior PM differentiation factors",
+    "Strategic thinking development",
+    "Autonomy and trust building",
+    "Nuanced decision making",
+    "Product management frameworks",
+    "Career advancement tactics"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three PM Career Milestones Framework",
+      "description": "A structured progression path: (1) becoming a senior IC PM, (2) becoming a manager of PMs (Group PM/Product Lead), (3) becoming a manager of PM managers (Director)",
+      "application": "Use to understand career trajectory and focus efforts on the longest milestone (senior IC PM takes ~3 years vs 1-2 years for each subsequent level)",
+      "evidence": "The PM career is unnecessarily shrouded in mystery... you go through three milestones: 1. You become a 'senior' IC PM, 2. You become a manager of PMs, usually called a Group PM, or Product Lead, 3. You become a manager of PM managers, usually called a Director",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Senior PM Three Pillars Framework",
+      "description": "Three core differentiators that separate senior PMs from regular PMs: Strategy, Autonomy, and Nuance",
+      "application": "Focus development efforts on these three areas rather than just improving at regular PM tasks",
+      "evidence": "The three most important differentiators of senior PMs are: 1. Strategy, 2. Autonomy, 3. Nuance",
+      "source_attribution": "Jackie Bavaro"
+    },
+    {
+      "name": "Three-Part Strategy Framework",
+      "description": "Strategy consists of (1) vision, (2) strategic framework, and (3) roadmap - you can start with whichever calls to you",
+      "application": "Use to structure strategic thinking and planning work, can begin with any component",
+      "evidence": "There are three parts to a strategy: (1) vision, (2) strategic framework, and (3) roadmap. You can get started with whichever one calls to you",
+      "source_attribution": "Jackie Bavaro"
+    },
+    {
+      "name": "Manager Communication Template",
+      "description": "A three-part template for sharing work with your manager: (1) describe the challenge, (2) explain how you handled it, (3) ask for thoughts",
+      "application": "Use this format to demonstrate autonomy while remaining open to feedback and building trust",
+      "evidence": "1. Hi manager, let me tell you about a challenge I ran into ______ 2. Here's how I'm thinking of handling it (or did handle it) ______ 3. Any thoughts?",
+      "source_attribution": "Jackie Bavaro"
+    },
+    {
+      "name": "It Depends Decision Framework",
+      "description": "Structure for nuanced decision-making: 'If X, then A is the best choice. If Y, then B is the best choice. I think this situation is X, so A.'",
+      "application": "Use to practice and communicate complex tradeoff decisions, showing the reasoning behind choices",
+      "evidence": "Write out, 'It depends. If X, then A is the best choice. If Y, then B is the best choice. I think this situation is X, so A.'",
+      "source_attribution": "Jackie Bavaro"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Senior PMs prioritize work based on long-term vision rather than incremental value",
+      "reasoning": "While newer PMs focus on immediate product improvements, senior PMs understand that strategic alignment with long-term goals creates bigger impact than optimizing current features",
+      "context": "Distinguishing between feature prioritization approaches at different PM levels",
+      "evidence": "Newer PMs tend to prioritize work based on how much incremental value it adds to the product, while senior PMs prioritize work based on how much it moves the product towards the long term vision",
+      "applicability": "All product teams, particularly relevant when choosing between customer-requested features and strategic initiatives"
+    },
+    {
+      "insight": "The biggest differences between regular and senior PMs happen behind the scenes",
+      "reasoning": "Senior PMs do the same customer interviews and product launches, but they also do the strategic groundwork that teammates don't see - market analysis, executive buy-in, team formation",
+      "context": "Understanding why promotions to senior PM level may seem mysterious to observers",
+      "evidence": "senior PMs don't actually need to be much better than a regular PM at the kind of work a regular PM does. The biggest differences are behind the scenes",
+      "applicability": "Individual contributors seeking to understand promotion criteria and career advancement"
+    },
+    {
+      "insight": "Strategic insights often emerge from day-to-day work rather than dedicated strategy time",
+      "reasoning": "Senior PMs develop pattern recognition that allows them to spot market opportunities during regular customer and partner interactions",
+      "context": "How to develop strategic thinking without formal strategy roles",
+      "evidence": "A senior PM discovers the market opportunity for more accessible alarm clocks while speaking to customers and partners during their day-to-day work",
+      "applicability": "PMs at all levels who want to develop strategic thinking skills"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Autonomy requires both capability and earned trust through proactive communication",
+      "context": "Building trust with managers while working independently",
+      "evidence": "Autonomy isn't just about being capable, it's also about earning the trust to be allowed to work independently. That takes proactive communication and building a track record of successful launches",
+      "level": "IC"
+    },
+    {
+      "lesson": "High autonomy can paradoxically make it harder to earn trust because managers don't see your good decisions",
+      "context": "The challenge of demonstrating value when working independently",
+      "evidence": "Ironically, if you have a high level of autonomy it can be harder to earn trust. When you're working independently, your manager won't see all of the great decisions you make and the tough challenges you overcome",
+      "level": "IC"
+    },
+    {
+      "lesson": "Take stakeholder concerns seriously to uncover hidden complexity",
+      "context": "Developing nuanced thinking and cross-functional collaboration",
+      "evidence": "the best guides are your teammates and stakeholders. Take their concerns seriously and look for the hidden complexity. What are the circumstances in which they'd be right?",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [
+    {
+      "principle": "Model product visions after infomercials to emphasize pain points",
+      "description": "Start with extensive explanation of current pain points before presenting the solution to make the vision feel believable and compelling",
+      "evidence": "I like to model my product vision after an infomercial, spending a while to explain just how painful things are today. Make sure to include a few strategic insights or bets so that the vision feels believable"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "You don't need a promotion to start creating strategies - begin doing strategic work before being promoted",
+    "Senior PMs aren't necessarily much better at regular PM tasks - the differences are in behind-the-scenes work",
+    "High autonomy can make it harder to earn trust because managers see less of your work",
+    "The longest milestone in PM career progression is becoming a senior IC PM, not later management roles"
+  ],
+  "actionable_takeaways": [
+    "Block off half a day on your calendar specifically for strategic work",
+    "Use the three-part manager communication template in your next 1:1",
+    "Create a strategy proposal for what your team should work on next",
+    "Practice 'it depends' thinking by finding nuances in your decisions",
+    "Start with one component of strategy (vision, framework, or roadmap) that appeals to you most",
+    "Look for strategic insights during your regular customer and partner conversations",
+    "When stakeholders raise concerns, ask questions until you understand the broader implications"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Cracking the PM Career",
+      "context": "Jackie Bavaro's new book that goes into more detail on the senior PM role and strategic thinking"
+    },
+    {
+      "title": "Cracking the PM Interview",
+      "context": "Jackie Bavaro's earlier book on PM interview preparation"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__becoming-a-senior-product-manager",
+    "input_tokens": 6375,
+    "output_tokens": 2217,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

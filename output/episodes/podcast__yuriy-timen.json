@@ -1,0 +1,214 @@
+{
+  "episode_title": "How to grow a subscription business | Yuriy Timen (Grammarly, Canva, Airtable)",
+  "episode_date": "2022-09-01",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Yuriy Timen",
+    "role": "Growth advisor and former Head of Growth at Grammarly",
+    "expertise_areas": [
+      "consumer growth",
+      "subscription business models",
+      "paid acquisition",
+      "SEO strategy",
+      "onboarding optimization"
+    ],
+    "background": "Spent 8.5 years at Grammarly leading growth and marketing, helping turn it into a household name. Now advises 15+ companies including Canva, Airtable, Hims, Otter.ai, Flow Health on growth strategy"
+  },
+  "core_topics": [
+    "Consumer subscription growth archetypes",
+    "Paid acquisition in the post-iOS 14 era",
+    "SEO strategy for early-stage companies",
+    "Onboarding optimization",
+    "Attribution and incrementality testing",
+    "Growth channel prioritization and focus",
+    "Market shifts affecting growth strategies"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three Growth Archetype Framework",
+      "description": "Subscription companies fall into three main growth buckets: high-LTV companies that can leverage paid acquisition, companies with network effects that can use viral/referral loops, and companies with long-tail SEO opportunities",
+      "application": "Assess which archetype your company fits to determine primary growth strategy focus",
+      "evidence": "If you have really healthy LTVs, and that usually means that you're attracting a proconsumer buyer... then there is a big opportunity to play paid and lean into paid growth loops",
+      "source_attribution": "Yuriy Timen"
+    },
+    {
+      "name": "80/20 Growth Engine Rule",
+      "description": "Most successful companies have one primary growth channel driving 80% of growth, with other channels providing supplementary support",
+      "application": "Focus on optimizing your primary growth engine before diversifying, but plan for diversification at scale to reduce risk",
+      "evidence": "From the outside looking in, you oftentimes assume that it's a highly diversified growth engine. I have to say it's often not the case. Definitely the 80/20 applies",
+      "source_attribution": "Yuriy Timen"
+    },
+    {
+      "name": "SEO Opportunity Assessment Framework",
+      "description": "Three pillars to evaluate SEO potential: unique editorial angle, unique programmatic angle, and unique data angle. If you can check 2 of 3 boxes, SEO may work",
+      "application": "Audit your company against these three criteria before investing in SEO strategy",
+      "evidence": "Do you have a unique angle when you take a look at the SEO landscape today... Another thing is, do you have a unique programmatic angle... do you have a unique data angle?",
+      "source_attribution": "Yuriy Timen"
+    },
+    {
+      "name": "Channel Testing Guard Rails",
+      "description": "Establish objective criteria before testing channels to know when to continue vs. abandon, preventing premature conclusions about channel effectiveness",
+      "application": "Set minimum impression thresholds, conversion benchmarks, and testing timeframes before starting channel experiments",
+      "evidence": "The only thing that's worse than a channel or a tactic that you tried not working. The only thing that's worse now is when you didn't give it the appropriate shot",
+      "source_attribution": "Yuriy Timen"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Network effects must be inherent to the product from inception - they're nearly impossible to manufacture later",
+      "reasoning": "Companies either have natural multiplayer dynamics or they don't. Attempting to engineer network effects into a fundamentally single-player product is an uphill battle with low success rates",
+      "context": "Evaluating whether to invest in viral/referral growth strategies",
+      "evidence": "It's very hard to manufacture product network effects if they aren't there from the get go... contrast that with a company like Grammarly. It just wasn't there. It's not an inherently multiplayer task",
+      "applicability": "All product types, but especially important for consumer and prosumer tools"
+    },
+    {
+      "insight": "Prosumer products require particularly strong onboarding due to complexity vs. accessibility tension",
+      "reasoning": "These products democratize professional capabilities but must remain simple enough for non-professionals while robust enough to compete with professional tools",
+      "context": "Products like Canva, Airtable, Whimsical that serve prosumer markets",
+      "evidence": "It's like, how do you make it simple enough where a nonprofessional can use it, but robust enough where they go and say, 'Oh yeah, this is as good as if I would've hired a professional'",
+      "applicability": "Prosumer SaaS products that democratize professional workflows"
+    },
+    {
+      "insight": "Customer research always pays off and can galvanize early-stage teams",
+      "reasoning": "Understanding customers provides clarity and focus that creates momentum and alignment across the entire organization, especially at early stages",
+      "context": "Investment prioritization for seed through Series B companies",
+      "evidence": "The amount of clarity at momentum that it can create inside of a seed Series A up to Series B company when you first do some proper research push... is remarkable",
+      "applicability": "Seed through Series B companies, particularly those lacking clear customer understanding"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Prosumer subscription conversion benchmarks",
+      "details": "Healthy conversion rates for premium prosumer SaaS: 20-35% website visit to free signup, 5-7%+ free to paid conversion required for sustainability",
+      "evidence": "I can confidently say a healthy website visit to a free user... conversion rate. It's probably in that 20 to 35% range... I think anything under 5% is not going to work long term",
+      "metrics_mentioned": [
+        "20-35% visit to signup",
+        "5-7% free to paid",
+        "hundreds of dollars LTV"
+      ]
+    },
+    {
+      "topic": "Onboarding optimization impact",
+      "details": "Early-stage companies can see 2-4X improvement in activation rates, while later-stage companies typically achieve 20-30% lifts",
+      "evidence": "Earlier stage companies... you can two to four X activation rates easily through onboarding. I think later stage companies... you can still probably get to 20 to 30% lift",
+      "metrics_mentioned": [
+        "2-4X activation improvement",
+        "20-30% lift"
+      ]
+    },
+    {
+      "topic": "Payback period expectations shift",
+      "details": "Market conditions changed acceptable payback periods from 12 months to 6 months or less for consumer subscription companies",
+      "evidence": "Before for a consumer subscription company, 12 month payback was decent. Now it's like, you better pay back your paid media in six months or less",
+      "metrics_mentioned": [
+        "12 months previous standard",
+        "6 months current expectation"
+      ]
+    },
+    {
+      "topic": "Attribution and incrementality testing tools",
+      "details": "Media Mix Modeling making comeback through companies like Recast, while incrementality testing available through Measured and Incremental",
+      "evidence": "Media Mix Modeling is now making a comeback... the company that's leading the charge... is a company called the Recast",
+      "metrics_mentioned": [
+        "$100k+ monthly spend threshold for MMM"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus with guard rails beats premature diversification for early-stage growth",
+      "context": "Leading growth teams and making channel investment decisions",
+      "evidence": "I actually have to talk them out, focusing on diversification too early... Put all of your energy... don't get distracted with diversification",
+      "level": "manager"
+    },
+    {
+      "lesson": "Essentialism and saying no is critical for aggressive growth goals",
+      "context": "Growing into leadership role at Grammarly with aggressive targets",
+      "evidence": "It's a book about cutting out the noise and finding a singular focus and doing that really well. It was a game changer for me at Grammarly",
+      "level": "director"
+    },
+    {
+      "lesson": "The brightest practitioners often lack personal brands due to focus on craft",
+      "context": "Reflecting on transition from operator to advisor",
+      "evidence": "Some of the brightest minds, honestly, in any craft are people that you never hear because it takes a certain personality, energy, and probably a lot of other circumstances to invest in your personal brand",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Market conditions forcing strategic timeline acceleration",
+      "description": "Economic uncertainty is pushing later-stage growth strategies (like SEO) down to earlier-stage companies as paid acquisition becomes less viable",
+      "evidence": "A lot of the strategies that I think we're reserved for Series B are trickling down to Series A companies because they have to diversify",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Over-reliance risk management",
+      "description": "Companies must balance maximizing their primary growth engine while planning diversification to reduce single-channel dependency risk",
+      "evidence": "There is a scramble internally to minimize reliance on that one thing. And on the discover slash on the walk, the next step function",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Attribution investment timing mismatch",
+      "description": "Companies consistently mis-time attribution investments - either under-investing when they need it or over-investing when premature",
+      "evidence": "Rarely do companies get it right. They usually fall into one of two buckets where they underinvest in attribution... Or companies that read horror stories... try to invest in attribution too much",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Democratization without overwhelming complexity",
+      "description": "Prosumer products must hide complexity while maintaining professional-grade capability through progressive disclosure and guided onboarding",
+      "evidence": "That's where onboarding is really, really important because there's such a huge difference between landing someone on that initial editor page... versus getting as much information... and customizing that landing experience"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "TikTok works for much older, higher-income demographics than people assume - even 40+ married households making $200K+",
+    "Paid acquisition may be more attractive now due to reduced competition, despite attribution challenges",
+    "Most admired companies rely heavily on one growth channel (80/20 rule) rather than having diversified engines",
+    "SEO is becoming more attractive for early-stage companies due to market conditions, not just growth maturity",
+    "The brightest growth practitioners often have no personal brand because they're focused on craft over content"
+  ],
+  "actionable_takeaways": [
+    "Assess your company against the three growth archetypes (high LTV/paid, network effects/viral, SEO opportunity) to determine primary focus",
+    "Set objective testing criteria before trying new channels to avoid premature abandonment",
+    "If conversion rates are below 5% free-to-paid for prosumer products, fix the funnel before investing in paid acquisition",
+    "Get an SEO audit for $5-10K to quickly assess opportunity before committing resources",
+    "Invest in customer research early - it creates clarity and momentum that galvanizes teams",
+    "Focus on optimizing your primary growth engine before diversifying, but plan for diversification at scale",
+    "Test TikTok even if you think your demographic isn't there - it's less saturated and broader than expected",
+    "Consider incrementality testing tools like Measured or Incremental if spending significant amounts on paid",
+    "Time-box SEO experiments to 3 months to determine viability"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Essentialism by Greg McKeown",
+      "context": "Recommended by Yuriy as a game-changer for focus and saying no to achieve aggressive growth goals"
+    },
+    {
+      "title": "Recast (Media Mix Modeling platform)",
+      "context": "Leading tool for bringing traditional MMM methodology to digital advertising attribution"
+    },
+    {
+      "title": "Measured and Incremental (attribution platforms)",
+      "context": "Tools for incrementality testing to determine true causality of paid media spend"
+    },
+    {
+      "title": "Graphite SEO agency",
+      "context": "High-end SEO consultancy led by Ethan Smith, described as 'math scientist' approach to SEO"
+    },
+    {
+      "title": "A Man's Search for Meaning by Viktor Frankl",
+      "context": "Recommended for perspective on perseverance and controlling reaction to circumstances"
+    },
+    {
+      "title": "The Splendid and the Vile by Erik Larson",
+      "context": "Provides historical context for understanding current conflicts and leadership under pressure"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__yuriy-timen",
+    "input_tokens": 17328,
+    "output_tokens": 3223,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

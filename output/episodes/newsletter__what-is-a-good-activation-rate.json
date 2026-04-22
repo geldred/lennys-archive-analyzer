@@ -1,0 +1,178 @@
+{
+  "episode_title": "What is a good activation rate",
+  "episode_date": "2022-10-25",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product strategy",
+      "growth",
+      "activation metrics",
+      "user onboarding"
+    ],
+    "background": "Former Airbnb growth PM turned product advisor and newsletter author. Collaborates with Yuriy Timen (growth advisor) to conduct industry research and surveys on activation rates."
+  },
+  "core_topics": [
+    "Activation rate benchmarks",
+    "Activation milestone definition",
+    "Onboarding optimization tactics",
+    "Product metrics and measurement",
+    "User retention correlation",
+    "Growth experimentation",
+    "Product type segmentation"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Activation Rate Formula",
+      "description": "A simple calculation to measure the percentage of new users who reach their activation milestone",
+      "application": "activation rate = [users who hit your activation milestone] / [users who completed your signup flow]",
+      "evidence": "activation rate = [users who hit your activation milestone] / [users who completed your signup flow]",
+      "source_attribution": "Standard growth metric definition"
+    },
+    {
+      "name": "Good Activation Metric Criteria",
+      "description": "Framework for evaluating whether an activation metric is well-defined with two key requirements",
+      "application": "Activation metrics should be both highly predictive (2x better retention) and highly actionable (growth teams can directly impact)",
+      "evidence": "A good activation metric should be two things: 1. Highly predictive: It should be predictive of long-term value delivery to the user, which often manifests itself in long-term retention, monetization, or both. Users who hit your activation milestone should retain at a rate at least 2x better than those who do not complete the activation step. 2. Highly actionable: The metric needs to be something growth teams can directly impact.",
+      "source_attribution": "Lenny Rachitsky synthesis"
+    },
+    {
+      "name": "Five Common Activation Mistakes",
+      "description": "Framework for avoiding common pitfalls when setting activation milestones",
+      "application": "Avoid setting activation too early (signup completion), too late (multiple purchases), not predictive enough, not actionable, or too complicated",
+      "evidence": "1. Too early: Often companies define activation as simply completing the sign-up flow, which alone is unlikely to show a user the value of your product, and thus is unlikely to be predictive of long-term retention. 2. Too late: Marketplaces and e-commerce startups often mistakenly consider 'activated' to be when users make multiple purchases.",
+      "source_attribution": "Lenny Rachitsky synthesis from survey data"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Increasing activation rate is one of the highest-leverage growth levers and often the single best way to increase retention",
+      "reasoning": "Activation represents the moment users first experience product value, creating the foundation for habit formation and long-term engagement",
+      "context": "Most products struggle with new user retention and need to focus growth efforts effectively",
+      "evidence": "Increasing activation rate is one of the highest-leverage growth levers across most products, and it's often the single best way to increase your retention.",
+      "applicability": "All product types, especially those with onboarding flows"
+    },
+    {
+      "insight": "Activation milestones vary dramatically by product type, with variance driven by milestone definition and effort required",
+      "reasoning": "Different product types have inherently different user journeys and value delivery mechanisms",
+      "context": "Companies need benchmarks specific to their product category",
+      "evidence": "For example, marketplaces and e-commerce companies have the lowest activation rates because they generally define their activation milestone as the first transaction (i.e. spending money). B2C freemium products have the highest activation rate because their typical activation milestone is low-friction (e.g. starting a meditation session, logging a meal, listening to a music track).",
+      "applicability": "All companies setting activation metrics need to consider their specific product type"
+    },
+    {
+      "insight": "Activation should be a leading indicator of habit formation, not proof of the habit itself",
+      "reasoning": "The purpose is to predict and influence long-term behavior, not to measure it after it's already established",
+      "context": "Companies often set activation milestones too late in the user journey",
+      "evidence": "Your activation milestone should be a leading indicator of having built a habit, not having proven the habit.",
+      "applicability": "Particularly relevant for marketplaces and e-commerce companies that tend to set milestones too late"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Activation Rate Benchmarks by Product Type",
+      "details": "Survey of 500+ companies showing activation rates vary by product type, with overall average of 34% and median of 25%",
+      "evidence": "Based on our survey results, broadly, the average activation rate is 34%, and the median activation rate is 25%. For just SaaS products (removing marketplaces, e-commerce, and DTC), the average activation rate is 36%, and the median is 30%.",
+      "metrics_mentioned": [
+        "34% average activation rate overall",
+        "25% median activation rate overall",
+        "36% average for SaaS",
+        "30% median for SaaS"
+      ]
+    },
+    {
+      "topic": "Time-bound Activation Metrics",
+      "details": "Only 6% of companies use time-bound activation definitions, with median of 10 days and mode of 7 days",
+      "evidence": "Based on our results, about 6% of respondents had time-bound activation, with a median of 10 days and a mode of 7 days. We believe, however, that this is far undercounting the reality, as we didn't specifically ask about it.",
+      "metrics_mentioned": [
+        "6% use time-bound activation",
+        "10 days median timeframe",
+        "7 days mode timeframe"
+      ]
+    },
+    {
+      "topic": "Predictive Power Threshold",
+      "details": "Activation metrics should predict retention at least 2x better than non-activated users",
+      "evidence": "Users who hit your activation milestone should retain at a rate at least 2x better than those who do not complete the activation step.",
+      "metrics_mentioned": [
+        "2x retention improvement threshold"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Start with hypothesis-driven activation metrics and prove causality through experimentation",
+      "context": "Teams often get paralyzed trying to find the perfect activation metric before starting",
+      "evidence": "Initially, your selected activation event will be hypothesis-driven and hence only correlative to longer-term retention and/or monetization. That's OK. Take your best shot. It is only through structured experimentation that you will be able to tell if there is a causal relationship between your activation metric and longer-term value extraction.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Don't overthink activation metric selection - bias toward action",
+      "context": "Teams can spend too much time analyzing the perfect metric instead of starting experimentation",
+      "evidence": "Our advice is to not overthink it—pick a milestone that's relatively early in a new user's lifecycle that strongly correlates with long-term retention. Then just go. Facebook's classic activation milestone is a great example of this bias toward action",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "High-touch onboarding for early stage companies",
+      "description": "Early stage companies use personal, one-on-one onboarding approaches that don't scale but provide valuable insights",
+      "evidence": "Doing things that don't scale. One-on-one Zoom onboarding with clients",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Progressive disclosure in onboarding",
+      "description": "Breaking down complex products into simple, guided steps to reduce cognitive load",
+      "evidence": "Breaking down the learning curve to 3-4 actionable steps and guiding them through it in the product",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Reduce onboarding friction through smart defaults and pre-population",
+      "description": "Use data to make intelligent assumptions and reduce user effort during initial experience",
+      "evidence": "Making smart recommendations/defaults, Pre-populating user journeys with relevant content based on job title"
+    },
+    {
+      "principle": "Remove distracting elements during critical user flows",
+      "description": "Eliminate competing calls-to-action that could derail users from reaching activation",
+      "evidence": "Removing distracting CTAs between sign-up event and activation event"
+    },
+    {
+      "principle": "Progressive onboarding with templates and examples",
+      "description": "Provide starting points and examples to help users get to value faster",
+      "evidence": "Templates and pushing users to start a design with the right template, Metric spiked after introducing templates to choose from in the onboarding flow"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Only 6% of companies use time-bound activation definitions, suggesting most companies may be missing important temporal aspects of user behavior",
+    "Marketplace and e-commerce companies consistently have the lowest activation rates, often because they define activation as making a purchase rather than earlier value indicators",
+    "The most common activation improvement tactic is simplifying onboarding UI/UX, not adding features or incentives"
+  ],
+  "actionable_takeaways": [
+    "Calculate your current activation rate using the formula: activated users / completed signups",
+    "Audit your activation milestone against the two criteria: highly predictive (2x retention) and highly actionable",
+    "If your activation rate is below the benchmark for your product type, focus on the top 8 improvement tactics starting with onboarding simplification",
+    "Run experiments to prove causality between your activation metric and long-term retention, don't just rely on correlation",
+    "Consider adding time bounds to your activation definition (7-10 days is most common)",
+    "Review your onboarding flow to remove distracting CTAs and unnecessary steps",
+    "Add templates or smart defaults to reduce friction in reaching your activation milestone",
+    "Set up email sequences and follow-up communications to guide users toward activation"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Reforge: Retention and Engagement",
+      "context": "Recommended for further study on activation and retention metrics"
+    },
+    {
+      "title": "Activation: The Product Metric Everyone Thinks They Need but Can't Seem to Define by Open View Partners",
+      "context": "Additional reading on defining activation metrics properly"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__what-is-a-good-activation-rate",
+    "input_tokens": 6473,
+    "output_tokens": 2674,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

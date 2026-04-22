@@ -1,0 +1,194 @@
+{
+  "episode_title": "Why AI evals are the hottest new skill for product builders | Hamel Husain & Shreya Shankar (creators of the #1 eval course)",
+  "episode_date": "2025-01-09",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Hamel Husain & Shreya Shankar",
+    "role": "Creators of the #1 eval course on Maven, AI evaluation experts",
+    "expertise_areas": [
+      "AI evaluations",
+      "machine learning",
+      "data science",
+      "product development",
+      "error analysis"
+    ],
+    "background": "Hamel and Shreya teach the definitive online course on evals, having taught over 2,000 PMs and engineers across 500 companies including OpenAI and Anthropic teams. They've shifted evals from an obscure subject to a necessary skill for AI product builders."
+  },
+  "core_topics": [
+    "AI evaluations (evals) fundamentals",
+    "Error analysis and open coding methodology",
+    "LLM-as-judge evaluation techniques",
+    "Systematic measurement of AI application quality",
+    "Data-driven product improvement for AI systems",
+    "Debate around evals vs vibes in AI development",
+    "Building automated evaluators for production AI systems"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Error Analysis Framework for AI Products",
+      "description": "A systematic approach starting with manual trace review, open coding of errors, axial coding for categorization, and building automated evaluators",
+      "application": "Begin by sampling 100+ traces, manually noting errors, categorizing with AI assistance, counting failures, then building targeted evals for the most impactful issues",
+      "evidence": "You sample your data and just take a look, and it's surprising how much you learn when you do this. Everyone that does this immediately gets addicted to it",
+      "source_attribution": "Hamel Husain & Shreya Shankar, adapted from traditional machine learning error analysis"
+    },
+    {
+      "name": "Open Coding to Axial Coding Process",
+      "description": "Start with free-form notes about what's wrong (open codes), then use LLMs to categorize these into actionable failure modes (axial codes)",
+      "application": "Write quick notes about the first error you see in each trace, then use LLM prompts to synthesize these into 4-7 main categories of problems to prioritize",
+      "evidence": "You don't want to try to figure out if something is wrong. In this case, it's kind of not doing the right thing, but you just write a quick note",
+      "source_attribution": "Grounded in social science methodology, adapted for AI applications"
+    },
+    {
+      "name": "Binary LLM-as-Judge Evaluation",
+      "description": "Create specific prompts that judge one failure mode with pass/fail output rather than multi-point scales",
+      "application": "Write detailed prompts describing when handoffs should occur, tool usage should happen, etc. Always validate judge alignment with human expectations before deployment",
+      "evidence": "You want to make it binary because we want to simplify things. You need to make a decision. Is this good enough or not? Yes or no?",
+      "source_attribution": "Hamel Husain & Shreya Shankar"
+    },
+    {
+      "name": "Benevolent Dictator for Error Analysis",
+      "description": "Appoint one domain expert to do the initial error coding rather than using committees, to maintain speed and consistency",
+      "application": "Choose the person with the most domain expertise (often the PM) to lead the open coding process, avoiding committee decision-making that slows progress",
+      "evidence": "You can appoint one person whose taste that you trust. It should be the person with domain expertise. Oftentimes, it is the product manager.",
+      "source_attribution": "Hamel Husain"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Evals are the highest ROI activity for AI product development",
+      "reasoning": "Unlike traditional software where behavior is predictable, AI systems are stochastic and require systematic measurement. Without evals, teams rely on unreliable 'vibe checks' that don't scale.",
+      "context": "Building and improving AI products where user experience is primarily conversational or generative",
+      "evidence": "To build great AI products, you need to be really good at building evals. It's the highest ROI activity you can engage in.",
+      "applicability": "All AI products, especially those with conversational interfaces or complex user interactions"
+    },
+    {
+      "insight": "Error analysis must precede eval creation to avoid building the wrong tests",
+      "reasoning": "Teams often jump straight to writing tests without understanding their actual failure modes, leading to evals that don't address real problems users face.",
+      "context": "Teams wanting to implement systematic testing for their AI applications",
+      "evidence": "There's a common trap that a lot of people fall into because they jump straight to the test like, 'Let me write some tests,' and usually that's not what you want to do.",
+      "applicability": "Any team building their first eval system or struggling with ineffective existing evals"
+    },
+    {
+      "insight": "AI product requirements evolve through data analysis, not just upfront planning",
+      "reasoning": "Unlike traditional products, AI systems reveal unexpected failure modes and user needs that can't be anticipated. PRDs must be living documents informed by production data.",
+      "context": "Product managers transitioning from traditional software to AI product development",
+      "evidence": "You're never going to know what the failure modes are going to be upfront, and you're always going to uncover new vibes that you think that your product should have.",
+      "applicability": "AI products where user interactions are open-ended and unpredictable"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Production monitoring with automated evals",
+      "details": "Sample 1000 traces daily, run LLM judges on real production data to measure specific failure rates rather than just unit testing",
+      "evidence": "I can sample 1000 traces every day, run my LLM judge, real production traces, and see what the failure rate is there.",
+      "metrics_mentioned": [
+        "1000 traces daily",
+        "failure rates",
+        "pass/fail binary scores"
+      ]
+    },
+    {
+      "topic": "Theoretical saturation for data analysis",
+      "details": "Continue reviewing traces until you stop discovering new types of failure modes, typically requires 100+ samples initially but varies by application complexity",
+      "evidence": "Keep looking at traces until you feel like you're not learning anything new... We say 100 just because we know that as soon as you start doing this, once you do 20 of these, you will automatically find it so useful",
+      "metrics_mentioned": [
+        "100 traces minimum",
+        "20 traces for initial value",
+        "4-7 final failure categories"
+      ]
+    },
+    {
+      "topic": "Time investment for eval implementation",
+      "details": "Initial setup takes 3-4 days of intensive work, then 30 minutes weekly for ongoing monitoring and improvements",
+      "evidence": "Usually, I'll spend three to four days really working with whoever to do initial rounds of error analysis... I would say maybe 30 minutes a week after that.",
+      "metrics_mentioned": [
+        "3-4 days initial setup",
+        "30 minutes weekly maintenance"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Product managers must be directly involved in AI eval processes",
+      "context": "Unlike traditional software where developers can write most tests, AI evals require domain expertise and product judgment",
+      "evidence": "Product people have to be in the room and they have to be involved in sort of doing this. Usually a developer is not suited to do this, especially if it's not a coding application.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Build custom tooling to reduce friction in data analysis",
+      "context": "Teams that make error analysis easy and fast get better results than those relying on generic tools",
+      "evidence": "Remove all the friction because, again, it's the most powerful activity that you can engage in. It's the highest ROI activity you can engage in.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Don't let perfect be the enemy of good in eval development",
+      "context": "Teams often get paralyzed trying to create perfect evals rather than starting with good enough systems that drive improvement",
+      "evidence": "The goal is not to do evals perfectly, it's to actionably improve your product.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Data-driven AI product development cycle",
+      "description": "Establish regular cycles of error analysis feeding into product improvements, with automated monitoring to catch regressions",
+      "evidence": "People do this once a week, and you can do all of this in 30 minutes, and suddenly your product is so much better than if you were never aware of any of these problems.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Domain expertise as competitive moat",
+      "description": "Companies doing systematic evals well don't share their methods publicly because it creates sustainable competitive advantages",
+      "evidence": "People are not going to go and share all of these things, because it makes sense... this is their moat.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Simplicity in eval design beats complexity",
+      "description": "Use binary pass/fail judgments rather than multi-point scales, focus on one specific failure mode per eval",
+      "evidence": "You want to make it binary because we want to simplify things. We don't want, 'Hey, score this on a rating of one to five.'",
+      "level": "general"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Most AI companies claiming they 'don't do evals' are actually doing extensive error analysis and monitoring - they just don't call it evals",
+    "Dogfooding alone is insufficient for most AI products unless you have extremely skilled domain experts doing it systematically",
+    "A-B tests are a form of evals, not an alternative to them - the debate is based on definitional confusion",
+    "Generic eval tools that promise to work out-of-the-box without error analysis are fundamentally flawed approaches"
+  ],
+  "actionable_takeaways": [
+    "Start by manually reviewing 100+ traces of your AI application, writing quick notes about the first error you see in each",
+    "Use LLMs to categorize your error notes into 4-7 main failure types, then prioritize which ones to build evals for",
+    "Create binary LLM-as-judge prompts for your top failure modes, always validating judge agreement with human expectations",
+    "Set up automated sampling of production traces (1000/day) and run your eval suite regularly for ongoing monitoring",
+    "Build simple custom tools to make trace review as frictionless as possible for your team",
+    "Appoint one domain expert as the 'benevolent dictator' for error analysis rather than using committee approaches"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Machine Learning by Mitchell (textbook)",
+      "context": "Recommended by Hamel for understanding how Occam's razor applies to ML - simpler approaches often generalize better"
+    },
+    {
+      "title": "Algorithms by Norvig (textbook)",
+      "context": "Recommended by Hamel for clever, useful computing techniques and human ingenuity in problem-solving"
+    },
+    {
+      "title": "Observability tools: Braintrust, Phoenix Arize, LangSmith",
+      "context": "Various tools for logging and analyzing AI application traces - no single favorite, use what works for your stack"
+    },
+    {
+      "title": "AI Evals for Engineers and Product Managers course",
+      "context": "The comprehensive course taught by the guests, includes 160-page book and AI assistant for students"
+    },
+    {
+      "title": "Who Validates the Validated research paper",
+      "context": "Shreya's research on criteria drift in AI evaluation, explaining why requirements evolve during development"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__hamel-husain--shreya-shankar",
+    "input_tokens": 30842,
+    "output_tokens": 2979,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

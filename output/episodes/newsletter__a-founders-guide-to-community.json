@@ -1,0 +1,192 @@
+{
+  "episode_title": "A founder's guide to community",
+  "episode_date": "2021-11-30",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "David Spinks",
+    "role": "VP of Community at Bevy, author of 'The Business of Belonging'",
+    "expertise_areas": [
+      "community building",
+      "community strategy",
+      "customer engagement",
+      "product community"
+    ],
+    "background": "Author of 'The Business of Belonging', co-founder of CMX (a community of 30K+ community professionals), VP of Community at Bevy, runs a weekly newsletter for community builders. Expert in community strategy and building thriving product communities."
+  },
+  "core_topics": [
+    "Community strategy and business alignment",
+    "Community measurement and ROI",
+    "Building meaningful community programs",
+    "Community hiring and team structure",
+    "Online community launch strategies",
+    "Community-led events and scaling",
+    "Member research and engagement"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "SPACES Model",
+      "description": "Framework for aligning community to business objectives across six dimensions: Support, Product, Acquisition, Contribution, Engagement, Success",
+      "application": "Used to identify which business objective your community should focus on based on company stage and goals",
+      "evidence": "There are six objectives that a community can drive. To help businesses wrap their heads around the options, use the SPACES model: Support, Product, Acquisition, Contribution, Engagement, Success",
+      "source_attribution": "David Spinks"
+    },
+    {
+      "name": "Community vs Audience Mental Model",
+      "description": "Distinguishes between building an audience (you help people) versus building a community (you help people help each other)",
+      "application": "Fundamental mindset shift for community builders to focus on enabling peer-to-peer value creation",
+      "evidence": "To build an audience, you help people. To build a community, you help people help each other. It's a subtle but massive difference in mindset.",
+      "source_attribution": "David Spinks"
+    },
+    {
+      "name": "7Ps of Community",
+      "description": "Framework for designing community programs: People, Purpose, Place, Participation, Policy, Promotion, Performance",
+      "application": "Used to map out community design intentionally before launching programs",
+      "evidence": "All community programs have some of the same fundamental elements, what we call the 7Ps of community: People, Purpose, Place, Participation, Policy, Promotion, Performance",
+      "source_attribution": "David Spinks"
+    },
+    {
+      "name": "Three Levels of Community Strategy",
+      "description": "Strategic framework with business-level goals, community-level goals, and tactical goals",
+      "application": "Structure for planning community strategy on annual, quarterly, and monthly basis",
+      "evidence": "Your strategy should include three parts: Business-level goals, Community-level goals, Tactical goals—what you'll do day-to-day to build community and drive business impact",
+      "source_attribution": "David Spinks"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Community objectives should align with company stage - pre-PMF focuses on Product feedback, growth stage on Acquisition/Engagement, maturity on Support/Success",
+      "reasoning": "Different company stages have different primary needs: early companies need product validation, growing companies need customer acquisition, mature companies need scale efficiency",
+      "context": "Companies often build communities without clear strategic alignment to their current business needs",
+      "evidence": "In my experience, the objective that startups focus on depends on their current stage. Pre-product-market-fit stage: your goal is likely going to be around Product—collecting feedback and insights",
+      "applicability": "All product companies considering community building"
+    },
+    {
+      "insight": "Community unlocks the ability to scale value creation with a relatively small team",
+      "reasoning": "When community members create value for each other, it removes the bottleneck of company-created content and support",
+      "context": "Traditional businesses create all value for consumers, limiting scalability",
+      "evidence": "Community unlocks the ability to scale value creation, with a relatively small team. It's how Duolingo is able to run 2,600 events every month with a community team of three people",
+      "applicability": "Companies looking to scale customer engagement and support efficiently"
+    },
+    {
+      "insight": "Customers join communities because of benefits, not belonging - belonging comes after participation",
+      "reasoning": "People need clear value proposition to join, emotional connection develops through experience and relationships over time",
+      "context": "Common misconception that community is primarily about creating belonging",
+      "evidence": "Your customers are going to join your community because of benefits, not belonging. Belonging comes after someone has been a part of a community and formed relationships",
+      "applicability": "All community builders designing member onboarding and value propositions"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Community health measurement through Activity, Value, and Belonging",
+      "details": "Track monthly active users (MAUs), Net Promoter Score for value assessment, and belonging surveys with 1-10 ratings on safety, voice, relationships, inclusion",
+      "evidence": "To measure community health, I recommend measuring three things: Activity: Are your members participating regularly? Value: Are your members getting the benefits that they came for? Belonging: Do your members feel connected, safe, and included?",
+      "metrics_mentioned": [
+        "14% MAU for CMX Slack (4,200 members)",
+        "18% MAU for CMX Hub Facebook group (11,800 members)",
+        "50% MAU recommended for new communities with founding members"
+      ]
+    },
+    {
+      "topic": "Stickiness score for community engagement quality",
+      "details": "DAU/MAU ratio that measures how many people who participated in the past 30 days also participated on a given day",
+      "evidence": "If you want to go a little more in-depth, you can use what is called the stickiness score, which is DAU/MAU. Essentially it says: of the members who participated at least once in the past 30 days, here's how many participated in one day",
+      "metrics_mentioned": [
+        "DAU/MAU ratio"
+      ]
+    },
+    {
+      "topic": "Community correlation analysis for business impact",
+      "details": "Analyze how community participation correlates with business outcomes like purchases, renewals, referrals rather than trying to prove direct causation",
+      "evidence": "Companies will often do correlation analysis that show how members who participate in their community are more likely to buy the product, renew a contract, refer new customers, etc.",
+      "metrics_mentioned": [
+        "leads and closed deals sourced from community programs"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "The number one hiring criterion for community roles is genuine curiosity about the topic, not prior experience in that domain",
+      "context": "Hiring first community team member",
+      "evidence": "The number one thing I recommend looking for in your first community hire is a genuine curiosity for the topic that your community is built around. They don't have to have a lot of experience in the topic of the community",
+      "level": "manager"
+    },
+    {
+      "lesson": "Founders should own community initially but hire full-time community professional when workload becomes unmanageable",
+      "context": "Startup resource allocation and role ownership decisions",
+      "evidence": "For startups, it's really common for one of the founders to own community at the start. My recommendation is to start there, and look to hire a full-time community professional when the founder is no longer able to handle the workload",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Founding Members Pre-Party Approach",
+      "description": "Start with 10-50 carefully selected founding members who seed content and culture before opening to broader audience",
+      "evidence": "How small should you start? I'd recommend starting with 10 to 50 members. These are people who: Have a really clear need for the community, Embody the values and culture you want to create, Aren't so busy that they won't be able to take an active role",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "2x Growth Multiplier for Community Scaling",
+      "description": "Double community size every two weeks after establishing founding member base and culture",
+      "evidence": "I like using a 2x multiplier every two weeks: 10-> 20-> 40-> 80-> 160",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Community-Led Event Scaling Model",
+      "description": "Scale events by empowering community members to self-organize under your brand with playbooks and support",
+      "evidence": "Where companies are able to really scale their community is by empowering members of their community to self-organize events. Take Finimize, for example. Its team of three community professionals are leading a program where an event is hosted almost every day of the year",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Start with minimal channels/topics to concentrate engagement",
+      "description": "Begin with one general channel to reach critical mass of content, then expand based on conversation themes",
+      "evidence": "When you launch a new forum or message board, keep the number of channels or topics to a minimum. You may even want to start with just one 'general' channel. This condenses engagement into one space and improves your ability to reach a critical mass of content and conversation"
+    },
+    {
+      "principle": "Member research is the foundation of successful community building",
+      "description": "Conduct interviews with potential members to understand their needs and motivations before building community programs",
+      "evidence": "You have to talk to your potential members and identify their needs and motivations. It's the simplest thing you can do to start building community today, yet it's something that companies constantly skip over"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Community health doesn't require every action to have measurable ROI - some community-building activities are inherently unmeasurable but still valuable",
+    "Starting a community too big too fast is worse than starting small - members prefer feeling part of a curated group rather than lost in the noise",
+    "Community professionals don't need to be domain experts in the community topic - genuine curiosity is more important than expertise",
+    "Benefits, not belonging, get people to join communities initially - belonging develops after participation"
+  ],
+  "actionable_takeaways": [
+    "Use the SPACES model worksheet to identify which 1-3 business objectives your community should focus on",
+    "Interview 10 potential community members using the provided question framework before building anything",
+    "Start with 10-50 founding members who embody your desired culture before opening to broader audience",
+    "Create a single general channel initially, then expand based on conversation themes that emerge",
+    "Set up monthly reporting on community health using Activity (MAU), Value (NPS), and Belonging (survey ratings)",
+    "Use the 7Ps framework to design your community programs intentionally",
+    "Implement 2x growth multiplier every two weeks when scaling community membership",
+    "Create host playbooks if planning community-led events program"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Business of Belonging by David Spinks",
+      "context": "Comprehensive guide to community building mentioned as David's book"
+    },
+    {
+      "title": "A Founder's Guide to Community Worksheet",
+      "context": "Practical worksheet provided by David to implement the frameworks discussed in the article"
+    },
+    {
+      "title": "CMX Community Industry Report 2021",
+      "context": "Referenced for data on community investment trends and business importance"
+    },
+    {
+      "title": "CMX Hub",
+      "context": "Community of 30K+ community professionals mentioned as resource for community builders"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__a-founders-guide-to-community",
+    "input_tokens": 12145,
+    "output_tokens": 2908,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "episode_title": "Turning around an underperforming team - Issue 17",
+  "episode_date": "2020-03-10",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "team leadership",
+      "growth",
+      "turnaround situations"
+    ],
+    "background": "Former Airbnb growth PM who writes a weekly newsletter tackling reader questions about product, growth, and working with humans"
+  },
+  "core_topics": [
+    "team turnaround strategies",
+    "underperforming team management",
+    "change management",
+    "leadership in difficult situations",
+    "organizational transformation"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Observe, Identify, Share, and Act Framework",
+      "description": "A four-step process for making necessary organizational changes, adapted from Nonviolent Communication principles",
+      "application": "Work through these steps sequentially: collect facts through observation, identify root causes and solutions, communicate recommendations to stakeholders, then implement changes",
+      "evidence": "The book Nonviolent Communication introduced an excellent framework for healthy conflict, and I found that it's just as useful at the office as it is at home. In your case, the steps I'd suggest you work through to make the necessary changes: 1. Observe: Start by collecting facts... 2. Identify... 3. Share... 4. Act",
+      "source_attribution": "Adapted from Nonviolent Communication book principles"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Turnaround situations are high-risk, high-reward career opportunities that can catapult careers forward",
+      "reasoning": "The same risk factors that make turnaround situations dangerous (potential failure, career slowdown) also create the conditions for exceptional career advancement if successful",
+      "context": "Taking on leadership of an underperforming team with execution issues",
+      "evidence": "The risk that you take on (of failing, of slowing down your career by being bogged down on a sub-par team) is also the fuel that catapults your career forward if you can pull this off",
+      "applicability": "Any product leader considering a turnaround role or challenging team situation"
+    },
+    {
+      "insight": "Connect organizational changes to individual team members' personal motivations for buy-in",
+      "reasoning": "People resist change unless they see how it benefits them personally; linking improvements to their specific goals creates alignment",
+      "context": "Getting team buy-in for necessary changes during a turnaround",
+      "evidence": "Figure out what motivates the key members of the team, and connect the changes you want to make with their personal motivations. For example: They want to drive impact: Show how the issues you've identified are directly slowing down the team's ability to ship",
+      "applicability": "Any change management situation where individual buy-in is needed"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Set clear expectations with leadership about reduced short-term impact during turnaround periods",
+      "context": "Managing up when taking on an underperforming team",
+      "evidence": "It's likely for the next 6-12 months you'll drive less business impact than you had previously, and that some team members will become upset with you (particularly if you implement difficult changes). Make sure your manager and other leaders understand this when you're coming into it",
+      "level": "manager"
+    },
+    {
+      "lesson": "Don't settle for superficial changes - set a high bar and work backwards from an ambitious vision",
+      "context": "Leading a turnaround situation",
+      "evidence": "When you integrate into the team, it's going to be tempting to come in, make a few superficial changes, and settle for good enough. Don't let that happen. Set a high bar for yourself and for the team. Work backwards from what you believe this team could become",
+      "level": "manager"
+    },
+    {
+      "lesson": "Find allies early and understand the stakeholder landscape before making changes",
+      "context": "Implementing changes in a turnaround situation",
+      "evidence": "Figure out early-on who's going to back you up, and who you're going to have to convince. Do you need buy-in from managers outside of the team, or can you take care of things internally?",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Turnaround Communication Cascade",
+      "description": "When making significant changes, communicate first with peer leaders and higher-ups for alignment, then share the plan with your team",
+      "evidence": "You should first share your suggestions with your peer leaders, or with your higher-ups, depending on the severity of the changes you are suggesting. When your peers and high-ups are aligned, share the plan with your team",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Don't be afraid to cause a ruckus - there's never a better time to make meaningful change than during a turnaround",
+    "Lean into turnaround opportunities rather than avoiding them, as they offer exceptional career advancement potential"
+  ],
+  "actionable_takeaways": [
+    "Have an explicit conversation with your manager about reduced short-term impact during the turnaround period",
+    "Spend time observing before making any changes - sit in meetings, talk to team members, review processes",
+    "Create a document with facts observed, impact of issues, and specific recommendations",
+    "Map out what motivates each key team member and connect proposed changes to their personal goals",
+    "Identify who will support changes vs. who needs convincing before implementing anything",
+    "When you see low-quality work, address it privately; when you see great work, celebrate it publicly",
+    "Work backwards from an ambitious vision of what the team could become rather than settling for incremental improvements"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Nonviolent Communication",
+      "context": "Recommended by Lenny as providing an excellent framework for healthy conflict that's useful both at home and at the office"
+    },
+    {
+      "title": "The Great CEO Within",
+      "context": "Described as an incredible resource for founders"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__turning-around-an-underperforming-team---issue-17",
+    "input_tokens": 3660,
+    "output_tokens": 1564,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "episode_title": "Mastering paid growth | Jonathan Becker (Thrive Digital)",
+  "episode_date": "2023-05-07",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Jonathan Becker",
+    "role": "Founder and CEO, Thrive Digital",
+    "expertise_areas": [
+      "paid growth",
+      "performance marketing",
+      "paid acquisition",
+      "creative testing",
+      "attribution modeling"
+    ],
+    "background": "Started as web developer, transitioned to SEO then paid search 15+ years ago. Built Thrive Digital from a freelancer consultancy to 130 people managing $500M/year in ad spend for companies like Uber, Asana, Lululemon. Notable for creative approach to landing major clients through unconventional methods."
+  },
+  "core_topics": [
+    "Paid growth fundamentals and when it's right for different companies",
+    "Creative testing as the primary lever for performance marketing success",
+    "Attribution challenges and solutions in the post-iOS 14.5 era",
+    "Channel diversification and avoiding over-reliance on single platforms",
+    "AI's impact on performance marketing operations",
+    "Building in-house vs agency partnerships for growth marketing",
+    "Emerging opportunities on TikTok and other challenger channels"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Portfolio Approach to Marketing Channels",
+      "description": "Treating marketing investments like a diversified investment portfolio rather than putting all resources into a single channel",
+      "application": "Diversify across channels (paid, SEO, email, direct mail) to decrease volatility and reduce reliance on any single platform",
+      "evidence": "The analogy that I try and use here is that it would be very dangerous if I was advising you with your life savings and I told you to put it all in a single stock in the stock market",
+      "source_attribution": "Jonathan Becker"
+    },
+    {
+      "name": "Funnel-Based Creative Strategy",
+      "description": "Organizing creative assets around the classic marketing funnel - generating intent at top of funnel and capturing intent at bottom of funnel",
+      "application": "Create different creative messages for different stages of the customer journey rather than using homogenous messaging across all targeting",
+      "evidence": "When I think about an experience that I want a consumer to have on Facebook, audience targeting and creative, I think about us beginning a conversation at the top of funnel creatively with an audience, having that conversation change as we say different things",
+      "source_attribution": "Jonathan Becker"
+    },
+    {
+      "name": "Lead Scoring Model for B2B Attribution",
+      "description": "Predictive model that determines the likelihood that one lead will convert to revenue over another, allowing real-time bidding optimization",
+      "application": "Build ETL tools to pipe revenue data from CRM into databases, join with channel data to determine relationship between audience and revenue outcomes",
+      "evidence": "You can build upon that what is known as a lead scoring model, which allows you to bid in real time on the audiences that have a higher likelihood to convert to high revenue generating customers",
+      "source_attribution": "Jonathan Becker"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product market fit is the prerequisite for successful paid acquisition",
+      "reasoning": "If other marketing channels work (influencer, email, organic search, direct mail), then paid acquisition will likely work too. The data from paid channels doesn't provide full attribution understanding, so you need validation from other sources first.",
+      "context": "Early stage companies considering whether to invest heavily in performance marketing",
+      "evidence": "If you know that your business sells into audiences... If other things work, it is highly likely that paid acquisition will work",
+      "applicability": "All companies considering paid growth as a primary channel"
+    },
+    {
+      "insight": "Focus on high-value customers rather than low cost per lead",
+      "reasoning": "The common mistake is optimizing for cheaper leads at the top of funnel, when higher quality leads that cost more actually provide better ROI through higher conversion and revenue per customer",
+      "context": "B2B and B2C lead generation scenarios where there's a sales process between lead and revenue",
+      "evidence": "Instead of focusing upfront on a cost per lead, I now want to focus on what is a high value customer, so the cost per lead is actually higher, but the ROI of targeting those people is also higher",
+      "applicability": "B2B SaaS, lead generation businesses, any company with longer sales cycles"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Creative testing methodology for paid social",
+      "details": "Create ad sets with single audience and two nearly identical creatives differing only in one variable. Use leveling metrics like click-through rate or impressions until conversion to compare performance even when impression delivery differs",
+      "evidence": "I would have an audience, a single audience at the ad set level, and then I would have two nearly identical creatives within that ad set. The only thing being different across those two creative assets is a single variable",
+      "metrics_mentioned": [
+        "click-through rate",
+        "impressions until conversion",
+        "ROAS"
+      ]
+    },
+    {
+      "topic": "User-generated content outperforms polished brand assets",
+      "details": "Highly produced brand guideline assets consistently underperform against authentic user-generated content from influencers filmed on mobile phones",
+      "evidence": "A brand that essentially has an influencer in front of it that says, I tried this product, I love it, I'm filming this ad from my iPhone... The unpolished iPhone, mobile phone creative, suddenly we realized massively outperformed these other channels",
+      "metrics_mentioned": [
+        "2-3x ROAS improvement"
+      ]
+    },
+    {
+      "topic": "Attribution requires multiple validation methods",
+      "details": "No single attribution method provides complete truth. Must use combination of cookie-based attribution, statistical modeling, customer surveys, and media mix modeling",
+      "evidence": "The advice is that there's no single source of truth. Anyone who claims that they are a single source of truth... is not being accurate",
+      "metrics_mentioned": [
+        "LTV to CAC",
+        "media mix modeling"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Take calculated risks when opportunities present themselves",
+      "context": "Meeting Uber founder in taxi and deciding to disclose he was arbitraging their referral program",
+      "evidence": "I very much was like, I'm going to shoot my shot here. And you put yourself in situations where everybody has luck, but you have to capitalize on it basically",
+      "level": "founder"
+    },
+    {
+      "lesson": "Trust your expertise and challenge conventional RFP responses",
+      "context": "Snap RFP where he refused to answer their questions and instead told them what they needed to do",
+      "evidence": "With the utmost respect, I am not going to answer any of your questions today... I'm going to tell you what I think you need to do to get where you want to go",
+      "level": "founder"
+    },
+    {
+      "lesson": "Look for technical aptitude when hiring performance marketers",
+      "context": "Hiring for performance marketing roles requires people who can solve tracking, attribution, and data problems",
+      "evidence": "If you're making your first hire, you probably want them to have the ingenuity and capability to solve a lot of the problems that you're going to run into within the context of tracking, attribution, data visualization",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Agency-Internal Team Partnership Model",
+      "description": "Successful performance marketing requires both agency expertise and internal team coordination - they're not mutually exclusive",
+      "evidence": "Agencies are not mutually exclusive to personnel in-house... we need people in-house to do our jobs properly",
+      "stage": "general"
+    },
+    {
+      "pattern": "Culture of Change Adaptation",
+      "description": "Building organizational culture that welcomes and adapts to constant platform and tool changes rather than resisting them",
+      "evidence": "There's a culture of change. A welcoming of change, aptitude around change, having a playful mindset with new technology and tools rather than being upset",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Authenticity over polish in social creative",
+      "description": "User-generated, authentic content consistently outperforms highly polished brand assets on social platforms",
+      "evidence": "The unpolished iPhone, mobile phone creative, suddenly we realized massively outperformed these other channels because there was an authenticity to it"
+    },
+    {
+      "principle": "Single variable creative testing",
+      "description": "Isolate one variable at a time in creative tests to understand what specific elements drive performance",
+      "evidence": "The only thing being different across those two creative assets is a single variable. So it might be the copy, it might be an image or whatnot"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Performance marketing has always been difficult and automated - the idea that there was an 'easy period' in the 2010s is wrong",
+    "AI is mostly automating work that was already being automated, not fundamentally changing the industry",
+    "Years of experience in performance marketing is less important than technical aptitude and problem-solving ability",
+    "TikTok ads platform is about 6-7 years behind Facebook in sophistication but offers cheaper CPCs due to fewer sophisticated advertisers"
+  ],
+  "actionable_takeaways": [
+    "Before investing in paid growth, validate that other marketing channels (email, SEO, direct mail) work for your business",
+    "Set up creative testing with single audiences and two creatives differing by only one variable",
+    "Use leveling metrics like click-through rate to compare ad performance when impression delivery varies",
+    "Build ETL connections between your CRM and ad platform data to create lead scoring models",
+    "Hire performance marketers with technical backgrounds (engineering, math, physics, finance) over pure marketing experience",
+    "Partner user-generated content and influencer partnerships for TikTok advertising",
+    "Use AI tools like ChatGPT for ad copy variations and Dall-E/MidJourney for creative mockups",
+    "Implement multiple attribution methods rather than relying on platform-provided data alone"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Supermetrics",
+      "context": "ETL tool for connecting ad platform data with CRM data for better attribution modeling, recommended by Jonathan as accessible version of their internal tool"
+    },
+    {
+      "title": "Recast",
+      "context": "Attribution and media mix modeling tool that Jonathan's clients are using for sophisticated attribution analysis"
+    },
+    {
+      "title": "Storyworthy by Matthew Dicks",
+      "context": "Book about storytelling structure that Jonathan says every marketer should read, influenced how he thinks about Thrive's approach"
+    },
+    {
+      "title": "Shoe Dog by Phil Knight",
+      "context": "Startup story of Nike that Jonathan recommends for entrepreneurs about taking risks and overcoming challenges"
+    },
+    {
+      "title": "American Kingpin by Nick Bilton",
+      "context": "Story of Silk Road startup that reads like a Hollywood thriller, combining tech startup and crime narratives"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__jonathan-becker",
+    "input_tokens": 22472,
+    "output_tokens": 2750,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

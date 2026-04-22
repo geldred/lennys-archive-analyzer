@@ -1,0 +1,123 @@
+{
+  "episode_title": "Generating buzz",
+  "episode_date": "2020-12-08",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product launches",
+      "growth marketing",
+      "buzz generation",
+      "product strategy"
+    ],
+    "background": "Product advisor and newsletter author who analyzes product launches and growth strategies, former growth PM at Airbnb"
+  },
+  "core_topics": [
+    "product launches",
+    "buzz generation",
+    "viral marketing",
+    "attention economy",
+    "remarkable marketing strategies",
+    "product positioning"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Remarkable Product Launch Framework",
+      "description": "A framework based on creating something 'worth making a remark about' rather than just launching features. The core principle is that in an oversaturated market, you must do something remarkable to break through the noise.",
+      "application": "Apply by choosing one of six strategies: remarkable video, product demo, value prop, offline stunt, controversy, or giveaway. The goal is to create something people will stop and pay attention to and feel compelled to share.",
+      "evidence": "Remarkable is a really cool word, because we think it just means neat, but it also means worth making a remark about.",
+      "source_attribution": "Seth Godin"
+    },
+    {
+      "name": "Attention Allocation Theory",
+      "description": "The principle that everyone's time and attention is already fully allocated, making it extremely difficult for new products to break through without being truly remarkable.",
+      "application": "Recognize that you're competing against all existing attention commitments, not just direct competitors. This requires creating something that's not just better, but fundamentally different enough to warrant reallocation of attention.",
+      "evidence": "everyone's time is already allocated",
+      "source_attribution": "Marc Andreessen"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "No one inherently cares about your new product launch",
+      "reasoning": "In a market with hundreds of products launching daily and endless advertising, attention is the scarcest resource. The default state is indifference, not interest. Therefore, remarkable differentiation is required, not optional.",
+      "context": "Product launches in saturated markets where consumer attention is already fully allocated",
+      "evidence": "Here's the hard truth: No one cares about your new product.",
+      "applicability": "All new product launches, especially in competitive markets"
+    },
+    {
+      "insight": "Remarkable value propositions can generate organic buzz",
+      "reasoning": "When a value proposition is dramatically different from market norms (like $0 commission trading or 1GB free email when competitors offered 15MB), it becomes inherently worth discussing and sharing.",
+      "context": "Market categories where incumbents have accepted limitations that seem fixed",
+      "evidence": "Gmail: 'Free email with 1GB of storage', Robinhood: '$0 commission stock brokerage'",
+      "applicability": "Products entering established markets with entrenched player limitations"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Product launch buzz generation strategies",
+      "details": "Six primary strategies identified: 1) Remarkable videos (viral content), 2) Remarkable product demos (showing vs telling), 3) Remarkable value props (dramatically different offerings), 4) Remarkable offline stunts (physical world activation), 5) Remarkable controversy (generating debate), 6) Remarkable giveaways (attention-grabbing incentives)",
+      "evidence": "Below, you'll find the ten most common strategies for launching something worth remarking about (including 49 real-life examples).",
+      "metrics_mentioned": [
+        "hundreds of products launching each day",
+        "$1m raised by Yo app",
+        "~$2B raised by Quibi",
+        "1GB of storage offered by Gmail"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Creating remarkable launches requires choosing unconventional approaches over safe incrementalism",
+      "context": "Product leaders planning launches in competitive markets",
+      "evidence": "Your goal is to create something worth remarking about. Something people will stop and pay attention to, and have to share with their friends.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Controversy as Launch Strategy",
+      "description": "Some companies deliberately create controversy to generate attention and discussion, turning polarizing opinions into marketing fuel. Examples include apps with unusual concepts or public disputes with platform providers.",
+      "evidence": "Yo: An app that only lets you send 'Yo' to your friends raises $1m, Hey.com: Public figure calling out Apple for their App Store fees",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Physical World Stunts for Digital Products",
+      "description": "Digital companies using offline, physical activations to create memorable moments and generate media coverage, often involving location takeovers or unusual installations.",
+      "evidence": "Half.com renamed a town in Oregon to 'Half.com' for a year, Snapchat dropped off strange vending machines at random locations in LA",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Show, don't just tell in product demos",
+      "description": "Remarkable product demos focus on demonstrating the experience rather than explaining features, making the value immediately tangible and shareable.",
+      "evidence": "Examples include mmhmm's creative video presentation format and Dropbox's early demo showing seamless file syncing"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Controversy can be a legitimate launch strategy rather than something to avoid",
+    "Offline stunts are still effective for digital product launches",
+    "Giving away products for free or at extreme discounts can generate more value through buzz than direct sales"
+  ],
+  "actionable_takeaways": [
+    "Before launching, ask 'What would make someone stop scrolling and share this with a friend?'",
+    "Identify one dimension where you can be 10x different from competitors, not just 10% better",
+    "Consider physical world activations even for digital products to break through online noise",
+    "Create a value proposition that sounds almost too good to be true compared to current market standards",
+    "Document and share behind-the-scenes content of your remarkable launch strategy",
+    "Study successful viral launches in adjacent industries for cross-pollination of ideas"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Seth Godin's video on being remarkable",
+      "context": "Referenced as foundational content for understanding what makes something worth remarking about, specifically the portion starting at 6:58"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__generating-buzz-2",
+    "input_tokens": 3210,
+    "output_tokens": 1669,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

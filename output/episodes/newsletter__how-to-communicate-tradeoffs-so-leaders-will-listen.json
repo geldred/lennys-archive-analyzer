@@ -1,0 +1,161 @@
+{
+  "episode_title": "How to communicate tradeoffs so leaders will listen",
+  "episode_date": "2024-09-10",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Tara Seshan",
+    "role": "Former Head of Product at Watershed, former PM at Stripe, current entrepreneur-in-residence at Sutter Hill Ventures",
+    "expertise_areas": [
+      "Product management",
+      "Tradeoff communication",
+      "Leadership alignment",
+      "Product strategy"
+    ],
+    "background": "Spent seven years as an early PM and Business Lead at Stripe, was Head of Product for two years at Watershed, founded a health-care startup as an early Thiel Fellow, and is currently working on a new startup in the creative-tools space"
+  },
+  "core_topics": [
+    "Communicating product tradeoffs to executives",
+    "Building ongoing stack rankings (OSR)",
+    "Steelmanning incoming requests",
+    "Company-first vs. team-first framing",
+    "Long-term strategic thinking",
+    "Structured decision-making with SCQA framework",
+    "Common tradeoff communication traps"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Ongoing Stack Rank (OSR)",
+      "description": "A public and continuously updated prioritization system where every discrete project is sequenced according to its priority, resourcing, and outcomes. It shows what's above or below the resourcing cutline.",
+      "application": "Make the OSR document extremely accessible, present it frequently, embed it in executive presentations, and use it to change conversations from 'Why can't we do this extra thing?' to 'Do you agree that X is more important than Y?'",
+      "evidence": "The OSR takes a common PM statement like 'I don't think this new request is a high priority' and puts it in the context of everything that is and isn't a priority for your team.",
+      "source_attribution": "Tara Seshan, remixed from Brie Wolfson"
+    },
+    {
+      "name": "Steelmanning Requests",
+      "description": "A debate technique where you present the strongest possible version of your opponent's argument before countering it. Applied to product requests, it means deeply understanding and researching the best case for a new feature request.",
+      "application": "Collaborate closely with the requester, approach with curiosity, assume they have insight you don't have, and investigate the request thoroughly even if it seems trivial",
+      "evidence": "When you steelman a request, you're not necessarily saying that the request is a good idea. Instead, you are saying that colleagues are smart and have information you do not.",
+      "source_attribution": "Debate technique applied by Tara Seshan"
+    },
+    {
+      "name": "SCQA Framework for Decision Documents",
+      "description": "Situation-Complication-Question-Answer structure for presenting tradeoff decisions. Starts with context, presents the new request, poses the key decision as a tradeoff, then provides an opinionated recommendation.",
+      "application": "Use BLUF (bottom line up front), frame company priorities in Situation, steelman the request in Complication, present the binary choice in Question, and give detailed recommendation in Answer",
+      "evidence": "I frame it using 'SCQA' to focus the discussion on the single request at hand... I always put the decision right at the top—the 'bottom line up front' (BLUF).",
+      "source_attribution": "Minto Pyramid Principle adapted by Tara Seshan"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Leadership always responds better to company-first framing over team-first framing",
+      "reasoning": "Even though PMs care about team goals, leadership thinks about company goals first. Company goals are more top-of-mind and important to them. Framing in company terms reassures them you're making globally optimal decisions, not locally optimal ones.",
+      "context": "When PMs present tradeoffs in terms of their team goals rather than company impact",
+      "evidence": "As a PM, you might assume that relating the tradeoff to your team goals would reassure leadership—after all, they might have explicitly approved of these goals during your planning season. But the company goals are more top-of-mind and important to them.",
+      "applicability": "All product teams presenting tradeoffs to senior leadership"
+    },
+    {
+      "insight": "Most incoming requests are framed short-term, but PMs should think and communicate long-term consequences",
+      "reasoning": "Revenue teams are often incentivized around quarters, but product teams should think beyond that timeframe. Leadership desperately tries to balance quarterly delivery with big-picture vision, so long-term thinking makes PMs more persuasive.",
+      "context": "When receiving urgent feature requests from sales or other short-term focused teams",
+      "evidence": "Most incoming requests are framed in the context of a short-term goal. But as a leader on the product team, you should think long-term! Put on your fortune-teller hat and predict the future a little bit.",
+      "applicability": "Product teams dealing with go-to-market requests and quarterly pressure"
+    },
+    {
+      "insight": "PMs should make opinionated recommendations rather than present unbiased options",
+      "reasoning": "PMs have mastered the details, thought through problems, and talked to stakeholders - they have more context than leadership team members and are best positioned to make recommendations. Leadership actually prefers to endorse specific opinions.",
+      "context": "When presenting tradeoff decisions to leadership teams",
+      "evidence": "Teams often shy away from having a POV, deferring to leadership to choose between two unbiased options. But people forget that they have more context on the issue than anyone on the leadership team and are the best positioned to make a recommendation.",
+      "applicability": "All product managers presenting decisions to senior leadership"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "The danger of 'peanut butter' spreading resources too thin",
+      "details": "Small requests that seem to take only days add up and spread teams thin over many cute features, leaving no capacity for big important work. Each small ask is never as small as expected.",
+      "evidence": "The insidious thing about these types of asks is that they aren't quite big enough for you to say, 'You need to pick between our top priority and this small ask' or 'This small ask will delay our top priority by one quarter.'",
+      "metrics_mentioned": [
+        "couple days to make",
+        "delay by one quarter"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Repetition of priorities and strategy is essential for effective tradeoff communication",
+      "context": "Learning from years of ineffective tradeoff presentations that always resulted in committing to do both priorities",
+      "evidence": "If company leaders haven't heard of or don't care about your existing priorities, it'll be inherently challenging to preserve them when an urgent request comes along... As Eric Schmidt, the former Google CEO, used to say, 'repetition doesn't spoil the prayer.'",
+      "level": "manager"
+    },
+    {
+      "lesson": "Approach defensive situations with curiosity instead of reactivity",
+      "context": "When feeling defensive about new requests or pushback from stakeholders",
+      "evidence": "In the moment, I remind myself that the most important first reaction is to pause, think, and then ask clarifying questions instead of reacting defensively. I might say something like 'That's interesting and new to me! Let's find the customer call recording and then watch it together; I want to hear what you think.'",
+      "level": "manager"
+    },
+    {
+      "lesson": "Adding more engineers is not a solution to prioritization problems",
+      "context": "The common trap of thinking capacity constraints are the core issue when facing competing priorities",
+      "evidence": "Every product team will always need 'one more engineer.' However, adding more engineers to the team is not a good solution to a problem that requires a tradeoff... there is absolutely no amount of capacity that would eliminate the need to prioritize new requests.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Evangelize priorities through multiple channels before decisions are needed",
+      "description": "Create multiple touchpoints to communicate team priorities and strategy through OSR presentations, executive slides, weekly updates, and creative communication methods",
+      "evidence": "I like to make the OSR document extremely accessible to everyone around the company. I present it at the smallest provocation... I try to become the 'repeater-in-chief,' as Jeff Bezos called himself.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Use structured meeting formats for tradeoff decisions",
+      "description": "Start meetings with document orientation, include silent reading period, restate recommendation with decision timeline, open for new information, and always end with specific next steps",
+      "evidence": "If I'm verbally discussing this document in a meeting, I'll start the meeting with a quick orientation... I'll begin the discussion by restating my recommendation and outlining the decision-making period ('I'd like to gavel on this decision at the end of the meeting')",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Adding more engineering capacity doesn't solve prioritization problems - you'll always have more requests than capacity",
+    "Being 'unbiased' when presenting options to leadership is less effective than making opinionated recommendations",
+    "Frameworks can be traps that prevent diving into specifics of important decisions",
+    "Small 'couple day' requests are more dangerous to roadmaps than big obvious tradeoffs"
+  ],
+  "actionable_takeaways": [
+    "Create an Ongoing Stack Rank (OSR) document and share it frequently across the organization",
+    "Before presenting tradeoffs, steelman the incoming request by collaborating with the requester",
+    "Always frame tradeoffs in terms of company goals rather than team goals",
+    "Write structured tradeoff documents using SCQA format with bottom-line-up-front approach",
+    "Use ChatGPT as an executive coach to help craft curious rather than defensive responses",
+    "Include long-term consequences and predictions when presenting short-term requests",
+    "Treat even small requests as real tradeoffs to avoid peanut butter syndrome",
+    "End every tradeoff meeting with specific next steps and timeline for decision"
+  ],
+  "recommended_resources": [
+    {
+      "title": "OSR Template (Google Sheets)",
+      "context": "Template for creating an Ongoing Stack Rank, remixed from Brie Wolfson's original"
+    },
+    {
+      "title": "SCQA Tradeoff Document Template",
+      "context": "Template for structured tradeoff communication based on Minto Pyramid Principle"
+    },
+    {
+      "title": "Harrison Metal: Executive Communication",
+      "context": "Recommended resource for further study on executive communication"
+    },
+    {
+      "title": "Lucy Spence: A Devilish Approach to Tradeoffs",
+      "context": "YouTube video recommended for additional learning on tradeoff approaches"
+    },
+    {
+      "title": "Working Assumptions newsletter",
+      "context": "Tara Seshan's newsletter about the friction between private and working selves"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-communicate-tradeoffs-so-leaders-will-listen",
+    "input_tokens": 8009,
+    "output_tokens": 2740,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "episode_title": "Where Great Product Roadmap Ideas Come From",
+  "episode_date": "2019-06-14",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "product strategy",
+      "roadmap planning"
+    ],
+    "background": "Former Airbnb PM who now writes one of the most influential product management newsletters, synthesizing insights from his network of product leaders and his own experience"
+  },
+  "core_topics": [
+    "product roadmap ideation",
+    "customer research methods",
+    "competitive analysis",
+    "product discovery processes",
+    "innovation sources",
+    "team collaboration techniques"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "15 Sources Framework for Roadmap Ideation",
+      "description": "A comprehensive framework categorizing the most effective sources for generating product roadmap ideas, ranging from direct customer contact to market analysis to internal processes",
+      "application": "Product managers can systematically evaluate and utilize these 15 sources to ensure they're not missing potential areas for innovation and feature development",
+      "evidence": "The article presents a numbered list of 15 specific sources: 'Talking to customers', 'Talking to employees who talk to customers', 'Observing your customers, through data and user research', etc.",
+      "source_attribution": "Lenny Rachitsky, synthesized from community input including Gustaf Alströmer, Alistair Croll, and others"
+    },
+    {
+      "name": "Anti-Pattern Recognition for Idea Generation",
+      "description": "Identifying common but ineffective approaches to generating product ideas, specifically large brainstorms, staying heads down too long, and copying competitors",
+      "application": "Teams should avoid relying primarily on these methods while recognizing they may still have some secondary benefits",
+      "evidence": "Large brainstorms — bad source for big new ideas, but has other benefits such as getting everyone on the team involved in the process",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "The best product ideas come from direct customer contact and observation rather than internal ideation sessions",
+      "reasoning": "Customer-facing activities (talking to customers, observing through data, using the product yourself) are prioritized at the top of the list, while internal brainstorms are explicitly called out as ineffective for generating big new ideas",
+      "context": "Product teams often default to internal brainstorming sessions when looking for new feature ideas",
+      "evidence": "Talking to customers 👂️, Talking to employees who talk to customers (e.g. sales, customer support, marketing) 🤗, Observing your customers, through data and user research 🧐",
+      "applicability": "All product teams regardless of stage or size"
+    },
+    {
+      "insight": "Competitive analysis should focus on learning rather than copying",
+      "reasoning": "Looking at competitors is listed as a valid source (#10) but copying what competition is doing is explicitly called out as a place where great ideas rarely come from",
+      "context": "Many product teams fall into the trap of simply replicating competitor features",
+      "evidence": "Copying what your competition is doing — don't assume they actually know what they are doing 😝",
+      "applicability": "All competitive markets where feature parity thinking is common"
+    },
+    {
+      "insight": "Cross-industry analogies can be more valuable than direct competitive analysis",
+      "reasoning": "The framework distinguishes between looking at competitors (#10), adjacent markets (#11), and analogous businesses in completely different markets (#12), suggesting expanding analysis beyond direct competition",
+      "context": "Teams often limit their competitive research to direct competitors in the same market",
+      "evidence": "Looking at analogous businesses in completely different markets 🔭",
+      "applicability": "Particularly valuable for mature products looking for breakthrough innovation"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Churn analysis as an idea source",
+      "details": "Analyzing why users leave the product can reveal gaps and opportunities for new features or improvements",
+      "evidence": "Looking into what caused users to churn 📉",
+      "metrics_mentioned": [
+        "churn rate"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Product managers need to balance focused execution with periodic broad exploration",
+      "context": "The tension between staying focused on current roadmap execution versus exploring new opportunities",
+      "evidence": "Staying heads down for too long — give yourself space to go big and wide on occasion 🙃",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Cross-functional idea sourcing",
+      "description": "Leveraging employees who have direct customer contact (sales, support, marketing) as sources of product insights rather than limiting idea generation to the product team",
+      "evidence": "Talking to employees who talk to customers (e.g. sales, customer support, marketing) 🤗",
+      "stage": "general"
+    },
+    {
+      "pattern": "Hackathon-driven innovation",
+      "description": "Using internal hackathons and demo sessions as a structured way to surface creative product ideas from the broader team",
+      "evidence": "Having hackathons and watching the demos 👩‍💻",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "User journey visualization for idea generation",
+      "description": "Creating storyboards of user journeys to identify gaps, friction points, and opportunities for new features",
+      "evidence": "Creating user journey storyboards 🎞"
+    },
+    {
+      "principle": "Product manager as user principle",
+      "description": "Product managers should regularly use their own product to experience it from the user's perspective and identify improvement opportunities",
+      "evidence": "Using the product yoursel️f 🕵️‍♀️"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Large brainstorms are bad sources for big new ideas despite being commonly used",
+    "Copying competitors is ineffective because you shouldn't assume they know what they're doing",
+    "Analogous businesses in completely different markets can be more valuable than direct competitors for idea generation"
+  ],
+  "actionable_takeaways": [
+    "Schedule regular customer interviews and make them a primary source for roadmap planning",
+    "Set up regular check-ins with sales, support, and marketing teams to gather customer insights",
+    "Use your own product regularly and document friction points you experience",
+    "Conduct churn analysis to identify feature gaps that cause users to leave",
+    "Research analogous businesses in different industries that solve similar problems",
+    "Create user journey storyboards to visualize the customer experience",
+    "Organize hackathons focused on customer problems rather than pure technical exploration",
+    "Schedule periodic time for big-picture thinking away from day-to-day execution"
+  ],
+  "recommended_resources": [],
+  "_meta": {
+    "custom_id": "newsletter__where-great-product-roadmap-ideas-come-from",
+    "input_tokens": 2008,
+    "output_tokens": 1740,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

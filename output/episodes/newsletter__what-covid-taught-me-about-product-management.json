@@ -1,0 +1,81 @@
+{
+  "episode_title": "What COVID taught me about product management",
+  "episode_date": "2022-06-21",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "career development"
+    ],
+    "background": "Author of Lenny's Newsletter, former growth PM at Airbnb, product advisor and community builder focused on helping product professionals advance their careers"
+  },
+  "core_topics": [
+    "newsletter hiatus announcement",
+    "podcast promotion",
+    "career development resources"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "DHM product strategy framework",
+      "description": "A product strategy framework discussed by Gibson Biddle",
+      "application": "Used for product strategy development",
+      "evidence": "✔️ The DHM product strategy framework",
+      "source_attribution": "Gibson Biddle"
+    },
+    {
+      "name": "GEM roadmap prioritization",
+      "description": "A framework for prioritizing product roadmaps",
+      "application": "Used for roadmap prioritization decisions",
+      "evidence": "✔️ Roadmap prioritization using GEM",
+      "source_attribution": "Gibson Biddle"
+    }
+  ],
+  "product_strategy_insights": [],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Build a personal board of directors for career development",
+      "context": "Career advancement strategy discussed in Gibson Biddle interview",
+      "evidence": "✔️ Why build a personal board of directors",
+      "level": "general"
+    },
+    {
+      "lesson": "Understanding what it takes to become a CPO",
+      "context": "Career progression to executive level product leadership",
+      "evidence": "✔️ What it takes to become a CPO someday",
+      "level": "VP/executive"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [],
+  "actionable_takeaways": [
+    "Listen to the Gibson Biddle podcast interview for Netflix strategy case studies",
+    "Apply to Reforge courses for career development",
+    "Join Lenny's Talent Collective for job opportunities",
+    "Build a personal board of directors for career guidance"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Gibson Biddle podcast interview",
+      "context": "Recommended by Lenny for learning about Netflix strategy case studies, DHM framework, GEM prioritization, and CPO career development"
+    },
+    {
+      "title": "Reforge courses",
+      "context": "Recommended by Lenny as 'top-notch' for upleveling careers, with courses covering Product Management Foundations, Product Strategy, Product Leadership, and more"
+    },
+    {
+      "title": "Lenny's Talent Collective",
+      "context": "Recommended for both hiring managers and job seekers to connect with curated product and growth talent"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__what-covid-taught-me-about-product-management",
+    "input_tokens": 2510,
+    "output_tokens": 799,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

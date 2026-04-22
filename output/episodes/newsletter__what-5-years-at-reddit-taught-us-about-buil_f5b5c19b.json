@@ -1,0 +1,167 @@
+{
+  "episode_title": "What 5 years at Reddit taught us about building for a highly opinionated user base",
+  "episode_date": "2023-06-27",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Evan Hamilton & Tyler Swartz",
+    "role": "Former Reddit Head of Community & Product Manager",
+    "expertise_areas": [
+      "community management",
+      "product management",
+      "user experience",
+      "community-driven product development"
+    ],
+    "background": "Evan Hamilton built community and customer experience teams for 15+ years at companies like HubSpot, UserVoice, and Reddit. Tyler Swartz has a decade of PM experience and led various teams at Reddit for 5 years including safety and content creation teams."
+  },
+  "core_topics": [
+    "Building products for opinionated user communities",
+    "Trust management and measurement",
+    "Community advisory councils",
+    "Feedback prioritization frameworks",
+    "Product launch strategies for passionate users",
+    "Balancing vocal minorities vs. broader user base",
+    "Community-driven go-to-market approaches"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Trust Vault",
+      "description": "A metaphor for measuring and managing how much trust your customer base has in you and your company. Trust can be filled through positive actions and depleted through negative ones.",
+      "application": "Measure trust using surveys with questions like 'On a scale of 0 to 6, how much do you trust [company] staff to do the right thing?' Use trust levels to inform product launch timing and strategy.",
+      "evidence": "Your Trust Vault can be filled and it can be depleted. At Reddit we had multiple Trust Vaults: a company-level Trust Vault as well as Trust Vaults for individual teams or product managers.",
+      "source_attribution": "Evan Hamilton & Tyler Swartz"
+    },
+    {
+      "name": "Impact vs. Breadth 2x2 Matrix",
+      "description": "A prioritization framework that plots feedback and feature requests on two dimensions: depth of effect (how much it impacts users) versus breadth of effect (how many users it impacts).",
+      "application": "Use to prioritize which community feedback to act on. Upper-right quadrant (deep effect, massive group) are top priorities. Lower-left quadrant (shallow effect, small group) are likely no-goes.",
+      "evidence": "You have to think about the depth of an effect in addition to its breadth. The following 2x2 matrix can help you think through some of the options here.",
+      "source_attribution": "Tyler Swartz"
+    },
+    {
+      "name": "Community Advisory Council Framework",
+      "description": "A structured approach to creating a private group of passionate community representatives for product discussion and feedback, with specific components for assembly, culture, process, and cycling.",
+      "application": "Form a representative group of 80 people (to get ~10 per call), create safe discussion spaces, meet monthly minimum, cycle members out after 12 months to maintain freshness.",
+      "evidence": "The trick is to form an advisory council—a group of passionate community representatives with whom you can discuss and ideate in a safe, private space.",
+      "source_attribution": "Evan Hamilton & Tyler Swartz"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Passionate users see the product as their baby, not just a product - they act like protective parents",
+      "reasoning": "Users invest emotional energy and identity into products they care about. When companies treat it purely as business decisions, it creates a fundamental mismatch in perspective and starting point of mistrust.",
+      "context": "Managing highly opinionated user bases who feel ownership over the product",
+      "evidence": "At Reddit, we often heard alarmed product managers compare our angry users to petulant children. 'Stop yelling,' they'd say. 'Just act like adults!' In fact, they were acting like adults—specifically, parents whose fervent unconditional love can turn to burning rage when their children are threatened.",
+      "applicability": "Products with passionate, engaged communities - social platforms, creator tools, gaming platforms"
+    },
+    {
+      "insight": "The public square is not the place for nuanced product discussions",
+      "reasoning": "Public forums incentivize winning conversations rather than collaborative problem-solving. Private spaces allow for more constructive dialogue and reduce grandstanding.",
+      "context": "Managing product feedback and community relations in public forums",
+      "evidence": "Perhaps the biggest thing we learned at Reddit is that the public square is not the place to have a nuanced product discussion... the incentive in the public subreddit comment thread was to win the conversation.",
+      "applicability": "Any product with public community spaces or forums"
+    },
+    {
+      "insight": "Loud voices don't necessarily represent your user base or ideal customer profile",
+      "reasoning": "The most vocal users may be outliers rather than representative. You need to assess both representation (what % of user base) and influence (can they affect others' opinions) when evaluating feedback.",
+      "context": "Prioritizing which user feedback to act on in product development",
+      "evidence": "Just because someone is loud doesn't mean you should act on their complaints. You need to get good at identifying whom you should pay attention to. Often the loudest people don't represent your general user base or your ideal customer profile.",
+      "applicability": "Products with vocal user communities and frequent feedback"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Trust measurement using Edelman Trust Barometer approach",
+      "details": "Survey users quarterly with two key questions: trust rating on 0-6 scale and open-ended why question. Use results to inform product launch timing and strategy.",
+      "evidence": "One way to measure your Trust Vault is using the Edelman Trust Barometer, a survey that measures people's trust in governments and major corporations. The two key questions in your survey should be: 1. 'On a scale of 0 to 6, how much do you trust [your company] staff to do the right thing?' 2. 'Why?'",
+      "metrics_mentioned": [
+        "0-6 trust scale",
+        "quarterly survey cadence",
+        "200 million monthly Reddit visitors"
+      ]
+    },
+    {
+      "topic": "Community council size optimization",
+      "details": "Target ~80 total council members to ensure 10+ show up to monthly calls while avoiding overcrowding that prevents participation.",
+      "evidence": "You should aim to have a group large enough to have at least 10 people show up to your monthly council calls, but not so many that members are fighting to get a word in. At Reddit, this meant a group of roughly 80 people on a rolling basis.",
+      "metrics_mentioned": [
+        "80 council members",
+        "10+ attendees per call"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Don't try to destroy user passion - harness it productively instead",
+      "context": "Managing highly engaged, sometimes difficult user communities",
+      "evidence": "Just as you can't ask parents not to love their kids, you can't ask passionate users not to love your product. Don't try to destroy their passion. Instead, fill the Trust Vault and harness their passion productively.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Only ask for feedback if you're genuinely willing to consider acting on it",
+      "context": "Running advisory councils and community feedback programs",
+      "evidence": "Here's the problem: if you ask someone to give you their precious time and feedback and then don't act on it, you're actually burning more trust than if you had never asked at all. So the golden rule of feedback is this: Ask for feedback only if you'll consider it.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Community-driven go-to-market process",
+      "description": "A 9-step process that involves community managers and advisory councils throughout product development from 1-pager through general availability, with multiple feedback loops and iterations.",
+      "evidence": "This community-driven go-to-market strategy helped us build features and product lines that added real value to our communities. Although it took longer than a traditional consumer go-to-market strategy, working closely with moderators or community leaders allowed us to ship features that they were excited to use and that they, in turn, would promote in their communities.",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Advisory council member cycling",
+      "description": "Set 12-month tenures for advisory council members with option for one extension, then cycle them out to avoid concentrated power and maintain fresh perspectives.",
+      "evidence": "To keep your group fresh, avoid having an advisory council with a fixed membership... we suggest setting a 12-month tenure for most members and cycling them out at the end (with the option of one extension).",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Provide options to satisfy different user preferences without compromising core experience",
+      "description": "When facing design conflicts between user segments, create multiple view options that cater to different preferences while defaulting new users to the optimal modern experience.",
+      "evidence": "So instead, we offered an additional content density option, called 'classic,' that was similar to the original Reddit design, and we decided to default new users to the more spacious, updated design and existing users to the classic density."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "The loudest users often don't represent your actual user base or ideal customer profile",
+    "Taking product discussions out of public forums leads to better outcomes than transparent public debate",
+    "Passionate user complaints should be interpreted as expressions of love rather than just negativity",
+    "Sometimes you should 'throw a bone' to vocal minorities with low-effort features that don't affect the broader user experience"
+  ],
+  "actionable_takeaways": [
+    "Implement quarterly trust surveys with 0-6 scale rating and open-ended why question",
+    "Form an advisory council of ~80 representative community members who cycle out after 12 months",
+    "Create a 2x2 matrix plotting feedback by depth of impact vs. breadth of impact for prioritization",
+    "Move contentious product discussions from public forums to private advisory council calls",
+    "Always explain your reasoning when saying no to community feedback requests",
+    "Include community manager review in your product development process from 1-pager stage",
+    "Run pilot phases with advisory council members before broader beta releases",
+    "Consider 'throwing a bone' features for vocal minorities when the effort is low and it won't impact other users"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Edelman Trust Barometer",
+      "context": "Recommended by the authors as a framework for measuring trust levels with your community"
+    },
+    {
+      "title": "Lenny's 1-pager template",
+      "context": "Referenced by Tyler as a tool he used frequently for product specification writing"
+    },
+    {
+      "title": "Community Manager Breakfast newsletter",
+      "context": "Evan Hamilton's weekly newsletter with community building links and insights"
+    },
+    {
+      "title": "The AI Product Report newsletter",
+      "context": "Tyler Swartz's weekly newsletter testing AI-powered products and curating innovative launches"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__what-5-years-at-reddit-taught-us-about-buil_f5b5c19b",
+    "input_tokens": 7181,
+    "output_tokens": 2722,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

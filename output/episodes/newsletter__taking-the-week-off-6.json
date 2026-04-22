@@ -1,0 +1,51 @@
+{
+  "episode_title": "Taking the week off",
+  "episode_date": "2025-06-03",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "career development"
+    ],
+    "background": "Product management expert who writes a popular newsletter and hosts a podcast, formerly a growth PM at Airbnb"
+  },
+  "core_topics": [
+    "taking time off",
+    "AI-powered knowledge assistant",
+    "self-service learning resources"
+  ],
+  "frameworks_and_mental_models": [],
+  "product_strategy_insights": [],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Taking regular time off to recharge is important for sustained performance",
+      "context": "Lenny following his own PTO policy and encouraging readers to use alternative resources",
+      "evidence": "I'm taking this week off to recharge (per my PTO policy)",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [],
+  "actionable_takeaways": [
+    "Use Lennybot to get answers to product management questions when you need immediate guidance",
+    "Try the 'Voice' mode feature in Lennybot for a different interaction experience",
+    "Ask specific questions about product ideas, strategy docs, promotions, founding decisions, interview questions, team velocity, managing up, and burnout"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Lennybot",
+      "context": "AI assistant trained on all of Lenny's newsletter posts and podcast interviews, recommended as a free learning resource"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__taking-the-week-off-6",
+    "input_tokens": 1443,
+    "output_tokens": 477,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

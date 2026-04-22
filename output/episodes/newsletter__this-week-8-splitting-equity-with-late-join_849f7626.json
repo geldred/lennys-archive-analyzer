@@ -1,0 +1,117 @@
+{
+  "episode_title": "This Week #8: Splitting equity with late-joining co-founders, favorite roadmap templates, and small changes that improve your org",
+  "episode_date": "2019-11-12",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Hunter Walk",
+    "role": "Partner and co-founder at Homebrew",
+    "expertise_areas": [
+      "venture capital",
+      "early-stage startups",
+      "equity compensation",
+      "product management"
+    ],
+    "background": "Partner at Homebrew VC, former PM at Google (AdSense, YouTube), has worked with over 100 early-stage startups and written extensively about equity splits"
+  },
+  "core_topics": [
+    "equity splits for late-joining co-founders",
+    "roadmap templates and organization",
+    "organizational improvements for team effectiveness",
+    "early-stage startup advice",
+    "team building and culture"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Late-Joining Co-Founder Equity Framework",
+      "description": "A framework for determining equity splits when bringing on co-founders after initial company formation, balancing fairness with investor concerns",
+      "application": "For true co-founders: 10% up to equal share; for senior engineers/founding team: 1-5%; use common shares with standard vesting",
+      "evidence": "If they're a true cofounder, would you consider giving them equity starting around 10% of the company — all the way up to a share equal to yours? For a very early stage company, we see 'late-arriving cofounders' all the time.",
+      "source_attribution": "Hunter Walk"
+    },
+    {
+      "name": "Lever-Based Roadmap Organization",
+      "description": "A roadmap structure that organizes initiatives by business lever (e.g., acquisition, activation, retention) rather than by product feature",
+      "application": "Use Google Sheets with columns for lever, initiative, timeline, and team member assignments",
+      "evidence": "Option 1: Organized by lever (my preference)",
+      "source_attribution": "Andrew Chen (Airbnb PM)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Simple tools often outperform complex ones for roadmap management",
+      "reasoning": "Despite trying many different roadmap tools over the years, experienced PMs consistently return to basic spreadsheet tools",
+      "context": "Product roadmap creation and maintenance",
+      "evidence": "I've tried a lot of different tools over the years, and I always find myself always coming back to Google Sheets",
+      "applicability": "All product teams regardless of size or stage"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Delivered monitoring and analytics with each feature",
+      "details": "Implement analytics tracking with every new product feature to build a foundation for demonstrating value and justifying budget",
+      "evidence": "Delivered monitoring/analytics with each feature implemented in the product. This made it easy to justify more budget by having a backlog of a pretty deep set of analytics by the time we were a few months into the project.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Personal connection builds stronger team collaboration",
+      "context": "Weekly team meetings enhanced with personal photo sharing",
+      "evidence": "Every Monday morning, I asked the team to send me photos of their weekend/vacation. I collated it into individual slides and at the start of our team meeting, we went around the room talking about your photos! This had a positive impact on the team. We got to know each other as humans outside of work.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Vesting protection for early equity grants",
+      "description": "Include provisions for early termination scenarios in equity grants to protect both founder and new team member interests",
+      "evidence": "the CTO might ask for something from you which signifies commitments — such as if they're terminated without cause pre-vesting cliff, that you grant them some negotiated amount of stock. In my mind, this seems fair.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Address UX annoyances systematically",
+      "description": "Dedicate regular sprint capacity to fixing small UX issues that aren't bugs but create friction",
+      "evidence": "for every sprint ♺, we will be picking 1-2 UX Annoyances 😡 and adding them to the Backlog. This was a victory for the team! Now we are not just looking at Painkillers (PM vs UX) but also Vitamins!"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Google Sheets is often better than specialized roadmap tools",
+    "UX annoyances deserve dedicated sprint capacity alongside feature work",
+    "Late-joining co-founders at very early stage companies should receive significant equity (10%+ up to equal shares)"
+  ],
+  "actionable_takeaways": [
+    "Use common shares with standard vesting schedules for new co-founders, not preferred stock",
+    "Track every piece of customer feedback and follow up when improvements are made",
+    "Implement analytics tracking with every new product feature from the start",
+    "Start team meetings with personal photo sharing to build human connections",
+    "Create a company business terms glossary for new employee onboarding",
+    "Dedicate 1-2 UX annoyance fixes per sprint alongside regular feature work",
+    "Consider moving from scattered tools to Basecamp for better team coordination"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Roadmap Template by Andrew Chen",
+      "context": "Recommended by Lenny as his go-to roadmap template, organized by business lever with timeline and team assignments"
+    },
+    {
+      "title": "Customer Feedback Hub Template",
+      "context": "Created by Justin Hales for tracking and following up on customer feedback systematically"
+    },
+    {
+      "title": "Trillion Dollar Coach",
+      "context": "Referenced as inspiration for trip report concept used in team meetings"
+    },
+    {
+      "title": "Beyond Coffee — A Sustainable Guide to Nootropics, Adaptogens, and Mushrooms",
+      "context": "Written by James Beshara, recommended as informative and well-researched"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__this-week-8-splitting-equity-with-late-join_849f7626",
+    "input_tokens": 5510,
+    "output_tokens": 1577,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

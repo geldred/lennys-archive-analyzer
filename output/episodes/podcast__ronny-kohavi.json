@@ -1,0 +1,229 @@
+{
+  "episode_title": "The ultimate guide to A/B testing | Ronny Kohavi (Airbnb, Microsoft, Amazon)",
+  "episode_date": "2023-07-27",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Ronny Kohavi",
+    "role": "VP and Technical Fellow of Relevance at Airbnb (former), Corporate VP at Microsoft (former)",
+    "expertise_areas": [
+      "A/B testing",
+      "experimentation platforms",
+      "data science",
+      "product optimization",
+      "statistical analysis"
+    ],
+    "background": "Widely regarded as the world's leading expert on A/B testing and online experimentation. Led experimentation teams at Amazon, Microsoft, and Airbnb. Author of 'Trustworthy Online Controlled Experiments' and creator of experimentation platforms that run thousands of experiments annually."
+  },
+  "core_topics": [
+    "A/B testing fundamentals and best practices",
+    "Experimentation platform design and trust",
+    "Statistical validity and common pitfalls",
+    "Organizational culture change for experimentation",
+    "Overall Evaluation Criterion (OEC) framework",
+    "Surprising experiment results and learnings",
+    "Build vs buy decisions for experimentation platforms"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Overall Evaluation Criterion (OEC)",
+      "description": "A framework for defining what metrics to optimize for in experiments, balancing primary objectives with guardrail metrics to ensure long-term value",
+      "application": "Create a composite metric that includes revenue/conversion goals plus user experience metrics, or frame as constraint optimization (e.g., maximize revenue within a fixed UI real estate budget)",
+      "evidence": "I want you to increase revenue, but I'm going to give you a fixed amount of average real estate that you can use... if you can under the same budget make more money, you're good to go",
+      "source_attribution": "Ronny Kohavi"
+    },
+    {
+      "name": "Twyman's Law",
+      "description": "Any figure that looks interesting or different is usually wrong - if results seem too good to be true, investigate for bugs before celebrating",
+      "application": "When experiment results show unusually large improvements (e.g., 10% when normal is <1%), immediately investigate for implementation errors, data pipeline issues, or statistical problems",
+      "evidence": "if the result looks too good to be true... Hold that dinner, investigate, see, because there's a large probability that something is wrong with the result",
+      "source_attribution": "Originally from UK radio media, popularized by Ronny Kohavi"
+    },
+    {
+      "name": "Sample Ratio Mismatch Detection",
+      "description": "Statistical test to validate experiment integrity by checking if the split between control and treatment groups matches the intended design",
+      "application": "Calculate probability that observed user split could happen by chance - if less than 1 in half million, flag as invalid experiment",
+      "evidence": "If you design the experiment to send 50% of users to control and 50% of users to treatment... If you get something off from 50%, it's a red flag",
+      "source_attribution": "Ronny Kohavi and Microsoft team"
+    },
+    {
+      "name": "Hierarchy of Evidence",
+      "description": "Framework for evaluating trustworthiness of claims based on study methodology, from anecdotal evidence (lowest trust) to multiple controlled experiments (highest trust)",
+      "application": "When evaluating research or making decisions, prioritize evidence from controlled experiments over observational studies or anecdotal reports",
+      "evidence": "If something is anecdotal, don't trust it. If there was an experiment, it was observational. Give it some bit of trust... your trust levels should go up",
+      "source_attribution": "Evidence-based medicine, applied by Ronny Kohavi"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Test everything - any code change or feature must be experimented, as even small changes can have surprising impact",
+      "reasoning": "Historical data shows that 66-92% of ideas fail across companies, and even bug fixes can have unexpected consequences. Without testing, teams ship mostly neutral or negative changes.",
+      "context": "Applies to any software product with sufficient user base for statistical significance",
+      "evidence": "I'm very clear that I'm a big fan of test everything, which is any code change that you make, any feature that you introduce has to be in some experiment",
+      "applicability": "Companies with 10,000+ users, particularly those with frequent release cycles"
+    },
+    {
+      "insight": "Big redesigns usually fail - break large changes into smaller, testable components",
+      "reasoning": "Large redesigns combine multiple changes, most of which will be negative based on typical failure rates. Teams become invested after months of work and resist data showing negative results.",
+      "context": "Product teams wanting to do major UI or UX overhauls",
+      "evidence": "I've published some of these in LinkedIn posts showing a large set of big launches and redesigns that dramatically failed",
+      "applicability": "Any product team considering major redesigns or feature launches"
+    },
+    {
+      "insight": "Most product improvements come inch by inch, not from breakthrough experiments",
+      "reasoning": "While breakthrough experiments get attention, consistent small improvements compound over time. Bing improved 2% yearly through many 0.1-0.2% gains; Airbnb search improved 6% through 250 small experiments.",
+      "context": "Mature products being optimized for key metrics",
+      "evidence": "most of the time, the winnings are made this inch by inch... every month you can see a small improvement and a small improvement",
+      "applicability": "Post-PMF companies with established products and metrics"
+    },
+    {
+      "insight": "Allocate portfolio approach to experiments - mix incremental improvements with high-risk, high-reward bets",
+      "reasoning": "Need steady progress from incremental changes while also swinging for breakthrough innovations that mostly fail but occasionally create step-function improvements.",
+      "context": "Resource allocation for product development and experimentation",
+      "evidence": "You need some experiments that are incremental... But some experiments, you have to allocate sometimes to these high risk, high reward ideas",
+      "applicability": "Companies with mature experimentation capabilities and sufficient resources"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Experiment success rates across companies",
+      "details": "Failure rates: Microsoft 66%, Bing 85% (more optimized domain), Airbnb search 92%, Google Ads and Booking.com 80-90%",
+      "evidence": "Of these experiments, 92% failed to improve the metric that we were trying to move. So only 8% of our ideas actually were successful",
+      "metrics_mentioned": [
+        "66% failure rate",
+        "85% failure rate",
+        "92% failure rate",
+        "80-90% failure rate"
+      ]
+    },
+    {
+      "topic": "Minimum scale for meaningful A/B testing",
+      "details": "Need tens of thousands of users for basic testing, 200,000+ users for detecting 5% improvements on conversion metrics",
+      "evidence": "unless you have at least tens of thousands of users, the math, the statistics just don't work out... you need something like 200,000 users",
+      "metrics_mentioned": [
+        "10,000+ users",
+        "200,000 users",
+        "5% effect size"
+      ]
+    },
+    {
+      "topic": "Microsoft experimentation scale",
+      "details": "Running 20,000-25,000 experiments annually, approximately 100 new treatments starting daily across the company",
+      "evidence": "when I left in 2019, we were on a rate of about 20 to 25,000 experiments every year... every working, day we were starting something like 100 new treatments",
+      "metrics_mentioned": [
+        "20,000-25,000 experiments per year",
+        "100 new treatments per day"
+      ]
+    },
+    {
+      "topic": "Sample ratio mismatch frequency",
+      "details": "8% of experiments at Microsoft suffered from sample ratio mismatches, indicating invalid results. Third-party platforms report 6-10% rates.",
+      "evidence": "even though we'd be running experiments for a while, is around 8% of experiments that suffered from the sample ratio mismatch",
+      "metrics_mentioned": [
+        "8% invalid experiments",
+        "6-10% industry rate"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Document and institutionalize experiment learnings to build organizational memory",
+      "context": "Leading experimentation teams at scale across multiple companies",
+      "evidence": "I think one of the mistakes that some company makes is they launch a lot of experiments and never go back and summarize the learnings",
+      "level": "director"
+    },
+    {
+      "lesson": "Start experimentation culture with teams that ship frequently and have clear success metrics",
+      "context": "Rolling out experimentation to resistant organizations",
+      "evidence": "find a team where experimentation is easy to run... Don't go with the team that launches every six months... Go with the team that launches frequently",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "Invest in platform infrastructure to reduce marginal cost of experiments to near zero",
+      "context": "Scaling experimentation programs from manual analysis to self-service platforms",
+      "evidence": "the more you self-service, go to a website, set up your experiment, define your targets, define the metrics that you want... the marginal cost of experiments should approach zero",
+      "level": "VP/executive"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Beachhead Strategy for Experimentation Adoption",
+      "description": "Start experimentation with one successful team, then use their results and team members to spread the practice across the organization",
+      "evidence": "we went with this beach head of Bing... Once Bing was successful and we were able to share all these surprising results... there's a usual cross pollination. People from Bing move out to other groups",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Quarterly Learning Reviews",
+      "description": "Regular meetings to review most surprising experiment results (both positive and negative) to build institutional knowledge",
+      "evidence": "doing the quarterly meeting of the most successful... Most interesting, sorry, not just successful, most interesting experiments is very key",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Progressive Platform Investment",
+      "description": "Evolution from manual experiment analysis requiring data scientists to self-service platforms with automated analysis",
+      "evidence": "At Bing, you could define 10,000 metrics that you wanted to be in your scorecard... the analysis was relatively weak, and so lots of data scientists were hired",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design for Trust in Experimentation Platforms",
+      "description": "Build platforms that actively detect and prevent invalid results, including automated checks and forced acknowledgment of issues",
+      "evidence": "we blanked out the scorecard... every number in the scorecard was highlighted with a red line, so that if you took a screenshot, other people could tell you how to sample ratio mismatch"
+    },
+    {
+      "principle": "Statistical Rigor Over Speed",
+      "description": "Prioritize accurate, trustworthy results over fast results, including proper P-value interpretation and replication requirements",
+      "evidence": "if you're less than 0.05, but above 0.01, rerun, replicate. When you replicate, you can combine the two experiments"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Opening links in new tabs consistently improves user experience across different domains and companies",
+    "Social features in search engines consistently fail - multiple attempts at Microsoft, Netflix, and Airbnb all showed negative results",
+    "Statistical significance (P < 0.05) has much higher false positive rates than people think - up to 26% in domains with high failure rates",
+    "Flat experiment results should not be shipped due to maintenance overhead, unless legally required",
+    "Crisis situations (like COVID) don't make intuition more reliable - experiment failure rates remain the same"
+  ],
+  "actionable_takeaways": [
+    "Implement sample ratio mismatch detection as the first quality check for any experimentation platform",
+    "Start quarterly reviews of most surprising experiment results to build institutional memory",
+    "Use goodui.org to find patterns of experiments that commonly work across different companies",
+    "Calculate false positive risk instead of relying on P-values alone, especially in domains with high failure rates",
+    "Require replication for experiments with P-values between 0.01 and 0.05 before launching",
+    "Cap skewed metrics (like revenue or booking nights) to reduce variance and get faster results",
+    "Search your experiment history by keywords before starting new experiments to avoid repeating work",
+    "Start with build vs. buy assessment using available vendor solutions rather than building from scratch",
+    "Focus on 5-10% effect sizes when starting experimentation rather than trying to detect 1% improvements"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Trustworthy Online Controlled Experiments (book)",
+      "context": "Ronny's comprehensive guide to A/B testing - all proceeds donated to charity"
+    },
+    {
+      "title": "goodui.org",
+      "context": "Site collecting patterns of successful UI experiments across companies, recommended by Ronny for finding ideas that commonly work"
+    },
+    {
+      "title": "Rules of Thumb (paper)",
+      "context": "Microsoft research extracting patterns from thousands of experiments"
+    },
+    {
+      "title": "Calling Bullshit (book)",
+      "context": "Ronny's top recommendation for developing skeptical thinking about claims and evidence"
+    },
+    {
+      "title": "Hard Facts, Dangerous Half-Truths And Total Nonsense (book)",
+      "context": "Stanford business school professors examining unfounded business beliefs"
+    },
+    {
+      "title": "Mistakes Were Made (But Not by Me) (book)",
+      "context": "Psychology book about cognitive biases and fallacies in decision-making"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__ronny-kohavi",
+    "input_tokens": 21612,
+    "output_tokens": 3440,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

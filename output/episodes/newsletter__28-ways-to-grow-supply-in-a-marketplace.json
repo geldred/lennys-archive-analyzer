@@ -1,0 +1,193 @@
+{
+  "episode_title": "28 Ways to Grow Supply in a Marketplace",
+  "episode_date": "2019-06-26",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "marketplace growth",
+      "supply growth",
+      "product management",
+      "growth strategy"
+    ],
+    "background": "Spent 7 years at Airbnb leading teams on supply growth, guest booking conversion, and marketplace quality. Scaled Airbnb from 100,000 homes to over 6 million. Now writes newsletter and advises startups on growth."
+  },
+  "core_topics": [
+    "Marketplace supply growth tactics",
+    "User acquisition strategies",
+    "Conversion optimization",
+    "Trust and safety in marketplaces",
+    "International expansion",
+    "Supply segmentation strategies",
+    "Value proposition optimization"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Critical Mass Theory",
+      "description": "There is a specific threshold of supply that creates an inflection point in demand conversion",
+      "application": "Calculate the minimum viable supply needed to see step-function growth in bookings, then focus all efforts on reaching that number",
+      "evidence": "Our co-founder Nate Blecharczyk is highly quantitative and had determined that 300 listings, with 100 reviewed listings, was the magic number to see growth take off in a market",
+      "source_attribution": "Jonathan Golden and Nate Blecharczyk at Airbnb"
+    },
+    {
+      "name": "Single-Player Mode Strategy",
+      "description": "Make the platform useful to supply even when there is no demand on the other side",
+      "application": "Build tools or services that provide standalone value to suppliers before network effects kick in",
+      "evidence": "OpenTable sold software to restaurants that created value for them without requiring any diners on the 'buyer' side of the marketplace",
+      "source_attribution": "Eli Chait from OpenTable"
+    },
+    {
+      "name": "Benefits vs. Costs Mental Calculus",
+      "description": "Potential hosts do mental math weighing benefits against costs when deciding to join",
+      "application": "Systematically increase benefits (money, status) and reduce costs (work, risk) for potential suppliers",
+      "evidence": "Potential 'hosts' will do mental calculus when considering signing up: is the cost (e.g. work, risk) worth the benefits (e.g. money, status)",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Trust Bootstrap Framework",
+      "description": "High reputation can overcome natural social biases and trust barriers",
+      "application": "Focus on getting suppliers past 10 reviews, as this is the threshold where reputation beats similarity in trust decisions",
+      "evidence": "When you have less than three reviews, nothing changes. But if you've got more than ten, everything changes. High reputation beats high similarity",
+      "source_attribution": "Joe Gebbia at Airbnb"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Earnings estimates are dramatically more effective than any other value proposition for marketplace supply",
+      "reasoning": "At Airbnb, showing potential earnings was an order of magnitude more effective than other value props, and hiding it caused growth to dip",
+      "context": "Converting website visitors to new hosts on a marketplace platform",
+      "evidence": "At Airbnb, the earnings estimate was an order of magnitude more effective than any other value prop. Any time we hid or obscured it, growth dipped",
+      "applicability": "Marketplaces where supply is motivated primarily by income generation"
+    },
+    {
+      "insight": "Most marketplace growth tactics fail, but the ones that work compound on each other",
+      "reasoning": "Success comes from many small wins building on each other rather than silver bullet solutions",
+      "context": "Scaling marketplace supply from thousands to millions of units",
+      "evidence": "Looking back at my time at Airbnb, a few things become clear. One, there were no silver bullets — success came from many wins building on each other. Two, most things we tried didn't have an impact — but enough did",
+      "applicability": "All stages of marketplace development, especially post-product-market-fit scaling"
+    },
+    {
+      "insight": "Supply is generally more important than demand in marketplace success",
+      "reasoning": "Single-player mode strategies should focus on supply side because supply is the constraining factor",
+      "context": "Solving chicken-and-egg problem in two-sided marketplaces",
+      "evidence": "In most marketplaces, supply is king, so your single-player-mode should generally be focused on the supply side",
+      "applicability": "Early-stage marketplaces building initial liquidity"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Referral program efficiency",
+      "details": "Host referral program became the single most effective growth lever, driving both largest share of attributable supply and highest quality supply",
+      "evidence": "At Airbnb, the host referral program became the single most efficient and effective growth lever for consumer supply, cost efficiently driving both the largest share of attributable supply AND the highest quality supply",
+      "metrics_mentioned": [
+        "largest share of attributable supply",
+        "highest quality supply",
+        "most cost efficient"
+      ]
+    },
+    {
+      "topic": "Critical mass threshold",
+      "details": "Specific numerical threshold where marketplace demand conversion sees step-function improvement",
+      "evidence": "Nate Blecharczyk is highly quantitative and had determined that 300 listings, with 100 reviewed listings, was the magic number to see growth take off in a market",
+      "metrics_mentioned": [
+        "300 listings",
+        "100 reviewed listings"
+      ]
+    },
+    {
+      "topic": "Trust threshold for reviews",
+      "details": "Review quantity threshold where reputation overcomes social bias in trust decisions",
+      "evidence": "When you have less than three reviews, nothing changes. But if you've got more than ten, everything changes. High reputation beats high similarity",
+      "metrics_mentioned": [
+        "3 reviews",
+        "10 reviews"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus is the most critical element of successful marketplace growth",
+      "context": "Leading growth teams across multiple tactics and strategies simultaneously",
+      "evidence": "My advice to you as you navigate scaling your marketplace is above all else, stay focused on providing value to your users... avoid spreading your team too thinly across many tactics (aka focus), double down on the things that show promise (aka focus), and never lose sight of your north star (aka focus). Also, focus",
+      "level": "manager"
+    },
+    {
+      "lesson": "Early manual work and personal engagement makes the difference between success and failure",
+      "context": "Bootstrapping marketplace supply in the early days",
+      "evidence": "Airbnb now seems like an unstoppable juggernaut, but early on it was so fragile that about 30 days of going out and engaging in person with users made the difference between success and failure",
+      "level": "founder"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Hand-holding early supply to set quality standards",
+      "description": "Manually help each new early member become successful to seed the platform with desired supply quality",
+      "evidence": "Hand-hold your early members. Help each new early member becomes successful in order to seed the platform with the type of supply you want. As a bonus, these early hosts will become loyal and unlikely to switch to a competitor, because you are building the business together",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "International expansion as growth inflection point",
+      "description": "Carefully timed international expansion often creates major acceleration in overall growth",
+      "evidence": "International expansion is often one of the major inflection points for growth accelerating, so time it wisely",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Supply segmentation for advanced growth",
+      "description": "Identify and dedicate specialized teams to different categories of supply as marketplace matures",
+      "evidence": "Determine what categories of supply you have and/or want, and dedicate teams to growing that type of supply. Generally, different categories require very different tactics, skills sets, and operating cadences",
+      "stage": "mature"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Conversion optimization should start with user research, not A/B tests",
+      "description": "Understanding real barriers through research produces bigger gains than brute-force testing",
+      "evidence": "All conversion optimization should start with user research. The biggest gains in optimization don't come from brute-force A/B tests, but from trying to understand the real barriers to people using your product"
+    },
+    {
+      "principle": "Aggressive entry point placement for supply conversion",
+      "description": "Include multiple prominent calls-to-action throughout the user experience to convert demand to supply",
+      "evidence": "It's hard to have too many entry points into your 'host' pitch. Users will ignore it if it doesn't apply to them. Resist the urge to be shy about this, especially if you are supply constrained"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Most growth tactics you try won't work, but that's normal and expected",
+    "You can never have too many entry points asking users to become suppliers",
+    "Direct mail is an under-appreciated growth channel for marketplaces",
+    "Big redesigns of conversion flows often hurt rather than help conversion rates",
+    "Broadcast advertising impact on supply growth is impossible to measure but still valuable for brand building"
+  ],
+  "actionable_takeaways": [
+    "Calculate and prominently display realistic earnings estimates for potential suppliers",
+    "Add entry points to your supplier pitch in navigation, footer, and throughout user experience",
+    "Start a scrappy referral program early and promote it throughout the experience",
+    "Determine your marketplace's critical mass number and focus all early efforts on reaching it",
+    "Call or email users who don't complete the supplier onboarding process",
+    "Focus on getting new suppliers past 10 reviews to overcome trust barriers",
+    "Hand-hold your first suppliers to ensure they succeed and set quality standards",
+    "Research and address the biggest barriers in your supplier conversion funnel",
+    "Consider what standalone value you can provide to suppliers before network effects",
+    "Pick 2-3 growth tactics that resonate and focus deeply rather than spreading thin"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Lob",
+      "context": "Recommended by Lenny for making direct mail campaigns super easy to implement and manage"
+    },
+    {
+      "title": "Reforge retention content",
+      "context": "Recommended for excellent retention reading, including 'Why Retention Is The Silent Killer' and related articles"
+    },
+    {
+      "title": "Andrew Chen's retention metrics roundup",
+      "context": "Recommended collection of articles and links about retention metrics for marketplaces"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__28-ways-to-grow-supply-in-a-marketplace",
+    "input_tokens": 18397,
+    "output_tokens": 2706,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

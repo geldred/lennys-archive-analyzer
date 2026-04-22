@@ -1,0 +1,104 @@
+{
+  "episode_title": "Getting more technical",
+  "episode_date": "2021-09-21",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "technical product management"
+    ],
+    "background": "Former engineer turned PM at Airbnb, now writes influential product newsletter and advises companies on product strategy"
+  },
+  "core_topics": [
+    "Technical skills for non-technical PMs",
+    "Engineering fundamentals and concepts",
+    "Communication with engineering teams",
+    "Learning to code as a PM",
+    "Product-engineering collaboration"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Technical PM Learning Pyramid",
+      "description": "A three-tier approach to developing technical skills as a PM: 1) Learn the basics (foundational concepts), 2) Ask questions (leverage engineering partners), 3) Build something yourself (learn to code)",
+      "application": "Start at the bottom with basic concepts, then progressively work upward through questioning engineers and eventually coding",
+      "evidence": "Start at the bottom of this pyramid, and work your way up.",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Technical background is a PM superpower but most PMs can gain significant benefits without learning to code",
+      "reasoning": "Having engineering background enables better timeline prediction, blocker anticipation, and avoiding endless work cycles. However, the majority of PMs lack this background, so there must be alternative paths to effectiveness.",
+      "context": "Non-technical PMs struggling to communicate with engineers and make informed technical trade-offs",
+      "evidence": "I was an engineer before I was a PM, and I can tell you that having that background is a PM superpower. You can predict timelines, anticipate blockers, and avoid black holes of endless work. However, the majority of PMs are in your same boat—never having written a line of code",
+      "applicability": "All PMs, especially those without technical backgrounds working closely with engineering teams"
+    },
+    {
+      "insight": "Learning basic technical concepts provides high ROI without requiring coding skills",
+      "reasoning": "A few hours of foundational learning in technical concepts can immediately improve PM effectiveness and build foundation for further development.",
+      "context": "PMs who feel technically inadequate but don't want to invest in full coding education",
+      "evidence": "You don't have to learn to code to see most of the benefits. Frankly, I wouldn't spend any time there (unless you *really* want to). Instead, I'd start by learning a few basic concepts",
+      "applicability": "Non-technical PMs at any stage who work with engineering teams"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Leverage your engineering partners as learning resources through curious questioning",
+      "context": "PMs trying to develop technical skills have expert engineers as colleagues",
+      "evidence": "With some foundation in place, you can now leverage the incredible gift right under your nose: the engineers you work with! Guess what, they are experts at the very thing you want to learn. How convenient. And in my experience, most engineers love nothing more than explaining their craft to curious people.",
+      "level": "manager"
+    },
+    {
+      "lesson": "Don't feel discouraged if technical learning doesn't come quickly",
+      "context": "The journey from non-technical to technical PM is challenging",
+      "evidence": "Getting technical, as a non-technical PM, is hard. Don't feel sad if it doesn't come quickly.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Don't spend time learning to code unless you really want to - focus on basic concepts instead",
+    "Most engineers love explaining their craft to curious people"
+  ],
+  "actionable_takeaways": [
+    "Set aside a few hours to go through the 10-item technical basics lesson plan",
+    "Create a list of technical questions and schedule whiteboarding sessions with engineers",
+    "Ask engineers to draw system architecture diagrams",
+    "Ask engineers what slows their work down the most",
+    "Learn SQL and start running your own queries",
+    "Subscribe to technical newsletters like 'Technically' by Justin Gage"
+  ],
+  "recommended_resources": [
+    {
+      "title": "CS50: Introduction to Computer Science",
+      "context": "Recommended by Lenny as a place to start learning to code (free course)"
+    },
+    {
+      "title": "freeCodeCamp",
+      "context": "Recommended coding learning platform (free)"
+    },
+    {
+      "title": "Codecademy",
+      "context": "Recommended coding learning platform (free)"
+    },
+    {
+      "title": "Technically newsletter by Justin Gage",
+      "context": "Recommended subscription for going deeper into technical concepts"
+    },
+    {
+      "title": "Technical Product Manager Certification by PMHQ",
+      "context": "Recommended certification program for technical PM skills"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__getting-more-technical",
+    "input_tokens": 4083,
+    "output_tokens": 1298,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

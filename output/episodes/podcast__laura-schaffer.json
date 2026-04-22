@@ -1,0 +1,191 @@
+{
+  "episode_title": "Career frameworks, A/B testing mistakes, counterintuitive onboarding tips, selling to developers | Laura Schaffer (VP of Growth at Amplitude)",
+  "episode_date": "2023-03-09",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Laura Schaffer",
+    "role": "VP of Growth at Amplitude",
+    "expertise_areas": [
+      "Growth",
+      "Product Marketing",
+      "Experimentation",
+      "Developer Tools",
+      "Career Development"
+    ],
+    "background": "Formerly at Twilio where she created their first growth team and led growth initiatives that generated tens of millions in pipeline. Previously at Bandwidth and Rapid. Started career in sales before transitioning to product marketing and growth."
+  },
+  "core_topics": [
+    "Career growth frameworks and strategies",
+    "A/B testing methodology and common mistakes",
+    "Onboarding optimization and user psychology",
+    "Selling to developers",
+    "Product-led growth vs sales-led growth",
+    "Experimentation confidence intervals and failure rates",
+    "Customer insights and voice of customer programs"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Customer Insight Career Growth Framework",
+      "description": "Build your career by becoming the person who deeply understands customers and brings those insights to leadership, rather than just working hard within your current role",
+      "application": "Regularly talk to customers, compile insights, share voice of customer reports, and propose solutions based on customer problems rather than waiting for promotion through traditional channels",
+      "evidence": "I made it my own personal policy to like, hey, I'm going to do my job. And I'm going to do well... but I'm also going to get to know our customers really well and I'm going to pay attention when I'm connecting with them",
+      "source_attribution": "Laura Schaffer"
+    },
+    {
+      "name": "Good Friction vs Bad Friction",
+      "description": "Not all friction in user experiences is bad - good friction can actually improve conversion by addressing user psychology and reducing anxiety",
+      "application": "Add questions or steps that make users feel confident they're in the right place and can succeed, even if it seems to add friction",
+      "evidence": "bad friction is bad, and good friction is good. There's no such thing as it being simple. It's just all friction is bad, which is what I had assumed going into this",
+      "source_attribution": "Laura Schaffer"
+    },
+    {
+      "name": "Pill in the Hot Dog Method",
+      "description": "Hide scary or intimidating elements within familiar, comfortable experiences rather than leading with them",
+      "application": "Embed difficult or intimidating steps (like phone number configuration) within familiar contexts (like code documentation) rather than making them the first step",
+      "evidence": "if you shove it inside of a hot dog, which looks good and that's exciting, then you can get them to consume it more easily",
+      "source_Attribution": "Laura Schaffer"
+    },
+    {
+      "name": "80% Hypothesis Failure Rate Approach",
+      "description": "Accept that 80% of product hypotheses will fail and optimize for learning speed rather than trying to be right more often",
+      "application": "Run more experiments with lower confidence intervals, fail faster with cheaper validation methods, and focus on annual rather than weekly/monthly success metrics",
+      "evidence": "roughly 80% of the times, ORs in the time are hypotheses and the things that we believe will be true [fail]",
+      "source_attribution": "Microsoft research cited by Laura Schaffer"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "User psychology is as critical as product functionality in driving conversion",
+      "reasoning": "Users approach new products with anxiety and fear of failure. If you don't address their psychological state, even logical improvements can fail",
+      "context": "When users sign up for new products, especially in work contexts with pressure to succeed",
+      "evidence": "When you think about it, when users are signing up for your product for the very first time, it's new. This is new, that means it's scary. They're expecting it to be difficult.",
+      "applicability": "Any self-serve product, especially B2B tools where users feel pressure to succeed"
+    },
+    {
+      "insight": "Executive teams lose touch with customer insights as companies scale, creating opportunity for individual contributors",
+      "reasoning": "Executives become removed from day-to-day customer interactions while ICs remain close to problems. This creates information asymmetry that ICs can leverage",
+      "context": "Growing companies where leadership is focused on high-level strategy rather than customer touchpoints",
+      "evidence": "your executive team and executive teams at companies are often very sharp, but the nature of their day-to-day just does not link them with customers",
+      "applicability": "Any company past the early startup stage, especially those with 50+ employees"
+    },
+    {
+      "insight": "PLG requires starting fresh with customer problems, not just chopping up existing enterprise products",
+      "reasoning": "Self-serve users have different problems and psychological states than enterprise buyers. Simply reducing features from enterprise products misses the core issues",
+      "context": "Companies transitioning from sales-led to product-led growth",
+      "evidence": "when you're doing this, do not think this is a copy paste, but chop it for parts thing. Don't start with your product when you're building at your strategy, start with your customers",
+      "applicability": "B2B SaaS companies adding self-serve motions to existing sales-led products"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Signup form optimization with qualifying questions",
+      "details": "Added 4 qualifying questions to developer signup flow (coding language, use case, product interest, developer vs non-developer) expecting conversion to drop",
+      "evidence": "an improved conversion. There's no personalization, nothing past it, just the questions. An improved conversion by like 5%, just improved signups",
+      "metrics_mentioned": [
+        "5% conversion improvement"
+      ]
+    },
+    {
+      "topic": "Lower confidence intervals for faster experimentation",
+      "details": "Use confidence intervals below 95% to double or triple the number of experiments run per year, supplemented with qualitative validation",
+      "evidence": "there are definitely times where I will advocate for and I will push for and I will myself use lower confidence intervals and 95%, especially if that doubles amount of experiments that you can run in a year",
+      "metrics_mentioned": [
+        "95% confidence interval",
+        "80% hypothesis failure rate"
+      ]
+    },
+    {
+      "topic": "Non-developer segment growth at developer-focused company",
+      "details": "Created low-code solutions for non-developers who wanted to use Twilio, leading to significant pipeline growth",
+      "evidence": "that ended up being, we had a lot of pet names, nicknames for it... it ended up being a create your own demo experience",
+      "metrics_mentioned": [
+        "tens of millions of dollars in pipeline"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Create your own opportunities by solving problems you discover, don't wait for permission",
+      "context": "Early career at Bandwidth, noticed repetitive sales patterns and proposed self-serve solution without being asked",
+      "evidence": "I was expecting him to be like, 'Oh, well, I know it's important but for this [reason]'... And he goes, 'Wait a minute, tell me more about that. What do you mean?' And by the end of the conversation he was like, 'Hey, why don't you go do that?'",
+      "level": "IC"
+    },
+    {
+      "lesson": "Build internal brand through customer expertise, not just role performance",
+      "context": "Building recognition across teams by becoming known as the person who understands customers",
+      "evidence": "There's always those people at companies who's like, 'Oh, well, she just knows our customers or he just knows our customers, they just know.'",
+      "level": "IC"
+    },
+    {
+      "lesson": "Growth teams need protection from short-term metric pressure to succeed long-term",
+      "context": "Managing expectations with leadership about growth team timelines and success metrics",
+      "evidence": "any growth team that's beholden to short timeline wins and improvement is always going to be dangerous. That's an environment that's conducive to vanity Metric usage and massaging the data",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Voice of Customer Program as Growth Driver",
+      "description": "Start informal customer insight sharing that evolves into formal quarterly sessions attended by executives, creating platform for proposing new initiatives",
+      "evidence": "I just started sharing a voice of the customer report. I started sharing my insights... And this was in a few months of me joining, I was doing this. And then that turned into, 'Hey, you should host a quarterly voice to the customer session'",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Ship Embarrassing First Versions",
+      "description": "Deliberately launch imperfect first iterations to learn quickly rather than spending time on polish",
+      "evidence": "I tell my teams all the time, if it's not embarrassing, you've gone too far. Got to be embarrassing",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Address user psychology before optimizing mechanics",
+      "description": "Understand and design for the emotional and psychological state of users, especially their fears and anxieties about new tools",
+      "evidence": "the psyche of the user is so, so critical. That's just as important as understanding your product and the broader market you're applying to"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Adding friction to signup flows can improve conversion by making users feel more confident",
+    "95% statistical confidence is unnecessarily high for most product experiments - lower confidence allows more experiments and better overall outcomes",
+    "Growth teams should report on annual timelines, not weekly or monthly metrics",
+    "Developers skip marketing websites entirely and go straight to signup flows",
+    "PLG requires solving different customer problems than enterprise sales, not just feature reduction"
+  ],
+  "actionable_takeaways": [
+    "Start a voice of customer report sharing customer insights across your company",
+    "Add qualifying questions to your signup flow that help users feel confident they're in the right place",
+    "Test important product changes with painted doors or mockups before building full features",
+    "Consider using lower statistical confidence intervals to run more experiments per year",
+    "If building for developers, invest heavily in self-serve experiences since they won't talk to sales",
+    "When transitioning to PLG, start by understanding self-serve user problems, don't just chop up enterprise features",
+    "Build your internal brand by becoming known as the person who understands customers"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Simple Path to Wealth by JL Collins",
+      "context": "Recommended by Laura for managing finances as a foundation for career happiness and reducing stress"
+    },
+    {
+      "title": "Atomic Habits by James Clear",
+      "context": "Recommended by Laura as a framework for changing any behavior or habit"
+    },
+    {
+      "title": "Microsoft research article on hypothesis failure rates",
+      "context": "Scientific study showing that 80-90% of product hypotheses fail at companies like Netflix and Microsoft"
+    },
+    {
+      "title": "Hotjar",
+      "context": "Recommended tool for getting qualitative feedback to supplement quantitative experiment data"
+    },
+    {
+      "title": "Builder.io",
+      "context": "Headless CMS tool recommended for allowing non-engineers to make changes and run experiments faster"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__laura-schaffer",
+    "input_tokens": 21907,
+    "output_tokens": 2836,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

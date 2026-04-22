@@ -1,0 +1,203 @@
+{
+  "episode_title": "How to ask the right questions, project confidence, and win over skeptics | Paige Costello (Asana, Intercom, Intuit)",
+  "episode_date": "2023-07-09",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Paige Costello",
+    "role": "Product Leader at Asana",
+    "expertise_areas": [
+      "product management",
+      "team leadership",
+      "product strategy",
+      "organizational design",
+      "career development"
+    ],
+    "background": "Product leader at Asana responsible for desktop, web, and mobile apps. Previously worked at Intercom and Intuit, where she developed expertise in customer-centric product development and management training. Known for building trust and winning over skeptics despite often being the youngest person in the room."
+  },
+  "core_topics": [
+    "Product development processes and organizational structure",
+    "Building trust and confidence as a young leader",
+    "Customer-centric product development",
+    "Career development and coaching for PMs",
+    "AI integration in product development",
+    "Feedback and management techniques",
+    "Product planning and strategy frameworks"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Double Diamond Process",
+      "description": "A product development framework that involves going broad then narrow twice: first on customer selection (broad customer research → narrow to target customer), then on problem identification (broad problem research → narrow to specific problem), then on solution exploration (broad solution concepts → narrow to specific solution)",
+      "application": "Used at Asana for product development with specific review points: kickoff, customer and direction selection, design concept review, product spec, full experience review, and launch",
+      "evidence": "You go broad when you ask like, 'What customer should I solve for?' and then you pick one, and then that's the narrowing. Then, you go broad, and you say, 'What are the problems this customer has?' and you narrow, and you say, 'This is the problem they have.'",
+      "source_attribution": "Based on lean startup concepts, implemented at Asana"
+    },
+    {
+      "name": "Trust Equation",
+      "description": "Trust equals credibility plus reliability plus authenticity, divided by perception of self-interest",
+      "application": "Used to evaluate and build trust, especially when working with more experienced stakeholders",
+      "evidence": "Trust is equal to credibility plus reliability, plus authenticity, divided by or over perception of self-interest.",
+      "source_attribution": "Anne Raimondi (former Asana board member)"
+    },
+    {
+      "name": "Three Es Framework",
+      "description": "Career development framework based on experience, exposure, and education",
+      "application": "Used to grow career more purposefully by balancing direct experience, observational exposure to situations, and formal education",
+      "evidence": "Experience, exposure, and education. I think it was helpful for me to hear that as a way of growing your career or being more purposeful about your growth because I think when people are earlier in their careers, they tend to think, 'Education, education, education.'",
+      "source_attribution": "Not specified, but referenced as a known framework"
+    },
+    {
+      "name": "Above the Line vs Below the Line",
+      "description": "Mental framework for understanding mindset: above the line means committed to learning, open and curious; below the line means committed to winning and being right",
+      "application": "Used for self-awareness and recognizing where others are when making decisions or having conversations",
+      "evidence": "If you're above the line, you're committed to learning. You're open and curious. Things are funny here, more playful. If you're below the line, you're committed to winning. You're committed to being right.",
+      "source_attribution": "The Conscious Leadership Group"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Planning should happen every six months for a rolling 12-month horizon rather than annual planning",
+      "reasoning": "Annual planning is too rigid and doesn't adapt to changing business needs. Six-month planning with 12-month visibility allows for higher confidence in the near term while maintaining strategic direction",
+      "context": "Product organizations need to balance strategic direction with agility as they scale",
+      "evidence": "Before, we planned annually primarily. Now, we plan every six months, but for a rolling 12 months. So we have higher confidence in the immediate half, lower confidence in the following half",
+      "applicability": "Scaling product organizations that need to coordinate with go-to-market teams"
+    },
+    {
+      "insight": "Organizational structure should evolve from location-based to problem-focused areas as companies scale",
+      "reasoning": "As organizations grow, they need more agency and accountability close to teams focused on specific target customers and problems rather than geographic or project-based organization",
+      "context": "Asana's evolution from startup to scale-up product organization",
+      "evidence": "When I joined, we didn't have areas. We were organized around projects and around locations, and then we worked to make sure that the thinking was more durable and problem-focused",
+      "applicability": "Growing product organizations transitioning from startup to scale-up phases"
+    },
+    {
+      "insight": "Roadmaps should focus on problems and outcomes rather than features",
+      "reasoning": "Feature-focused roadmaps lead to building solutions without understanding the underlying customer problems or business value",
+      "context": "Product planning and roadmap development at scale",
+      "evidence": "Our roadmaps were not about features, but were instead about what was most meaningful to tackle for our business growth",
+      "applicability": "Product teams at all stages, especially important as organizations mature"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Nested metrics structure for product organizations",
+      "details": "Create a hierarchy of metrics from R&D level down to individual teams, with 1-2 key metrics at the team level that ladder up to broader business goals",
+      "evidence": "We have an R&D set of metrics, we have pillar metrics, we have area metrics, and then at the team level, there's often one or two that they're really driving forward",
+      "metrics_mentioned": [
+        "org paying weekly active users",
+        "healthy project use"
+      ]
+    },
+    {
+      "topic": "Guardrail metrics to prevent gaming",
+      "details": "Build metrics that ensure teams aren't driving one metric at the expense of actual customer value",
+      "evidence": "We build that into our metrics to have as a guardrail to ensure that we're not driving one metric at the expense of people really getting what they need out of Asana",
+      "metrics_mentioned": [
+        "healthy project use as a guardrail metric"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Build trust by bringing customer insight, not by pretending to have more experience",
+      "context": "Being the youngest person in the room with decades-more-experienced colleagues",
+      "evidence": "Know thy customer. Know thy market. Know thy competitors. Know thy numbers. Know thy product. If you can be the person in the room who has watched customers use the product and has a point of view about why one tool is significantly better or worse",
+      "level": "general"
+    },
+    {
+      "lesson": "Always answer the question they should have asked, not just the question asked",
+      "context": "High-stakes product review at Intuit with business unit leader",
+      "evidence": "Always answer the question that they should have asked... there's actually another altitude, another point of strategy when you're in a meeting or in a conversation to make sure that you're covering the more important point, the bigger picture",
+      "level": "IC"
+    },
+    {
+      "lesson": "Use the Post-It technique to avoid over-managing in meetings",
+      "context": "Transitioning from IC to management role and learning not to micromanage",
+      "evidence": "I would go to my meetings with a stack of Post-Its, and I would write what I wish I was saying on Post-Its and see if someone else would say it first. Then, if by the end of the meeting, I had decided that I still had a Post-It or two that was worthwhile, I would say them",
+      "level": "manager"
+    },
+    {
+      "lesson": "Don't self-select out of opportunities due to perceived lack of experience",
+      "context": "Advice for people early in their careers",
+      "evidence": "Don't self-select because I think it's really easy to say, 'I don't have the experience,' or, 'I'm not X, Y, Z enough,' and not apply",
+      "level": "IC"
+    },
+    {
+      "lesson": "Focus on outcomes and impact rather than asking for promotions",
+      "context": "Career advancement for ambitious PMs",
+      "evidence": "You don't need to ask for a promotion. Your outcomes should speak for themselves. Yes, you should have sponsors and people who advocate for you, but a lot of that just comes from that raw connection to the work and to your team",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Pillar-Area-Team organizational structure",
+      "description": "Organize product teams into pillars (major product areas), areas within pillars (specific customer/problem focus), and working teams within areas",
+      "evidence": "We've got our R&D, the pillar structure, the areas within them, and then the working teams... Each of those areas has a very specific target customer and problem space they're solving for",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Dedicated AI exploration team with knowledge transfer",
+      "description": "Staff a separate team to rapidly prototype AI capabilities, then transfer successful prototypes to domain expert teams",
+      "evidence": "We staffed a team to really prototype quickly, and discover what was possible... then what we're doing is giving the teams with the most expertise in the customer problems... the keys to that car",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Office-centric hybrid work model",
+      "description": "Three days in office (Monday, Tuesday, Thursday) with work-from-home on Wednesday and Friday, decided from the beginning rather than evolving",
+      "evidence": "We're in the office Monday, Tuesday, Thursday, and then work from home mostly on Wednesdays and Fridays... We knew we would do that from the very beginning instead of hemming and hawing",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Prototype first for AI features to skip traditional discovery",
+      "description": "For AI/LLM features, go straight to prototyping instead of following the normal Double Diamond process to quickly validate what's possible",
+      "evidence": "They went straight to prototyping instead of going through that Double Diamond I was explaining earlier. What that meant was that we were really quickly able to say, 'Wow, this is just so much better than we imagined'",
+      "context": "AI feature development requires different validation approaches"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Passions are made, not found - don't worry about finding your perfect career passion",
+    "Being optimistic can sometimes backfire as a leader if people need you to acknowledge what's really wrong",
+    "Answer the question they should have asked, not just the question they asked",
+    "Real confidence is conveyed through vulnerability and asking questions, not through being assertive",
+    "Don't ask for promotions - let your outcomes speak for themselves"
+  ],
+  "actionable_takeaways": [
+    "Become best friends with a researcher and spend time watching customers use your product firsthand when taking a new role",
+    "Use the situation-behavior-impact framework for delivering feedback",
+    "Ask 'How might the opposite be true?' when feeling stuck in scarcity mindset",
+    "Limit reviews to maximum 3 people with only 1 person blocking progression",
+    "Keep meeting sizes under 10 people or kick people out and write better decision notes",
+    "Know your chronotype and block your peak energy time for your hardest work",
+    "Evaluate career moves based on learning curve, environment, and problem interest rather than just role/company prestige",
+    "Use multi-assign feature in Asana for pre-reads and convert meeting notes to subtasks for action items"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Inspired by Marty Cagan",
+      "context": "Go-to book recommendation for other PMs - called it a classic"
+    },
+    {
+      "title": "The 15 Commitments of a Conscious Leader",
+      "context": "Book given to all Asana employees with accompanying training on working effectively with others"
+    },
+    {
+      "title": "The Blind Assassin by Margaret Atwood",
+      "context": "Recent book recommendation from Paige"
+    },
+    {
+      "title": "The Alchemist by Paulo Coelho",
+      "context": "Recent book recommendation from Paige"
+    },
+    {
+      "title": "Poe.com",
+      "context": "AI tool for experimenting with different LLM models that Paige has been exploring"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__paige-costello",
+    "input_tokens": 15998,
+    "output_tokens": 3192,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

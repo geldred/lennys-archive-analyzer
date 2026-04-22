@@ -1,0 +1,196 @@
+{
+  "episode_title": "The full-stack PM | Anuj Rathi (Swiggy, Jupiter Money, Flipkart)",
+  "episode_date": "2023-12-07",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Anuj Rathi",
+    "role": "Chief Product and Marketing Officer at Jupiter Money",
+    "expertise_areas": [
+      "Product Management",
+      "Growth",
+      "Marketplaces",
+      "E-commerce",
+      "Fintech",
+      "Product Strategy"
+    ],
+    "background": "7 years at Swiggy as Senior VP of Revenue and Growth, VP of Product at Snapdeal, Senior PM at Walmart Labs, and the first Product Manager at Flipkart. Pioneered product management in India starting in 2010 when few products were built for Indian consumers."
+  },
+  "core_topics": [
+    "Product management in India vs global markets",
+    "Full-stack product management approach",
+    "User onboarding and new user experience",
+    "Working backwards framework implementation",
+    "Product strategy and roadmap planning",
+    "Marketplace dynamics and three-sided marketplaces",
+    "Product leadership and team management"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Lazy, Vain, and Selfish Users Framework",
+      "description": "Users have three key attributes: they are lazy (no time, need to be wowed), vain (have existing habits, resistant to change), and selfish (need clear value proposition)",
+      "application": "Design onboarding and user experience assuming users don't care about your product and need immediate value demonstration",
+      "evidence": "So lazy meaning, 'I don't have time for this, so blow my mind away. Otherwise, I'm not going to pay attention.' Vain which means, 'I have a habit. I'm solving this problem in a particular way, and here, you come with your two-pack product and ask me to change my habit.'",
+      "source_attribution": "Scott Belsky from Adobe"
+    },
+    {
+      "name": "Three Press Release Working Backwards",
+      "description": "Create three alternative press releases for any major product decision, each exploring a different strategic direction with full customer quotes and business impact",
+      "application": "Use for product discovery phase to explore alternatives before committing to one direction, helping leadership compare and contrast options",
+      "evidence": "I actually ask my teams to write three press releases, alternative and divergent like, 'What if we...' Suppose you're launching a membership program. So, instead of two tiers, let's do three tiers",
+      "source_attribution": "Anuj Rathi (extension of Amazon's Working Backwards)"
+    },
+    {
+      "name": "Four BB Framework for Product Strategy",
+      "description": "Categorize all product work into four buckets: Brilliant Basics (tech debt/infrastructure), Bread and Butter (feature optimization), Big Bets (cross-team initiatives), Breaking Bad (company transformation)",
+      "application": "Allocate focus points across these four areas based on company strategy and stage, making trade-offs explicit to leadership and teams",
+      "evidence": "If I gave you a hundred focus points, how much will you put in each of these buckets... Those are the four BB buckets",
+      "source_attribution": "Anuj Rathi"
+    },
+    {
+      "name": "Can't Do, Won't Do, Not Set Up Framework",
+      "description": "When things don't happen as expected, diagnose whether it's a capability issue (can't do), motivation/alignment issue (won't do), or process/setup issue (not set up to do)",
+      "application": "Use for performance management and team problem-solving to identify root causes and appropriate interventions",
+      "evidence": "There are only three reasons why things do not happen the way you want them to happen as a leader. You can look at a person, and you would say either that person can't do, which is a capability issue, or they won't do, which is a motivation or an alignment issue",
+      "source_attribution": "Anuj Rathi"
+    },
+    {
+      "name": "Show Don't Tell Product Development",
+      "description": "Create detailed user journey scenarios with specific personas (not generic personas) showing exactly how users will discover, onboard, and use the product",
+      "application": "Build concrete user experiences before writing PRDs, involving all stakeholders in reviewing the complete customer journey",
+      "evidence": "Don't think about agentic user. Let's say Lenny, 30 years old, doing A, B, C things, earning this much, et cetera, et cetera. His relationship with this category of food delivery is X",
+      "source_attribution": "Anuj Rathi"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product managers should focus more on marginal/adjacent users than existing loyal users for growth",
+      "reasoning": "Existing users already love your product, but growth comes from converting skeptical users who haven't tried you or tried and left",
+      "context": "User acquisition and onboarding optimization",
+      "evidence": "product managers and generally, companies are too engrossed in thinking about... because they are very close to the product... they're looking at it all the time... Whereas the reality is most consumers in the country or in your target market, they don't care",
+      "applicability": "Consumer products seeking growth, especially in competitive markets"
+    },
+    {
+      "insight": "Excellence should be prioritized over speed when forced to choose",
+      "reasoning": "Most experiments should be thought experiments that smart people can reason through rather than building and testing everything",
+      "context": "Product development prioritization and experimentation strategy",
+      "evidence": "when you have to make a choice, think more and ship better. Most experiments should be thought experiments. They should not even be tried out because they're obviously going to fail",
+      "applicability": "Product teams with limited resources or in markets requiring differentiation"
+    },
+    {
+      "insight": "Product managers must be full-stack influencers, not just feature builders",
+      "reasoning": "Success requires influencing users, engineers, leadership, and other stakeholders - you're in the business of changing behavior across multiple audiences",
+      "context": "Product management role definition and skill development",
+      "evidence": "We are product managers, and we are in the business of influence. Users are doing something, and now we want them to do something else. Our engineers are doing something, and now we want to influence them",
+      "applicability": "Product managers at all levels, especially those struggling with stakeholder management"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Marketing-to-product continuity for conversion",
+      "details": "Continue the same value proposition and messaging from marketing ads through the entire onboarding flow rather than generic product tours",
+      "evidence": "right from the entire journey of you hearing us, what was the trigger, and what was the marketing message... How do we continue that journey on your onboarding from your splash, that 200 rupees of... X rupees if you buy from us, continuing that entire journey",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Single value prop focus for new users",
+      "details": "Pick one core value proposition for new users instead of showing all product features, then gradually introduce other capabilities",
+      "evidence": "the key is to recognize that this user has found value in... They are not interested in all the other things that you talked about, so be able to empathize with that user",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Most product management problems are actually setup issues, not people issues",
+      "context": "Leading product teams and diagnosing performance problems",
+      "evidence": "apart from what product managers can do, almost 70%, 80% of problems why things don't happen are a setup issue. Product leaders or other leaders have not thought through what OKRs are doing to my company",
+      "level": "director"
+    },
+    {
+      "lesson": "Product managers need three core qualities: raw smarts, drive/grit, and influence",
+      "context": "Evaluating whether product management is the right career fit",
+      "evidence": "I think the first thing is essentially raw sharps... The second one is what I call drive or grit... Third, which is a little difference, we talked about that, is influence",
+      "level": "general"
+    },
+    {
+      "lesson": "Stop externalizing - you are responsible for your own outcomes",
+      "context": "Personal accountability and learning from failures",
+      "evidence": "one of the things that I keep telling my people who work with me, alongside me, and so on is, 'Stop externalizing.' That's one, which also means the more artistic way to say that is you are the reason for your own misery",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "India-specific product development challenges",
+      "description": "Building products in India requires navigating extreme diversity (languages, income levels, payment methods) and infrastructure constraints while serving price-sensitive customers",
+      "evidence": "India has what? 1.4 billion people... the number of languages spoken here, even the official languages is so high... The other thing about India that is interesting is the price that people are willing to pay. Generally, it does look at the per capita money that people have. It is very low",
+      "stage": "general"
+    },
+    {
+      "pattern": "Three-sided marketplace complexity breaks standard frameworks",
+      "description": "Traditional OKRs fail in marketplaces because optimizing for one side (consumers, suppliers, delivery) often hurts the other sides, requiring big bet approaches instead",
+      "evidence": "OKRs will not work. Why not? So, fundamentally, OKRs are a way to think about objectives and key results... But if it is working for three different kinds of users, then all the goals will all the time be in conflict with each other",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Marketplace stability before optimization",
+      "description": "All sides of a marketplace must be stable before optimizing for any particular side, then choose which customer segment to prioritize based on company vision",
+      "evidence": "you need to be operating in a stable marketplace. So all sides need to be stable enough so that they're not going to go away. So I think that's a starting point... then after a stable marketplace, then we say, 'Which are the kind of customer that we are in the service for?'",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Design for lazy, vain, and selfish users",
+      "description": "Assume users have no time, existing habits, and need clear personal value - design onboarding and UX accordingly",
+      "evidence": "Once you start thinking about users in that vein, and if these users are not even using your product, suddenly, you realize, 'Oh my god, it's quite difficult even... How do I attract this kind of customer'"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Excellence should be prioritized over speed when forced to choose",
+    "Most experiments should be thought experiments, not built and tested",
+    "Most people shouldn't be product managers - they should evaluate if they have the right fit for influence, grit, and problem-solving",
+    "OKRs don't work for three-sided marketplaces due to conflicting goals between user types",
+    "70-80% of product management problems are setup issues, not capability or motivation issues"
+  ],
+  "actionable_takeaways": [
+    "Write three alternative press releases for any major product decision to explore different strategic directions",
+    "Design onboarding assuming users are lazy, vain, and selfish - make value immediately clear",
+    "Continue marketing messages through the entire onboarding flow rather than generic product tours",
+    "Categorize all product work into four buckets (Brilliant Basics, Bread and Butter, Big Bets, Breaking Bad) and explicitly allocate resources",
+    "When diagnosing team problems, ask: can't do, won't do, or not set up to do?",
+    "Create detailed user journey scenarios with specific personas before writing PRDs",
+    "Focus on marginal/adjacent users for growth rather than optimizing for existing loyal users"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Working Backwards",
+      "context": "Recommended by Anuj as foundational for the working backwards framework"
+    },
+    {
+      "title": "How Brands Grow (1 and 2) by Byron Sharp",
+      "context": "Shaped Anuj's beliefs about brand building and marketing"
+    },
+    {
+      "title": "The Luxury Strategy",
+      "context": "Recommended by Kunal Shah (Cred founder), explores human psychology behind hierarchies and aspirational products"
+    },
+    {
+      "title": "Range",
+      "context": "Supports the full-stack approach - mentions Roger Federer playing multiple racket sports before specializing"
+    },
+    {
+      "title": "Team Topologies",
+      "context": "About Conway's law and how org design affects product architecture"
+    },
+    {
+      "title": "RISE sleep tracking app",
+      "context": "Recently discovered product that Anuj recommends for sleep tracking"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__anuj-rathi",
+    "input_tokens": 19248,
+    "output_tokens": 3235,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

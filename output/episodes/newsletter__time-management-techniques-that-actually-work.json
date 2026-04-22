@@ -1,0 +1,178 @@
+{
+  "episode_title": "Time management techniques that actually work",
+  "episode_date": "2024-08-13",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "Product Management",
+      "Growth",
+      "Productivity",
+      "Career Development"
+    ],
+    "background": "Former Airbnb growth PM who now writes one of the most popular product management newsletters, providing frameworks and advice to product leaders"
+  },
+  "core_topics": [
+    "Time management and productivity techniques",
+    "Calendar-based task management",
+    "Deep work and focus strategies",
+    "Meeting optimization and async communication",
+    "Delegation and saying no effectively",
+    "Task prioritization frameworks",
+    "Distraction management"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Two-Minute Rule",
+      "description": "If a task takes less than two minutes to complete, do it immediately rather than adding it to your to-do list",
+      "application": "Apply this rule when processing emails, small requests, or quick tasks to prevent accumulation of small items",
+      "evidence": "The rationale for the two-minute rule is that it's more or less the point where it starts taking longer to store and track an item than to deal with it the first time it's in your hands—in other words, it's the efficiency cutoff.",
+      "source_attribution": "David Allen, Getting Things Done"
+    },
+    {
+      "name": "LNO Framework",
+      "description": "Categorize tasks as Leverage (high-impact work you should focus on), Neutral (low-impact work), or Overhead (necessary but low-value work that should be delegated or minimized)",
+      "application": "Use this to identify which tasks deserve your time versus which should be delegated to assistants or avoided entirely",
+      "evidence": "An unlock for me has been finding an executive assistant to take on as many of these N and O tasks as possible.",
+      "source_attribution": "Shreyas Doshi"
+    },
+    {
+      "name": "Calendar-Based Task Management",
+      "description": "Instead of keeping tasks in a separate to-do app, schedule them directly as calendar events to ensure they get done",
+      "application": "Convert important tasks into calendar blocks, and if something comes up, simply move the event to a new time slot",
+      "evidence": "This works because your calendar is basically your personal roadmap. And we all know what happens when something isn't on your roadmap.",
+      "source_attribution": "Nir Eyal (Indistractable) and Jake Knapp/John Zeratsky (Make Time)"
+    },
+    {
+      "name": "Deep Work vs Shallow Work",
+      "description": "Distinguish between cognitively demanding work that creates real value (deep work) and logistical, often distracted work (shallow work)",
+      "application": "Protect 2-3 recurring blocks per week for deep work, eliminate distractions during these periods, and avoid scheduling meetings over this time",
+      "evidence": "It takes time to get into a deep work state (30 to 60 minutes) and, more importantly, you need to avoid distractions to stay in this mode.",
+      "source_attribution": "Cal Newport, Deep Work"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Most PM burnout comes from taking on too much work, not from lack of productivity tools",
+      "reasoning": "Productivity techniques only help if you have a manageable workload to begin with. The root cause of overwhelm is saying yes to too many things, not inefficient execution of tasks.",
+      "context": "Product managers facing overwhelm and burnout in their daily work",
+      "evidence": "Most of our burnout and overwhelm comes not from a lack of productivity tools and tricks, but from taking on too much work.",
+      "applicability": "All product managers and knowledge workers dealing with heavy workloads"
+    },
+    {
+      "insight": "Building an 'I got this' aura requires never dropping the ball on commitments",
+      "reasoning": "Trust and reliability come from consistently following through on every commitment. A 'waiting for' list ensures no open threads are forgotten, which builds confidence from stakeholders.",
+      "context": "Product managers need to build trust and reliability with cross-functional teams",
+      "evidence": "One of the most important habits of highly effective PMs is creating an aura of 'I got this,' and the best way to build that aura is to never drop the ball.",
+      "applicability": "Product managers at all levels, especially those working with cross-functional teams"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "ROI of virtual assistants",
+      "details": "Virtual assistants can take on 20-30 hours of work per week once properly set up, with high ROI despite upfront setup effort",
+      "evidence": "Everyone starts off thinking there's very little an EA can do for them, and then months later they're doing 20 to 30 hours of work a week for you.",
+      "metrics_mentioned": [
+        "20-30 hours per week"
+      ]
+    },
+    {
+      "topic": "Deep work setup time",
+      "details": "It takes 30-60 minutes to get into a productive deep work state, making distraction management crucial",
+      "evidence": "It takes time to get into a deep work state (30 to 60 minutes) and, more importantly, you need to avoid distractions to stay in this mode.",
+      "metrics_mentioned": [
+        "30-60 minutes"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Communicate tradeoffs when prioritizing work requests",
+      "context": "When managers add work to your plate, they often don't understand what you're trading off to accommodate the new request",
+      "evidence": "Often, your manager has no idea what you're trading when they add something to your plate. They just want something done.",
+      "level": "IC"
+    },
+    {
+      "lesson": "Use the 'tomorrow test' for long-term commitments",
+      "context": "It's easy to say yes to future commitments that seem far away, but this leads to regret when the time comes",
+      "evidence": "Now I always ask myself, 'Would I be excited about this if it were tomorrow?' The answer is almost always no.",
+      "level": "general"
+    },
+    {
+      "lesson": "Protect morning time for your most important work",
+      "context": "Mornings are when your mind is most productive, making it the ideal time for high-value generative work",
+      "evidence": "Mornings are great for trying to knock these out because your mind is at its most productive, and after you get the most important things done, the rest of your day is going to feel like gravy.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "No-meeting mornings or days",
+      "description": "Establish company-wide policies that protect focused work time by limiting when meetings can be scheduled",
+      "evidence": "Encourage your company to have one day a week when meetings aren't allowed. This is life-changing.",
+      "stage": "general"
+    },
+    {
+      "pattern": "Default to async communication",
+      "description": "Challenge meeting requests by suggesting email conversations first, as most discussions can be resolved more efficiently without meetings",
+      "evidence": "One of the biggest unlocks in my productivity has been learning how to pivot a meeting request into an email conversation. The majority of the time this becomes a five-minute task versus a 30- to 60-minute meeting.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Having a rule of no meetings before 3 p.m. (or even 2 p.m.) can dramatically improve productivity",
+    "Most meetings should be converted to async email conversations",
+    "Virtual assistants are not extravagant and can provide high ROI for knowledge workers",
+    "Keeping Do Not Disturb mode on all the time is a smart default for productive people"
+  ],
+  "actionable_takeaways": [
+    "Schedule your most important 1-3 daily tasks directly in your calendar as events",
+    "Apply the two-minute rule: if a task takes less than two minutes, do it immediately",
+    "Create a 'waiting for' list to track everything you've delegated or requested from others",
+    "Set up 2-3 recurring weekly calendar blocks for deep work and fiercely protect them",
+    "Turn on Do Not Disturb mode across all devices and leave it on by default",
+    "When someone requests a meeting, reply with: 'Happy to help! Could we start async over email? What are you most looking for my input on?'",
+    "Plan your week on Sunday evening by scheduling important tasks in your calendar",
+    "Write down 1-3 must-accomplish items each morning before checking your to-do list",
+    "Consider hiring a virtual assistant through services like Double, Athena, or Fancy Hands",
+    "When saying no to requests, explain the tradeoff and confirm your manager is okay with it"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Indistractable by Nir Eyal",
+      "context": "Recommended for calendar-based task management techniques"
+    },
+    {
+      "title": "Make Time by Jake Knapp and John Zeratsky",
+      "context": "Source for calendar-based productivity and daily highlight selection"
+    },
+    {
+      "title": "Getting Things Done by David Allen",
+      "context": "Origin of the two-minute rule and waiting for lists"
+    },
+    {
+      "title": "Deep Work by Cal Newport",
+      "context": "Described as 'one of the most important professional development books' for understanding focused work"
+    },
+    {
+      "title": "Brain.fm",
+      "context": "Recommended tool for binaural beats during deep work sessions"
+    },
+    {
+      "title": "Double (virtual assistant service)",
+      "context": "Recommended platform for finding executive assistants to delegate low-impact work"
+    },
+    {
+      "title": "Google Calendar Focus Time feature",
+      "context": "Automatically mutes notifications and declines meetings during deep work blocks"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__time-management-techniques-that-actually-work",
+    "input_tokens": 5732,
+    "output_tokens": 2533,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

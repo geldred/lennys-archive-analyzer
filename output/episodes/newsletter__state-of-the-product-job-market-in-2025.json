@@ -1,0 +1,144 @@
+{
+  "episode_title": "State of the product job market in 2025",
+  "episode_date": "2025-05-13",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "job market analysis",
+      "product career development"
+    ],
+    "background": "Former Airbnb growth PM who now writes one of the most influential product management newsletters, conducting original research on industry trends and career guidance"
+  },
+  "core_topics": [
+    "Product management job market trends",
+    "AI role explosion",
+    "Remote work decline",
+    "Geographic distribution of tech roles",
+    "Tech layoffs and hiring patterns",
+    "Capital investment in tech",
+    "Product engineer role emergence"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Job Market Health Indicators",
+      "description": "A framework for assessing the health of the product job market using multiple data points including open roles, layoffs, capital investment, and geographic distribution",
+      "application": "Track open PM/engineering roles, layoff trends, capital investment levels, and geographic concentration to gauge overall market health and opportunities",
+      "evidence": "We're seeing: 1. Open PM and engineering roles are trending up 2. AI PM roles (and AI-related roles in general) are exploding 3. Layoffs are slowing 4. Capital investment is increasing",
+      "source_attribution": "Lenny Rachitsky synthesis using TrueUp data"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI is creating a massive new category of product roles, with 688 open AI PM roles representing explosive growth",
+      "reasoning": "The data shows unprecedented growth in AI-specific PM roles, indicating that AI transformation is creating genuine new product opportunities rather than just replacing existing roles",
+      "context": "Companies are building AI products and features, creating demand for specialized AI product management expertise",
+      "evidence": "When you look at just AI PM roles—which includes roles at both AI companies (e.g. OpenAI, Anthropic, Scale) and roles specifically focused on AI products/features at any tech company (e.g. AI/ML PM at Salesforce), the growth we're seeing is insane. There are 688 open AI PM roles today.",
+      "applicability": "All company stages and types building AI products or integrating AI features"
+    },
+    {
+      "insight": "The Bay Area maintains its dominance as the center of tech opportunity, especially for AI roles",
+      "reasoning": "Despite remote work trends, the Bay Area continues to have the highest concentration of open roles, particularly in emerging areas like AI where nearly a third of all roles are located there",
+      "context": "Geographic distribution of opportunities in a post-pandemic, AI-driven market",
+      "evidence": "The share of roles based in the Bay Area is even more interesting for 'AI' jobs—almost a third of all open AI-related roles globally continue to be based in the Bay Area.",
+      "applicability": "Product managers considering location strategy for career advancement"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Product management job market recovery metrics",
+      "details": "Over 6,000 open PM roles globally, 53.6% above 2023 bottom, up 11% since start of year",
+      "evidence": "There are over 6,000 open PM roles globally right now—53.6% above the bottom we saw in 2023, and already up 11% since the start of the year.",
+      "metrics_mentioned": [
+        "6,000 open PM roles",
+        "53.6% increase from 2023 bottom",
+        "11% increase since start of year"
+      ]
+    },
+    {
+      "topic": "AI role explosion metrics",
+      "details": "688 open AI PM roles currently, with massive growth trajectory shown in data visualization",
+      "evidence": "There are 688 open AI PM roles today",
+      "metrics_mentioned": [
+        "688 open AI PM roles",
+        "415 open Product Engineer roles"
+      ]
+    },
+    {
+      "topic": "Remote work decline metrics",
+      "details": "Remote PM roles dropped from 35% at peak to 23% currently, trending toward 20% baseline",
+      "evidence": "At remote work's peak in late 2022, we saw about 35% listed open PM roles as remote-friendly. Today, only 23% have a remote option.",
+      "metrics_mentioned": [
+        "35% remote roles at peak",
+        "23% current remote roles",
+        "20% projected baseline"
+      ]
+    },
+    {
+      "topic": "Capital investment growth",
+      "details": "29% increase from last year, 227% increase from five years ago in capital investment",
+      "evidence": "We're seeing more capital investment (e.g. GPUs, data centers, etc.) this year than ever (+29% from last year, +227% from five years ago).",
+      "metrics_mentioned": [
+        "+29% from last year",
+        "+227% from five years ago"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Geographic location remains a critical factor in accessing the best product opportunities, especially in emerging areas like AI",
+      "context": "Analysis of where the most product roles are concentrated globally",
+      "evidence": "For PMs, nearly 20% of all open roles are based in the Bay Area.",
+      "level": "general"
+    },
+    {
+      "lesson": "Remote work opportunities are becoming scarce and job seekers should adjust expectations accordingly",
+      "context": "The decline of remote work options in the post-pandemic job market",
+      "evidence": "The trend is clear, and we're probably near the new baseline of around 20% of roles being remote-friendly.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI specialization driving organizational structure",
+      "description": "Companies are creating dedicated AI product roles rather than having existing PMs handle AI features, indicating AI requires specialized expertise and organizational focus",
+      "evidence": "roles specifically focused on AI products/features at any tech company (e.g. AI/ML PM at Salesforce)",
+      "stage": "general"
+    },
+    {
+      "pattern": "Product Engineer role emergence",
+      "description": "A hybrid role combining product and engineering skills is becoming more common, with 415 open roles currently",
+      "evidence": "The rise of the product engineer: We're seeing 415 open Product Engineer roles currently (e.g. v0, Amplitude, n8n), and this seems to be growing.",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Despite recession fears and AI job displacement concerns, PM and engineering roles are actually increasing",
+    "AI is creating more jobs than it's destroying, at least in the product management space",
+    "The Bay Area's dominance is actually increasing rather than declining in the remote work era"
+  ],
+  "actionable_takeaways": [
+    "Browse open PM roles at trueup.io/product and sign up for job alerts",
+    "Consider specializing in AI product management given the 688 open AI PM roles",
+    "If seeking remote work, adjust expectations as only 23% of roles offer remote options",
+    "Focus job search on Bay Area if possible, especially for AI roles where nearly one-third are located there",
+    "Explore Product Engineer roles as an emerging career path with 415 current openings",
+    "Consider expanding geographic search beyond traditional tech hubs to cities like Berlin and Austin"
+  ],
+  "recommended_resources": [
+    {
+      "title": "TrueUp job platform",
+      "context": "Recommended by Lenny for browsing all open PM roles and getting job alerts when new product roles are posted"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__state-of-the-product-job-market-in-2025",
+    "input_tokens": 2950,
+    "output_tokens": 1908,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

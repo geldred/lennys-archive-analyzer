@@ -1,0 +1,91 @@
+{
+  "episode_title": "Communicating bad news - Issue 26",
+  "episode_date": "2020-05-19",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "communication",
+      "leadership"
+    ],
+    "background": "Former Airbnb growth PM who led product initiatives including onboarding overhauls, now writes influential newsletter and advises product teams"
+  },
+  "core_topics": [
+    "communicating bad news",
+    "product management accountability",
+    "handling failed projects",
+    "leadership communication",
+    "onboarding experience optimization"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Empathy-First Bad News Communication",
+      "description": "Approach bad news communication by imagining yourself in the recipient's position to determine what information they need",
+      "application": "Before delivering bad news, consider what you would want to know if you were in charge: everything, as soon as possible, plus exactly how to move forward",
+      "evidence": "The trick to sharing bad news effectively is to imagine being on the other side of the table. What would you want to know if you were in charge?",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Large-scale redesigns of key flows carry significant risk and should be approached with caution",
+      "reasoning": "Based on personal experience with failed onboarding overhauls, major redesigns can result in worse performance despite positive qualitative feedback",
+      "context": "When taking over inherited projects or considering major UX overhauls of critical user journeys",
+      "evidence": "One learning for me was to be careful investing in large-scale redesigns of a key flow",
+      "applicability": "Any product with established key flows, especially onboarding experiences"
+    },
+    {
+      "insight": "Product managers must take ownership of project outcomes regardless of who initiated them",
+      "reasoning": "Taking accountability for inherited projects is fundamental to the PM role, even when circumstances seem unfair",
+      "context": "When joining teams with ongoing projects or inheriting work from previous PMs",
+      "evidence": "Having to take the heat for a project you didn't initiate — how unfair. Well, that's part of the gig.",
+      "applicability": "All product managers, especially those joining new teams or taking over existing projects"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Metrics vs. qualitative feedback discrepancy",
+      "details": "New onboarding experience received positive feedback but performed worse on key metrics compared to the old experience",
+      "evidence": "we launched the new experience and received positive feedback, but it turns out that the old experience performs better metrics-wise",
+      "metrics_mentioned": [
+        "unspecified onboarding metrics"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Product managers must develop skills in communicating failures and setbacks effectively",
+      "context": "Reality that many product projects will not succeed, making bad news communication a critical PM skill",
+      "evidence": "Many of the projects your team works on aren't going to work out. So it's important to get good at sharing bad news.",
+      "level": "general"
+    },
+    {
+      "lesson": "Take full accountability for project outcomes even when inheriting work from others",
+      "context": "Joining a team mid-project and needing to deliver results regardless of initial involvement",
+      "evidence": "Having to take the heat for a project you didn't initiate — how unfair. Well, that's part of the gig. No one ever said being a PM was easy.",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Taking accountability for failed projects you didn't initiate is simply 'part of the gig' rather than something to resist or deflect"
+  ],
+  "actionable_takeaways": [
+    "Before delivering bad news, put yourself in the recipient's shoes and ask what they would want to know",
+    "Prepare to share everything relevant, as soon as possible, when communicating failures",
+    "Include a clear path forward when sharing bad news with leadership",
+    "Take full ownership of project outcomes even if you inherited the work",
+    "Exercise extra caution when considering large-scale redesigns of critical user flows"
+  ],
+  "recommended_resources": [],
+  "_meta": {
+    "custom_id": "newsletter__communicating-bad-news---issue-26-2",
+    "input_tokens": 1785,
+    "output_tokens": 1129,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

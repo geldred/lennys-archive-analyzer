@@ -1,0 +1,189 @@
+{
+  "episode_title": "How Notion builds product",
+  "episode_date": "2023-05-30",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Michael Manapat",
+    "role": "Chief Product and Technology Officer at Notion",
+    "expertise_areas": [
+      "Product strategy",
+      "Engineering leadership",
+      "Organizational design",
+      "Product operations"
+    ],
+    "background": "Former Stripe engineering leader who joined Notion as CPO/CTO. Oversees unified product and technology organization including engineering, product management, design, data, user research, and security. Previously managed ML/AI-powered products at Stripe."
+  },
+  "core_topics": [
+    "Product planning and organization structure",
+    "Product review processes and frameworks",
+    "Team composition and hiring philosophy",
+    "Product development methodology",
+    "Cross-functional coordination",
+    "Scaling product operations during hypergrowth",
+    "Building flexible vs. opinionated products"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Four-Point Product Review Process",
+      "description": "A structured check-in process at four key stages of product development: 1) Statement of user problem, 2) Discussion of possible directions, 3) Full solution with high-fidelity designs, 4) Ship candidate ready for quality check",
+      "application": "Used for any project with meaningful product impact, predominantly asynchronous except for direction exploration which benefits from synchronous discussion",
+      "evidence": "The four points are: 1. The statement of the user problem 2. A discussion of possible directions—what are the three or so high-level possible approaches to solve the user problem, and what does the team recommend? 3. The full solution, with high-fidelity designs and everything scoped out 4. The ship candidate, ready for a final quality check",
+      "source_attribution": "Michael Manapat / Notion product team"
+    },
+    {
+      "name": "Onion Peeling Product Philosophy",
+      "description": "Design products to meet users where they are - both power users who want flexibility and customization, and users who just want something that works for their specific use case",
+      "application": "Build generic, reusable building blocks that can be assembled for specific use cases while allowing progressive disclosure of complexity",
+      "evidence": "We sometimes use this metaphor of 'peeling an onion,' where users can go as deep into the core as they want... This means we're often thinking, 'How would you build support for this use case, in terms of generic, reusable building blocks?' and 'What are things users might want to actually modify in how those blocks are assembled?'",
+      "source_attribution": "Michael Manapat / Notion product philosophy"
+    },
+    {
+      "name": "End-to-End Joint Ownership",
+      "description": "Engineering managers and product managers share joint responsibility for everything, mind-melded approach where both own product and business outcomes without rigid role definitions",
+      "application": "EMs and PMs work together on all aspects - PMs may have 1:1s with engineers, EMs may work directly with Customer Success, both stare at the team to figure out what's needed",
+      "evidence": "We want EMs and PMs to have joint responsibility for everything... Ideally, the EM and PM are joined at the hip or mind-melded... they together own the product and business outcomes",
+      "source_attribution": "Michael Manapat, contrasting with Microsoft and Facebook approaches"
+    },
+    {
+      "name": "Four-Layer Team Structure",
+      "description": "Organizational structure with four layers: 1) User-facing use cases/workflows teams, 2) Underlying primitives teams, 3) Notion-wide systems, 4) Infrastructure",
+      "application": "Teams working on user stories leverage and extend primitives built by lower-layer teams, with cross-functional coordination for interconnected products",
+      "evidence": "There are teams working on user-facing use cases or stories or workflows... And then below that, figuratively speaking, there are teams that own what you might call underlying primitives... And then below that there are Notion-wide systems... And then below that is Infrastructure",
+      "source_attribution": "Michael Manapat / Notion organizational design"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product interconnectedness requires different organizational approaches than independent product lines",
+      "reasoning": "Unlike companies with isolated product lines, Notion's products are deeply interconnected - changes to databases affect both wiki and project management use cases, requiring central coordination",
+      "context": "Scaling product organization when all features impact each other vs. having independent product lines",
+      "evidence": "One thing that's interesting about Notion is that no part of the product can really be isolated... You can't decompose Notion into individual products. So if you're working on the Project Management offering at Notion and you change how databases work, or you change how pages work, that has implications for the use of Notion as a docs tool or a wiki tool",
+      "applicability": "Platform products and interconnected product suites rather than separate product lines"
+    },
+    {
+      "insight": "Very small product management teams can work with strong product-minded engineering culture",
+      "reasoning": "Notion operates with under 15 PMs for 550 people because of strong product-minded engineering culture, though they acknowledge dedicated PMs bring unique value in user feedback and strategy",
+      "context": "Determining optimal PM to engineer ratios during scaling",
+      "evidence": "Under 15. Out of 550 people. Our product management team is tiny... Both Notion and my former employer Stripe are both very engineering-driven to start, and both companies have a very product-minded engineering core... there is a difference between engineers who think about product, and product managers who are out there talking to users and bringing in user feedback constantly",
+      "applicability": "Engineering-driven companies with strong product culture, especially in early to mid-stage scaling"
+    },
+    {
+      "insight": "Balance flexibility with ease of use through progressive complexity disclosure",
+      "reasoning": "Products can avoid the trade-off between being too rigid (easy to use but easy to outgrow) vs. too general (powerful but complicated) by layering complexity",
+      "context": "Product design philosophy for tools that serve both power users and casual users",
+      "evidence": "Lots of products are very opinionated and rigid—that makes it easy to onboard and use the product but also easy to outgrow it. And lots of products are very general, but that means they can be excessively complicated. We are aiming... to strike a balance of both",
+      "applicability": "Platform products, developer tools, and productivity software with diverse user sophistication levels"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Company growth trajectory and market position",
+      "details": "Notion is currently the 4th fastest-growing app globally (was #1 last year) with over 20 million users and hundreds of thousands of teams",
+      "evidence": "Notion is currently the fourth fastest-growing app in the world (it was #1 last year) and, unsurprisingly, has also been the most requested team for me to chronicle",
+      "metrics_mentioned": [
+        "20 million users",
+        "hundreds of thousands of teams",
+        "#4 fastest-growing app globally",
+        "550 employees"
+      ]
+    },
+    {
+      "topic": "Product-led growth measurement challenges",
+      "details": "Teams working on product-led growth use OKRs, but measuring success for zero-to-one work remains challenging with many key results ending up as 'ship this thing'",
+      "evidence": "Some teams or groups do have OKRs; for example, teams working on product-led growth. In other areas, things are sufficiently nascent that a lot of our key results end up being like 'ship this thing,' and it has frankly been a journey for us to figure out when so much of what we're trying to do is zero-to-one work, and how we actually measure success",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Unified organizational structure improves cross-functional collaboration and information flow",
+      "context": "Michael's experience leading a unified product and technology organization where engineering, PM, design, data, research, and security all report to him",
+      "evidence": "I personally really like this, because you get a lot of crosstalk and exposure to what's going on with all of those people in the same room... more gets surfaced proactively when you have a mixed leadership group like this",
+      "level": "VP/executive"
+    },
+    {
+      "lesson": "Hire for expansive role ownership rather than rigid role definitions",
+      "context": "Notion's hiring philosophy emphasizing end-to-end ownership and flexibility in role boundaries",
+      "evidence": "Beyond that, we care about your view of your role and how expansive it is. 'End-to-end ownership' is important... We want EMs and PMs to have joint responsibility for everything... be willing to do whatever is necessary, without rigidity around role definition",
+      "level": "manager"
+    },
+    {
+      "lesson": "Personal storytelling creates better working relationships than formal handbooks",
+      "context": "Ivan Zhao's 45-minute life story became more valuable for team understanding than a formal 'how to work with me' handbook",
+      "evidence": "When he ended, we were like, 'You know what? That's the perfect handbook. We don't need to see the other doc; just seeing your life story actually gives me enough to know how to work with you.' And that description of the life story has become a ritual",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Delayed PM Hiring with Strong Engineering Product Culture",
+      "description": "Waiting until 50-60 engineers before hiring first PMs, relying on product-minded engineers initially but recognizing the unique value PMs bring in user research and strategy",
+      "evidence": "We didn't have PMs until two years ago, at around 50 or 60 engineers. I'm not sure this was actually ideal... there is a difference between engineers who think about product, and product managers who are out there talking to users and bringing in user feedback constantly",
+      "stage": "post-PMF"
+    },
+    {
+      "pattern": "Continuous Planning Process Evolution",
+      "description": "Constantly iterating on planning processes every cycle, balancing coordination rigor with flexibility for long-term thinking",
+      "evidence": "I make the joke that we change how we plan every planning cycle and that we need to plan for planning... we're always solving for what we can do in a few months and not thinking as holistically as we could be about the long term",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Community-Driven Product Extension",
+      "description": "Building core primitives while enabling a vibrant community to create templates, host events, and extend the product's capabilities",
+      "evidence": "At Notion, we create the building blocks—new capabilities that you can leverage to build things. And each time we build new functionality, the community takes that and builds some incredible things with it",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Craft and attention to detail as core hiring criteria",
+      "description": "Evaluating candidates across engineering, product, and design for their care about craft and attention to detail, including pixel-level UX feedback",
+      "evidence": "One theme, for example, is that we love working with people who care about craft and attention to detail... we're interested in everything from what the person says about the problem statement, to how they comment on whether the work is worth doing relative to other things and the ROI to the business, to which pixels or UX elements look off"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Having under 15 PMs for 550 people can work with strong product-minded engineering culture",
+    "Waiting until 50-60 engineers to hire first PM may not be ideal despite strong engineering culture",
+    "Async product reviews don't work well for exploring different solution directions - these need synchronous discussion",
+    "Planning processes should change every cycle rather than settling on one approach",
+    "All cross-functional roles (data, design, research, eng, PM, security) should report to the same leader for better coordination"
+  ],
+  "actionable_takeaways": [
+    "Implement a four-stage product review process: problem statement → directions exploration → full solution → ship candidate",
+    "Use synchronous meetings for direction exploration but keep other review stages asynchronous",
+    "Structure product teams in layers: use cases → primitives → systems → infrastructure",
+    "Hire for end-to-end ownership mentality rather than rigid role definitions",
+    "Consider unified reporting structure for all product and technology functions",
+    "Balance product flexibility with ease of use through progressive complexity disclosure",
+    "Implement regular team storytelling sessions to build better working relationships",
+    "Use two-week sprint cycles aligned across the organization with team-specific execution approaches"
+  ],
+  "recommended_resources": [
+    {
+      "title": "High Growth Handbook by Elad Gil",
+      "context": "Referenced as inspiration for creating working-with-me handbooks and personal storytelling approach"
+    },
+    {
+      "title": "Figma",
+      "context": "Used by Notion for design work as part of their product development stack"
+    },
+    {
+      "title": "Statsig",
+      "context": "Used by Notion for experiment setup and analysis"
+    },
+    {
+      "title": "Hex",
+      "context": "Used by Notion for data analysis"
+    },
+    {
+      "title": "Notion Projects",
+      "context": "New product launch combining project management with docs, knowledge base, and AI in connected workspace"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-notion-builds-product",
+    "input_tokens": 7530,
+    "output_tokens": 3319,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

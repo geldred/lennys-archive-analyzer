@@ -1,0 +1,133 @@
+{
+  "episode_title": "Getting buy-in",
+  "episode_date": "2021-06-10",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Shivani Berry",
+    "role": "CEO and Founder of Arise Leadership",
+    "expertise_areas": [
+      "leadership development",
+      "stakeholder influence",
+      "product management",
+      "women's leadership"
+    ],
+    "background": "Former PM turned leadership coach who teaches aspiring and new women leaders how to influence stakeholders. Founded Arise Leadership and runs the Arise Leadership Accelerator program."
+  },
+  "core_topics": [
+    "Getting stakeholder buy-in",
+    "Co-creation and collaboration",
+    "Executive presence and communication",
+    "Storytelling for influence",
+    "Overcoming resistance to ideas",
+    "Product leadership skills",
+    "Influencing without authority"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three Pillars of Buy-in Framework",
+      "description": "A framework consisting of three core tactics for gaining stakeholder support: Co-creation (collaborating to identify solutions), Presence (projecting mature self-confidence), and Storytelling (presenting compelling narratives)",
+      "application": "Use all three tactics together when proposing ideas, seeking resources, or driving alignment across teams",
+      "evidence": "To avoid these pitfalls, I'll share the three tactics that I've found to have the largest impact on getting buy-in: 1. Co-creation 2. Presence 3. Storytelling",
+      "source_attribution": "Shivani Berry"
+    },
+    {
+      "name": "Co-creation Strategy Framework",
+      "description": "Three specific strategies for effective collaboration: Start early (involve stakeholders in problem-solving from the beginning), Show your work while you work (share updates and learnings continuously), and Be curious (ask open-ended questions to understand concerns)",
+      "application": "Apply when aligning on OKRs, project status updates, resource requests, or keeping meetings on track",
+      "evidence": "Three strategies to co-create effectively: 1. Start early... 2. Show your work while you work... 3. Be curious",
+      "source_attribution": "Shivani Berry"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Buy-in is the result of showing your team why your idea achieves their goals, not why it's objectively good",
+      "reasoning": "Teams resist ideas when they don't understand how the proposal serves their interests. When you demonstrate alignment between your idea and their objectives, resistance transforms into support because people become invested in outcomes that benefit them.",
+      "context": "Product managers often struggle to get team support for their roadmap recommendations and feature proposals",
+      "evidence": "Buy-in is the result of showing your team why your idea achieves their goals. It sounds trite, but it's true.",
+      "applicability": "All product teams, especially when proposing new features, roadmap changes, or resource allocation decisions"
+    },
+    {
+      "insight": "Co-creation produces better ideas and stronger team investment than solo ideation",
+      "reasoning": "Collaborative problem-solving leverages diverse perspectives to create superior solutions while simultaneously building stakeholder ownership in the outcome, since people support what they help create.",
+      "context": "Product managers trying to build consensus around feature prioritization and roadmap planning",
+      "evidence": "If you co-create your idea with your team, your team will be infinitely more receptive to your suggestions... First, you create a better idea... Second, when you co-create, people feel invested in the idea, so they have a stake in the outcome.",
+      "applicability": "Feature development, OKR planning, cross-functional project alignment, and any situation requiring team consensus"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Using data to drive team alignment on priorities",
+      "details": "Walk the team through conversion funnel data to identify the biggest opportunity areas, then collaboratively brainstorm solutions rather than proposing pre-made recommendations",
+      "evidence": "I walked them through the data, and we aligned on which part of the funnel had the biggest opportunity to improve conversion. They saw what I saw. We then brainstormed potential features and concluded, as a team, that we should prioritize building an improved search feature.",
+      "metrics_mentioned": [
+        "conversion funnel analysis",
+        "conversion improvement opportunities"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Stop using unnecessary apologies and qualifiers that diminish your presence and influence",
+      "context": "Many professionals, especially women, unconsciously use language that undermines their authority and makes their contributions seem less valuable",
+      "evidence": "Instead of apologizing, say the following phrases: Instead of: 'Sorry to bother you' Say: 'Do you have a minute?' Instead of: 'Sorry, I messed up' Say: 'I'll fix that now'",
+      "level": "general"
+    },
+    {
+      "lesson": "Presence is your ability to project mature self-confidence and take control of difficult situations",
+      "context": "Leadership effectiveness requires the ability to influence others, which depends heavily on how colleagues perceive your capability and confidence",
+      "evidence": "Presence is 'your ability to project mature self-confidence; a sense that you can take control of difficult, unpredictable situations, make tough decisions in a timely way, and hold your own with other talented and strong-willed team members.'",
+      "level": "manager"
+    },
+    {
+      "lesson": "Ask open-ended curious questions instead of dismissing stakeholder concerns",
+      "context": "When stakeholders express concerns about your ideas, the natural tendency is to assume they don't understand, but this creates resistance",
+      "evidence": "It's easy to mentally write off a stakeholder who expresses concerns about your idea. You may think, 'They just don't get it.' This gets you nowhere. Invest the time to understand people's concerns and motivations. Ask open-ended questions... 'What am I missing?' 'How can we make this stronger?'",
+      "level": "IC"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Show Your Work While You Work",
+      "description": "Continuously share learnings, updates, and thought processes with stakeholders throughout the project lifecycle rather than presenting final recommendations in isolation",
+      "evidence": "As you are coming up with ideas and thinking through the problem, get used to sharing updates along the way. You can do this by dropping a summary of user interview results in Slack or sharing learnings and challenges in casual conversations",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Cut the backstory to prevent audience disengagement",
+      "description": "When presenting ideas, eliminate unnecessary context and focus only on what stakeholders need to know to make a decision",
+      "evidence": "When you present your message, cut the backstory to prevent meeting attendees from zoning out. Ask yourself: What context does the stakeholder need to know to make a decision? Eliminate everything else (or put it in the appendix)."
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Your goal as a PM isn't to come up with a great idea; it is to execute on a great idea",
+    "Simple language changes like stopping unnecessary apologies can immediately improve how others perceive your leadership within a week",
+    "Starting early with stakeholder involvement is more important than having a polished initial proposal"
+  ],
+  "actionable_takeaways": [
+    "Replace 'sorry' with more confident alternatives: 'Do you have a minute?' instead of 'Sorry to bother you'",
+    "Remove qualifiers like 'just,' 'actually,' and 'quickly' from your vocabulary",
+    "Start involving stakeholders in brainstorming before you have a complete solution",
+    "Share user research findings and project learnings in Slack or casual conversations as you discover them",
+    "Ask 'What am I missing?' and 'How can we make this stronger?' when facing resistance",
+    "Focus presentations on why stakeholders should care, not just what you want to do",
+    "Create slides that highlight key learnings and associated conclusions for working groups"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Arise Leadership Accelerator",
+      "context": "Recommended by Shivani Berry for women leaders who want to improve their influence and stakeholder management skills"
+    },
+    {
+      "title": "Harvard Business Review definition of presence",
+      "context": "Referenced by Shivani as the authoritative definition of executive presence and its importance for influence"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__getting-buy-in",
+    "input_tokens": 6157,
+    "output_tokens": 2078,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

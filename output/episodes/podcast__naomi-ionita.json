@@ -1,0 +1,88 @@
+{
+  "episode_title": "How to price your product | Naomi Ionita (Menlo Ventures)",
+  "episode_date": "2023-01-12",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Naomi Ionita",
+    "role": "Full-time VC at Menlo Ventures",
+    "expertise_areas": [
+      "monetization",
+      "growth",
+      "product strategy",
+      "pricing",
+      "venture capital"
+    ],
+    "background": "Early leader in product lifecycle growth and monetization at Evernote, early contributor to Reforge helping create their programs, former VP of growth at Invoice2go, currently full-time investor at Menlo Ventures with deep expertise in monetization and pricing strategies"
+  },
+  "core_topics": [
+    "Product pricing strategies",
+    "Monetization timing and approach",
+    "Modern Growth Stack framework",
+    "Growth infrastructure and tooling",
+    "Pricing evolution and iteration"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Pricing as Product Roadmap",
+      "description": "Treating pricing strategy with the same rigor and regular iteration as product development roadmaps",
+      "application": "Review and potentially adjust pricing every 6-12 months, especially when launching meaningful new features",
+      "evidence": "So, think about your pricing just like you do your roadmap. Every 6 to 12 months, there's probably something meaningful that you're launching for users. So, treat that as an opportunity to revisit your monetization strategy and making sure you're compensated appropriately.",
+      "source_attribution": "Naomi Ionita"
+    },
+    {
+      "name": "Modern Growth Stack",
+      "description": "A framework identifying all the areas where new startup products and tools can help take operational load off product teams to enable growth",
+      "application": "Systematically evaluate which growth functions can be outsourced or automated through specialized tools",
+      "evidence": "Modern Growth Stack, which is essentially all the areas that new starter products can help take the load off your plate and help your product grow.",
+      "source_attribution": "Naomi Ionita"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Companies commonly under-invest in pricing strategy compared to product development",
+      "reasoning": "Teams spend extensive time perfecting product features and design but treat pricing as an afterthought that gets set once and forgotten, missing opportunities for optimization",
+      "context": "The imbalance between product development investment and monetization strategy attention",
+      "evidence": "I see companies do this, where they labor over designs and features. And they build this perfect product that's delightful to use. And then pricing's sort of plucked out of thin air, and then they don't revisit it.",
+      "applicability": "All product companies, particularly those in early to growth stages who haven't established systematic pricing review processes"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Early expertise in emerging fields like growth and monetization can create significant career leverage",
+      "context": "Being an early leader in product lifecycle growth and monetization over a decade ago when these were nascent disciplines",
+      "evidence": "Naomi was one of the first early leaders in product life growth and monetization, having built early teams and infrastructure over a decade ago at Evernote.",
+      "level": "director"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Pricing Strategy Neglect",
+      "description": "Companies invest heavily in product development but treat pricing as a one-time decision rather than an ongoing strategic process",
+      "evidence": "This was Evernote. It was many, many years before we went back and overhauled the pricing.",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Pricing should be treated with the same strategic importance and regular iteration as product roadmaps, not as a set-and-forget decision"
+  ],
+  "actionable_takeaways": [
+    "Schedule regular pricing reviews every 6-12 months, especially when launching new features",
+    "Treat pricing strategy with the same rigor as product development - don't just 'pluck it out of thin air'",
+    "Use feature launches as opportunities to revisit and potentially adjust monetization strategy",
+    "Evaluate your Modern Growth Stack to identify areas where specialized tools could reduce operational overhead"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Reforge programs",
+      "context": "Naomi was an early contributor to Reforge and helped create some of their early programs focused on growth and monetization"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__naomi-ionita",
+    "input_tokens": 2063,
+    "output_tokens": 1158,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

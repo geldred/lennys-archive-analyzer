@@ -1,0 +1,94 @@
+{
+  "episode_title": "Using your working time well - Issue 22",
+  "episode_date": "2020-04-21",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "time management",
+      "productivity",
+      "deep work"
+    ],
+    "background": "Former Airbnb growth PM who now writes about product management and productivity, drawing from his experience managing complex PM workloads"
+  },
+  "core_topics": [
+    "Time management for product managers",
+    "Deep work vs shallow work",
+    "Calendar blocking strategies",
+    "Task prioritization systems",
+    "Productivity frameworks"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Deep Work vs Shallow Work Framework",
+      "description": "A categorization system that distinguishes between cognitively demanding, value-creating work versus logistical, easily replicated tasks",
+      "application": "PMs should identify and protect time for deep work while minimizing shallow work that doesn't create new value",
+      "evidence": "Shallow Work: Non-cognitively demanding, logistical-style tasks, often performed while distracted. These efforts tend not to create much new value in the world and are easy to replicate. Deep Work: Professional activities performed in a state of distraction-free concentration that push your cognitive capabilities to their limit. These efforts create new value, improve your skill, and are hard to replicate.",
+      "source_attribution": "Cal Newport (referenced Deep Work book)"
+    },
+    {
+      "name": "Calendar Blocking for Deep Work",
+      "description": "A systematic approach to protecting focused work time by scheduling specific blocks and defending them from interruptions",
+      "application": "Schedule two-hour blocks of deep work time on specific days and make it clear to everyone that these slots should not be booked over",
+      "evidence": "Block off time: I schedule two-hour blocks of DEEP WORK TIME on Monday, Wednesday and, Friday. Protect that time: Make it crystal clear to everyone that they should not book over these slots.",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Product managers are particularly vulnerable to time management issues because they lack clear deadlines and structured project plans",
+      "reasoning": "PMs operate in ambiguous environments without the forcing functions that other roles have, making it easy to spend all time on reactive, shallow work",
+      "context": "The inherent nature of PM work which involves coordination across multiple stakeholders without clear project management frameworks",
+      "evidence": "PMs are particularly prone because they rarely have clear deadlines or well thought out Gantt charts",
+      "applicability": "All product managers, especially those in fast-moving or startup environments"
+    },
+    {
+      "insight": "Most PM time gets consumed by shallow work that doesn't create meaningful value",
+      "reasoning": "The reactive nature of PM work leads to spending time on emails, administrative tasks, and meetings rather than strategic thinking and analysis",
+      "context": "The day-to-day reality of product management work",
+      "evidence": "As a PM, it's remarkably easy for all of your time to be spent doing shallow work — answering emails, moving around JIRA tasks, going to endless meetings",
+      "applicability": "Product managers at all levels and company stages"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Effective time management requires both systematic planning and aggressive protection of priorities",
+      "context": "Managing the competing demands and interruptions that are common in PM roles",
+      "evidence": "My trick for creating space for deep work is simple: Block off time: I schedule two-hour blocks of DEEP WORK TIME on Monday, Wednesday and, Friday. Protect that time: Make it crystal clear to everyone that they should not book over these slots.",
+      "level": "general"
+    },
+    {
+      "lesson": "Having a clear next-action system prevents time waste from decision paralysis",
+      "context": "The challenge of knowing what to work on when you do have available time",
+      "evidence": "A lot of time is wasted re-figuring out what to work on, or convincing your brain to tackle a vague problem (e.g. 'Do budget'). For me, the solution is to have a simple and trusted TODO system",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Using hyperbolic, dramatic language in calendar blocks is an effective way to protect deep work time"
+  ],
+  "actionable_takeaways": [
+    "Read the book 'Deep Work' by Cal Newport",
+    "Schedule two-hour blocks of deep work time on Monday, Wednesday, and Friday",
+    "Create calendar entries that clearly communicate these blocks should not be interrupted",
+    "Build a TODO system with two lists: current priorities as concrete actions and people you're waiting on",
+    "Convert vague project names into specific, actionable tasks"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Deep Work by Cal Newport",
+      "context": "Recommended by Lenny as 'one of the most important professional development books I've ever read' for understanding the difference between shallow and deep work"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__using-your-working-time-well---issue-22-2",
+    "input_tokens": 2676,
+    "output_tokens": 1321,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

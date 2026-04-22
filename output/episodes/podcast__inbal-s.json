@@ -1,0 +1,67 @@
+{
+  "episode_title": "The future of AI in software development | Inbal Shani (CPO of GitHub)",
+  "episode_date": "2023-12-01",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Inbal Shani",
+    "role": "Chief Product Officer at GitHub",
+    "expertise_areas": [
+      "AI in software development",
+      "developer tools",
+      "product management",
+      "cloud platforms"
+    ],
+    "background": "CPO at GitHub, formerly GM at AWS and Microsoft, and senior software developer at Amazon Robotics. Authority on AI-powered developer tools and the evolution of software development practices."
+  },
+  "core_topics": [
+    "AI's impact on software development",
+    "GitHub Copilot evolution and metrics",
+    "Future of developer productivity",
+    "Junior vs senior developer skill development with AI",
+    "AI tooling design philosophy"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "AI-Enhanced Developer Thinking Model",
+      "description": "A shift from code-focused to system-focused thinking where developers use AI tools to handle routine coding while focusing on architecture, product understanding, and connected systems",
+      "application": "Developers should evolve their approach to leverage AI for coding tasks while spending more cognitive effort on big picture thinking and system design",
+      "evidence": "The user of the AI tools to develop software needs to form a different thinking. You need to start figuring out how are you using these AI tools to help you be successful. And it's no longer just the actual code writing, it's really evolving your thinking to the big picture, to the connected experience, to connected systems.",
+      "source_attribution": "Inbal Shani"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI tools fundamentally change the learning path for junior developers by allowing them to focus on systems thinking from day one",
+      "reasoning": "Traditional junior developer path: learn to code → understand systems. With AI: AI handles coding → juniors can immediately learn systems and product context. This accelerates their development into more strategic thinking.",
+      "context": "The challenge of training junior developers in an AI-augmented development environment",
+      "evidence": "The junior developers, when they start, usually we expect them to be able to write simple code. But if now there is an AI system that is helping them writing code, they can spend more time from the get-go understanding the system, understanding the environment that they're building, or understanding that product that they're building, which today they don't have time because they're still learning how to code.",
+      "applicability": "Companies with junior developer training programs and software development teams adopting AI coding assistants"
+    }
+  ],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "AI tools require developers to evolve from code-centric to system-centric thinking",
+      "context": "The evolution of developer skills and responsibilities as AI handles more routine coding tasks",
+      "evidence": "it's really evolving your thinking to the big picture, to the connected experience, to connected systems, which today we just find it more in the world of more senior developers and less and less in the junior developers.",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Junior developers should focus on systems thinking and product understanding from day one rather than spending time learning basic coding, since AI can handle the coding"
+  ],
+  "actionable_takeaways": [
+    "Reframe developer training programs to emphasize system architecture and product understanding over basic coding skills",
+    "Encourage junior developers to use AI coding tools to free up mental capacity for higher-level thinking",
+    "Shift developer evaluation criteria from code-writing ability to system design and product comprehension"
+  ],
+  "recommended_resources": [],
+  "_meta": {
+    "custom_id": "podcast__inbal-s",
+    "input_tokens": 1935,
+    "output_tokens": 936,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

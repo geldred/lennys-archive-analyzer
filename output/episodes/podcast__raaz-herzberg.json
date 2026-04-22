@@ -1,0 +1,190 @@
+{
+  "episode_title": "Building Wiz: the fastest-growing startup in history | Raaz Herzberg (CMO and VP Product Strategy)",
+  "episode_date": "2024-11-17",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Raaz Herzberg",
+    "role": "CMO and VP Product Strategy at Wiz",
+    "expertise_areas": [
+      "Cloud security",
+      "Product management",
+      "Marketing",
+      "B2B SaaS",
+      "Product strategy"
+    ],
+    "background": "Started as engineer, became first product manager at Wiz (employee #7), previously led security products at Microsoft including Azure Sentinel. Transitioned from VP of Product to CMO at Wiz, helping build the fastest-growing software company in history (100M ARR in 18 months)."
+  },
+  "core_topics": [
+    "Finding product-market fit through customer discovery",
+    "Transitioning from product to marketing leadership",
+    "B2B customer validation signals",
+    "Building company culture and handling founder relationships",
+    "Marketing strategy for technical B2B products",
+    "Career transitions and embracing failure",
+    "Scaling hypergrowth companies"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Heat Migration Framework",
+      "description": "Different organizational functions become critical bottlenecks at different stages of company growth, and attention/resources should follow where the 'heat' is",
+      "application": "Early stage: heat in product (building something people want), then engineering (making it work), then sales (scaling revenue), then marketing (generating pipeline)",
+      "evidence": "I've always felt like, yeah, in some ways, I also naturally, I guess, follow the heat... the heat moves to marketing, at that point. That's kind of, I've always felt like, yeah, in some ways, I also naturally, I guess, follow the heat.",
+      "source_attribution": "Raaz Herzberg"
+    },
+    {
+      "name": "Dummy Explanation Principle",
+      "description": "Every communication must be understandable by anyone outside your company bubble, avoiding internal jargon and assumed knowledge",
+      "application": "Test all marketing copy, product descriptions, and external communications to ensure they don't assume insider knowledge",
+      "evidence": "I don't want us to forget that we are inside our own bubble... every time you write something, I wanted to not assume knowledge about Wiz, or knowledge about the product, or deep knowledge about the market.",
+      "source_attribution": "Raaz Herzberg"
+    },
+    {
+      "name": "Pull vs Push Customer Validation",
+      "description": "Look for customers actively pulling your product forward rather than politely accepting your pitch",
+      "application": "Strong signals: asking about pricing, timeline for POV, connecting you to their team. Weak signals: 'sounds interesting, keep me updated'",
+      "evidence": "Suddenly, the call didn't end, was like, 'Oh, this sounds super interesting. Sure, please update me.' Certainly, the call sounded like, 'Wait, again, how are you pricing this? How much will this cost?' Or, 'Wait? When can we start doing a POV?'",
+      "source_attribution": "Raaz Herzberg"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "If you can't clearly explain what you're building, your customers probably can't either",
+      "reasoning": "When the first product manager couldn't understand the product after weeks of customer calls, it revealed that customers were being polite rather than genuinely engaged. The confusion was mutual but hidden by social dynamics.",
+      "context": "Early stage startup trying to find product-market fit with initial network security idea",
+      "evidence": "I still did not exactly understand what we were going to build, which was confusing, because I was a product manager, so I was supposed to start building it... maybe the person on the other end is not going to tell you... They're not incentivized to tell you, 'You know what? I don't know what you're talking about.'",
+      "applicability": "Early stage companies, pre-PMF products"
+    },
+    {
+      "insight": "Founders should do sales themselves until several million ARR to truly understand the customer",
+      "reasoning": "Doing sales end-to-end as founders provides irreplaceable learning about customer needs, objections, and messaging. It also gives confidence to later sales hires that the product can be sold.",
+      "context": "Wiz founders sold directly until couple million ARR before hiring sales team",
+      "evidence": "We ended up selling before we had a seller's team... when we hired our first sales hire, it was also like, 'Look, we sold a couple million of this, so you, for sure, as a salesperson, you kind of give that confidence.'",
+      "applicability": "B2B startups, founder-led sales stage"
+    },
+    {
+      "insight": "Marketing requirements are more black-and-white than product requirements",
+      "reasoning": "Product can work with gray areas and workarounds, but marketing messages must be crystal clear to scale effectively across the organization and to customers.",
+      "context": "Transition from product to marketing perspective",
+      "evidence": "If you're on the product side, you can often work with things that are fluffy or blurry or gray... when you try to scale your message, you can't. It gets lost in translation. You have to be crystal clear, black and white.",
+      "applicability": "Product teams working with marketing, scaling companies"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Customer discovery intensity for finding PMF",
+      "details": "Conducted 10-15 customer calls per day during COVID when everyone was remote and available",
+      "evidence": "We would have 10 to 15 meetings every day, with potential customers... we took 10-15 calls a day, back to back to back.",
+      "metrics_mentioned": [
+        "10-15 calls per day"
+      ]
+    },
+    {
+      "topic": "Wiz growth trajectory",
+      "details": "Hit $100M ARR in 18 months, fastest in software history. Currently over $500M ARR with 50% of Fortune 100 as customers",
+      "evidence": "hitting 100 million ARR, just 18 months after founding... I read that you are at over 500 million ARR now... something like 50% of Fortune 100 companies are customers of Wiz",
+      "metrics_mentioned": [
+        "$100M ARR in 18 months",
+        "Over $500M ARR",
+        "50% of Fortune 100 customers",
+        "~1500 employees"
+      ]
+    },
+    {
+      "topic": "Marketing impact measurement",
+      "details": "Themed conference booth generated 5x more visitors than previous year with same investment",
+      "evidence": "the amount of people that stopped by our booth was five times the amount of people that stopped by the year before. It's the exact same space, the exact same investment",
+      "metrics_mentioned": [
+        "5x booth traffic increase"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Follow good people rather than having a rigid career plan",
+      "context": "Career progression from engineer to product to marketing",
+      "evidence": "In general, I myself, people sometimes ask me about career progression, and I never had a plan for anything. That is just, the only thing I did was follow good people around.",
+      "level": "general"
+    },
+    {
+      "lesson": "Being comfortable with likely failure enables taking bigger risks",
+      "context": "Taking on roles despite feeling unqualified",
+      "evidence": "Almost every single thing I've done in my career, in some ways, even before, I never thought I was going to be successful in it... I just know that I'm kind of okay with being pretty sure I'm going to fail at something, and still attempting it.",
+      "level": "general"
+    },
+    {
+      "lesson": "Embrace imposter syndrome rather than trying to build false confidence",
+      "context": "Advice for handling self-doubt in new roles",
+      "evidence": "I do feel like an imposter, and I know there's always those statistics about many people feeling that way. So I think, maybe just, 'Let's embrace it... Maybe they will find out you're an imposter, maybe let them find out. It's fine.'",
+      "level": "general"
+    },
+    {
+      "lesson": "Ask 'I don't understand' frequently as a leadership tool",
+      "context": "Using vulnerability to drive clarity and better decisions",
+      "evidence": "I think by now, in my career, it's my favorite question. I feel like I say, 'I don't understand,' a lot of times a day.",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Flat organizational culture with impact-based influence",
+      "description": "Create culture where anyone can have seat at the table regardless of seniority, decisions based on driving impact",
+      "evidence": "Wiz is a very flat organization, in some ways. It's not about seniority, it's really about driving impact, and everybody can have a seat on the table, and voices are heard.",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Founder team with deep history and clear domains",
+      "description": "Having founders who have worked together for decades with established trust and clear ownership areas",
+      "evidence": "they've been working together for 30 years... there is complete trust between the team members. Each has his own clear domain, and that's why decisions are made super fast",
+      "stage": "general"
+    },
+    {
+      "pattern": "Don't hire to solve problems founders can't solve",
+      "description": "If the core team can't do something end-to-end at least once, bringing in outside expertise won't solve it",
+      "evidence": "if you can't do it one time end to end, and you're the core, core group, the chances of just bringing somebody from the outside to solve that problem, it's wishful, in some ways, but it never ends up that way.",
+      "stage": "pre-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Differentiate through opposite brand positioning",
+      "description": "In security industry dominated by dark, fear-based messaging, Wiz chose bright, optimistic, magical branding",
+      "evidence": "I wanted Wiz's brand to... stand out. I wanted Wiz to have a very positive, optimistic type of brand. So I went all in on, 'Scrap whatever we were doing before, which was dark, and go pink, go bright blue, always go optimistic, and focused on magic'"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Marketing allows for much more experimentation than product because there's no technical debt or maintenance cost to failed marketing attempts",
+    "Don't try to build confidence to overcome imposter syndrome - embrace feeling like an imposter and act anyway",
+    "CMOs often fail because they lack deep product knowledge and founder trust, not marketing skills",
+    "In B2B, friction and qualification hurdles are good - they show genuine customer commitment"
+  ],
+  "actionable_takeaways": [
+    "Do 10-15 customer calls per day when trying to find product-market fit",
+    "Look for customers asking about pricing, POV timelines, and team introductions as strong validation signals",
+    "Test all external communications with the 'dummy explanation' - can someone with no context understand it?",
+    "Founders should personally close the first few million in revenue before hiring sales",
+    "Create friction and qualification steps for early prospects to ensure genuine interest",
+    "Follow organizational 'heat' - put your best people where the company most needs help",
+    "Ask 'I don't understand' frequently to drive clarity and better decisions",
+    "Try marketing experiments freely since there's no maintenance cost to failures"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Setting the Table by Danny Meyer",
+      "context": "Recommended by Raaz as favorite business book for learning about customer obsession and unique culture from restaurant industry perspective"
+    },
+    {
+      "title": "No Rules Rules by Reed Hastings",
+      "context": "Recommended for understanding how to build strong culture that enables major pivots, using Netflix's transformation as example"
+    },
+    {
+      "title": "Study companies you admire and reverse-engineer their approach",
+      "context": "Raaz's method for learning marketing - she studied Gong's marketing and researched their CMO's talks rather than reading generic marketing books"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__raaz-herzberg",
+    "input_tokens": 20509,
+    "output_tokens": 3051,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

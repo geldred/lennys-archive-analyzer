@@ -1,0 +1,86 @@
+{
+  "episode_title": "Taking the week off",
+  "episode_date": "2024-03-19",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "newsletter publishing"
+    ],
+    "background": "Taking a personal break to celebrate his wife's birthday, showcasing her creative work"
+  },
+  "core_topics": [
+    "personal break announcement",
+    "creative work showcase",
+    "jobs-to-be-done framework application"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Jobs-to-be-done content curation",
+      "description": "Organizing creative work by the specific jobs or needs they fulfill for the audience",
+      "application": "Categorizing content by user intent rather than format or topic",
+      "evidence": "here's some of my brilliant wife's best work, as a writer and illustrator, categorized by their jobs-to-be-done",
+      "source_attribution": "Lenny Rachitsky's application of jobs-to-be-done theory"
+    }
+  ],
+  "product_strategy_insights": [],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Taking time off for personal celebrations and family milestones",
+      "context": "Newsletter publisher taking a week break for wife's birthday",
+      "evidence": "I'm taking this week off to celebrate my wife's birthday",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Content creator work-life integration",
+      "description": "Transparently sharing personal breaks while providing value through curated content",
+      "evidence": "I'm taking this week off to celebrate my wife's birthday. In the meantime, to give you something fun to explore",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [],
+  "actionable_takeaways": [
+    "Organize content recommendations by the jobs-to-be-done they fulfill for your audience",
+    "When taking breaks, provide curated value rather than leaving subscribers empty-handed",
+    "Use personal breaks as opportunities to showcase and support others' work"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Publishing a Book, by the Numbers (The New Yorker)",
+      "context": "Recommended for those thinking about writing a book"
+    },
+    {
+      "title": "Google Trends travel content",
+      "context": "Recommended for trip planning"
+    },
+    {
+      "title": "Am I Overthinking This? book",
+      "context": "Recommended for birthday planning"
+    },
+    {
+      "title": "It's Germ Season (Substack)",
+      "context": "Recommended for staying healthy"
+    },
+    {
+      "title": "Hello, Is It Connection You Are Looking For? (Oprah magazine)",
+      "context": "Recommended for feeling less lonely"
+    },
+    {
+      "title": "Michelle Rial's Instagram",
+      "context": "Recommended for creating great work inspiration"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__taking-the-week-off-2",
+    "input_tokens": 1556,
+    "output_tokens": 825,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

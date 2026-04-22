@@ -1,0 +1,159 @@
+{
+  "episode_title": "A framework for PM skill development | Vikrama Dhiman (Gojek)",
+  "episode_date": "2024-05-12",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Vikrama Dhiman",
+    "role": "Product Leader at Gojek",
+    "expertise_areas": [
+      "Product Management Career Development",
+      "PM Skills Framework",
+      "Southeast Asia Product Leadership",
+      "Team Building",
+      "Product Strategy"
+    ],
+    "background": "A highly regarded product leader in Asia with over 15 years of experience, known for building strong product and design talent and helping people transition into product management roles. Has worked extensively in Southeast Asia and is recognized for developing practical frameworks for PM career growth."
+  },
+  "core_topics": [
+    "Product manager career growth framework",
+    "PM skill development across data, design, technology, and strategy",
+    "Career transition strategies into product management",
+    "Common career growth impediments and mindset shifts",
+    "Operating models for effective PM collaboration"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three W's Career Growth Framework",
+      "description": "A framework comprising three dimensions: What you produce (outputs → outcomes → direction), What you bring to the table (impact on impact through quality artifacts), and What's your operating model (collaboration and communication skills)",
+      "application": "Used to evaluate and develop product managers at all levels. Start with outputs early in career, maintain craft while moving to outcomes, and develop strong operating models for senior roles",
+      "evidence": "I created a career growth framework for product managers, which comprises of three things. What you produce, what you bring to the table, and what's your operating model.",
+      "source_attribution": "Vikrama Dhiman"
+    },
+    {
+      "name": "Eight Core PM Competencies",
+      "description": "Eight skill areas for product managers: data, design and research, technology, strategy, communication, collaboration, organizational skills, and community",
+      "application": "Pick 1-2 areas to focus on based on background. If coming from design/research, focus on data/tech. If coming from data/tech, focus on design/research. Add strategy once you've demonstrated competency in two areas",
+      "evidence": "You need to pick which is the area which is the maximum leverage for you and improve on that particular aspect and then move on to the next area",
+      "source_attribution": "Vikrama Dhiman"
+    },
+    {
+      "name": "Three PM Operating Tenets",
+      "description": "Three principles for effective PM collaboration: raise difficult issues without being difficult to work with, bring out important topics without drawing importance to yourself, and get decisions made without making all decisions yourself",
+      "application": "Use these as daily mantras for stakeholder interactions and team collaboration, especially when moving from mid-senior to senior levels",
+      "evidence": "There are three tenets that I define in working well as a product manager with others. Number one is raise difficult issues without being difficult to work with. Bring out important topics without drawing importance to yourself. And finally, you are in charge of getting the decisions made and not making all the decisions yourself.",
+      "source_attribution": "Vikrama Dhiman"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Early career PMs should focus on execution and outputs rather than immediately trying to drive strategic impact",
+      "reasoning": "Working on impactful products doesn't guarantee career growth. PMs who focus on output quality and execution skills early in their careers often outperform those who immediately try to work on strategy, because they build foundational skills that enable later strategic work",
+      "context": "Common misconception that working on cool/impactful products automatically leads to career growth",
+      "evidence": "Your advice is early in your career, focus on just getting stuff out and done. Can you show me your last PRD? Can you show me the last product note that you sent? Can you show me the product strategy doc? You must have that impact through the artifacts that you work on.",
+      "applicability": "Early career PMs, those transitioning to PM roles, senior PMs joining new teams or companies"
+    },
+    {
+      "insight": "Product managers are unique in being the only discipline that collaborates with all other disciplines",
+      "reasoning": "If you create circles for strategy, technology, design, and data, product management encircles all of them. PMs are the only role that pairs with everyone else, giving them unique cross-functional insights that no other team member has",
+      "context": "Defining what product management actually is in ambiguous organizational contexts",
+      "evidence": "you are the only discipline, which is the co-collaborator for all of these disciplines and tying all these things out. So it's not about you standing alone, it's you always collaborating and pairing with someone else. But you are the only one who's pairing with everyone else",
+      "applicability": "All PM levels, especially useful for defining PM role in organizations without clear PM definitions"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Career growth measurement through artifact quality",
+      "details": "Growth should be measured not just by product impact, but by the quality of artifacts produced - PRDs, product notes, strategy docs, experiment designs, and stakeholder communications",
+      "evidence": "Can you show me your last PRD? Can you show me the last product note that you sent? Can you show me the product strategy doc? You must have that impact through the artifacts that you work on.",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Focus on what you can control rather than what you cannot control",
+      "context": "Mid-senior PMs often shift focus from personal improvement to complaining about organizational limitations, which hinders growth",
+      "evidence": "As you start becoming mid-senior, I see the conversation shifts from what can I do, how am I learning, how am I growing, to why is the organization not doing this for me? Why can that stakeholder not change this thing about themselves?",
+      "level": "mid-senior to senior transition"
+    },
+    {
+      "lesson": "Maintain high rate of change to ensure continued growth",
+      "context": "Career growth slows when personal development rate decreases, often happening at mid-senior levels",
+      "evidence": "your rate of change slows down. So it's very important that as you get to mid-senior level, you are constantly checking on what you can do to keep increasing your rate of change",
+      "level": "mid-senior"
+    },
+    {
+      "lesson": "Self-perception stories can either enable or limit career growth",
+      "context": "Product managers often create limiting narratives about themselves that become self-fulfilling prophecies",
+      "evidence": "figure out what is the story that you are telling yourself. If you are not able to figure that out, talk to the people you trust so that they can tell you that as well, and then correct those stories. And the moment you are able to correct those stories, you may be back on the growth path again.",
+      "level": "general"
+    },
+    {
+      "lesson": "Intent alone is not sufficient; actions and communication must also align",
+      "context": "Early career advice often emphasizes good intentions, but professional success requires alignment between intent and execution",
+      "evidence": "I used to think intent is the most important thing... What I've seen is that it's not enough. Your actions, your behavior, and the way you communicate, the way you collaborate, that also has to communicate and show who you are as well.",
+      "level": "general"
+    },
+    {
+      "lesson": "Hard work and effort remain essential for career growth",
+      "context": "Modern workplace discussions sometimes de-emphasize the importance of putting in hours and effort",
+      "evidence": "you still need to put in the effort and our number of hours is effort... You have to spend the time, effort, and energy into growing",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Systematic PM Transition Program",
+      "description": "Structured approach to transitioning people from other functions into PM roles by identifying their existing strengths and systematically building complementary skills",
+      "evidence": "we recently had two PMs, one who came from a growth background... And one from a research background. And with both of them, we use very different tactics",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "PM as Community Enabler",
+      "description": "Product managers should focus on being the 'community enabler' in teams, creating the social fabric that ties everyone together toward common mission delivery",
+      "evidence": "product manager is the all community enabler in the team, in the organization. And that community is the software aspect which ties everyone together towards a common mission of delivering an output",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Quality artifact production as core PM craft",
+      "description": "Excellence in creating product documents, requirements, strategy docs, and communications should be treated as fundamental craft skills, not administrative tasks",
+      "evidence": "You must have that impact through the artifacts that you work on... Usually, you'll find something or the other missing. In cases that those are bad, you will find that the pre-iteration planning, pre-sprint plannings are not running properly"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Intent is not enough - actions and communication must align with good intentions",
+    "Hard work and putting in hours is still essential for growth, despite modern workplace trends",
+    "Early career PMs should focus on outputs and execution rather than immediately trying to drive strategic impact",
+    "Working on impactful products doesn't automatically guarantee career growth",
+    "It's never too late to change careers or pursue what you want to do, even starting at age 25+ in tech"
+  ],
+  "actionable_takeaways": [
+    "Ask your manager and team what areas they're blocked on and volunteer to own first drafts of important documents",
+    "Review your recent PRDs, product notes, and strategy docs - ensure they demonstrate quality across data, design, technology, and strategy",
+    "Pick 1-2 skill areas to focus on based on your background (data/tech if coming from design, design/research if coming from data/tech)",
+    "Practice the three operating tenets daily: raise difficult issues without being difficult, bring out important topics without drawing importance to yourself, get decisions made without making all decisions",
+    "Benchmark your skills against the best in the industry, not just within your organization",
+    "Identify what stories you're telling yourself about your abilities and correct limiting narratives"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Small Data by Martin Lindstrom",
+      "context": "Recommended by Vikrama as underquoted in PM community - shows how an advertiser quickly got insights in different countries, valuable for PMs, designers, researchers, and strategy people"
+    },
+    {
+      "title": "Originals by Adam Grant",
+      "context": "Helped Vikrama think about growth and self-perception during a career transition period, provides reality check for both struggling PMs and those who think they're superstars"
+    },
+    {
+      "title": "Thinking, Fast and Slow by Daniel Kahneman",
+      "context": "Especially the 'thinking slow' concepts - important for understanding why change and feedback are hard, and how thinking slow enables welcoming change and growth"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__vikrama-dhiman",
+    "input_tokens": 16756,
+    "output_tokens": 2731,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

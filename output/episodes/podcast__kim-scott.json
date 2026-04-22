@@ -1,0 +1,194 @@
+{
+  "episode_title": "Radical Candor: From theory to practice with author Kim Scott",
+  "episode_date": "2023-12-10",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Kim Scott",
+    "role": "Author of Radical Candor, former CO coach at Dropbox, Qualtrics, Twitter",
+    "expertise_areas": [
+      "Leadership",
+      "Management",
+      "Feedback",
+      "Organizational Culture",
+      "Communication"
+    ],
+    "background": "Author of Radical Candor (1M+ copies sold, 23 languages). Former CO coach at major tech companies, Apple University faculty, led teams at Google (AdSense, YouTube, DoubleClick). Previously managed pediatric clinic in Kosovo and started diamond cutting factory in Moscow."
+  },
+  "core_topics": [
+    "Radical Candor framework (Care Personally + Challenge Directly)",
+    "Common feedback mistakes: ruinous empathy, obnoxious aggression, manipulative insincerity",
+    "Soliciting feedback effectively",
+    "Giving feedback with proper structure and timing",
+    "Creating feedback-friendly cultures",
+    "Leadership communication skills",
+    "Career conversations and people management"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Radical Candor 2x2 Framework",
+      "description": "Two-dimensional framework with 'Care Personally' on vertical axis and 'Challenge Directly' on horizontal axis, creating four quadrants",
+      "application": "Use as a compass to guide specific conversations to a better place and understand when you're going in the wrong direction",
+      "evidence": "Radical Candor is just what happens when you care personally and challenge directly at the same time",
+      "source_attribution": "Kim Scott"
+    },
+    {
+      "name": "HHIIPPP Framework for Feedback",
+      "description": "Humble, Helpful, Immediate, In-person (synchronous), Praise in public/criticize in private, not about Personality",
+      "application": "Structure for delivering feedback effectively while maintaining relationships",
+      "evidence": "You want to be humble, you want to be helpful, you want to do it immediately. You want to do it in person or at least synchronously",
+      "source_attribution": "Kim Scott"
+    },
+    {
+      "name": "CORE Structure for Feedback",
+      "description": "Context, Observation, Result, next stEp - framework for specific feedback delivery",
+      "application": "Use for both praise and criticism to be specific rather than personality-focused",
+      "evidence": "Context, in the meeting, observation, when you said um every third word, result, it made you sound stupid. Next step, go to the speech coach",
+      "source_attribution": "Kim Scott"
+    },
+    {
+      "name": "Feedback Solicitation Process",
+      "description": "Four-step process: Ask specific question, embrace discomfort (count to 6), listen to understand, reward the candor",
+      "application": "Weekly practice with direct reports and colleagues to build feedback-friendly relationships",
+      "evidence": "If you say, 'Do you have any feedback for me?' You're wasting your breath. The other person's going to say, 'Oh no, everything's fine.'",
+      "source_attribution": "Kim Scott"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Ruinous empathy (caring personally but failing to challenge directly) is the most common leadership mistake",
+      "reasoning": "Most people try to be nice and remember to show care, but worry about hurting feelings, so they fail to give necessary feedback",
+      "context": "Leaders avoiding difficult conversations with underperforming team members",
+      "evidence": "90% of us make 90% of our mistakes in that ruinous empathy bucket. It's by far and away the most common problem",
+      "applicability": "All leadership levels, especially people managers"
+    },
+    {
+      "insight": "Failing to give feedback creates false harmony that destroys team performance",
+      "reasoning": "When leaders don't address performance issues, top performers leave because they can't do their best work",
+      "context": "Team dynamics when poor performance is tolerated",
+      "evidence": "I realized that if I didn't fire Bob, I was going to lose all my best performers because not only had it been unfair to Bob not to tell him, I also had been unfair to everyone on the team",
+      "applicability": "Team management at all company stages"
+    },
+    {
+      "insight": "Obnoxious aggression is inefficient because it triggers fight-or-flight mode",
+      "reasoning": "When people feel attacked, they literally cannot process the feedback being given",
+      "context": "Delivering critical feedback without showing care",
+      "evidence": "If I'm a jerk to you Lenny, then I'm going to send you into fight or flight mode and then you literally cannot hear what I'm saying, so I'm wasting my breath",
+      "applicability": "All communication contexts, especially high-stakes feedback"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Impact of radical candor on business results",
+      "details": "Better relationships lead to better work performance and higher success rates",
+      "evidence": "When we get better at radical candor? I mean... we build better relationships and we do better work and we're more successful and we're happier",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Weekly feedback cadence",
+      "details": "Budget 5 minutes at the end of weekly one-on-ones specifically for soliciting feedback",
+      "evidence": "I think if you are a manager, you need to be soliciting every week feedback from each of your direct reports, and you need to sort of, I would budget five minutes at the end of your one-on-one to solicit feedback",
+      "metrics_mentioned": [
+        "5 minutes",
+        "weekly"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Your job as a leader is not to be liked, but to care about other people",
+      "context": "Overcoming people-pleasing tendencies that prevent giving necessary feedback",
+      "evidence": "I think that one of the things that was helpful for me anyway... was realizing that my job was not to be liked. My job was to care about other people and to get out of my own head and to become others focused",
+      "level": "manager"
+    },
+    {
+      "lesson": "Have three separate 45-minute career conversations to show you care",
+      "context": "Building relationships with direct reports beyond just work tasks",
+      "evidence": "I would have three separate 45 minute conversations, so one about their past, one about their future, their dreams for the future... Then the third conversation is to sort of sit down with your director report and come up with a career action plan",
+      "level": "manager"
+    },
+    {
+      "lesson": "Women and people of color face additional challenges with radical candor due to bias",
+      "context": "Recognition that feedback delivery is not equally received across all demographics",
+      "evidence": "as soon as she would offer folks even the most gentle, compassionate criticism, they would call her an angry black woman",
+      "level": "general"
+    },
+    {
+      "lesson": "Start with soliciting feedback before giving it",
+      "context": "Building trust and psychological safety in relationships",
+      "evidence": "there's really an order of operations to radical candor, and if you begin with soliciting criticism, then you take the first and most important step to improving your relationship with that person",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Culture of Caring Scales Through Direct Reports",
+      "description": "Leaders can't care personally for everyone, but when they care for direct reports, it creates a cascading culture",
+      "evidence": "she couldn't do, of course, for all 5,000 people in her organization, no matter how talented you are, relationships don't scale. But she did do those things for her direct reports... And even though relationships don't scale, culture does scale",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "False Harmony Destroys High Performance",
+      "description": "Avoiding difficult conversations creates an environment where top performers leave",
+      "evidence": "The people who were best at their jobs were going to quit because they wanted to be able to do their best work. They were going to go to a different company where they could do their best work",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Synchronous communication for feedback",
+      "description": "Phone calls are better than video for feedback because there's less noise in facial expressions and body language",
+      "evidence": "I'm going to recommend phone over video. There's a lot of evidence coming out of University of Chicago... that there's more noise than signal in facial expressions and body language"
+    },
+    {
+      "principle": "Gauge how feedback lands and adjust accordingly",
+      "description": "Monitor emotional responses and move up on care personally if someone looks sad or mad",
+      "evidence": "if you find that your boss looks either sad or mad, that is your cue to move up on the care personally dimension"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Phone calls are better than video calls for giving feedback",
+    "Reading novels is one of the best ways to improve at caring personally",
+    "You should be prepared to over-correct when you get feedback about going too slow",
+    "Disagreement doesn't pose a risk to relationships - unspoken disagreement does",
+    "Steve Jobs was fundamentally different from Ray Dalio and Elon Musk in terms of caring about people",
+    "The most successful people don't have to choose between being jerks and being kind"
+  ],
+  "actionable_takeaways": [
+    "Write down your go-to question for soliciting feedback and practice it",
+    "Schedule 5 minutes at the end of each one-on-one specifically for soliciting feedback",
+    "Make your 30-minute meetings 25 minutes to create space for feedback moments",
+    "When giving feedback, use CORE structure: Context, Observation, Result, next stEp",
+    "Count to 6 seconds after asking for feedback to embrace the discomfort",
+    "When you get feedback you disagree with, find 5-10% you can agree with and get back to them with explanation",
+    "Have three separate 45-minute career conversations with each direct report",
+    "If you fix a problem based on feedback, be loud about it to show others their input matters"
+  ],
+  "recommended_resources": [
+    {
+      "title": "When They Win, You Win by Russ Laraway",
+      "context": "Kim recommended it for learning about career conversations, saying it has 100 pages on the topic plus tools"
+    },
+    {
+      "title": "The Fund (book about Bridgewater)",
+      "context": "Kim called it one of the best business books of the last decade for understanding problematic feedback cultures"
+    },
+    {
+      "title": "Middlemarch by George Eliot",
+      "context": "Recommended for building compassion and understanding emotional signals - helps with care personally dimension"
+    },
+    {
+      "title": "Anything by Toni Morrison (The Bluest Eye, Song of Solomon)",
+      "context": "Recommended for entering into lives of people you haven't experienced before"
+    },
+    {
+      "title": "Radical Respect by Kim Scott (upcoming book)",
+      "context": "Kim's next book about creating respectful work environments, addresses bias and prejudice - pre-order available"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__kim-scott",
+    "input_tokens": 22913,
+    "output_tokens": 2832,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

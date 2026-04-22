@@ -1,0 +1,183 @@
+{
+  "episode_title": "Sherwin Wu V2",
+  "episode_date": "2026-02-12",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Sherwin Wu",
+    "role": "Head of Engineering for OpenAI's API and Developer Platform",
+    "expertise_areas": [
+      "Engineering Management",
+      "AI Platform Development",
+      "Developer Tools",
+      "API Strategy",
+      "Software Engineering"
+    ],
+    "background": "Head of Engineering at OpenAI's API team, previously worked at Opendoor building pricing models for houses, manages the platform that powers the entire AI startup ecosystem"
+  },
+  "core_topics": [
+    "AI-driven software engineering transformation",
+    "Engineering management in the AI era",
+    "Platform strategy and ecosystem development",
+    "AI adoption patterns in enterprises",
+    "Future of work and productivity with AI",
+    "Business process automation opportunities",
+    "OpenAI API platform capabilities"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Surgeon Support Model for Management",
+      "description": "Engineering management approach where managers act like surgical support staff, providing everything the 'surgeon' (top performer) needs to operate effectively",
+      "application": "Spend majority of time with top performers, anticipate their needs, remove organizational blockers, provide tools and context proactively",
+      "evidence": "The way that I act as a manager is I want to empower them, make them feel like they're a surgeon. And insofar as making sure that I'm supporting them and making sure they have everything that they need to do their work",
+      "source_attribution": "Inspired by The Mythical Man-Month's surgeon analogy"
+    },
+    {
+      "name": "Sorcerer's Apprentice Framework",
+      "description": "Software engineering evolution where programmers become wizards managing multiple AI agents, requiring skill to prevent agents from 'going off the rails'",
+      "application": "Engineers manage 10-20 parallel AI threads, steering agents and providing feedback rather than writing code directly",
+      "evidence": "Engineers are becoming tech leads. They're managing fleets and fleets of agents... It literally feels like we're wizards casting all these spells",
+      "source_attribution": "Structure and Interpretation of Computer Programs (SICP) wizard metaphor, applied to modern AI tools"
+    },
+    {
+      "name": "Build for Model Future, Not Present",
+      "description": "Product strategy principle of designing for where AI capabilities are heading rather than current limitations",
+      "application": "Build products assuming 80% capability today that will unlock fully as models improve, rather than over-engineering around current limitations",
+      "evidence": "Make sure you're building for where the models are going and not where they are today... This is the worst the models will ever be",
+      "source_attribution": "Kevin Weil and Sherwin Wu at OpenAI"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Customer feedback can be misleading in rapidly evolving AI fields because users optimize for local maxima",
+      "reasoning": "AI models improve so quickly they disrupt existing tooling and scaffolding. Customers request better versions of soon-to-be-obsolete solutions rather than anticipating model capability improvements",
+      "context": "Building AI products and developer tools in a fast-moving field where model capabilities change every few months",
+      "evidence": "The field and the models themselves are just changing so, so quickly. They tend to disrupt themselves. The models will eat your scaffolding for breakfast",
+      "applicability": "AI startups and companies building on rapidly improving AI platforms"
+    },
+    {
+      "insight": "Business process automation represents a massive undervalued opportunity compared to knowledge work automation",
+      "reasoning": "Most work outside tech involves repeatable, deterministic processes rather than open-ended knowledge work. These processes are prime for AI automation but receive less attention from Silicon Valley",
+      "context": "Evaluating where AI will have the biggest impact on productivity and job transformation",
+      "evidence": "A lot of jobs are just business processes. They're like repeatable things, repeatable operations... And I'm just extremely bullish on this general category",
+      "applicability": "Enterprise AI companies, startups targeting non-tech industries, process automation tools"
+    },
+    {
+      "insight": "AI deployment success requires both top-down executive support and bottom-up employee adoption",
+      "reasoning": "Top-down mandates without user enthusiasm lead to negative ROI. Bottom-up adoption without resources fails to scale. Success requires finding AI-enthusiastic employees and empowering them to evangelize",
+      "context": "Many enterprise AI deployments failing to show positive ROI despite significant investment",
+      "evidence": "The companies where I think it started to work really well have a combination of both top-down buy-in... but it also has bottoms-up adoption and buy-in",
+      "applicability": "Enterprise software companies, AI implementation strategies, change management"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "AI-assisted engineer productivity metrics",
+      "details": "Engineers using Codex heavily open 70% more PRs than those who don't, with the gap continuing to widen over time as power users get more proficient",
+      "evidence": "Engineers who tend to use Codex more open way more PRs. So they're actually opening 70% more PRs than the engineers who aren't using Codex as much",
+      "metrics_mentioned": [
+        "95% of OpenAI engineers use Codex daily",
+        "100% of PRs reviewed by Codex",
+        "70% more PRs from heavy Codex users"
+      ]
+    },
+    {
+      "topic": "ChatGPT scale metrics",
+      "details": "ChatGPT has reached 800 million weekly active users, representing roughly 10% of the global population using the platform weekly",
+      "evidence": "We kind of have these 800 million weekly active users... The way I think about it is 10% of the world, and growing, by the way, it's shooting up, come to ChatGPT",
+      "metrics_mentioned": [
+        "800 million weekly active users"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Spend majority of management time with top performers, especially in AI era",
+      "context": "Managing engineering teams where AI tools create wider productivity gaps between high and low performers",
+      "evidence": "Spending even more time with top performers for managers I think is likely going to continue... the top performers kind of end up being a lot more productive",
+      "level": "manager"
+    },
+    {
+      "lesson": "Look around corners organizationally to unblock high performers",
+      "context": "Engineering management philosophy focused on anticipating and removing blockers before they impact productivity",
+      "evidence": "Looking around corners and unblocking people, especially from an organizational perspective, is extremely, extremely useful",
+      "level": "manager"
+    },
+    {
+      "lesson": "Don't take exciting periods in tech for granted",
+      "context": "Reflecting on career phases and recognizing when you're in a particularly innovative and energizing period",
+      "evidence": "I think the next two to three years are going to be some of the most fun in tech and in the startup world... would encourage people not take it for granted",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Tiger Team AI Adoption Strategy",
+      "description": "Create dedicated internal teams of AI-enthusiastic employees to explore capabilities, develop best practices, and evangelize across the organization",
+      "evidence": "Find, or maybe even staff a full-time team internally that is this kind of tiger team internally that can explore the full extent of the capabilities",
+      "stage": "scaling"
+    },
+    {
+      "pattern": "Platform-First Mission Expression",
+      "description": "Building open platforms as a way to fulfill broader mission goals by enabling others to reach audiences you cannot directly serve",
+      "evidence": "We don't think we as a company will be able to reach all of humanity... we need to have some platform style thing here where we can empower other people to build",
+      "stage": "mature"
+    },
+    {
+      "pattern": "Ecosystem-Centric Platform Strategy",
+      "description": "Viewing platform success through ecosystem health rather than direct competition, maintaining neutrality to foster innovation",
+      "evidence": "A rising tide lifts all boats... We don't block competitors. We allow people to have access to our models",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Progressive abstraction layers in developer platforms",
+      "description": "Provide multiple levels of abstraction from low-level APIs to high-level SDKs, allowing developers to choose their preferred level of control versus convenience",
+      "evidence": "I view it as these various layers... with increasing levels of abstraction and how opinionated it is. And so you can use the whole stack... or you can go down the stack as low as you want"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Listening to customers can lead you astray in fast-moving AI fields because they optimize for soon-to-be-obsolete solutions",
+    "Business process automation is a bigger opportunity than knowledge work automation, despite getting less Silicon Valley attention",
+    "The one-person billion dollar startup will create a golden age of B2B SaaS through ecosystem effects",
+    "Managers will be able to manage much larger teams using AI tools for organizational context and research",
+    "100% AI-generated codebases are not just possible but actively being tested at OpenAI"
+  ],
+  "actionable_takeaways": [
+    "Spend more than 50% of management time with your top 10% performers, especially as AI widens productivity gaps",
+    "Create internal AI tiger teams with enthusiastic employees rather than relying on top-down mandates alone",
+    "Build AI products for where models are heading (80% capability today) rather than current limitations",
+    "Don't overthink platform risk - focus on building something customers love in the massive AI opportunity space",
+    "Use AI tools for performance reviews and organizational context gathering to manage larger teams effectively",
+    "Install and experiment with AI coding tools like Codex/Cline and connect ChatGPT to your internal data sources",
+    "Look for business process automation opportunities in non-tech industries rather than just knowledge work"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Structure and Interpretation of Computer Programs (SICP)",
+      "context": "Programming textbook that uses wizard/sorcery metaphors that have become relevant to AI-assisted coding"
+    },
+    {
+      "title": "The Mythical Man-Month",
+      "context": "Source of the surgeon team model for software engineering management"
+    },
+    {
+      "title": "There Is No Antimemetics Division by qntm",
+      "context": "Science fiction book Sherwin recently enjoyed about fighting things that make you forget them"
+    },
+    {
+      "title": "Breakneck by Dan Wang",
+      "context": "Book on US-China relations with insights about lawyerly vs engineering societies"
+    },
+    {
+      "title": "Ubiquiti networking products",
+      "context": "Home networking hardware with excellent software integration that Sherwin recently discovered"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__sherwin-wu-v2",
+    "input_tokens": 22989,
+    "output_tokens": 2712,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

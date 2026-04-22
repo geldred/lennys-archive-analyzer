@@ -1,0 +1,145 @@
+{
+  "episode_title": "How to use ChatGPT in your PM work",
+  "episode_date": "2023-04-11",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "growth",
+      "AI tools for product work"
+    ],
+    "background": "Former Airbnb growth PM who now writes about product management and advises companies. Created this synthesis based on polling Twitter for concrete examples of how PMs use ChatGPT."
+  },
+  "core_topics": [
+    "AI tools for product management",
+    "ChatGPT practical applications",
+    "User feedback analysis",
+    "Product documentation",
+    "Technical assistance for PMs",
+    "Roadmap planning",
+    "Market research automation"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "AI-Augmented Product Management",
+      "description": "Learning to work alongside AI becomes table stakes for knowledge work, similar to how Grammarly became for writing and Copilot for engineers",
+      "application": "Integrate AI tools into daily PM workflows rather than replacing PM judgment",
+      "evidence": "Though I don't believe PMs will be displaced by GPT-4/5/6/n, I do believe that, as with most knowledge work, learning to work alongside AI will quickly become table stakes.",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Hands-On AI Learning",
+      "description": "The best way to prepare for the AI future is to dive in and get hands-on experience immediately",
+      "application": "Try concrete prompts and use cases rather than just reading about AI",
+      "evidence": "the best way to prepare for this fast-approaching future is to dive in and get your hands dirty",
+      "source_attribution": "Dan Shipper"
+    },
+    {
+      "name": "Meta-Prompting",
+      "description": "Ask ChatGPT for advice on how to best phrase your prompts to improve results",
+      "application": "Before asking your main question, ask ChatGPT how to structure the prompt effectively",
+      "evidence": "You can ask ChatGPT for advice on how to best phrase your prompt. It's very meta and very cool.",
+      "source_attribution": "Lenny Rachitsky"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "AI tools can dramatically accelerate PM workflows across the entire product development lifecycle",
+      "reasoning": "PMs are already using ChatGPT for 12+ distinct use cases spanning research, documentation, analysis, and communication. The breadth of adoption shows AI can augment rather than replace PM work.",
+      "context": "The rapid adoption of ChatGPT by PMs across various tasks and companies",
+      "evidence": "Honestly, I was shocked by how common (and useful) it has already become for people.",
+      "applicability": "All PM levels and company stages can benefit from these applications"
+    },
+    {
+      "insight": "The most transformative new tool for product management may have arrived",
+      "reasoning": "Unlike incremental improvements to existing tools, ChatGPT represents a fundamentally new capability for PMs",
+      "context": "The historical lack of transformative tools specifically for product management",
+      "evidence": "When was the last time there was a transformative new tool for product management? Never?",
+      "applicability": "All PMs regardless of experience level or industry"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "User feedback synthesis and analysis",
+      "details": "Use ChatGPT to synthesize survey results, extract insights from app store reviews, analyze usage metrics, and perform sensitivity analysis",
+      "evidence": "Synthesize survey results: Find feature ideas and bugs from app store reviews: Extract insights from raw usage metrics: Do sensitivity analysis:",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Drag metrics identification",
+      "details": "ChatGPT can help identify metrics that might be negatively impacted by product changes",
+      "evidence": "Identify drag metrics:",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Learning AI tools is becoming essential for career advancement in product management",
+      "context": "The rapid adoption of AI across knowledge work functions",
+      "evidence": "learning to work alongside AI will quickly become table stakes",
+      "level": "general"
+    },
+    {
+      "lesson": "Saying no effectively is a critical PM skill that can be enhanced with AI",
+      "context": "The challenge of diplomatically declining requests while maintaining relationships",
+      "evidence": "And, maybe most importantly, help you say no:",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "AI Integration Across Functions",
+      "description": "Different functions are adopting AI tools specific to their needs - writing tools for writers, coding tools for engineers, design tools for designers",
+      "evidence": "Just like Grammarly became for writing, Copilot for engineers, and Firefly, Runway, Midjourney, and others are becoming for designers",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "AI-assisted ideation and documentation",
+      "description": "Use AI to generate initial drafts of PRDs, user stories, and other product artifacts that can then be refined",
+      "evidence": "Create a v1 PRD or Jira ticket: Write user stories:"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "PMs won't be displaced by AI, but will need to learn to work alongside it",
+    "ChatGPT can help PMs say no more effectively - positioning rejection as one of the most important PM skills",
+    "Technical questions and even code writing are now accessible to non-technical PMs through ChatGPT"
+  ],
+  "actionable_takeaways": [
+    "Sign up for ChatGPT immediately and try at least one prompt from the 12 use cases provided",
+    "Use ChatGPT to synthesize survey results by pasting raw feedback and asking for key themes",
+    "Ask ChatGPT to generate critical questions your audience might ask about your proposals",
+    "Use ChatGPT for customer interview question generation by describing your research goals",
+    "Try meta-prompting: ask ChatGPT how to best phrase your prompts before asking the main question",
+    "Use ChatGPT to create first drafts of PRDs, user stories, and landing pages",
+    "Ask ChatGPT to help write diplomatic rejection responses when you need to say no",
+    "Use ChatGPT for basic SQL queries and technical concept explanations"
+  ],
+  "recommended_resources": [
+    {
+      "title": "ChatGPT native Mac app",
+      "context": "Recommended by Lenny as a handy tool for easier access"
+    },
+    {
+      "title": "Write My PRD",
+      "context": "Tool specifically for generating product requirement documents"
+    },
+    {
+      "title": "How to use ChatGPT in product management (bootcamp.uxdesign.cc)",
+      "context": "Additional reading on ChatGPT for PMs"
+    },
+    {
+      "title": "45 ChatGPT Use Cases for Product Managers",
+      "context": "Comprehensive list of additional use cases"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__how-to-use-chatgpt-in-your-pm-work",
+    "input_tokens": 3403,
+    "output_tokens": 1847,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

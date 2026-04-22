@@ -1,0 +1,118 @@
+{
+  "episode_title": "The Power of Performance Reviews: Use This System to Become a Better Manager",
+  "episode_date": "2019-07-18",
+  "content_type": "newsletter",
+  "guest": {
+    "name": "Lenny Rachitsky",
+    "role": "Newsletter author, product advisor, former Airbnb growth PM",
+    "expertise_areas": [
+      "product management",
+      "people management",
+      "performance reviews",
+      "career development"
+    ],
+    "background": "Former growth PM at Airbnb for seven years, now writes newsletter and advises companies on product and growth. Guest contributor to First Round Review sharing management frameworks."
+  },
+  "core_topics": [
+    "performance review systems",
+    "manager effectiveness",
+    "employee development",
+    "feedback collection",
+    "strength-based development",
+    "bias in performance reviews"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Three-Step Performance Review System",
+      "description": "A structured approach to performance reviews consisting of three equally important phases: Prepare, Deliver, and Follow-up",
+      "application": "Managers use this system to conduct more effective performance reviews that improve performance, align expectations, and accelerate career development",
+      "evidence": "The system I've come to rely on is made up of three equally important parts: 1. Prepare 2. Deliver 3. Follow-up",
+      "source_attribution": "Lenny Rachitsky"
+    },
+    {
+      "name": "Three Questions for Effective Feedback",
+      "description": "A simple peer feedback collection method using three questions: What should they start doing? What should they continue doing? What should they stop doing?",
+      "application": "Send to 5-8 peers of the employee being reviewed to gather comprehensive feedback",
+      "evidence": "1. What are 2-3 things Jane should start doing? Why? 2. What are 2-3 things Jane should continue doing? Why? 3. What are 2-3 things Jane should stop doing? Why?",
+      "source_attribution": "Harvard Business Review (referenced by Lenny)"
+    },
+    {
+      "name": "Superpower-Focused Development",
+      "description": "Emphasizing and developing an individual's greatest strengths rather than only focusing on weaknesses",
+      "application": "Identify and highlight each person's biggest superpower in performance reviews and help them flex it further",
+      "evidence": "Most performance reviews over-index on development areas. The reality is that an individual will have just as much impact (if not more) on an organization if they flex what they are really good at, instead of just trying to improve on the areas they're struggling with",
+      "source_attribution": "Research cited by Lenny, applied as management practice"
+    }
+  ],
+  "product_strategy_insights": [],
+  "growth_and_metrics": [],
+  "career_and_leadership": [
+    {
+      "lesson": "Performance reviews are a manager's secret weapon when done well",
+      "context": "The difference between effective and ineffective performance management",
+      "evidence": "Done well, they improve performance, align expectations and accelerate your report's career. Done poorly, they accelerate their departure",
+      "level": "manager"
+    },
+    {
+      "lesson": "Preparation should consume the bulk of your time in performance reviews",
+      "context": "The three-step performance review process",
+      "evidence": "This is where the bulk of your time should be spent, as it sets up the steps that follow",
+      "level": "manager"
+    },
+    {
+      "lesson": "Limit development areas to one or two to enable meaningful progress",
+      "context": "Setting development priorities for direct reports",
+      "evidence": "A common mistake here is including too many development areas (more than two makes it very hard to make meaningful progress on any)",
+      "level": "manager"
+    },
+    {
+      "lesson": "Form your own opinion before collecting peer feedback to reduce bias",
+      "context": "Preparation phase of performance reviews",
+      "evidence": "I strongly recommend you start crystalizing your opinion on how your report performed... This is a key step to reducing bias and avoiding being completely swayed by what peers say",
+      "level": "manager"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "360-Degree Feedback Collection",
+      "description": "Systematically gathering input from peers, self-assessment, and manager observations to create comprehensive performance picture",
+      "evidence": "Start by gathering data on how your direct report did, both by seeking input from your report's peers and a self-assessment from the individual directly",
+      "stage": "general"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Most performance reviews over-index on development areas when focusing on strengths can have equal or greater impact",
+    "Performance reviews should highlight superpowers rather than just focusing on areas for improvement"
+  ],
+  "actionable_takeaways": [
+    "Use the three-step system: Prepare, Deliver, Follow-up for all performance reviews",
+    "Start preparation at least a month before scheduled performance conversations",
+    "Send the three-question feedback email to 5-8 peers of each direct report",
+    "Ask direct reports for self-assessment covering accomplishments, development areas, and career goals",
+    "Create your own performance assessment before reading peer feedback to avoid bias",
+    "Limit development areas to 1-2 maximum to enable focused progress",
+    "Include a 'Superpower' section in every performance review template",
+    "Watch for gender bias when describing behaviors as strengths vs. weaknesses"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Google Doc Performance Review Template",
+      "context": "Lenny provides a free template that forms the foundation of his performance review system"
+    },
+    {
+      "title": "HBR articles on gender bias in performance reviews",
+      "context": "Referenced for understanding how the same behaviors are described differently for men vs. women in reviews"
+    },
+    {
+      "title": "Research on focusing on strengths vs. weaknesses",
+      "context": "HBR research showing that focusing on strengths is more effective than obsessing over weaknesses"
+    }
+  ],
+  "_meta": {
+    "custom_id": "newsletter__the-power-of-performance-reviews-use-this-s_516a783c",
+    "input_tokens": 3458,
+    "output_tokens": 1513,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

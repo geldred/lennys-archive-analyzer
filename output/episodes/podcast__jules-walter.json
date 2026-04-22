@@ -1,0 +1,161 @@
+{
+  "episode_title": "Leveraging mentors to uplevel your career | Jules Walter (YouTube, Slack)",
+  "episode_date": "2023-01-05",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Jules Walter",
+    "role": "Product Leader at YouTube",
+    "expertise_areas": [
+      "Product Management",
+      "Growth",
+      "Mentorship",
+      "Diversity & Inclusion",
+      "Career Development"
+    ],
+    "background": "Previously first Growth PM at Slack (joined at $50M ARR, left at $500M), co-founder of Black Product Managers Network and CodePath (nonprofits for diversity in tech), extensive mentorship experience, MIT graduate"
+  },
+  "core_topics": [
+    "Building product management skills (IQ vs EQ)",
+    "Finding and working with mentors effectively",
+    "Career advancement strategies for PMs",
+    "Interview skills and getting into top companies",
+    "Feedback culture and continuous improvement",
+    "Leveraging strengths vs fixing weaknesses",
+    "Diversity and inclusion in tech"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "IQ vs EQ Skills Development Framework",
+      "description": "Two-bucket approach to PM skill development: IQ skills (execution, product sense, strategy, interviewing) needed early in career, EQ skills (communication, leadership, management) become critical as scope increases",
+      "application": "Focus on IQ skills as IC PM, transition to EQ skills as you manage people and larger scope",
+      "evidence": "What I've seen in my career is that early on, I leaned more into the hard skills, the IQ stuff. That was what was most helpful to me. And then later on, I spent more time getting better at the EQ skills.",
+      "source_attribution": "Jules Walter"
+    },
+    {
+      "name": "Outcome-Driven Learning Framework",
+      "description": "Set a specific, measurable outcome that proves you've learned a skill, then work backwards to identify what you need to learn and who can teach you",
+      "application": "Define concrete goal (e.g., 'ship experiments that drive activation by X% in 6 months'), identify knowledge gaps, find experts to fill gaps",
+      "evidence": "What I do specifically is when I'm trying to learn something new, I try to think about what is an outcome that I could drive. And if I drive this outcome, it will be proof that I'm better at this thing.",
+      "source_attribution": "Jules Walter"
+    },
+    {
+      "name": "Strength Identification Question",
+      "description": "Find your strengths by asking: 'What is something that a lot of people say you're good at, but you think it's not a big deal or it's not that important?'",
+      "application": "Use this question to identify natural talents you take for granted, then understand the underlying capability and potential shadow sides",
+      "evidence": "What is something that a lot of people say you're good at, but you think it's not a big deal or it's not that important? And that's the key.",
+      "source_attribution": "Lawrence Ripsher (shared by Jules Walter)"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "Interviewing skills are a critical but overlooked PM competency",
+      "reasoning": "Career advancement depends heavily on getting into great companies → great companies require passing interviews → most PMs don't practice interviewing → this becomes a career bottleneck",
+      "context": "Trying to advance career by joining world-class companies like Slack, Google",
+      "evidence": "The other skill that I'll also call out, which nobody talks about for some reason, is interview skills, because so much of what gives you a chance to become better as a PM is working at a great company.",
+      "applicability": "All PMs, especially underrepresented groups who face additional psychological barriers"
+    },
+    {
+      "insight": "Learning from internal artifacts is more valuable than external content",
+      "reasoning": "Real strategy docs from successful companies show actual decision-making → can reverse-engineer what made them effective → most external content lacks this specificity",
+      "context": "Working at companies like Slack and Google with access to high-quality internal documents",
+      "evidence": "I try to identify what's the best practice for something... I get these artifacts and I reverse engineering them. I try to think, 'Okay, what are the top questions, the answer?'",
+      "applicability": "PMs at larger companies with access to quality artifacts; benefit of working at world-class companies"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "New user activation improvements at Slack",
+      "details": "Applied growth frameworks to mobile onboarding experience, achieved double-digit percentage improvements in top-line activation metrics within 6 months",
+      "evidence": "I was able to ship changes in the new user experience, especially on mobile. That moved the needle by a lot, like double-digit percentages within your [timeframe]. And we're talking about top line metrics like activation.",
+      "metrics_mentioned": [
+        "double-digit percentage improvement",
+        "top-line activation metrics",
+        "$50M to $500M ARR growth at Slack"
+      ]
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Practice dozens of mock interviews before real interviews",
+      "context": "Difficulty getting into top tech companies, multiple failed attempts at Google over the years",
+      "evidence": "When people tell me, 'Hey, I'm going to a interview at this company.' First question I ask is, 'How many mock interviews have you done?' And the answer typically is zero.",
+      "level": "general"
+    },
+    {
+      "lesson": "Respond enthusiastically to feedback even when it hurts",
+      "context": "Building reputation as someone who welcomes feedback to get more honest input",
+      "evidence": "If you give me feedback, I'll be like, 'Hey, thank you so much. This is super helpful,' because people are like, 'Oh, he actually likes the feedback.' Now, inside my heart might be melting.",
+      "level": "general"
+    },
+    {
+      "lesson": "Focus on one skill at a time for 3-6 months with weekly practice",
+      "context": "Overwhelming nature of PM skill development across multiple domains",
+      "evidence": "My approach is typically I'll say, 'I'm giving myself, I don't know, three months, six months.' Every week, I'm going to do something related to learning strategy.",
+      "level": "general"
+    },
+    {
+      "lesson": "Make the smallest possible ask when reaching out to potential mentors",
+      "context": "Building relationships with senior leaders and domain experts",
+      "evidence": "What I've found is you should make the smallest ask possible, which is the opposite of what 95% of people do. 95% of people is like, 'Hey, I've never met you, but I heard your talk or I saw you on LinkedIn or whatever. Can we set up a call?'",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "Growth team scaling at high-growth company",
+      "description": "Joined Slack as first growth PM at $50M ARR, helped scale growth function as company grew 10x to $500M ARR through IPO",
+      "evidence": "At first, I joined a startup, series a company, became head of product for them, and then join Slack as the first PM on their growth team. When I joined revenue was around 50 million; when I left roughly four years ago was 10x that.",
+      "stage": "scaling"
+    }
+  ],
+  "design_and_craft": [],
+  "contrarian_or_surprising_views": [
+    "Interviewing skills are more important for PM career advancement than most people realize",
+    "EQ skills are much harder to learn than IQ skills and require continuous practice like physical exercise",
+    "Focus on doubling down on strengths rather than fixing weaknesses",
+    "The best way to identify your strengths is to ask what others compliment you on that you think isn't a big deal",
+    "Strengths and weaknesses are the same trait on a dial - context determines whether it serves you"
+  ],
+  "actionable_takeaways": [
+    "Do dozens of mock interviews before real job interviews, especially with people from target companies",
+    "Create specific outcome-driven learning goals (e.g., 'improve activation by X% in 6 months') and work backwards",
+    "Ask for feedback using specific questions rather than generic 'how did I do?'",
+    "Save examples of great internal documents (strategy docs, exec updates) in a folder to study patterns",
+    "When reaching out to potential mentors, ask the smallest possible question they can answer via email",
+    "Always follow up with mentors showing how you applied their advice",
+    "Focus on learning one skill at a time for 3-6 months with weekly practice",
+    "Ask the strength identification question: 'What do people say I'm good at that I think isn't a big deal?'"
+  ],
+  "recommended_resources": [
+    {
+      "title": "Never Split the Difference by Chris Voss",
+      "context": "Recommended by Jules for learning negotiation skills, also available as a MasterClass"
+    },
+    {
+      "title": "Connect by Carole Robin",
+      "context": "Recommended by Jules for developing EQ skills and improving relationships, inspired by Stanford's 'Touchy-Feely' class"
+    },
+    {
+      "title": "Minto's Pyramid Principle",
+      "context": "Helped Jules improve communication skills, specifically writing clarity"
+    },
+    {
+      "title": "Pathways to Leadership (group coaching)",
+      "context": "Jules currently participates in this group coaching program for leadership development"
+    },
+    {
+      "title": "Black Product Managers Network",
+      "context": "Community of 1000+ PMs and aspiring PMs focused on career growth and networking"
+    },
+    {
+      "title": "CodePath",
+      "context": "Nonprofit training 5000+ students annually at universities with strong underrepresented populations for tech careers"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__jules-walter",
+    "input_tokens": 19253,
+    "output_tokens": 2457,
+    "model": "claude-4-sonnet-20250514"
+  }
+}

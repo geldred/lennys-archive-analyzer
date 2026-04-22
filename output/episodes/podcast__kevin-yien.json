@@ -1,0 +1,201 @@
+{
+  "episode_title": "Unorthodox PM wisdom: Automating user insights, unselling job candidates, logging every decision, more | Kevin Yien (Stripe, Square, Mutiny)",
+  "episode_date": "2024-08-18",
+  "content_type": "podcast",
+  "guest": {
+    "name": "Kevin Yien",
+    "role": "Product leader for merchant experiences at Stripe",
+    "expertise_areas": [
+      "Product Management",
+      "Team Leadership",
+      "User Research",
+      "Hiring",
+      "Decision Making"
+    ],
+    "background": "Previously built restaurant business and ecosystem teams at Square, was head of product and design at Mutiny. Known for unique perspectives on PM craft, hiring practices, and product strategy."
+  },
+  "core_topics": [
+    "Product management fundamentals and role definition",
+    "Career paths into product management",
+    "Writing as a core PM skill",
+    "PM-engineering-design collaboration",
+    "Decision logging and product sense development",
+    "Hiring practices including 'unsell emails'",
+    "Automating user research and customer insights"
+  ],
+  "frameworks_and_mental_models": [
+    {
+      "name": "Potential to Kinetic Energy Framework",
+      "description": "PM role defined as converting team potential (engineers, designers) into realized customer value with minimum loss",
+      "application": "Use this to understand when teams need PMs vs when they don't - if you're building for yourself, you may not need a PM",
+      "evidence": "When you are building a product, you have this team, engineers, designers, so much potential. The purpose of product management, not the person, but the practice, is to convert that potential into as much realized value for someone as possible",
+      "source_attribution": "Kevin Yien"
+    },
+    {
+      "name": "Drawing the Perimeter Model",
+      "description": "PM should define constraints/boundaries within which engineers and designers can maximize creativity",
+      "application": "Apply constraints around customer segment, jobs to be done, platform choices, and principles to remove decisions and enable team effectiveness",
+      "evidence": "PM should be doing everything in their power to draw the perimeter of the space, of the problem space. And it's within that, eng, design, everyone else that you're working with, they can go as crazy as they want",
+      "source_attribution": "Kevin Yien"
+    },
+    {
+      "name": "Product Sense as Decision Making Reps",
+      "description": "Product sense is making good decisions with insufficient data, improved through deliberate practice logging decisions and outcomes",
+      "application": "Keep a decision log, document rationale, track outcomes, and practice on other companies' decisions to build pattern recognition",
+      "evidence": "We all talk about product sense. To me, it's just a fancy way of saying you can make good decisions with insufficient data. PMs need as many reps as possible in making decisions",
+      "source_attribution": "Kevin Yien"
+    },
+    {
+      "name": "Silent Read Document Review",
+      "description": "Schedule focused meetings where people read and comment on documents in real-time rather than async review",
+      "application": "When you need quality feedback on important documents, force 20 minutes of focused time with real-time commenting and discussion",
+      "evidence": "I need 20 minutes of focused time to interrogate something that I've done. We're not going to talk. I'm literally going to force us into a room or Zoom. You're going to read this doc, I'm going to watch you comment on it in real time",
+      "source_attribution": "Square/Amazon practice"
+    }
+  ],
+  "product_strategy_insights": [
+    {
+      "insight": "PMs must be able to sell and support their own product to build it effectively",
+      "reasoning": "If you can't communicate value to customers or help them when they're stuck, you lack the deep understanding needed to build the right product",
+      "context": "Many PMs focus too heavily on internal stakeholder management and lose touch with external customer reality",
+      "evidence": "if you can't sell or support your own product, I don't trust you to build the product",
+      "applicability": "All PM roles, especially important for B2B products and new product development"
+    },
+    {
+      "insight": "Most teams under-invest in design ratio compared to engineering",
+      "reasoning": "High design ratios dramatically improve product quality and thinking quality, but most teams don't experience this benefit",
+      "context": "Kevin worked with 3 engineers and 3 designers on a new product line",
+      "evidence": "Most people, I would say, under invest in design, point-blank... I would rather hire an incremental designer than PM almost any day of the week",
+      "applicability": "Early-stage products, complex user experience challenges, consumer-facing products"
+    },
+    {
+      "insight": "Writing is clarity at scale and essential for PM success",
+      "reasoning": "PMs need to create clarity both internally (PRDs, alignment) and externally (customer messaging, support) - writing enables both",
+      "context": "Many PMs think basic writing skills are sufficient for product management",
+      "evidence": "writing is clarity at scale, and a key component to a PM's job is creating clarity both internally and externally",
+      "applicability": "All PM roles, especially important for complex products and distributed teams"
+    }
+  ],
+  "growth_and_metrics": [
+    {
+      "topic": "Automated customer research pipeline using sales call data",
+      "details": "Use Gong to identify keywords/phrases in sales calls, automatically trigger Slack alerts, then use Zapier to send Calendly invites to those customers",
+      "evidence": "you can set up filters and alerts for specific terms, phrases, competitors... Those then get pushed automatically to a Slack channel... you just have interviews showing up automatically on your calendar",
+      "metrics_mentioned": []
+    },
+    {
+      "topic": "Decision log practice for improving product sense",
+      "details": "Document decisions with rationale, set follow-up reminders to check outcomes, practice on other companies' decisions",
+      "evidence": "PMs need as many reps as possible in making decisions, documenting the rationale behind those decisions, and then crucially seeing the outcome of them",
+      "metrics_mentioned": []
+    }
+  ],
+  "career_and_leadership": [
+    {
+      "lesson": "Don't go straight into product management - start as engineer, designer, or salesperson first",
+      "context": "Kevin believes PMs should understand the roles they're taking PM responsibilities from",
+      "evidence": "The best way to think about this, in my opinion, is who were the people that you would be taking the PM responsibilities from and then do those jobs",
+      "level": "IC"
+    },
+    {
+      "lesson": "Separate business not needing you from you not being good at the skills",
+      "context": "Kevin's experience being laid off while his wife was 9 months pregnant",
+      "evidence": "there is a difference between you not being good at something and a business or company not needing that thing at a particular moment in time",
+      "level": "general"
+    },
+    {
+      "lesson": "Focus on what you can control, ignore what you can't",
+      "context": "Life philosophy from reading 'The Courage to Be Disliked' annually",
+      "evidence": "focus on what you control. That's the one line. Don't worry about everything else. Don't worry about what other people think",
+      "level": "general"
+    },
+    {
+      "lesson": "Always find the additional 3% beyond the defined 100%",
+      "context": "Lesson from Kevin's father about not settling for meeting minimum expectations",
+      "evidence": "Who said a hundred is the most you can get?... if all you do is the minimum of what defined the 100% of what your job requires, you'll never grow",
+      "level": "general"
+    }
+  ],
+  "company_building_patterns": [
+    {
+      "pattern": "High Design-to-Engineering Ratio",
+      "description": "Maintain equal or high ratios of designers to engineers, especially in early product development",
+      "evidence": "three engineers, three designers, there was nothing but a slide deck... Most people, I would say, under invest in design, point-blank",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Quality Over Speed in Core Interactions",
+      "description": "Willingness to delay launches to perfect critical user interactions that define the product experience",
+      "evidence": "I pushed it out three times... we said, 'This is what we believe we need to ship, and this matters much more than hitting some artificial external GA date'",
+      "stage": "pre-PMF"
+    },
+    {
+      "pattern": "Sales Team as Research Team",
+      "description": "Treat sales conversations as a research goldmine by systematically capturing and analyzing customer insights",
+      "evidence": "your sales team is a research team, and if you don't view them that way, you are missing out on half the value",
+      "stage": "post-PMF"
+    }
+  ],
+  "design_and_craft": [
+    {
+      "principle": "Obsess over final deliverable details",
+      "description": "PMs must be involved in implementation details that affect customer value, not just high-level strategy",
+      "evidence": "a designer and myself spent literally an entire week just fine-tuning how many milliseconds it would take to pop in and out so that it felt right"
+    },
+    {
+      "principle": "Create productive constraints for creative teams",
+      "description": "The best decision is no decision - remove decisions from teams by applying thoughtful constraints",
+      "evidence": "the best decision is no decision. If you don't even have to think about the decision, the team is that much more effective"
+    }
+  ],
+  "contrarian_or_surprising_views": [
+    "Most companies under-invest in design compared to engineering",
+    "PMs should spend a week fine-tuning animation details",
+    "You should actively try to unsell job candidates at offer stage",
+    "Every PM should keep a decision log and practice on other companies' decisions",
+    "Sales teams should be viewed as research teams",
+    "Don't go straight into product management - start in engineering/design/sales first"
+  ],
+  "actionable_takeaways": [
+    "Start a daily log with #decision hashtags to track decision-making patterns",
+    "Set up Gong + Slack + Zapier automation to get customer interviews from sales calls",
+    "Write an 'unsell email' template highlighting your company's challenges for offer-stage candidates",
+    "Schedule silent read meetings for important document feedback instead of async review",
+    "Practice decision-making on other companies by predicting their moves and tracking outcomes",
+    "Add constraints to your PRDs: customer segment, jobs to be done, platform choices, key principles",
+    "Read autobiographies and memoirs to develop mental models from successful people",
+    "Create a simple website with raw HTML/CSS to own your corner of the internet"
+  ],
+  "recommended_resources": [
+    {
+      "title": "The Courage to Be Disliked",
+      "context": "Kevin reads this annually - covers Adlerian psychology and focusing on what you can control"
+    },
+    {
+      "title": "The Paper Menagerie",
+      "context": "Collection of sci-fi/fantasy essays recommended by former Slack PM Sean Rose"
+    },
+    {
+      "title": "userinterviews.com",
+      "context": "B2B user research platform for finding ideal customer profiles to interview"
+    },
+    {
+      "title": "Gong",
+      "context": "Sales call recording tool for setting up automated customer research alerts"
+    },
+    {
+      "title": "Several Short Sentences About Writing",
+      "context": "Book for improving writing skills by learning to write effective short sentences first"
+    },
+    {
+      "title": "Finding Swagger blog post",
+      "context": "Kevin's personal blog post about overcoming career setbacks and identity issues"
+    }
+  ],
+  "_meta": {
+    "custom_id": "podcast__kevin-yien",
+    "input_tokens": 25181,
+    "output_tokens": 2891,
+    "model": "claude-4-sonnet-20250514"
+  }
+}
