@@ -40,11 +40,12 @@ import voyageai
 # ---------------------------------------------------------------------------
 # Configuration
 # ---------------------------------------------------------------------------
-MODEL = "claude-4-sonnet-20250514"
+MODEL = "claude-sonnet-5"
 EMBEDDINGS_DIR = Path(__file__).parent / "output" / "embeddings"
 PROFILES_PATH = Path(__file__).parent / "output" / "guest_profiles.json"
 PANEL_SIZE = 4
 SEARCH_DEPTH = 80  # how many chunks to pull for guest selection
+MAX_TOKENS = 16384  # 8192 truncates the closing section on 5-6 person panels
 
 # ---------------------------------------------------------------------------
 # Conversation modes — each defines format and framing
@@ -491,6 +492,11 @@ def main():
         "--model", default=MODEL,
         help=f"Claude model to use (default: {MODEL})",
     )
+    parser.add_argument(
+        "--max-tokens", type=int, default=MAX_TOKENS,
+        help=f"Max output tokens (default: {MAX_TOKENS}). Raise for large panels — "
+             "a truncated debate loses the closing section.",
+    )
     args = parser.parse_args()
 
     # Determine input
@@ -606,19 +612,29 @@ def main():
     client = anthropic.Anthropic()
     response = client.messages.create(
         model=args.model,
-        max_tokens=8192,
+        max_tokens=args.max_tokens,
         system=system_prompt,
         messages=[{"role": "user", "content": user_message}],
     )
 
-    output = response.content[0].text
+    # Newer models can return thinking blocks before the text block, so take
+    # the first text block rather than assuming it's at index 0.
+    output = next(
+        (b.text for b in response.content if getattr(b, "type", None) == "text"),
+        None,
+    )
+    if output is None:
+        print("  Error: no text block in response.", file=sys.stderr)
+        return 1
 
-    # Add header
+    # Add header. Collapse the excerpt to one line first — a multi-line value
+    # here defeats textwrap.dedent and the whole header renders as a code block.
+    excerpt = " ".join(user_input.split())[:200]
     header = textwrap.dedent(f"""\
     # 🎙️ Lenny's Panel: {mode_config['label']}
     **Heat:** {heat_config['emoji']} {heat_config['label']} ({heat}/5)
     **Panelists:** {', '.join(p['name'] for p in panel)}
-    **Question:** {user_input[:200]}
+    **Question:** {excerpt}
 
     ---
 
